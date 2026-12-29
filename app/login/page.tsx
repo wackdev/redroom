@@ -5,6 +5,7 @@ import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { UserSessionManager, CadetProfile } from "@/lib/core/user-context";
 import { sound } from "@/lib/audio/sound-engine";
+import { createClient, isSupabaseConfigured } from "@/lib/db/supabase";
 
 function sanitizeRedirectPath(raw: string | null): string {
   if (!raw || !raw.startsWith("/") || raw.startsWith("//")) {
@@ -19,8 +20,11 @@ function LoginFormContent() {
   const router = useRouter();
   const searchParams = useSearchParams();
   const redirectTarget = sanitizeRedirectPath(searchParams.get("redirect"));
+  const initialError = searchParams.get("error")
+    ? "Sign-in could not be completed. Please try again."
+    : "";
 
-  const [authMode, setAuthMode] = useState<"signin" | "signup">("signin");
+  const [authMode, setAuthMode] = useState<"signin" | "signup" | "forgot">("signin");
   const [fullName, setFullName] = useState("");
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
@@ -29,10 +33,11 @@ function LoginFormContent() {
   const [optionalSubject, setOptionalSubject] = useState("");
   const [showPassword, setShowPassword] = useState(false);
   const [loading, setLoading] = useState(false);
-  const [error, setError] = useState("");
+  const [oauthLoading, setOauthLoading] = useState(false);
+  const [error, setError] = useState(initialError);
   const [successMsg, setSuccessMsg] = useState("");
 
-  const switchMode = (nextMode: "signin" | "signup") => {
+  const switchMode = (nextMode: "signin" | "signup" | "forgot") => {
     sound.playHover();
     setAuthMode(nextMode);
     setError("");
@@ -41,15 +46,71 @@ function LoginFormContent() {
     setConfirmPassword("");
   };
 
+  const handleGoogleSignIn = async () => {
+    setError("");
+    setSuccessMsg("");
+    if (!isSupabaseConfigured()) {
+      setError("Google sign-in is not configured on this server yet.");
+      return;
+    }
+    setOauthLoading(true);
+    try {
+      const supabase = createClient();
+      const callbackUrl = `${window.location.origin}/auth/callback?next=${encodeURIComponent(
+        redirectTarget
+      )}`;
+      const { error: oauthErr } = await supabase.auth.signInWithOAuth({
+        provider: "google",
+        options: { redirectTo: callbackUrl },
+      });
+      if (oauthErr) {
+        setError(oauthErr.message || "Google sign-in failed to start.");
+        setOauthLoading(false);
+      }
+    } catch {
+      setError("Unable to start Google sign-in right now.");
+      setOauthLoading(false);
+    }
+  };
+
   const handleAuthSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     setError("");
     setSuccessMsg("");
 
     const emailTrimmed = email.trim().toLowerCase();
-    const passTrimmed = password.trim();
+    if (!emailTrimmed) {
+      setError("Please enter your email address.");
+      return;
+    }
 
-    if (!emailTrimmed || !passTrimmed) {
+    if (authMode === "forgot") {
+      setLoading(true);
+      try {
+        const res = await fetch("/api/auth/forgot-password", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ email: emailTrimmed }),
+        });
+        const json = await res.json().catch(() => ({}));
+        if (res.ok && json.success) {
+          setSuccessMsg(
+            json.data?.message ||
+              "If an account exists for that email, a password reset link has been sent."
+          );
+        } else {
+          setError(json?.error?.message || "Unable to send reset email right now.");
+        }
+      } catch {
+        setError("Unable to reach the server. Please try again.");
+      } finally {
+        setLoading(false);
+      }
+      return;
+    }
+
+    const passTrimmed = password.trim();
+    if (!passTrimmed) {
       setError("Please provide both email and password.");
       return;
     }
@@ -151,34 +212,38 @@ function LoginFormContent() {
       </div>
 
       <p className="text-xs font-mono text-[#8C8C8C] mb-6">
-        Civil Services Preparation OS // Account Portal
+        {authMode === "forgot"
+          ? "Password Recovery // Reset Link Dispatch"
+          : "Civil Services Preparation OS // Account Portal"}
       </p>
 
       {/* Tab Switcher: SIGN IN vs CREATE ACCOUNT */}
-      <div className="flex rounded-2xl border border-white/10 bg-white/5 p-1 mb-6 font-mono text-xs">
-        <button
-          type="button"
-          onClick={() => switchMode("signin")}
-          className={`flex-1 rounded-xl py-2 font-bold transition cursor-pointer ${
-            authMode === "signin"
-              ? "bg-[#D8A63A] text-black shadow-[0_0_15px_rgba(216,166,58,0.3)]"
-              : "text-[#8C8C8C] hover:text-white"
-          }`}
-        >
-          SIGN IN
-        </button>
-        <button
-          type="button"
-          onClick={() => switchMode("signup")}
-          className={`flex-1 rounded-xl py-2 font-bold transition cursor-pointer ${
-            authMode === "signup"
-              ? "bg-[#D8A63A] text-black shadow-[0_0_15px_rgba(216,166,58,0.3)]"
-              : "text-[#8C8C8C] hover:text-white"
-          }`}
-        >
-          CREATE ACCOUNT
-        </button>
-      </div>
+      {authMode !== "forgot" && (
+        <div className="flex rounded-2xl border border-white/10 bg-white/5 p-1 mb-6 font-mono text-xs">
+          <button
+            type="button"
+            onClick={() => switchMode("signin")}
+            className={`flex-1 rounded-xl py-2 font-bold transition cursor-pointer ${
+              authMode === "signin"
+                ? "bg-[#D8A63A] text-black shadow-[0_0_15px_rgba(216,166,58,0.3)]"
+                : "text-[#8C8C8C] hover:text-white"
+            }`}
+          >
+            SIGN IN
+          </button>
+          <button
+            type="button"
+            onClick={() => switchMode("signup")}
+            className={`flex-1 rounded-xl py-2 font-bold transition cursor-pointer ${
+              authMode === "signup"
+                ? "bg-[#D8A63A] text-black shadow-[0_0_15px_rgba(216,166,58,0.3)]"
+                : "text-[#8C8C8C] hover:text-white"
+            }`}
+          >
+            CREATE ACCOUNT
+          </button>
+        </div>
+      )}
 
       {error && (
         <div
@@ -195,6 +260,32 @@ function LoginFormContent() {
           <span>✓</span>
           <span>{successMsg}</span>
         </div>
+      )}
+
+      {/* Google OAuth Button (Sign In / Sign Up) */}
+      {authMode !== "forgot" && (
+        <>
+          <button
+            type="button"
+            disabled={oauthLoading || loading}
+            onClick={() => void handleGoogleSignIn()}
+            className="w-full flex items-center justify-center gap-2.5 rounded-2xl border border-white/15 bg-white/5 py-3 font-mono text-xs font-bold text-white hover:bg-white/10 hover:border-white/25 transition disabled:opacity-50 cursor-pointer"
+          >
+            <svg className="h-4 w-4 shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                fill="#EA4335"
+                d="M12 10.2v3.9h5.5c-.2 1.2-1.4 3.6-5.5 3.6-3.3 0-6-2.7-6-6s2.7-6 6-6c1.9 0 3.1.8 3.9 1.5l2.6-2.5C16.8 3.1 14.6 2.2 12 2.2 6.6 2.2 2.2 6.6 2.2 12s4.4 9.8 9.8 9.8c5.7 0 9.4-4 9.4-9.6 0-.6-.1-1.1-.2-1.6H12z"
+              />
+            </svg>
+            <span>{oauthLoading ? "Redirecting to Google..." : "Continue with Google"}</span>
+          </button>
+
+          <div className="my-4 flex items-center gap-3 font-mono text-[10px] text-white/30">
+            <span className="h-px flex-1 bg-white/10" />
+            <span>OR USE EMAIL</span>
+            <span className="h-px flex-1 bg-white/10" />
+          </div>
+        </>
       )}
 
       <form onSubmit={handleAuthSubmit} className="space-y-4 font-mono text-xs">
@@ -268,31 +359,44 @@ function LoginFormContent() {
           </div>
         )}
 
-        <div>
-          <div className="flex items-center justify-between">
-            <label htmlFor="password" className="text-[10px] text-[#8C8C8C] uppercase">
-              Password
-            </label>
-            <button
-              type="button"
-              onClick={() => setShowPassword(!showPassword)}
-              className="text-[10px] text-[#F4C95D] hover:underline cursor-pointer"
-            >
-              {showPassword ? "Hide" : "Show"}
-            </button>
+        {authMode !== "forgot" && (
+          <div>
+            <div className="flex items-center justify-between">
+              <label htmlFor="password" className="text-[10px] text-[#8C8C8C] uppercase">
+                Password
+              </label>
+              <div className="flex items-center gap-3">
+                {authMode === "signin" && (
+                  <button
+                    type="button"
+                    onClick={() => switchMode("forgot")}
+                    className="text-[10px] text-[#8C8C8C] hover:text-[#F4C95D] hover:underline cursor-pointer"
+                  >
+                    Forgot password?
+                  </button>
+                )}
+                <button
+                  type="button"
+                  onClick={() => setShowPassword(!showPassword)}
+                  className="text-[10px] text-[#F4C95D] hover:underline cursor-pointer"
+                >
+                  {showPassword ? "Hide" : "Show"}
+                </button>
+              </div>
+            </div>
+            <input
+              id="password"
+              type={showPassword ? "text" : "password"}
+              autoComplete={authMode === "signin" ? "current-password" : "new-password"}
+              minLength={authMode === "signup" ? 6 : undefined}
+              placeholder={authMode === "signup" ? "Minimum 6 characters" : "Enter your password"}
+              value={password}
+              onChange={(e) => setPassword(e.target.value)}
+              required
+              className="mt-1 w-full rounded-xl bg-black/60 border border-white/10 px-4 py-2.5 text-xs text-white outline-none focus:border-[#D8A63A] transition"
+            />
           </div>
-          <input
-            id="password"
-            type={showPassword ? "text" : "password"}
-            autoComplete={authMode === "signin" ? "current-password" : "new-password"}
-            minLength={authMode === "signup" ? 6 : undefined}
-            placeholder={authMode === "signup" ? "Minimum 6 characters" : "Enter your password"}
-            value={password}
-            onChange={(e) => setPassword(e.target.value)}
-            required
-            className="mt-1 w-full rounded-xl bg-black/60 border border-white/10 px-4 py-2.5 text-xs text-white outline-none focus:border-[#D8A63A] transition"
-          />
-        </div>
+        )}
 
         {authMode === "signup" && (
           <div>
@@ -315,24 +419,35 @@ function LoginFormContent() {
 
         <button
           type="submit"
-          disabled={loading}
+          disabled={loading || oauthLoading}
           className="mt-2 w-full rounded-2xl border border-[#D8A63A] bg-[#D8A63A] py-3.5 font-mono text-xs font-black text-black hover:bg-[#F4C95D] transition shadow-[0_0_20px_rgba(216,166,58,0.3)] disabled:opacity-50 cursor-pointer"
         >
           {loading
-            ? "VERIFYING..."
+            ? authMode === "forgot"
+              ? "SENDING RESET LINK..."
+              : "VERIFYING..."
+            : authMode === "forgot"
+            ? "SEND PASSWORD RESET LINK →"
             : authMode === "signin"
             ? "SIGN IN TO WORKSPACE →"
             : "CREATE ACCOUNT & ENTER →"}
         </button>
       </form>
 
-      <div className="mt-6 border-t border-white/10 pt-4 text-center">
-        <Link
-          href="/"
-          className="font-mono text-xs text-[#8C8C8C] hover:text-[#D8A63A] transition"
-        >
-          ← Back to Home
-        </Link>
+      <div className="mt-6 border-t border-white/10 pt-4 flex items-center justify-between text-xs font-mono">
+        {authMode === "forgot" ? (
+          <button
+            type="button"
+            onClick={() => switchMode("signin")}
+            className="text-[#F4C95D] hover:underline cursor-pointer"
+          >
+            ← Back to Sign In
+          </button>
+        ) : (
+          <Link href="/" className="text-[#8C8C8C] hover:text-[#D8A63A] transition">
+            ← Back to Home
+          </Link>
+        )}
       </div>
     </div>
   );

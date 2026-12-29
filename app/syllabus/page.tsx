@@ -63,6 +63,23 @@ export default function SyllabusPage() {
       setLoaded(true);
     }
 
+    // Hydrate authoritative progress from Supabase when signed in
+    fetch("/api/syllabus?progress=true", { credentials: "same-origin" })
+      .then((res) => res.json())
+      .then((json) => {
+        const cloudIds = json?.data?.completedTopicIds;
+        if (json?.success && Array.isArray(cloudIds) && cloudIds.length > 0) {
+          setCompleted((prev) => {
+            const merged = Array.from(new Set([...prev, ...cloudIds.map(String)]));
+            try {
+              localStorage.setItem(STORAGE_KEY, JSON.stringify(merged));
+            } catch {}
+            return merged;
+          });
+        }
+      })
+      .catch(() => {});
+
     const unsubscribe = subscribeToSyncChanges((type) => {
       if (type === "syllabus" || type === "all") {
         try {
@@ -108,6 +125,13 @@ export default function SyllabusPage() {
       return nextList;
     });
 
+    void fetch("/api/syllabus", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      credentials: "same-origin",
+      body: JSON.stringify({ topicId, completed: isMarkedDone }),
+    }).catch(() => {});
+
     if (isMarkedDone) {
       void trackActivityEvent("TOPIC_STUDIED", { topicId });
       void trackActivityEvent("TOPIC_COMPLETED", { topicId });
@@ -150,6 +174,12 @@ export default function SyllabusPage() {
         localStorage.removeItem(STORAGE_KEY);
         localStorage.removeItem(SUBTOPIC_STORAGE_KEY);
       } catch {}
+      void fetch("/api/syllabus", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        credentials: "same-origin",
+        body: JSON.stringify({ reset: true }),
+      }).catch(() => {});
       broadcastSyncChange("syllabus");
       void pushStateToCloud();
     }

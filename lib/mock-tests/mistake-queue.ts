@@ -192,6 +192,14 @@ export async function syncMockOutcomesToMistakesAndRevision(
     if (dexieUpdates.length > 0 && dexieDb) {
       await dexieDb.revision_items.bulkPut(dexieUpdates);
     }
+    if (dexieUpdates.length > 0 && userId !== "local-user") {
+      void fetch("/api/sync", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        credentials: "same-origin",
+        body: JSON.stringify({ revisionItems: dexieUpdates }),
+      }).catch(() => {});
+    }
   } catch (err) {
     console.warn("[MistakeQueue] Failed persisting revision updates:", err);
   }

@@ -190,6 +190,21 @@ export default function TestsPage() {
       try {
         localStorage.setItem(RESULT_STORAGE_KEY, JSON.stringify(updated));
         await dexieDb.test_results.put(resultWithUser as any);
+        if (activeUser?.id) {
+          void fetch("/api/sync", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            credentials: "same-origin",
+            body: JSON.stringify({
+              task: {
+                entityType: "test_results",
+                action: "UPSERT",
+                entityId: resultWithUser.id,
+                payload: resultWithUser,
+              },
+            }),
+          }).catch(() => {});
+        }
         broadcastSyncChange("test_results");
         void pushStateToCloud();
       } catch {}

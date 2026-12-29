@@ -104,6 +104,38 @@ export default function RevisionPage() {
   useEffect(() => {
     loadRevisionQueue();
 
+    // Merge synced items from Supabase when signed in
+    fetch("/api/revision", { credentials: "same-origin" })
+      .then((res) => (res.ok ? res.json() : null))
+      .then((json) => {
+        const cloudItems = json?.data?.items;
+        if (json?.success && Array.isArray(cloudItems) && cloudItems.length > 0) {
+          setItems((prev) => {
+            const map = new Map<string, RevisionItem>();
+            for (const it of prev) map.set(String(it.topicId), it);
+            for (const it of cloudItems as RevisionItem[]) {
+              const existing = map.get(String(it.topicId));
+              if (
+                !existing ||
+                (it.lastReviewedAt || "") >= (existing.lastReviewedAt || "")
+              ) {
+                map.set(String(it.topicId), {
+                  ...it,
+                  urgencyScore: calculateUrgencyScore(it.nextReviewDate, it.upscImportance),
+                  isOverdue: it.nextReviewDate <= todayStr,
+                });
+              }
+            }
+            const merged = Array.from(map.values());
+            try {
+              localStorage.setItem(REVISION_STORAGE_KEY, JSON.stringify(merged));
+            } catch {}
+            return merged;
+          });
+        }
+      })
+      .catch(() => {});
+
     const unsubscribe = subscribeToSyncChanges((type) => {
       if (type === "revision" || type === "all") {
         loadRevisionQueue();
@@ -111,7 +143,7 @@ export default function RevisionPage() {
     });
 
     return unsubscribe;
-  }, [loadRevisionQueue]);
+  }, [loadRevisionQueue, todayStr]);
 
   const dueItems = useMemo(() => {
     return safeArray(items).filter((item) => item.nextReviewDate <= todayStr);
