@@ -15,6 +15,7 @@ import { runEconomicsEngineTests } from "../../tests/economics-engine.test";
 import { runPrelimsTaxonomyTests } from "../../tests/pyq-taxonomy.test";
 import { runServerSessionTests } from "../../tests/server-session.test";
 import { runRateLimiterTests } from "../../tests/rate-limiter.test";
+import { runTelegramUtilsTests } from "../../tests/telegram-utils.test";
 
 async function runAllSuites() {
   console.log("=================================================");
@@ -38,6 +39,7 @@ async function runAllSuites() {
     { name: "UPSC Prelims 126-Chapter Taxonomy & PDF Ingestion Engine", fn: runPrelimsTaxonomyTests },
     { name: "Server Session Signing & Timing-Safe Auth Engine", fn: runServerSessionTests },
     { name: "Sliding-Window Rate Limiter & Header Spoofing Guard", fn: runRateLimiterTests },
+    { name: "Telegram Bot Utilities, HTML Safety & HMAC Linking", fn: runTelegramUtilsTests },
   ];
 
   for (const suite of suites) {

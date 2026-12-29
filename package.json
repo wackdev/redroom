@@ -13,7 +13,8 @@
     "lint": "eslint app components lib features tests scripts",
     "typecheck": "tsc --noEmit",
     "test": "npx tsx scripts/test/run-all-tests.ts",
-    "seed": "npx tsx scripts/seed/index.ts"
+    "seed": "npx tsx scripts/seed/index.ts --dry-run",
+    "seed:db": "npx tsx scripts/seed/index.ts"
   },
   "dependencies": {
     "@supabase/ssr": "^0.12.7",

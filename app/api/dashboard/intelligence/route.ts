@@ -1,15 +1,14 @@
 import { NextRequest, NextResponse } from "next/server";
-import { computeMasterIntelligence } from "@/lib/intelligence/master-priority-engine";
+import { computeMasterPriority } from "@/lib/brain/priority/master-priority";
 import { ApiResponse, DailyIntelligence } from "@/lib/core/types";
+import { getServerSession } from "@/lib/auth/server-session";
 
 export async function GET(
   request: NextRequest
 ): Promise<NextResponse<ApiResponse<DailyIntelligence>>> {
   try {
-    const { searchParams } = new URL(request.url);
-    const userId = searchParams.get("userId") || undefined;
-
-    const intelligence = await computeMasterIntelligence(userId);
+    const sessionUser = await getServerSession(request);
+    const intelligence = await computeMasterPriority(sessionUser?.id);
 
     return NextResponse.json({
       success: true,

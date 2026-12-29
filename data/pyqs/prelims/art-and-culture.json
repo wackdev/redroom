@@ -1,221 +1,92 @@
 [
   {
-    "id": "ac-ch1-q1",
-    "year": 2023,
-    "subject": "Art and Culture",
+    "id": "ac-2026-1",
+    "year": 2026,
+    "subject": "Art & Culture",
     "topic": "Indian Architecture",
-    "chapterNumber": 1,
+    "subtopic": "Indian Architecture",
     "paper": "GS-1",
-    "question": "1. With reference to ancient India, consider the following statements: (2023)\n1. The concept of Stupa is Buddhist in origin.\n2. Stupa was generally a repository of relics.\n3. Stupa was a votive and commemorative structure in Buddhist tradition.\n\nHow many of the statements given above are correct?",
+    "question": "The Hallisalasya painting in the Bagh Caves represents:",
     "options": [
       {
         "id": "a",
         "key": "A",
-        "text": "Only one"
+        "text": "A joyous folk dance"
       },
       {
         "id": "b",
         "key": "B",
-        "text": "Only two"
+        "text": "Buddha in a meditative pose"
       },
       {
         "id": "c",
         "key": "C",
-        "text": "All three"
+        "text": "The depiction of Shiva and Parvati on Kailasha"
       },
       {
         "id": "d",
         "key": "D",
-        "text": "None of the above"
-      }
-    ],
-    "correctAnswer": "B",
-    "explanation": "Statement 1 is incorrect: The concept of stupa predates Buddhism, originating in pre-Buddhist Vedic/megalithic funerary burial tumuli.\nStatements 2 and 3 are correct: Stupas enshrined sacred bodily relics (dhatu-garbha in the harmika) and served as votive or commemorative shrines (e.g. Dhamek Stupa at Sarnath commemorating the Buddha's first sermon).",
-    "difficulty": "Medium",
-    "important": true,
-    "conceptTags": [
-      "Art and Culture",
-      "Indian Architecture",
-      "Stupas",
-      "Buddhism",
-      "Sarnath"
-    ]
-  },
-  {
-    "id": "ac-ch1-q2",
-    "year": 2022,
-    "subject": "Art and Culture",
-    "topic": "Indian Architecture",
-    "chapterNumber": 1,
-    "paper": "GS-1",
-    "question": "2. Consider the following pairs: (2022)\nSite of Ashoka’s major rock edicts : Location in the State of\nA. Dhauli : Odisha\nB. Erragudi : Andhra Pradesh\nC. Jaugada : Madhya Pradesh\nD. Kalsi : Karnataka\n\nHow many pairs given above are correctly matched?",
-    "options": [
-      {
-        "id": "a",
-        "key": "A",
-        "text": "Only one pair"
-      },
-      {
-        "id": "b",
-        "key": "B",
-        "text": "Only two pairs"
-      },
-      {
-        "id": "c",
-        "key": "C",
-        "text": "Only three pairs"
-      },
-      {
-        "id": "d",
-        "key": "D",
-        "text": "All four pairs"
-      }
-    ],
-    "correctAnswer": "B",
-    "explanation": "Pair A (Dhauli, Odisha) is correct. Pair B (Erragudi, Andhra Pradesh) is correct. Pair C is incorrect (Jaugada is in Ganjam, Odisha). Pair D is incorrect (Kalsi is in Dehradun, Uttarakhand). Hence, exactly two pairs are correct.",
-    "difficulty": "Medium",
-    "important": true,
-    "conceptTags": [
-      "Art and Culture",
-      "Ashokan Edicts",
-      "Dhauli",
-      "Erragudi",
-      "Kalsi"
-    ]
-  },
-  {
-    "id": "ac-ch1-q4",
-    "year": 2021,
-    "subject": "Art and Culture",
-    "topic": "Indian Architecture",
-    "chapterNumber": 1,
-    "paper": "GS-1",
-    "question": "4. Which one of the following statements is correct? (2021)\n(a) Ajanta Caves lie in the gorge of the Waghora River.\n(b) Sanchi Stupa lies in the gorge of the Chambal River.\n(c) Pandu-Lena Cave Shrines lie in the gorge of the Narmada River.\n(d) Amaravati Stupa lies in the gorge of the Godavari River.",
-    "options": [
-      {
-        "id": "a",
-        "key": "A",
-        "text": "Ajanta Caves lie in the gorge of the Waghora River."
-      },
-      {
-        "id": "b",
-        "key": "B",
-        "text": "Sanchi Stupa lies in the gorge of the Chambal River."
-      },
-      {
-        "id": "c",
-        "key": "C",
-        "text": "Pandu-Lena Cave Shrines lie in the gorge of the Narmada River."
-      },
-      {
-        "id": "d",
-        "key": "D",
-        "text": "Amaravati Stupa lies in the gorge of the Godavari River."
+        "text": "Samudramanthan (Churning of the Ocean)"
       }
     ],
     "correctAnswer": "A",
-    "explanation": "Ajanta Caves are carved into a horseshoe cliff overlooking the gorge of the Waghora River in Aurangabad, Maharashtra.",
+    "explanation": "",
     "difficulty": "Easy",
     "important": true,
     "conceptTags": [
-      "Art and Culture",
-      "Ajanta Caves",
-      "Waghora River",
-      "Cave Architecture"
+      "Art & Culture",
+      "Indian Architecture",
+      "2026"
     ]
   },
   {
-    "id": "ac-ch2-q10",
-    "year": 2021,
-    "subject": "Art and Culture",
-    "topic": "Temple Architecture",
-    "chapterNumber": 2,
+    "id": "ac-2019-2",
+    "year": 2019,
+    "subject": "Art & Culture",
+    "topic": "Indian Architecture",
+    "subtopic": "Indian Architecture",
     "paper": "GS-1",
-    "question": "10. With reference to Chausath Yogini Temple situated near Morena, consider the following statements: (2021)\n1. It is a circular temple built during the reign of the Kachchhapaghata Dynasty.\n2. It is the only circular temple built in India.\n3. It was meant to promote the Vaishnava cult in the region.\n4. Its design has given rise to a popular belief that it was the inspiration behind the Indian Parliament building.\n\nWhich of the statements given above are correct?",
+    "question": "Who among the following Mughal Emperors shifted emphasis from illustrated manuscripts to album and individual portrait?",
     "options": [
       {
         "id": "a",
         "key": "A",
-        "text": "1 and 2"
+        "text": "Humayun"
       },
       {
         "id": "b",
         "key": "B",
-        "text": "2 and 3 only"
+        "text": "Akbar"
       },
       {
         "id": "c",
         "key": "C",
-        "text": "1 and 4"
+        "text": "Jahangir"
       },
       {
         "id": "d",
         "key": "D",
-        "text": "2, 3 and 4"
+        "text": "Shah Jahan"
       }
     ],
     "correctAnswer": "C",
-    "explanation": "Statements 1 and 4 are correct: Built by Kachchhapaghata King Devapala in the 14th century, its hypaethral circular design inspired Lutyens and Baker's Parliament House.\nStatement 2 is incorrect (not the only circular temple). Statement 3 is incorrect (dedicated to the 64 Yogini Tantric Shaivite/Shakta cult, not Vaishnava).",
-    "superHint": "\"Only circular temple in India\" is an absolute flag. Statement 3 claiming Vaishnavism contradicts the Yogini Shaivite cult.",
-    "difficulty": "Medium",
-    "important": true,
-    "conceptTags": [
-      "Art and Culture",
-      "Temple Architecture",
-      "Chausath Yogini",
-      "Morena",
-      "Kachchhapaghata"
-    ]
-  },
-  {
-    "id": "ac-ch2-q11",
-    "year": 2019,
-    "subject": "Art and Culture",
-    "topic": "Temple Architecture",
-    "chapterNumber": 2,
-    "paper": "GS-1",
-    "question": "11. Building ‘Kalyana Mandapam’ was a notable feature in the temple construction in the kingdom of: (2019)",
-    "options": [
-      {
-        "id": "a",
-        "key": "A",
-        "text": "Chalukya"
-      },
-      {
-        "id": "b",
-        "key": "B",
-        "text": "Chandela"
-      },
-      {
-        "id": "c",
-        "key": "C",
-        "text": "Rashtrakuta"
-      },
-      {
-        "id": "d",
-        "key": "D",
-        "text": "Vijayanagara"
-      }
-    ],
-    "correctAnswer": "D",
-    "explanation": "Kalyana Mandapams (elaborate open pillared halls for conducting the divine marriage ceremonies of deities) were the hallmark architectural creation of Vijayanagara temples (e.g. Virupaksha and Vitthala at Hampi).",
+    "explanation": "",
     "difficulty": "Easy",
     "important": true,
     "conceptTags": [
-      "Art and Culture",
-      "Vijayanagara Architecture",
-      "Kalyana Mandapam",
-      "Hampi"
+      "Art & Culture",
+      "Indian Architecture",
+      "2019"
     ]
   },
   {
-    "id": "ac-ch3-q16",
+    "id": "ac-2018-3",
     "year": 2018,
-    "subject": "Art and Culture",
+    "subject": "Art & Culture",
     "topic": "Indian Painting",
-    "chapterNumber": 3,
+    "subtopic": "Indian Painting",
     "paper": "GS-1",
-    "question": "16. The well-known painting “Bani Thani” belongs to the: (2018)",
+    "question": "The well-known painting “Bani Thani” belongs to the",
     "options": [
       {
         "id": "a",
@@ -239,25 +110,783 @@
       }
     ],
     "correctAnswer": "D",
-    "explanation": "Bani Thani, painted by Nihal Chand under King Sawant Singh, belongs to the Kishangarh school of Rajasthani miniature painting, celebrated as the 'Mona Lisa of India'.",
+    "explanation": "",
     "difficulty": "Easy",
-    "important": true,
+    "important": false,
     "conceptTags": [
-      "Art and Culture",
+      "Art & Culture",
       "Indian Painting",
-      "Bani Thani",
-      "Kishangarh School",
-      "Nihal Chand"
+      "2018"
     ]
   },
   {
-    "id": "ac-ch5-q25",
-    "year": 2014,
-    "subject": "Art and Culture",
-    "topic": "Indian Dance Forms",
-    "chapterNumber": 5,
+    "id": "ac-2017-4",
+    "year": 2017,
+    "subject": "Art & Culture",
+    "topic": "Buddhism and Jainism",
+    "subtopic": "Buddhism and Jainism",
     "paper": "GS-1",
-    "question": "25. With reference to the famous Sattriya dance, consider the following statements: (2014)\n1. Sattriya is a combination of music, dance and drama.\n2. It is a centuries old living tradition of Vaishnavites of Assam.\n3. It is based on classical Ragas and Talas of devotional songs composed by Tulsidas, Kabir and Mirabai.\n\nWhich of the statements given above is/are correct?",
+    "question": "The painting of Bodhisattva Padmapani is one of the most famous and oft-illustrated paintings at",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Ajanta"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Badami"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Bagh"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Ellora"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Buddhism and Jainism",
+      "2017"
+    ]
+  },
+  {
+    "id": "ac-2015-5",
+    "year": 2015,
+    "subject": "Art & Culture",
+    "topic": "Indian Painting",
+    "subtopic": "Indian Painting",
+    "paper": "GS-1",
+    "question": "Kalamkari painting refers to",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "a hand-painted cotton textile in South India"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "a handmade drawing on bamboo handicrafts in North-East India"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "a block-painted woollen cloth in Western Himalayan region of India"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "a hand-painted decorative silk cloth in North-Western India"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Indian Painting",
+      "2015"
+    ]
+  },
+  {
+    "id": "ac-2013-6",
+    "year": 2013,
+    "subject": "Art & Culture",
+    "topic": "Buddhism and Jainism",
+    "subtopic": "Buddhism and Jainism",
+    "paper": "GS-1",
+    "question": "Consider the following historical places:\n1. Ajanta Caves\n2. Lepakshi Temple\n3. Sanchi Stupa\nWhich of the above places is/are also known for mural paintings?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "1 only"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "1 and 2 only"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "1, 2 and 3"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "None"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Buddhism and Jainism",
+      "2013"
+    ]
+  },
+  {
+    "id": "ac-2010-7",
+    "year": 2010,
+    "subject": "Art & Culture",
+    "topic": "Temple Architecture",
+    "subtopic": "Temple Architecture",
+    "paper": "GS-1",
+    "question": "There are only two known examples of cave paintings of the Gupta period in ancient India. One of these is the paintings of Ajanta caves. Where is the other surviving example of Gupta paintings?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Bagh caves"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Ellora caves"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Lomas Rishi cave"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Nasik caves"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Temple Architecture",
+      "2010"
+    ]
+  },
+  {
+    "id": "ac-1999-8",
+    "year": 1999,
+    "subject": "Art & Culture",
+    "topic": "Miscellaneous",
+    "subtopic": "Miscellaneous",
+    "paper": "GS-1",
+    "question": "The paintings of Abanindranath Tagore are classified as:",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "realistic"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "socialistic"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "revivalistic"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "impressionistic"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Miscellaneous",
+      "1999"
+    ]
+  },
+  {
+    "id": "ac-1996-9",
+    "year": 1996,
+    "subject": "Art & Culture",
+    "topic": "Indian Architecture",
+    "subtopic": "Indian Architecture",
+    "paper": "GS-1",
+    "question": "Mughal painting reached its zenith under:",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Humayun"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Akbar"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Jahangir"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Shahjahan"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Indian Architecture",
+      "1996"
+    ]
+  },
+  {
+    "id": "ac-1995-10",
+    "year": 1995,
+    "subject": "Art & Culture",
+    "topic": "Indian Painting",
+    "subtopic": "Indian Painting",
+    "paper": "GS-1",
+    "question": "The Mughal School of Painting formed the spinal column of the various schools of Indian miniature art. Which one of the following painting styles was not affected by Mughal painting?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Pahari"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Rajasthani"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Kangra"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Kalighat"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Indian Painting",
+      "1995"
+    ]
+  },
+  {
+    "id": "ac-2026-11",
+    "year": 2026,
+    "subject": "Art & Culture",
+    "topic": "Indian Music",
+    "subtopic": "Indian Music",
+    "paper": "GS-1",
+    "question": "Which one of the following Carnatic music ragas is similar to Raga Bilawal in Hindustani music?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Nat Bhairavi"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Kamavardhini"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Hanumatodi"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Dheera Shankarabharanam"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": true,
+    "conceptTags": [
+      "Art & Culture",
+      "Indian Music",
+      "2026"
+    ]
+  },
+  {
+    "id": "ac-2026-12",
+    "year": 2026,
+    "subject": "Art & Culture",
+    "topic": "Miscellaneous",
+    "subtopic": "Miscellaneous",
+    "paper": "GS-1",
+    "question": "Pandit Mallikarjun Mansur, the famous classical singer from Karnataka, represented the:",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Agra Gharana"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Gwalior Gharana"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Patiala Gharana"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Jaipur-Atrauli Gharana"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": true,
+    "conceptTags": [
+      "Art & Culture",
+      "Miscellaneous",
+      "2026"
+    ]
+  },
+  {
+    "id": "ac-2025-13",
+    "year": 2025,
+    "subject": "Art & Culture",
+    "topic": "Indian Music",
+    "subtopic": "Indian Music",
+    "paper": "GS-1",
+    "question": "The first Gandharva Mahavidyalaya, a music training school, was set up in 1901 by Vishnu Digambar Paluskar in",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Delhi"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Gwalior"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Ujjain"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Lahore"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": true,
+    "conceptTags": [
+      "Art & Culture",
+      "Indian Music",
+      "2025"
+    ]
+  },
+  {
+    "id": "ac-2019-14",
+    "year": 2019,
+    "subject": "Art & Culture",
+    "topic": "Indian Music",
+    "subtopic": "Indian Music",
+    "paper": "GS-1",
+    "question": "With reference to Mian Tansen, which one of the following statements is not correct?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Tansen was the title given to him by Emperor Akbar."
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Tansen composed Dhrupads on Hindu gods and goddesses."
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Tansen composed songs on his patrons."
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Tansen invented many Ragas."
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": true,
+    "conceptTags": [
+      "Art & Culture",
+      "Indian Music",
+      "2019"
+    ]
+  },
+  {
+    "id": "ac-2018-15",
+    "year": 2018,
+    "subject": "Art & Culture",
+    "topic": "Indian Music",
+    "subtopic": "Indian Music",
+    "paper": "GS-1",
+    "question": "With reference to the cultural history of India, consider the following statements:\n1. Most of the Tyagaraja Kritis are devotional songs in praise of Lord Krishna.\n2. Tyagaraja created several new ragas.\n3. Annamacharya and Tyagaraja are contemporaries.\n4. Annamacharya Kirtanas are devotional songs in praise of Lord Venkateshwara.\nWhich of the statements given above are correct?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "1 and 3 only"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "2 and 4 only"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "1, 2 and 3"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "2, 3 and 4"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "",
+    "difficulty": "Hard",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Indian Music",
+      "2018"
+    ]
+  },
+  {
+    "id": "ac-2014-16",
+    "year": 2014,
+    "subject": "Art & Culture",
+    "topic": "Indian Architecture",
+    "subtopic": "Indian Architecture",
+    "paper": "GS-1",
+    "question": "A community of people called Manganiyars is well-known for their",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "martial arts in North-East India"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "musical tradition in North-West India"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "classical vocal music in South India"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Pietra dura tradition in Central India"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Indian Architecture",
+      "2014"
+    ]
+  },
+  {
+    "id": "ac-2012-17",
+    "year": 2012,
+    "subject": "Art & Culture",
+    "topic": "Indian Painting",
+    "subtopic": "Indian Painting",
+    "paper": "GS-1",
+    "question": "With reference to Dhrupad, one of the major traditions of India that has been kept alive for centuries, which of the following statements are correct?\n1. Dhrupad originated and developed in the Rajput kingdoms during the Mughal period.\n2. Dhrupad is primarily a devotional and spiritual music.\n3. Dhrupad Alap uses Sanskrit syllables from Mantras.\nSelect the correct answer using the code given below:",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "1 and 2 only"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "2 and 3 only"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "1, 2 and 3"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "None of the above is correct"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "",
+    "difficulty": "Hard",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Indian Painting",
+      "2012"
+    ]
+  },
+  {
+    "id": "ac-2009-18",
+    "year": 2009,
+    "subject": "Art & Culture",
+    "topic": "Indian Music",
+    "subtopic": "Indian Music",
+    "paper": "GS-1",
+    "question": "The brothers Umakant and Ramakant Gundecha are",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Dhrupad vocalists"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Kathak dancers"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Sarod maestros"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Tabla players"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Indian Music",
+      "2009"
+    ]
+  },
+  {
+    "id": "ac-2006-19",
+    "year": 2006,
+    "subject": "Art & Culture",
+    "topic": "Indian Music",
+    "subtopic": "Indian Music",
+    "paper": "GS-1",
+    "question": "Who among the following is a Hindustani classical singer?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Geeta Chandran"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Leela Samson"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Gangubai Hangal"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Swapnasundari"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Indian Music",
+      "2006"
+    ]
+  },
+  {
+    "id": "ac-2004-20",
+    "year": 2004,
+    "subject": "Art & Culture",
+    "topic": "Miscellaneous",
+    "subtopic": "Miscellaneous",
+    "paper": "GS-1",
+    "question": "Who among the following is well known as an exponent of the flute?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Debu Choudhuri"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Madhup Mudgal"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Ronu Mazumdar"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Shafaat Ahmad"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Miscellaneous",
+      "2004"
+    ]
+  },
+  {
+    "id": "ac-2000-21",
+    "year": 2000,
+    "subject": "Art & Culture",
+    "topic": "Indian Music",
+    "subtopic": "Indian Music",
+    "paper": "GS-1",
+    "question": "The Raga which is sung early in the morning is:",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Todi"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Darbari"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Bhopali"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Bhimpalasi"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Indian Music",
+      "2000"
+    ]
+  },
+  {
+    "id": "ac-2017-22",
+    "year": 2017,
+    "subject": "Art & Culture",
+    "topic": "Indian Dance Forms",
+    "subtopic": "Indian Dance Forms",
+    "paper": "GS-1",
+    "question": "With reference to Manipuri Sankirtana, consider the following statements:\n1. It is a song and dance performance.\n2. Cymbals are the only musical instruments used in the performance.\n3. It is performed to narrate the life and deeds of Lord Krishna.\nWhich of the statements given above is/are correct?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "1, 2 and 3."
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "1 and 3 only"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "2 and 3 only"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "1 only"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Indian Dance Forms",
+      "2017"
+    ]
+  },
+  {
+    "id": "ac-2014-23",
+    "year": 2014,
+    "subject": "Art & Culture",
+    "topic": "Indian Music",
+    "subtopic": "Indian Music",
+    "paper": "GS-1",
+    "question": "With reference to the famous Sattriya dance, consider the following statements:\n1. Sattriya is a combination of music, dance and drama.\n2. It is a centuries-old living tradition of Vaishnavites of Assam.\n3. It is based on classical Ragas and Talas of devotional songs composed by Tulsidas, Kabir and Mirabai.\nWhich of the statements given above is /are correct?",
     "options": [
       {
         "id": "a",
@@ -281,66 +910,343 @@
       }
     ],
     "correctAnswer": "B",
-    "explanation": "Statements 1 and 2 are correct: Sattriya is a 15th-century Vaishnavite monastic dance-drama of Assam cultivated in Sattras.\nStatement 3 is incorrect: Its repertoire is based on the Borgeets composed by Mahapurusha Srimanta Sankaradeva and Madhavadeva, not Tulsidas, Kabir, or Mirabai.",
-    "difficulty": "Medium",
-    "important": true,
+    "explanation": "",
+    "difficulty": "Hard",
+    "important": false,
     "conceptTags": [
-      "Art and Culture",
-      "Classical Dance",
-      "Sattriya",
-      "Sankaradeva",
-      "Assam"
+      "Art & Culture",
+      "Indian Music",
+      "2014"
     ]
   },
   {
-    "id": "ac-ch8-q49",
-    "year": 2024,
-    "subject": "Art and Culture",
-    "topic": "Literature",
-    "chapterNumber": 8,
+    "id": "ac-2014-24",
+    "year": 2014,
+    "subject": "Art & Culture",
+    "topic": "Indian Dance Forms",
+    "subtopic": "Indian Dance Forms",
     "paper": "GS-1",
-    "question": "49. Which one of the following is a work attributed to playwright Bhasa? (2024)",
+    "question": "Consider the following pairs:\n1. Garba Gujarat\n2. Mohiniattam Odisha\n3. Yakshagana Karnataka\nWhich of the pairs given above is/are correctly matched?",
     "options": [
       {
         "id": "a",
         "key": "A",
-        "text": "Kavyalankara"
+        "text": "1 only"
       },
       {
         "id": "b",
         "key": "B",
-        "text": "Natyashastra"
+        "text": "2 and 3 only"
       },
       {
         "id": "c",
         "key": "C",
-        "text": "Madhyama-vyayoga"
+        "text": "1 and 3 only"
       },
       {
         "id": "d",
         "key": "D",
-        "text": "Mahabhashya"
+        "text": "1, 2 and 3"
       }
     ],
     "correctAnswer": "C",
-    "explanation": "Madhyama-vyayoga is one of the 13 classical Sanskrit plays composed by Bhasa based on the Mahabharata (Ghatotkacha episode). Kavyalankara is by Bhamaha, Natyashastra is by Bharata Muni, and Mahabhashya is by Patanjali.",
+    "explanation": "",
     "difficulty": "Medium",
-    "important": true,
+    "important": false,
     "conceptTags": [
-      "Art and Culture",
-      "Sanskrit Literature",
-      "Bhasa",
-      "Madhyama-vyayoga"
+      "Art & Culture",
+      "Indian Dance Forms",
+      "2014"
     ]
   },
   {
-    "id": "ac-ch9-q62",
-    "year": 2024,
-    "subject": "Art and Culture",
-    "topic": "Buddhism and Jainism",
-    "chapterNumber": 9,
+    "id": "ac-2013-25",
+    "year": 2013,
+    "subject": "Art & Culture",
+    "topic": "Indian Dance Forms",
+    "subtopic": "Indian Dance Forms",
     "paper": "GS-1",
-    "question": "62. With reference to ancient India, Gautama Buddha was generally known by which of the following epithets? (2024)\n1. Nayaputta\n2. Shakyamuni\n3. Tathagata\n\nSelect the correct answer using the code given below:",
+    "question": "In the context of the cultural history of India, a pose in dance and dramatics called 'Tribhanga' has been a favourite of Indian artists from ancient times till today. Which one of the following statements best describes this pose?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "One leg is bent and the body is slightly but oppositely curved at waist and neck"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Facial expressions, hand gestures and make-up are combined to symbolize certain epic or historic characters"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Movements of body, face and hands are used to express oneself or to tell a story"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "A little smile, slightly curved waist and certain hand gestures are emphasized to express the feelings of love or eroticism"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Indian Dance Forms",
+      "2013"
+    ]
+  },
+  {
+    "id": "ac-2012-26",
+    "year": 2012,
+    "subject": "Art & Culture",
+    "topic": "Indian Dance Forms",
+    "subtopic": "Indian Dance Forms",
+    "paper": "GS-1",
+    "question": "How do you distinguish between Kuchipudi and Bharatanatyam dances?\n1. Dancers occasionally speaking dialogues is found in Kuchipudi dance but not in Bharatanatyam.\n2. Dancing on the brass plate by keeping the feet on its edges is a feature of Bharatanatyam but Kuchipudi dance does not have such a form of movements.\nWhich of the statements given above is/are correct?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "1 only"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "2 only"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Both 1 and 2"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Neither 1 nor 2"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "",
+    "difficulty": "Hard",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Indian Dance Forms",
+      "2012"
+    ]
+  },
+  {
+    "id": "ac-2008-27",
+    "year": 2008,
+    "subject": "Art & Culture",
+    "topic": "Indian Dance Forms",
+    "subtopic": "Indian Dance Forms",
+    "paper": "GS-1",
+    "question": "Bimbavati Devi is a well-known dancer of which type of dance?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Manipuri"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Bharat Natyam"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Kuchipudi"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Odissi Bimbavati Devi was a celebrated Manipuri classical dancer."
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Indian Dance Forms",
+      "2008"
+    ]
+  },
+  {
+    "id": "ac-1997-28",
+    "year": 1997,
+    "subject": "Art & Culture",
+    "topic": "Indian Dance Forms",
+    "subtopic": "Indian Dance Forms",
+    "paper": "GS-1",
+    "question": "Which one of the following dances involves solo performance?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Bharatanatyam"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Kuchipudi"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Mohiniattam"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Odissi"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Indian Dance Forms",
+      "1997"
+    ]
+  },
+  {
+    "id": "ac-1996-29",
+    "year": 1996,
+    "subject": "Art & Culture",
+    "topic": "Culture in India",
+    "subtopic": "Culture in India",
+    "paper": "GS-1",
+    "question": "Which one of the following pairs is correctly matched?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Naqal — Bihar"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Tamasha — Orissa"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Ankia Nat — Assam"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Baha — Punjab"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Culture in India",
+      "1996"
+    ]
+  },
+  {
+    "id": "ac-2026-30",
+    "year": 2026,
+    "subject": "Art & Culture",
+    "topic": "Miscellaneous",
+    "subtopic": "Miscellaneous",
+    "paper": "GS-1",
+    "question": "What does an empty seat represent in early Buddhist iconography?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "The meditation of the Buddha"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "The Buddha's Enlightenment"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "The Buddha's Mahaparinibbana"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "The Buddha's Mahabhinishkramana"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": true,
+    "conceptTags": [
+      "Art & Culture",
+      "Miscellaneous",
+      "2026"
+    ]
+  },
+  {
+    "id": "ac-2026-31",
+    "year": 2026,
+    "subject": "Art & Culture",
+    "topic": "Sculpture",
+    "subtopic": "Sculpture",
+    "paper": "GS-1",
+    "question": "Among the four main forms of existence of life recognised in Jainism, which one of the following is not included?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Deva (gods)"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Yaksha (demi-gods)"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Manushya (humans)"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Tiryancha (animals and plants)"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": true,
+    "conceptTags": [
+      "Art & Culture",
+      "Sculpture",
+      "2026"
+    ]
+  },
+  {
+    "id": "ac-2024-32",
+    "year": 2024,
+    "subject": "Art & Culture",
+    "topic": "Miscellaneous",
+    "subtopic": "Miscellaneous",
+    "paper": "GS-1",
+    "question": "With reference to ancient India, Gautama Buddha was generally known by which of the following epithets?\n1. Nayaputta\n2. Shakyamuni\n3. Tathagata\nSelect the correct answer using the code given below:",
     "options": [
       {
         "id": "a",
@@ -364,25 +1270,863 @@
       }
     ],
     "correctAnswer": "B",
-    "explanation": "Shakyamuni ('Sage of the Shakyas') and Tathagata ('Thus-Gone') are epithets of Gautama Buddha. 'Nayaputta' (Nataputta) is an epithet of Vardhamana Mahavira of Jainism.",
+    "explanation": "",
     "difficulty": "Medium",
     "important": true,
     "conceptTags": [
-      "Art and Culture",
-      "Buddhism",
-      "Gautama Buddha",
-      "Shakyamuni",
-      "Tathagata"
+      "Art & Culture",
+      "Miscellaneous",
+      "2024"
     ]
   },
   {
-    "id": "ac-ch9-q83",
-    "year": 2009,
-    "subject": "Art and Culture",
-    "topic": "Buddhism and Jainism",
-    "chapterNumber": 9,
+    "id": "ac-2023-33",
+    "year": 2023,
+    "subject": "Art & Culture",
+    "topic": "Sculpture",
+    "subtopic": "Sculpture",
     "paper": "GS-1",
-    "question": "83. Anekantavada is a core theory and philosophy of which one of the following? (2009)",
+    "question": "In which one of the following regions was Dhanyakataka, which flourished as a prominent Buddhist centre under the Mahasanghikas, located?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Andhra"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Gandhara"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Kalinga"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Magadha"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": true,
+    "conceptTags": [
+      "Art & Culture",
+      "Sculpture",
+      "2023"
+    ]
+  },
+  {
+    "id": "ac-2023-34",
+    "year": 2023,
+    "subject": "Art & Culture",
+    "topic": "Miscellaneous",
+    "subtopic": "Miscellaneous",
+    "paper": "GS-1",
+    "question": "\"Souls are not only the property of animal and plant life, but also of rocks, running water and many other natural objects not looked on as living by other religious sects.\" The above statement reflects one of the core beliefs of which one of the following religious sects of ancient India?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Buddhism"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Jainism"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Shaivism"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Vaishnavism"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": true,
+    "conceptTags": [
+      "Art & Culture",
+      "Miscellaneous",
+      "2023"
+    ]
+  },
+  {
+    "id": "ac-2022-35",
+    "year": 2022,
+    "subject": "Art & Culture",
+    "topic": "Miscellaneous",
+    "subtopic": "Miscellaneous",
+    "paper": "GS-1",
+    "question": "With reference to Indian history, consider the following texts:\n1. Nettipakarana\n2. Parishishtaparvan\n3. Avadanashataka\n4. Trishashtilakshana Mahapurana\nWhich of the above are Jaina texts?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "1, 2 and 3"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "2 and 4 only"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "1, 3 and 4"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "2, 3 and 4"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": true,
+    "conceptTags": [
+      "Art & Culture",
+      "Miscellaneous",
+      "2022"
+    ]
+  },
+  {
+    "id": "ac-2020-36",
+    "year": 2020,
+    "subject": "Art & Culture",
+    "topic": "Buddhism and Jainism",
+    "subtopic": "Buddhism and Jainism",
+    "paper": "GS-1",
+    "question": "With reference to the religious history of India, consider the following statements:\n1. Sthaviravadins belong to Mahayana Buddhism.\n2. The Lokottaravadin sect was an offshoot of the Mahasanghika sect of Buddhism.\n3. The deification of Buddha by Mahasanghikas fostered the Mahayana Buddhism.\nWhich of the statements given above is/are correct?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "1 and 2 only"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "2 and 3 only"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "3 only"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "1, 2 and 3 only"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": true,
+    "conceptTags": [
+      "Art & Culture",
+      "Buddhism and Jainism",
+      "2020"
+    ]
+  },
+  {
+    "id": "ac-2020-37",
+    "year": 2020,
+    "subject": "Art & Culture",
+    "topic": "Buddhism and Jainism",
+    "subtopic": "Buddhism and Jainism",
+    "paper": "GS-1",
+    "question": "With reference to the cultural history of India, which one of the following is the correct description of the term ‘paramitas’?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "The earliest Dharmashastra texts written in aphoristic (Sutra) style"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Philosophical schools that did not accept the authority of Vedas."
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Perfections whose attainment led to the Bodhisattva path"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Powerful merchant guilds of early medieval South India."
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": true,
+    "conceptTags": [
+      "Art & Culture",
+      "Buddhism and Jainism",
+      "2020"
+    ]
+  },
+  {
+    "id": "ac-2020-38",
+    "year": 2020,
+    "subject": "Art & Culture",
+    "topic": "Miscellaneous",
+    "subtopic": "Miscellaneous",
+    "paper": "GS-1",
+    "question": "With reference to the cultural history of India, consider the following pairs:\n1. Parivrajak Renunciant and wanderer\n2. Shramana Priest with a high status\n3. Upasaka Lay follower of Buddhism\nWhich of the pairs given above are correctly matched?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "1 and 2 only"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "1 and 3 only"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "2 and 3 only"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "1,2, and 3"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": true,
+    "conceptTags": [
+      "Art & Culture",
+      "Miscellaneous",
+      "2020"
+    ]
+  },
+  {
+    "id": "ac-2019-39",
+    "year": 2019,
+    "subject": "Art & Culture",
+    "topic": "Buddhism and Jainism",
+    "subtopic": "Buddhism and Jainism",
+    "paper": "GS-1",
+    "question": "Consider the following:\n1. Deification of the Buddha\n2. Treading the path of Bodhisattvas\n3. Image worship and rituals\nWhich of the above is/are the features/ features of Mahayana Buddhism?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "1 only"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "1 and 2 only"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "2 and 3 only"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": true,
+    "conceptTags": [
+      "Art & Culture",
+      "Buddhism and Jainism",
+      "2019"
+    ]
+  },
+  {
+    "id": "ac-2018-40",
+    "year": 2018,
+    "subject": "Art & Culture",
+    "topic": "Miscellaneous",
+    "subtopic": "Miscellaneous",
+    "paper": "GS-1",
+    "question": "With reference to the religious practices in India, the “Sthanakvasi” sect belongs to",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Buddhism"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Jainism"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Vaishnavism"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Shaivism"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Miscellaneous",
+      "2018"
+    ]
+  },
+  {
+    "id": "ac-2018-41",
+    "year": 2018,
+    "subject": "Art & Culture",
+    "topic": "Indian Painting",
+    "subtopic": "Indian Painting",
+    "paper": "GS-1",
+    "question": "With reference to Indian history, who among the following is a future Buddha, yet to come to save the world?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Avalokiteshvara"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Lokesvara"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Maitreya"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Padmapani"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Indian Painting",
+      "2018"
+    ]
+  },
+  {
+    "id": "ac-2017-42",
+    "year": 2017,
+    "subject": "Art & Culture",
+    "topic": "Miscellaneous",
+    "subtopic": "Miscellaneous",
+    "paper": "GS-1",
+    "question": "With reference to the religious history of India, consider the following statements:\n1. Sautrantika and Sammitiya were the sects of Jainism.\n2. Sarvastivadin held that the constituents of phenomena were not wholly momentary, but existed forever in a latent form.\nWhich of the statements given above is/are correct?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "1 only"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "2 only"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Both 1 and 2"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Neither 1 nor 2"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Miscellaneous",
+      "2017"
+    ]
+  },
+  {
+    "id": "ac-2016-43",
+    "year": 2016,
+    "subject": "Art & Culture",
+    "topic": "Buddhism and Jainism",
+    "subtopic": "Buddhism and Jainism",
+    "paper": "GS-1",
+    "question": "With the reference to the religious history of India, consider the following statements:\n1. The concept of Bodhisattva is central to Hinayana Sect of Buddhism.\n2. Bodhisattva is the compassionate one on his way to enlightenment.\n3. Bodhisattva delays achieving his own salvation to help all sentient beings on their path to it.\nWhich of the statements given above is/are correct?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "1 only"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "2 and 3 only"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "2 only"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "1, 2, and 3"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "",
+    "difficulty": "Hard",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Buddhism and Jainism",
+      "2016"
+    ]
+  },
+  {
+    "id": "ac-2015-44",
+    "year": 2015,
+    "subject": "Art & Culture",
+    "topic": "Sculpture",
+    "subtopic": "Sculpture",
+    "paper": "GS-1",
+    "question": "Which of the following kingdoms were associated with the life of the Buddha?\n1. Avanti\n2. Gandhara\n3. Kosala\n4. Magadha\nSelect the correct answer using the code given below:",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "1, 2 and 3"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "2 and 3 only"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "1, 3 and 4"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "3 and 4 only"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Sculpture",
+      "2015"
+    ]
+  },
+  {
+    "id": "ac-2014-45",
+    "year": 2014,
+    "subject": "Art & Culture",
+    "topic": "Temple Architecture",
+    "subtopic": "Temple Architecture",
+    "paper": "GS-1",
+    "question": "With reference to Buddhist history, tradition and culture in India, consider the following pairs: Famous shrine Location\n1. Tabo monastery and temple complex Spiti Valley\n2. Lhotsava Lhakhang temple, Nako Zanskar Valley\n3. Alchi temple complex Ladakh\nWhich of the pairs given above is/are correctly matched?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "1 only"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "2 and 3 only"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "1 and 3 only"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Temple Architecture",
+      "2014"
+    ]
+  },
+  {
+    "id": "ac-2014-46",
+    "year": 2014,
+    "subject": "Art & Culture",
+    "topic": "Sculpture",
+    "subtopic": "Sculpture",
+    "paper": "GS-1",
+    "question": "Which of the following Kingdoms were associated with the life of the Buddha?\n1. Avanti\n2. Gandhara\n3. Kosala\n4. Magadha\nSelect the correct answer using the code given below.",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "1, 2 and 3"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "2 and 4"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "3 and 4 only"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "1, 3 and 4"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Sculpture",
+      "2014"
+    ]
+  },
+  {
+    "id": "ac-2013-47",
+    "year": 2013,
+    "subject": "Art & Culture",
+    "topic": "Buddhism and Jainism",
+    "subtopic": "Buddhism and Jainism",
+    "paper": "GS-1",
+    "question": "Which one of the following best describes the concept of Nirvana in Buddhism?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "The extinction of the flame of desire"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "The complete annihilation of self"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "A state of bliss and rest"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "A mental stage beyond all comprehension"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Buddhism and Jainism",
+      "2013"
+    ]
+  },
+  {
+    "id": "ac-2013-48",
+    "year": 2013,
+    "subject": "Art & Culture",
+    "topic": "Buddhism and Jainism",
+    "subtopic": "Buddhism and Jainism",
+    "paper": "GS-1",
+    "question": "Which of the following statements is/are applicable to Jain doctrine?\n1. The surest way of annihilating Karma is to practice penance.\n2. Every object, even the smallest particle, has a soul.\n3. Karma is the bane of the soul and must be ended.\nSelect the correct answer using the codes given below.",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "1 only"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "2 and 3 only"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "1 and 3 only"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Buddhism and Jainism",
+      "2013"
+    ]
+  },
+  {
+    "id": "ac-2012-49",
+    "year": 2012,
+    "subject": "Art & Culture",
+    "topic": "Miscellaneous",
+    "subtopic": "Miscellaneous",
+    "paper": "GS-1",
+    "question": "With reference to the history of ancient India, which of the following was/were common to both Buddhism and Jainism?\n1. Avoidance of extremities of penance and enjoyment\n2. Indifference to the authority of the Vedas\n3. Denial of efficacy of rituals\nSelect the correct answer using the code given below:",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "1 only"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "2 and 3 only"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "1 and 3 only"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Miscellaneous",
+      "2012"
+    ]
+  },
+  {
+    "id": "ac-2012-50",
+    "year": 2012,
+    "subject": "Art & Culture",
+    "topic": "Indian Dance Forms",
+    "subtopic": "Indian Dance Forms",
+    "paper": "GS-1",
+    "question": "Lord Buddha’s image is sometimes shown with the hand gesture called 'Bhumisparsha Mudra'. It symbolises",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Buddha’s calling of the Earth to watch over Mara and to prevent Mara from disturbing his meditation."
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Buddha’s calling of the Earth to witness his purity and chastity despite the temptations of Mara."
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Buddha’s reminder to his followers that they all arise from the Earth and finally dissolve into the Earth, and thus this life is transitory."
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Both the statements (a) and (b) are correct in this context"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Indian Dance Forms",
+      "2012"
+    ]
+  },
+  {
+    "id": "ac-2011-51",
+    "year": 2011,
+    "subject": "Art & Culture",
+    "topic": "Buddhism and Jainism",
+    "subtopic": "Buddhism and Jainism",
+    "paper": "GS-1",
+    "question": "The Jain philosophy holds that the world is created and maintained by",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Universal Law"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Universal Truth"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Universal Faith"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Universal Soul"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Buddhism and Jainism",
+      "2011"
+    ]
+  },
+  {
+    "id": "ac-2010-52",
+    "year": 2010,
+    "subject": "Art & Culture",
+    "topic": "Miscellaneous",
+    "subtopic": "Miscellaneous",
+    "paper": "GS-1",
+    "question": "Why did Buddhism start declining in India in the early medieval times?\n1. Buddha was by that time considered as one of the incarnations of Vishnu and thus became part of Vaishnavism.\n2. The invading tribes from Central Asia till the time of last Gupta king adopted Hinduism and persecuted Buddhists.\n3. The kings of Gupta dynasty were strongly opposed to Buddhism.\nWhich of the statements given above is/are correct?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "1 only"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "1 and 3 only"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "2 and 3 only"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "",
+    "difficulty": "Hard",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Miscellaneous",
+      "2010"
+    ]
+  },
+  {
+    "id": "ac-2009-53",
+    "year": 2009,
+    "subject": "Art & Culture",
+    "topic": "Sculpture",
+    "subtopic": "Sculpture",
+    "paper": "GS-1",
+    "question": "Mahamastakabhisheka, a great religious event, is associated with and done for which of the following?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Bahubali"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Buddha"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Mahavir"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Nataraja"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Sculpture",
+      "2009"
+    ]
+  },
+  {
+    "id": "ac-2009-54",
+    "year": 2009,
+    "subject": "Art & Culture",
+    "topic": "Culture in India",
+    "subtopic": "Culture in India",
+    "paper": "GS-1",
+    "question": "Anekāntavāda is a core theory and philosophy of which one of the following?",
     "options": [
       {
         "id": "a",
@@ -406,14 +2150,4973 @@
       }
     ],
     "correctAnswer": "B",
-    "explanation": "Anekantavada (doctrine of manifold viewpoints / non-absolutism) along with Syadvada (theory of conditioned predication) is the foundational epistemological philosophy of Jainism.",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Culture in India",
+      "2009"
+    ]
+  },
+  {
+    "id": "ac-2004-55",
+    "year": 2004,
+    "subject": "Art & Culture",
+    "topic": "Buddhism and Jainism",
+    "subtopic": "Buddhism and Jainism",
+    "paper": "GS-1",
+    "question": "With reference to ancient Jainism, which one of the following statements is correct?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Jainism was spread in South India under the leadership of Sthulabahu."
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "The Jainas who remained under the leadership of Bhadrabahu were called Shvetambaras after the Council held at Pataliputra."
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Jainism enjoyed the patronage of the Kalinga king Kharavela in the first century BC."
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "In the initial stage of Jainism, the Jains worshipped images, unlike Buddhists."
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Buddhism and Jainism",
+      "2004"
+    ]
+  },
+  {
+    "id": "ac-2002-56",
+    "year": 2002,
+    "subject": "Art & Culture",
+    "topic": "Buddhism and Jainism",
+    "subtopic": "Buddhism and Jainism",
+    "paper": "GS-1",
+    "question": "In ancient Indian Buddhist monasteries, a ceremony called Pavarana used to be held. It was the:",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "occasion to elect the Sanghaparinayaka and two speakers, one on Dhamma and the other on Vinaya"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "confession by monks of their offences committed during their stay in the monasteries during the rainy season"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "ceremony of initiation of new person into the Buddhist Sangha in which the head is shaved and yellow robes are offered"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "gathering of Buddhist monks on the next day to the full moon day of Ashadha, when they take up a fixed"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Buddhism and Jainism",
+      "2002"
+    ]
+  },
+  {
+    "id": "ac-2001-57",
+    "year": 2001,
+    "subject": "Art & Culture",
+    "topic": "Buddhism and Jainism",
+    "subtopic": "Buddhism and Jainism",
+    "paper": "GS-1",
+    "question": "Who among the following presided over the Buddhist Council held during the reign of Kanishka at Kashmir?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Parsva"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Nagarjuna"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Sudraka"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Vasumitra"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Buddhism and Jainism",
+      "2001"
+    ]
+  },
+  {
+    "id": "ac-2000-58",
+    "year": 2000,
+    "subject": "Art & Culture",
+    "topic": "Miscellaneous",
+    "subtopic": "Miscellaneous",
+    "paper": "GS-1",
+    "question": "Assertion (A): The emphasis of Jainism on non-violence (ahimsa) prevented agriculturalists from embracing Jainism. Reason (R): Cultivation involved killing of insects and pests. Choose the correct answer using the codes given below:",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Both A and R are true, and R is the correct explanation of A."
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Both A and R are true, but R is not a correct explanation of A."
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "A is true, but R is false."
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "A is false, but R is true."
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Miscellaneous",
+      "2000"
+    ]
+  },
+  {
+    "id": "ac-1998-59",
+    "year": 1998,
+    "subject": "Art & Culture",
+    "topic": "Miscellaneous",
+    "subtopic": "Miscellaneous",
+    "paper": "GS-1",
+    "question": "The concept of Eight-fold Path forms the theme of",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Dipavamsa"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Divyavadana"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Mahaparinibbana Sutta"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Dhammacakkappavattana Sutta"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Miscellaneous",
+      "1998"
+    ]
+  },
+  {
+    "id": "ac-1997-60",
+    "year": 1997,
+    "subject": "Art & Culture",
+    "topic": "Buddhism and Jainism",
+    "subtopic": "Buddhism and Jainism",
+    "paper": "GS-1",
+    "question": "Milindapanho is in the form of a dialogue between the King Menander and the Buddhist monk",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Nagasena"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Nagarjuna"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Nagabhatta"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Kumarilabhatta"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Buddhism and Jainism",
+      "1997"
+    ]
+  },
+  {
+    "id": "ac-1997-61",
+    "year": 1997,
+    "subject": "Art & Culture",
+    "topic": "Buddhism and Jainism",
+    "subtopic": "Buddhism and Jainism",
+    "paper": "GS-1",
+    "question": "In the Mahayana Buddhism, the Bodhisattva Avalokitesvara was also known as",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Vajrapani"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Manjusri"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Padmapani"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Maitreya"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Buddhism and Jainism",
+      "1997"
+    ]
+  },
+  {
+    "id": "ac-1996-62",
+    "year": 1996,
+    "subject": "Art & Culture",
+    "topic": "Literature",
+    "subtopic": "Literature",
+    "paper": "GS-1",
+    "question": "Which one of the following is not a part of early Jaina literature?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Therigatha"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Acarangasutra"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Sutrakritanga"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Brihatkalpasutra"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Literature",
+      "1996"
+    ]
+  },
+  {
+    "id": "ac-1996-63",
+    "year": 1996,
+    "subject": "Art & Culture",
+    "topic": "Miscellaneous",
+    "subtopic": "Miscellaneous",
+    "paper": "GS-1",
+    "question": "Which of the following were common to both Buddhism and Jainism?\nI. Avoidance of extremities of penance and enjoyment\nII. Indifference to the authority of the Vedas\nIII. Denial of efficacy of rituals\nIV. Non-injury to animal life\nSelect the correct answer using the code given below:",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "I, II, III and IV"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "II, III and IV"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "I, III and IV"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "I and II"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Miscellaneous",
+      "1996"
+    ]
+  },
+  {
+    "id": "ac-1995-64",
+    "year": 1995,
+    "subject": "Art & Culture",
+    "topic": "Buddhism and Jainism",
+    "subtopic": "Buddhism and Jainism",
+    "paper": "GS-1",
+    "question": "The concept of Anuvrata was advocated by",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Mahayana Buddhism"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Hinayana Buddhism"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Jainism"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Lokayata"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Buddhism and Jainism",
+      "1995"
+    ]
+  },
+  {
+    "id": "ac-2026-65",
+    "year": 2026,
+    "subject": "Art & Culture",
+    "topic": "Culture in India",
+    "subtopic": "Culture in India",
+    "paper": "GS-1",
+    "question": "Which one of the following statements with regard to the Moidams, built by the Tai-Ahom kingdom and inscribed as a World Heritage Site by UNESCO, is/are correct?\n1. They acted as army fortresses.\n2. They were recreation centres of the Royals and Nobles.\n3. They were burial grounds of the Royals and Nobles.\n4. They were battle drill centres of the Royals and Nobles.\nSelect the answer using the code given below:",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "1 only"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "1 and 3"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "3 only"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "2 and 4"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Hard",
+    "important": true,
+    "conceptTags": [
+      "Art & Culture",
+      "Culture in India",
+      "2026"
+    ]
+  },
+  {
+    "id": "ac-2026-66",
+    "year": 2026,
+    "subject": "Art & Culture",
+    "topic": "Temple Architecture",
+    "subtopic": "Temple Architecture",
+    "paper": "GS-1",
+    "question": "Which of the following temples has/have a Nagara-style shikhara?\n1. Malegitti Shivalaya, Badami\n2. Huchimalligudi Temple, Aihole\n3. Dashavatara Temple, Deogarh\n4. Virupaksha Temple, Pattadakal\nSelect the answer using the code given below:",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "1 and 2"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "2 and 3"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "3 only"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "3 and 4"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": true,
+    "conceptTags": [
+      "Art & Culture",
+      "Temple Architecture",
+      "2026"
+    ]
+  },
+  {
+    "id": "ac-2026-67",
+    "year": 2026,
+    "subject": "Art & Culture",
+    "topic": "Buddhism and Jainism",
+    "subtopic": "Buddhism and Jainism",
+    "paper": "GS-1",
+    "question": "Which of the following statements on the Amaravati Stupa and its relief sculpture is/are correct?\n1. It was located in the lower Krishna valley.\n2. In India, it was next only to the Sanchi Stupa in size.\n3. The Amaravati school of sculpture made a lasting impact on the later South Indian sculpture, and its products were carried to Sri Lanka and South-east Asia.\nSelect the answer using the code given below:",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "1 only"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "1 and 3 only"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "2 and 3 only"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "",
+    "difficulty": "Hard",
+    "important": true,
+    "conceptTags": [
+      "Art & Culture",
+      "Buddhism and Jainism",
+      "2026"
+    ]
+  },
+  {
+    "id": "ac-2024-68",
+    "year": 2024,
+    "subject": "Art & Culture",
+    "topic": "Temple Architecture",
+    "subtopic": "Temple Architecture",
+    "paper": "GS-1",
+    "question": "Consider the following properties included in the World Heritage List released by UNESCO:\n1. Shantiniketan\n2. Rani-ki-Vav\n3. Sacred Ensembles of the Hoysalas\n4. Mahabodhi Bodhgaya Temple Complex at Bodhgaya\nHow many of the above properties were included in 2023?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Only one"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Only two"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Only three"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "All four"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "",
+    "difficulty": "Hard",
+    "important": true,
+    "conceptTags": [
+      "Art & Culture",
+      "Temple Architecture",
+      "2024"
+    ]
+  },
+  {
+    "id": "ac-2023-69",
+    "year": 2023,
+    "subject": "Art & Culture",
+    "topic": "Buddhism and Jainism",
+    "subtopic": "Buddhism and Jainism",
+    "paper": "GS-1",
+    "question": "With reference to ancient India, consider the following statements:\n1. The concept of Stupa is Buddhist in origin.\n2. Stupa was generally a repository of relics.\n3. Stupa was a votive and commemorative structure in Buddhist tradition.\nHow many of the statements given above are correct?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Only one"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Only two"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "All three"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "None"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "",
+    "difficulty": "Hard",
+    "important": true,
+    "conceptTags": [
+      "Art & Culture",
+      "Buddhism and Jainism",
+      "2023"
+    ]
+  },
+  {
+    "id": "ac-2023-70",
+    "year": 2023,
+    "subject": "Art & Culture",
+    "topic": "Buddhism and Jainism",
+    "subtopic": "Buddhism and Jainism",
+    "paper": "GS-1",
+    "question": "Consider the following pairs: Site Well known for\n1. Besnagar Shaivite cave shrine\n2. Bhaja Buddhist cave shrine\n3. Sittanawasal Jain cave shrine\nHow many of the above pairs are correctly matched?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Only one"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Only two"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "All three"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "None"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "",
+    "difficulty": "Hard",
+    "important": true,
+    "conceptTags": [
+      "Art & Culture",
+      "Buddhism and Jainism",
+      "2023"
+    ]
+  },
+  {
+    "id": "ac-2022-71",
+    "year": 2022,
+    "subject": "Art & Culture",
+    "topic": "Temple Architecture",
+    "subtopic": "Temple Architecture",
+    "paper": "GS-1",
+    "question": "The Prime Minister recently inaugurated the new Circuit House near Somanath Temple at Veraval.\nWhich of the following statements are correct regarding Somnath Temple?\n1. Somnath Temple is one of the Jyotirlinga shrines\n2. A description of the Somnath Temple was given by Al-Biruni.\n3. Pran Pratistha of Somnath Temple (installation of the present-day temple) was done by President S. Radhakrishnan.\nSelect the correct answer using the code given below:",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "1 and 2 only"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "2 and 3 only"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "1 and 3 only"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "",
+    "difficulty": "Hard",
+    "important": true,
+    "conceptTags": [
+      "Art & Culture",
+      "Temple Architecture",
+      "2022"
+    ]
+  },
+  {
+    "id": "ac-2021-72",
+    "year": 2021,
+    "subject": "Art & Culture",
+    "topic": "Temple Architecture",
+    "subtopic": "Temple Architecture",
+    "paper": "GS-1",
+    "question": "With reference to the Chausath Yogini Temple situated near Morena, consider the following statements:\n1. It is a circular temple built during the reign of the Kachchhapaghata Dynasty.\n2. It is the only circular temple built in India.\n3. It was meant to promote the Vaishnava cult in the region.\n4. Its design has given rise to a popular belief that it was the inspiration behind the Indian Parliament building.\nWhich of the statements given above are correct?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "1 and 2"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "2 and 3 only"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "1 and 4"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "2, 3 and 4"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Hard",
+    "important": true,
+    "conceptTags": [
+      "Art & Culture",
+      "Temple Architecture",
+      "2021"
+    ]
+  },
+  {
+    "id": "ac-2021-73",
+    "year": 2021,
+    "subject": "Art & Culture",
+    "topic": "Buddhism and Jainism",
+    "subtopic": "Buddhism and Jainism",
+    "paper": "GS-1",
+    "question": "Which one of the following statements is correct?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Ajanta Caves lie in the gorge of Waghora River."
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Sanchi Stupa lies in the gorge of Chambal River."
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Pandu-lena Cave Shrines lie in the gorge of Narmada River."
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Amaravati Stupa lies in the gorge of Godavari River."
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "",
     "difficulty": "Easy",
     "important": true,
     "conceptTags": [
-      "Art and Culture",
-      "Jainism",
-      "Anekantavada",
-      "Philosophy"
+      "Art & Culture",
+      "Buddhism and Jainism",
+      "2021"
+    ]
+  },
+  {
+    "id": "ac-2018-74",
+    "year": 2018,
+    "subject": "Art & Culture",
+    "topic": "Indian Architecture",
+    "subtopic": "Indian Architecture",
+    "paper": "GS-1",
+    "question": "With reference to the cultural history of India, consider the following statements:\n1. White marble was used in making Buland Darwaza and Khankah at Fatehpur Sikri.\n2. Red sandstone and marble were used in making Bara Imambara and Rumi Darwaza in Lucknow.\nWhich of the statements given above is/are correct?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "1 only"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "2 only"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Both 1 and 2"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Neither 1 nor 2"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Indian Architecture",
+      "2018"
+    ]
+  },
+  {
+    "id": "ac-2017-75",
+    "year": 2017,
+    "subject": "Art & Culture",
+    "topic": "Miscellaneous",
+    "subtopic": "Miscellaneous",
+    "paper": "GS-1",
+    "question": "Which of the following is/are famous for Sun temples?\n1. Arasavalli\n2. Amarakantak\n3. Omkareshwar\nSelect the correct answer using the code given below:",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "1 only"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "2 and 3 only"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "1 and 3 only"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Miscellaneous",
+      "2017"
+    ]
+  },
+  {
+    "id": "ac-2015-76",
+    "year": 2015,
+    "subject": "Art & Culture",
+    "topic": "Temple Architecture",
+    "subtopic": "Temple Architecture",
+    "paper": "GS-1",
+    "question": "With reference to the art and archaeological history of India, which one among the following was made earliest?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Lingaraja Temple at Bhubaneswar"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Rock-cut Elephant at Dhauli"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Rock-cut Monuments at Mahabalipuram"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Varaha Image at Udayagiri"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Temple Architecture",
+      "2015"
+    ]
+  },
+  {
+    "id": "ac-2016-77",
+    "year": 2016,
+    "subject": "Art & Culture",
+    "topic": "Temple Architecture",
+    "subtopic": "Temple Architecture",
+    "paper": "GS-1",
+    "question": "What is/are common to the two historical places known as Ajanta and Mahabalipuram?\n1. Both were built in the same period\n2. Both belong to the same religious denomination\n3. Both have rock-cut monuments\nSelect the correct answer using the code given below:",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "1 and 2 only"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "3 only"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "1 and 3 only"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "None of the statements given above is correct"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Temple Architecture",
+      "2016"
+    ]
+  },
+  {
+    "id": "ac-2014-78",
+    "year": 2014,
+    "subject": "Art & Culture",
+    "topic": "Temple Architecture",
+    "subtopic": "Temple Architecture",
+    "paper": "GS-1",
+    "question": "With reference to the cultural history of India, the term 'Panchayatan' refers to",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "an assembly of village elders"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "a religious sect"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "a style of temple construction"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "an administrative functionary"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Temple Architecture",
+      "2014"
+    ]
+  },
+  {
+    "id": "ac-2013-79",
+    "year": 2013,
+    "subject": "Art & Culture",
+    "topic": "Temple Architecture",
+    "subtopic": "Temple Architecture",
+    "paper": "GS-1",
+    "question": "With reference to the history of Indian rock-cut architecture, consider the following statements:\n1. The caves at Badami are the oldest surviving rock-cut caves in India.\n2. The Barabar rock-cut caves were originally made for Ajivikas by Emperor Chandragupta Maurya.\n3. At Ellora, caves were made for different faiths.\nWhich of the statements given above is/are correct?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "1 only"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "2 and 3 only"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "3 only"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Hard",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Temple Architecture",
+      "2013"
+    ]
+  },
+  {
+    "id": "ac-2013-80",
+    "year": 2013,
+    "subject": "Art & Culture",
+    "topic": "Buddhism and Jainism",
+    "subtopic": "Buddhism and Jainism",
+    "paper": "GS-1",
+    "question": "Some Buddhist rock-cut caves are called Chaityas, while the others are called Viharas. What is the difference between the two?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Vihara is a place of worship, while Chaitya is the dwelling place of the monks"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Chaitya is a place of worship, while Vihara is the dwelling place of the monks"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Chaitya is the stupa at the far end of the cave, while Vihara is the hall axial to it"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "There is no material difference between the two"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Buddhism and Jainism",
+      "2013"
+    ]
+  },
+  {
+    "id": "ac-2012-81",
+    "year": 2012,
+    "subject": "Art & Culture",
+    "topic": "Temple Architecture",
+    "subtopic": "Temple Architecture",
+    "paper": "GS-1",
+    "question": "The Nagara, the Dravida and the Vesara are the",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "three main racial groups of the Indian subcontinent"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "three main linguistic divisions into which the languages of India can be classified"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "three main styles of Indian temple architecture"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "three main musical Gharanas prevalent in India"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Temple Architecture",
+      "2012"
+    ]
+  },
+  {
+    "id": "ac-2009-82",
+    "year": 2009,
+    "subject": "Art & Culture",
+    "topic": "Temple Architecture",
+    "subtopic": "Temple Architecture",
+    "paper": "GS-1",
+    "question": "Where is the famous Virupaksha Temple located?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Bhadrachalam"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Chidambaram"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Hampi"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Srikalahasti"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Temple Architecture",
+      "2009"
+    ]
+  },
+  {
+    "id": "ac-2009-83",
+    "year": 2009,
+    "subject": "Art & Culture",
+    "topic": "Temple Architecture",
+    "subtopic": "Temple Architecture",
+    "paper": "GS-1",
+    "question": "Match the temples with States\nList I List II A. Vidyashankara Temple 1. Andhra Pradesh B. Rajarani Temple 2. Karnataka Temple C. Kandariya Mahadeo Temple 3. Madhya Pradesh D. Bhimesvara Temple 4. Orissa\nCodes: A B C D",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "2 4 3 1"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "2 3 4 1"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "1 4 3 2"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "1 3 4 2"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Temple Architecture",
+      "2009"
+    ]
+  },
+  {
+    "id": "ac-2008-84",
+    "year": 2008,
+    "subject": "Art & Culture",
+    "topic": "Miscellaneous",
+    "subtopic": "Miscellaneous",
+    "paper": "GS-1",
+    "question": "Near which one of the following cities are the Palitana Temples located?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Bhavnagar"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Mount Abu"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Nasik"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Ujjain"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Miscellaneous",
+      "2008"
+    ]
+  },
+  {
+    "id": "ac-2007-85",
+    "year": 2007,
+    "subject": "Art & Culture",
+    "topic": "Temple Architecture",
+    "subtopic": "Temple Architecture",
+    "paper": "GS-1",
+    "question": "Where is the famous Vijaya Vittala Temple having its 56 carved pillars emitting musical notes located?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Belur"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Bhadrachalam"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Hampi"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Srirangam"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Temple Architecture",
+      "2007"
+    ]
+  },
+  {
+    "id": "ac-2002-86",
+    "year": 2002,
+    "subject": "Art & Culture",
+    "topic": "Buddhism and Jainism",
+    "subtopic": "Buddhism and Jainism",
+    "paper": "GS-1",
+    "question": "Which one of the following statements is not correct?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "The statue of Gomateshwara at Sravanabelagola represents the last Tirthankara of Jains"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "India’s largest Buddhist monastery is in Arunachal Pradesh"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "The Khajuraho temples were built under Chandela Kings"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "The Hoysalesvara temple is dedicated to Siva"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Buddhism and Jainism",
+      "2002"
+    ]
+  },
+  {
+    "id": "ac-2001-87",
+    "year": 2001,
+    "subject": "Art & Culture",
+    "topic": "Buddhism and Jainism",
+    "subtopic": "Buddhism and Jainism",
+    "paper": "GS-1",
+    "question": "In which one of the following cities is the Lingaraja Temple located?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Bhubaneswar"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Bijapur"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Kolkata"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Shravanabelagola"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Buddhism and Jainism",
+      "2001"
+    ]
+  },
+  {
+    "id": "ac-2001-88",
+    "year": 2001,
+    "subject": "Art & Culture",
+    "topic": "Temple Architecture",
+    "subtopic": "Temple Architecture",
+    "paper": "GS-1",
+    "question": "Hoysala monuments are found in",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Hampi and Hospet"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Halebid and Belur"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Mysore and Bangalore"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Sringeri and Dharwar"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Temple Architecture",
+      "2001"
+    ]
+  },
+  {
+    "id": "ac-1999-89",
+    "year": 1999,
+    "subject": "Art & Culture",
+    "topic": "Literature",
+    "subtopic": "Literature",
+    "paper": "GS-1",
+    "question": "Consider the following statements: The striking feature of the Jama Masjid in Kashmir completed by Zain-ul-Abidin include(s):\nI. turret\nII. similarity with Buddhist pagodas\nIII. Persian style\nWhich of the above statements is/are correct?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "I alone"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "I, II and III"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "II and III"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "I and III"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Literature",
+      "1999"
+    ]
+  },
+  {
+    "id": "ac-1998-90",
+    "year": 1998,
+    "subject": "Art & Culture",
+    "topic": "Indian Architecture",
+    "subtopic": "Indian Architecture",
+    "paper": "GS-1",
+    "question": "Consider the following:\nI. Tughlaqabad Fort\nII. Lodhi Gardens\nIII. Qutub Minar\nIV. Fatehpur Sikri The correct chronological order in which they were built is:",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "III, I, IV, II"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "III, I, II, IV"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "I, III, II, IV"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "I, III, IV, II"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Indian Architecture",
+      "1998"
+    ]
+  },
+  {
+    "id": "ac-1995-91",
+    "year": 1995,
+    "subject": "Art & Culture",
+    "topic": "Indian Architecture",
+    "subtopic": "Indian Architecture",
+    "paper": "GS-1",
+    "question": "Which one of the following monuments has a dome which is said to be one of the largest in the world?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Tomb of Sher Shah, Sasaram"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Jama Masjid, Delhi"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Tomb of Ghiyas-ud-din Tughlaq, Delhi"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Gol Gumbaz, Bijapur"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Indian Architecture",
+      "1995"
+    ]
+  },
+  {
+    "id": "ac-1995-92",
+    "year": 1995,
+    "subject": "Art & Culture",
+    "topic": "Temple Architecture",
+    "subtopic": "Temple Architecture",
+    "paper": "GS-1",
+    "question": "The Nagara, the Dravida and the Vesara are",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "the three main racial groups of the Indian subcontinent"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "the three main linguistic divisions into which the languages of India can be classified"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "the three main styles of Indian temple architecture"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "the three main musical gharanas prevalent in India"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Temple Architecture",
+      "1995"
+    ]
+  },
+  {
+    "id": "ac-2025-93",
+    "year": 2025,
+    "subject": "Art & Culture",
+    "topic": "Sculpture",
+    "subtopic": "Sculpture",
+    "paper": "GS-1",
+    "question": "The famous female figurine known as ‘Dancing Girl’, found at Mohenjo-daro, is made of",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "carnelian"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "clay"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "bronze"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "gold"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": true,
+    "conceptTags": [
+      "Art & Culture",
+      "Sculpture",
+      "2025"
+    ]
+  },
+  {
+    "id": "ac-2014-94",
+    "year": 2014,
+    "subject": "Art & Culture",
+    "topic": "Temple Architecture",
+    "subtopic": "Temple Architecture",
+    "paper": "GS-1",
+    "question": "With reference to the Indian history of art and culture, consider the following pairs: Famous work of sculpture Site\n1. A grand image of Buddha's Mahaparinirvana with numerous celestial musicians above and the sorrowful figures of his followers below Ajanta\n2. A huge image of Varaha Avatar (boar incarnation) of Vishnu as he rescues Goddess Earth from the deep and chaotic waters,sculpted on rock Mount Abu\n3. \"Arjuna's Penance\"/\"Descent of Ganga\" sculpted on the surface of huge boulders Mamallapuram\nWhich of the pairs given above is/ are correctly matched?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "1 and 2 only"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "3 only"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "1 and 3 only"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Hard",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Temple Architecture",
+      "2014"
+    ]
+  },
+  {
+    "id": "ac-1998-95",
+    "year": 1998,
+    "subject": "Art & Culture",
+    "topic": "Buddhism and Jainism",
+    "subtopic": "Buddhism and Jainism",
+    "paper": "GS-1",
+    "question": "Consider the following statements:\n1. Assertion (A): The Gandhara School of art bears the mark of Hellenistic influence.\n2. Reason (R): Hinayana form was influenced by that art.\nSelect the correct answer using the code given below:",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Both A and R are true, and R is the correct explanation of A"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Both A and R are true, but R is NOT a correct explanation of A"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "A is true, but R is false"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "A is false, but R is true"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Buddhism and Jainism",
+      "1998"
+    ]
+  },
+  {
+    "id": "ac-1997-96",
+    "year": 1997,
+    "subject": "Art & Culture",
+    "topic": "Miscellaneous",
+    "subtopic": "Miscellaneous",
+    "paper": "GS-1",
+    "question": "Which one of the following statements regarding Asokan stone pillars is incorrect?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "These are highly polished"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "These are monolithic"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "The shaft of the pillars is tapering in shape"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "These are parts of architectural structures"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Miscellaneous",
+      "1997"
+    ]
+  },
+  {
+    "id": "ac-1995-97",
+    "year": 1995,
+    "subject": "Art & Culture",
+    "topic": "Sculpture",
+    "subtopic": "Sculpture",
+    "paper": "GS-1",
+    "question": "Bronze icons of Nataraja cast during the Chola period invariably show the deity with",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "eight hands"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "six hands"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "four hands"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "two hands"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Sculpture",
+      "1995"
+    ]
+  },
+  {
+    "id": "ac-2024-98",
+    "year": 2024,
+    "subject": "Art & Culture",
+    "topic": "Indian Music",
+    "subtopic": "Indian Music",
+    "paper": "GS-1",
+    "question": "Which one of the following is a work attributed to playwright Bhasa?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Kavyalankara"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Natyashastra"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Madhyama-vyayoga"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Mahabhashya"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": true,
+    "conceptTags": [
+      "Art & Culture",
+      "Indian Music",
+      "2024"
+    ]
+  },
+  {
+    "id": "ac-2024-99",
+    "year": 2024,
+    "subject": "Art & Culture",
+    "topic": "Miscellaneous",
+    "subtopic": "Miscellaneous",
+    "paper": "GS-1",
+    "question": "Sanghabhuti, an Indian Buddhist monk, who travelled to China at the end of the fourth century AD, was the author of a commentary on:",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Prajnaparamita Sutra"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Visuddhimagga"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Sarvastivada Vinaya"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Lalitavistara"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": true,
+    "conceptTags": [
+      "Art & Culture",
+      "Miscellaneous",
+      "2024"
+    ]
+  },
+  {
+    "id": "ac-2024-100",
+    "year": 2024,
+    "subject": "Art & Culture",
+    "topic": "Miscellaneous",
+    "subtopic": "Miscellaneous",
+    "paper": "GS-1",
+    "question": "Consider the following statements:\n1. There are no parables in Upanishads.\n2. Upanishads were composed earlier than the Puranas\nWhich of the statements given above is/are correct?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "1 only"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "2 only"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Both 1 and 2"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Neither 1 nor 2"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": true,
+    "conceptTags": [
+      "Art & Culture",
+      "Miscellaneous",
+      "2024"
+    ]
+  },
+  {
+    "id": "ac-2023-101",
+    "year": 2023,
+    "subject": "Art & Culture",
+    "topic": "Buddhism and Jainism",
+    "subtopic": "Buddhism and Jainism",
+    "paper": "GS-1",
+    "question": "With reference to ancient Indian History, consider the following pairs: Literary work Author\n1. Devichandragupta Bilhana\n2. Hammira- Mahakavya Nayachandra Suri\n3. Milinda-panha Nagarjuna\n4. Nitivakyamrita Somadeva Suri\nHow many of the above pairs are correctly matched?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Only one"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Only two"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Only three"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "All four"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "",
+    "difficulty": "Hard",
+    "important": true,
+    "conceptTags": [
+      "Art & Culture",
+      "Buddhism and Jainism",
+      "2023"
+    ]
+  },
+  {
+    "id": "ac-2023-102",
+    "year": 2023,
+    "subject": "Art & Culture",
+    "topic": "Literature",
+    "subtopic": "Literature",
+    "paper": "GS-1",
+    "question": "Which one of the following explains the practice of ‘Vattakirutal' as mentioned in Sangam poems?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Kings employing women bodyguards."
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Learned persons assembling in royal courts to discuss religious and philosophical matters."
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Young girls keeping watch over agricultural fields and driving away birds and animals."
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "A king defeated in a battle committing ritual suicide by starving himself to death."
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": true,
+    "conceptTags": [
+      "Art & Culture",
+      "Literature",
+      "2023"
+    ]
+  },
+  {
+    "id": "ac-2022-103",
+    "year": 2022,
+    "subject": "Art & Culture",
+    "topic": "Indian Architecture",
+    "subtopic": "Indian Architecture",
+    "paper": "GS-1",
+    "question": "“Yogavasistha” was translated into Persian by Nizamuddin Panipati during the reign of:",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Akbar"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Humayun"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Shajahan"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Aurangzeb"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": true,
+    "conceptTags": [
+      "Art & Culture",
+      "Indian Architecture",
+      "2022"
+    ]
+  },
+  {
+    "id": "ac-2022-104",
+    "year": 2022,
+    "subject": "Art & Culture",
+    "topic": "Literature",
+    "subtopic": "Literature",
+    "paper": "GS-1",
+    "question": "Which one of the following statements about Sangam literature in ancient South India is correct?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Sangam poems are devoid of any reference to material culture."
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "The social classification of Varna was known to Sangam poets."
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Sangam poems have no reference to warrior ethics."
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Sangam literature refers to magical forces as irrational."
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": true,
+    "conceptTags": [
+      "Art & Culture",
+      "Literature",
+      "2022"
+    ]
+  },
+  {
+    "id": "ac-2022-105",
+    "year": 2022,
+    "subject": "Art & Culture",
+    "topic": "Miscellaneous",
+    "subtopic": "Miscellaneous",
+    "paper": "GS-1",
+    "question": "According to Kautilya’s Arthashastra, which of the following is correct?\n1. A person could be a slave as a result of a judicial punishment.\n2. If a female slave bore her master a son, she was legally free.\n3. If a son born to a female slave was fathered by her master, the son was entitled to the legal status of the master’s son.\nWhich of the statements given above are correct?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "1 and 2 only"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "2 and 3 only"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "1 and 3 only"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "",
+    "difficulty": "Hard",
+    "important": true,
+    "conceptTags": [
+      "Art & Culture",
+      "Miscellaneous",
+      "2022"
+    ]
+  },
+  {
+    "id": "ac-2021-106",
+    "year": 2021,
+    "subject": "Art & Culture",
+    "topic": "Buddhism and Jainism",
+    "subtopic": "Buddhism and Jainism",
+    "paper": "GS-1",
+    "question": "With reference to the history of ancient India, Bhavabhuti, Hastimalla and Kshemeshvara were famous",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Jain monks"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "playwrights"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "temple architects"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "philosophers"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": true,
+    "conceptTags": [
+      "Art & Culture",
+      "Buddhism and Jainism",
+      "2021"
+    ]
+  },
+  {
+    "id": "ac-2020-107",
+    "year": 2020,
+    "subject": "Art & Culture",
+    "topic": "Literature",
+    "subtopic": "Literature",
+    "paper": "GS-1",
+    "question": "With reference to the Scholars/litterateurs of ancient India, consider the following statements:\n1. Panini is associated with Pushyamitra\n2. Amarsimha is associated with Harshavardhana\n3. Kalidasa is associated with Chandragupta-II\nWhich of the above-given statements is/are correct?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "1 and 2 only"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "2 and 3 only"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "3 only"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": true,
+    "conceptTags": [
+      "Art & Culture",
+      "Literature",
+      "2020"
+    ]
+  },
+  {
+    "id": "ac-2016-108",
+    "year": 2016,
+    "subject": "Art & Culture",
+    "topic": "Miscellaneous",
+    "subtopic": "Miscellaneous",
+    "paper": "GS-1",
+    "question": "Which one of the following books of ancient India has the love story of the son of the founder of the Sunga dynasty?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Swapnavasavadatta"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Malavikagnimitra"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Meghadoota"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Ratnavati"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Miscellaneous",
+      "2016"
+    ]
+  },
+  {
+    "id": "ac-2015-109",
+    "year": 2015,
+    "subject": "Art & Culture",
+    "topic": "Literature",
+    "subtopic": "Literature",
+    "paper": "GS-1",
+    "question": "Which one of the following was given classical language status recently?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Odia"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Konkani"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Bhojpuri"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Assamese"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Literature",
+      "2015"
+    ]
+  },
+  {
+    "id": "ac-2014-110",
+    "year": 2014,
+    "subject": "Art & Culture",
+    "topic": "Literature",
+    "subtopic": "Literature",
+    "paper": "GS-1",
+    "question": "Consider the following languages:\n1. Gujarati\n2. Kannada\n3. Telugu\nWhich of the above has/have been declared as 'Classical Language / Languages' by the Government?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "1 and 2 only"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "3 only"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "2 and 3 only"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Literature",
+      "2014"
+    ]
+  },
+  {
+    "id": "ac-2008-111",
+    "year": 2008,
+    "subject": "Art & Culture",
+    "topic": "Culture in India",
+    "subtopic": "Culture in India",
+    "paper": "GS-1",
+    "question": "Recently, the manuscripts of which one of the following have been included in the UNESCO’s Memory of World Register?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Abhidhamma Pitaka"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Mahabharata"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Ramayana"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Rig-Veda"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Culture in India",
+      "2008"
+    ]
+  },
+  {
+    "id": "ac-2003-112",
+    "year": 2003,
+    "subject": "Art & Culture",
+    "topic": "Literature",
+    "subtopic": "Literature",
+    "paper": "GS-1",
+    "question": "Mrichchhakatika, an ancient Indian book written by Shudraka, deals with",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "The love affair of a rich merchant with the daughter of a courtesan"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "The victory of Chandragupta II over the Shaka Kshatrapas of western India"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "The military expeditions and exploits of Samudragupta"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "The love affair between a Gupta King and a princess of Kamarupa"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Literature",
+      "2003"
+    ]
+  },
+  {
+    "id": "ac-2003-113",
+    "year": 2003,
+    "subject": "Art & Culture",
+    "topic": "Indian Music",
+    "subtopic": "Indian Music",
+    "paper": "GS-1",
+    "question": "Consider the following statements:\n1. Kitab‑i‑Nauras, a collection of songs in praise of Hindu deities and Muslim saints, was written by Ibrahim Adil Shah II.\n2. Amir Khusrau was the originator in India of the early form of the musical style known as Qawwali.\nWhich of these statements is/are correct?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Only 1"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Only 2"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Both 1 and 2"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Neither 1 nor 2"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Indian Music",
+      "2003"
+    ]
+  },
+  {
+    "id": "ac-2002-114",
+    "year": 2002,
+    "subject": "Art & Culture",
+    "topic": "Literature",
+    "subtopic": "Literature",
+    "paper": "GS-1",
+    "question": "The ancient Indian play Mudrarakshasa of Visakhadutt has its subject on:",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "a conflict between Gods and Demons of ancient Hindu lore"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "a romantic story of an Aryan prince and a tribal woman"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "the story of the power struggle between two Aryan tribes"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "the court intrigues at the time of Chandragupta Maurya"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Literature",
+      "2002"
+    ]
+  },
+  {
+    "id": "ac-2001-115",
+    "year": 2001,
+    "subject": "Art & Culture",
+    "topic": "Miscellaneous",
+    "subtopic": "Miscellaneous",
+    "paper": "GS-1",
+    "question": "Who amongst the following Englishmen first translated the Bhagavad-Gita into English?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "William Jones"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Charles Wilkins"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Alexander Cunningham"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "John Marshall"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Miscellaneous",
+      "2001"
+    ]
+  },
+  {
+    "id": "ac-2000-116",
+    "year": 2000,
+    "subject": "Art & Culture",
+    "topic": "Literature",
+    "subtopic": "Literature",
+    "paper": "GS-1",
+    "question": "Consider the following:\n1. Assertion (A): The Aham and Puram poems of the Padinen Kilukanakku group formed a continuation of the Sangam composition.\n2. Reason (R): They were included under the Post-Sangam works as against the Sangam works proper.\nSelect the correct answer using the code given below",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Both A and R are true, and R is the correct explanation of A"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Both A and R are true, but R is not a correct explanation of A"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "A is true, but R is false"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "A is false, but R is true"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Literature",
+      "2000"
+    ]
+  },
+  {
+    "id": "ac-1998-117",
+    "year": 1998,
+    "subject": "Art & Culture",
+    "topic": "Literature",
+    "subtopic": "Literature",
+    "paper": "GS-1",
+    "question": "Which one of the following languages belongs to the Austric group?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Marathi"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Ladakhi"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Khasi"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Tamil"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Literature",
+      "1998"
+    ]
+  },
+  {
+    "id": "ac-1998-118",
+    "year": 1998,
+    "subject": "Art & Culture",
+    "topic": "Literature",
+    "subtopic": "Literature",
+    "paper": "GS-1",
+    "question": "Which of the following pairs are correctly matched?\nI. Mrichchhakatika — Shudraka\nII. Buddhacharita — Vasuvandhu\nIII. Mudrarakshasa — Vishakhadatta\nIV. Harshacharita — Banabhatta\nCodes:",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "I, II, III and IV"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "I, III and IV"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "I and IV"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "II and III"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Literature",
+      "1998"
+    ]
+  },
+  {
+    "id": "ac-1997-119",
+    "year": 1997,
+    "subject": "Art & Culture",
+    "topic": "Miscellaneous",
+    "subtopic": "Miscellaneous",
+    "paper": "GS-1",
+    "question": "Which one of the following scripts of ancient India was written from right to left?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Brahmi"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Nandnagari"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Sharada"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Kharoshti"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Miscellaneous",
+      "1997"
+    ]
+  },
+  {
+    "id": "ac-1997-120",
+    "year": 1997,
+    "subject": "Art & Culture",
+    "topic": "Literature",
+    "subtopic": "Literature",
+    "paper": "GS-1",
+    "question": "Which one of the following pairs of composers in different languages and their works on the Mahabharata theme is correctly matched?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Sarladasa — Bengali"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Kasirama — Oriya"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Tikkana — Marathi"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Pampa — Kannada"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Literature",
+      "1997"
+    ]
+  },
+  {
+    "id": "ac-1997-121",
+    "year": 1997,
+    "subject": "Art & Culture",
+    "topic": "Miscellaneous",
+    "subtopic": "Miscellaneous",
+    "paper": "GS-1",
+    "question": "The famous dialogue between Nachiketa and Yama is mentioned in the",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Chhandogyopanishad"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Mundakopanishad"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Kathopanishad"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Kenopanishad"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Miscellaneous",
+      "1997"
+    ]
+  },
+  {
+    "id": "ac-1997-122",
+    "year": 1997,
+    "subject": "Art & Culture",
+    "topic": "Science and Technology During Ancient Period",
+    "subtopic": "Science and Technology During Ancient Period",
+    "paper": "GS-1",
+    "question": "Match List I with List II and select the correct answer by using the codes given below the lists:\nList I (Author)\nI. Varahamihira\nII. Visakhadatta\nIII. Sudraka\nIV. Bilhana\nList II (Text) A. Prabandha Chintamani B. Mrchchhakatikam C. Brhat-Samhita D. Devi Chandraguptam E. Vikramankadevacharita\nCodes:",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "I-C, II-D, III-E, IV-B"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "I-C, II-D, III-B, IV-E"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "I-E, II-C, III-D, IV-A"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "I-A, II-C, III-E, IV-B"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Science and Technology During Ancient Period",
+      "1997"
+    ]
+  },
+  {
+    "id": "ac-1996-123",
+    "year": 1996,
+    "subject": "Art & Culture",
+    "topic": "Indian Painting",
+    "subtopic": "Indian Painting",
+    "paper": "GS-1",
+    "question": "The term ‘Apabhramsa’ was used in medieval Sanskrit texts to denote:",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Outcastes among the Rajputs"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Deviations from Vedic rituals"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Early forms of some of the modern Indian languages"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Non-Sanskrit verse metres"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Indian Painting",
+      "1996"
+    ]
+  },
+  {
+    "id": "ac-1996-124",
+    "year": 1996,
+    "subject": "Art & Culture",
+    "topic": "Miscellaneous",
+    "subtopic": "Miscellaneous",
+    "paper": "GS-1",
+    "question": "Prem Vatika, poems on the life of Krishna, was composed by:",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Bihari"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Surdas"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Raskhan"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Kabir Raskhan was a 16th"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Miscellaneous",
+      "1996"
+    ]
+  },
+  {
+    "id": "ac-1996-125",
+    "year": 1996,
+    "subject": "Art & Culture",
+    "topic": "Indian Music",
+    "subtopic": "Indian Music",
+    "paper": "GS-1",
+    "question": "Nastaliq was:",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "a Persian script used in medieval India"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "a raga composed by Tansen"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "a cess levied by the Mughal rulers"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "a manual of code of conduct for the Ulemas"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Indian Music",
+      "1996"
+    ]
+  },
+  {
+    "id": "ac-1995-126",
+    "year": 1995,
+    "subject": "Art & Culture",
+    "topic": "Miscellaneous",
+    "subtopic": "Miscellaneous",
+    "paper": "GS-1",
+    "question": "The ‘Modi script’ was employed in the documents of the",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Wodeyars"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Zamorins"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Hoysalas"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Marathas"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Miscellaneous",
+      "1995"
+    ]
+  },
+  {
+    "id": "ac-1995-127",
+    "year": 1995,
+    "subject": "Art & Culture",
+    "topic": "Literature",
+    "subtopic": "Literature",
+    "paper": "GS-1",
+    "question": "In Sanskrit plays written during the Gupta Period women and sudras speak",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Sanskrit"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Prakrit"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Pali"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Sauraseni"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Literature",
+      "1995"
+    ]
+  },
+  {
+    "id": "ac-2019-128",
+    "year": 2019,
+    "subject": "Art & Culture",
+    "topic": "Miscellaneous",
+    "subtopic": "Miscellaneous",
+    "paper": "GS-1",
+    "question": "Consider the following statements:\n1. Saint Nimbarka was a contemporary of Akbar.\n2. Saint Kabir was greatly influenced by Shaikh Ahmad Sirhindi.\nWhich of the statements given above is/are correct?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "1 only"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "2 only"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Both 1 and 2"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Neither 1 nor 2"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": true,
+    "conceptTags": [
+      "Art & Culture",
+      "Miscellaneous",
+      "2019"
+    ]
+  },
+  {
+    "id": "ac-2016-129",
+    "year": 2016,
+    "subject": "Art & Culture",
+    "topic": "Literature",
+    "subtopic": "Literature",
+    "paper": "GS-1",
+    "question": "With reference to the cultural history of medieval India, consider the following statements:\n1. Siddhas (sittars) of the Tamil region were monotheistic and condemned idolatry.\n2. Lingayats of the Kannada region questioned the theory of rebirth and rejected the caste hierarchy.\nWhich of the statements given above is/are correct?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "1 only"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "2 only"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Both 1 and 2"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Neither 1 nor 2"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Literature",
+      "2016"
+    ]
+  },
+  {
+    "id": "ac-2014-130",
+    "year": 2014,
+    "subject": "Art & Culture",
+    "topic": "Culture in India",
+    "subtopic": "Culture in India",
+    "paper": "GS-1",
+    "question": "Consider the following statements:\n1. 'Bijak' is a composition of the teachings of Saint Dadu Dayal.\n2. The Philosophy of Pushti Marg was propounded by Madhvacharya.\nWhich of the statements given above is/are correct?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "1 only"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "2 only"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Both 1 and 2"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Neither 1 nor 2"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Culture in India",
+      "2014"
+    ]
+  },
+  {
+    "id": "ac-2013-131",
+    "year": 2013,
+    "subject": "Art & Culture",
+    "topic": "Indian Architecture",
+    "subtopic": "Indian Architecture",
+    "paper": "GS-1",
+    "question": "Consider the following Bhakti Saints:\n1. Dadu Dayal\n2. Guru Nanak\n3. Tyagaraja Who among the above was/were preaching when the Lodi dynasty fell and Babur took over?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "1 and 3"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "2 only"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "2 and 3"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "1 and 2"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Indian Architecture",
+      "2013"
+    ]
+  },
+  {
+    "id": "ac-2012-132",
+    "year": 2012,
+    "subject": "Art & Culture",
+    "topic": "Miscellaneous",
+    "subtopic": "Miscellaneous",
+    "paper": "GS-1",
+    "question": "With reference to the religious history of medieval India, the Sufi mystics were known to pursue which of the following practices?\n1. Meditation and control of breath\n2. Severe ascetic exercises in a lonely place\n3. Recitation of holy songs to arouse a state of ecstasy in their audience\nSelect the correct answer using the code given below:",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "1 and 2 only"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "2 and 3 only"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "3 only"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Miscellaneous",
+      "2012"
+    ]
+  },
+  {
+    "id": "ac-2010-133",
+    "year": 2010,
+    "subject": "Art & Culture",
+    "topic": "Buddhism and Jainism",
+    "subtopic": "Buddhism and Jainism",
+    "paper": "GS-1",
+    "question": "Among the following, who was not a proponent of bhakti cult?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Nagarjuna"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Tukaram"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Tyagaraja"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Vallabhacharya"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Buddhism and Jainism",
+      "2010"
+    ]
+  },
+  {
+    "id": "ac-2006-134",
+    "year": 2006,
+    "subject": "Art & Culture",
+    "topic": "Miscellaneous",
+    "subtopic": "Miscellaneous",
+    "paper": "GS-1",
+    "question": "Bhakta Tukaram was a contemporary of which Mughal Emperor?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Babur"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Akbar"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Jahangir"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Aurangzeb"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Miscellaneous",
+      "2006"
+    ]
+  },
+  {
+    "id": "ac-2004-135",
+    "year": 2004,
+    "subject": "Art & Culture",
+    "topic": "Miscellaneous",
+    "subtopic": "Miscellaneous",
+    "paper": "GS-1",
+    "question": "Which one of the following sequences indicates the correct chronological order?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Shankaracharya — Ramanuja — Chaitanya"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Ramanuja — Shankaracharya — Chaitanya"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Ramanuja — Chaitanya — Shankaracharya"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Shankaracharya — Chaitanya — Ramanuja"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Miscellaneous",
+      "2004"
+    ]
+  },
+  {
+    "id": "ac-2002-136",
+    "year": 2002,
+    "subject": "Art & Culture",
+    "topic": "Literature",
+    "subtopic": "Literature",
+    "paper": "GS-1",
+    "question": "Who among the following was the first Bhakti saint to use Hindi for the propagation of his message?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Dadu"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Kabir"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Ramananda"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Tulsidas"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Literature",
+      "2002"
+    ]
+  },
+  {
+    "id": "ac-2002-137",
+    "year": 2002,
+    "subject": "Art & Culture",
+    "topic": "Indian Architecture",
+    "subtopic": "Indian Architecture",
+    "paper": "GS-1",
+    "question": "With reference to Sufism in Indian history, consider the following statements:\n1. Shaikh Ahmad Sarhandi was a contemporary of Ibrahim Lodi\n2. Shaikh Nasiruddin Chirag‑i‑Dehlavi was a disciple of Shaikh Nizamuddin Auliya\n3. Aurangzeb was contemporary of Shaikh Salim Chisti\n4. The Qadiri order of Sufis was first introduced in India by Shaikh Niamtullah and Makhdum Muhammad Jilani\nWhich of these statements are correct?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "1 and 2"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "1 and 3"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "2 and 3"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "2 and 4"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "",
+    "difficulty": "Hard",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Indian Architecture",
+      "2002"
+    ]
+  },
+  {
+    "id": "ac-1997-138",
+    "year": 1997,
+    "subject": "Art & Culture",
+    "topic": "Miscellaneous",
+    "subtopic": "Miscellaneous",
+    "paper": "GS-1",
+    "question": "Assertion (A): The sponsor and the most prominent figure of the Chisti order of Sufis in India is Khwaja Moinuddin Chisti. Reason (R): The Chisti order takes its name from a village, Chisti, in Ajmer.\nIn the context of the above two statements, which one of the following is correct?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Both A and R are true and R is the correct explanation of A"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Both A and R are true, but R is not a correct explanation of A"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "A is true, but R is false"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "A is false, but R is true"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Miscellaneous",
+      "1997"
+    ]
+  },
+  {
+    "id": "ac-1996-139",
+    "year": 1996,
+    "subject": "Art & Culture",
+    "topic": "Indian Music",
+    "subtopic": "Indian Music",
+    "paper": "GS-1",
+    "question": "The Sufi saint who maintained that devotional music was one way of coming close to God was",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Muin-ud-din Chishti"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Baba Farid"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Saiyid Muhammad Gesudaraz"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Shah Alam Bukhari"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Indian Music",
+      "1996"
+    ]
+  },
+  {
+    "id": "ac-2022-140",
+    "year": 2022,
+    "subject": "Art & Culture",
+    "topic": "Miscellaneous",
+    "subtopic": "Miscellaneous",
+    "paper": "GS-1",
+    "question": "With reference to Indian history, consider the following pairs: A historical person Known as\n1. Aryadeva Jaina scholar\n2. Dignaga Buddhist scholar\n3. Nathamuni Vaishnava scholar\nHow many pairs given above are correctly matched?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "None of the pairs"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Only one pair"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Only two pairs"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "All three pairs"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": true,
+    "conceptTags": [
+      "Art & Culture",
+      "Miscellaneous",
+      "2022"
+    ]
+  },
+  {
+    "id": "ac-2018-141",
+    "year": 2018,
+    "subject": "Art & Culture",
+    "topic": "Miscellaneous",
+    "subtopic": "Miscellaneous",
+    "paper": "GS-1",
+    "question": "Which one of the following foreign travellers elaborately discussed about diamonds and diamond mines of India?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Francois Bernier"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Jean-Baptiste Tavernier"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Jean de Thevenot"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Abbe Barthel Carre"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Miscellaneous",
+      "2018"
+    ]
+  },
+  {
+    "id": "ac-2016-142",
+    "year": 2016,
+    "subject": "Art & Culture",
+    "topic": "Buddhism and Jainism",
+    "subtopic": "Buddhism and Jainism",
+    "paper": "GS-1",
+    "question": "Who among the following had first deciphered the edicts of Emperor Ashoka?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "George Buhler"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "James Prinsep"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Max Muller"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "William Jones"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Buddhism and Jainism",
+      "2016"
+    ]
+  },
+  {
+    "id": "ac-2004-143",
+    "year": 2004,
+    "subject": "Art & Culture",
+    "topic": "Miscellaneous",
+    "subtopic": "Miscellaneous",
+    "paper": "GS-1",
+    "question": "Consider the following statements:\n1. The Chinese pilgrim Fa-Hien attended the fourth Great Buddhist Council held by Kanishka.\n2. The Chinese pilgrim Huen-Tsang met Harsha and found him to be antagonistic to Buddhism.\nWhich of the statements given above is/are correct?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "1 only"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "2 only"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Both 1 and 2"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Neither 1 nor 2"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Miscellaneous",
+      "2004"
+    ]
+  },
+  {
+    "id": "ac-2007-144",
+    "year": 2007,
+    "subject": "Art & Culture",
+    "topic": "Indian Music",
+    "subtopic": "Indian Music",
+    "paper": "GS-1",
+    "question": "Match List‑I with List‑II and select the correct answer using the code given below the lists:\nList‑I (Person) A. Bhajan Sopori B. Birju Maharaj C. Priyadarsini Govind D. T. V. Gopalakrishnan\nList‑II (Known as)\n1. Bharatnatyam Dancer\n2. Exponent of Santoor\n3. Mridangam maestro\n4. Kathak dancer\nCodes:",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "A‑2, B‑1, C‑4, D‑3"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "A‑3, B‑1, C‑4, D‑2"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "A‑2, B‑4, C‑1, D‑3"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "A‑3, B‑4, C‑1, D‑2"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Indian Music",
+      "2007"
+    ]
+  },
+  {
+    "id": "ac-1996-145",
+    "year": 1996,
+    "subject": "Art & Culture",
+    "topic": "Science and Technology During Ancient Period",
+    "subtopic": "Science and Technology During Ancient Period",
+    "paper": "GS-1",
+    "question": "Who among the following is known for his work on medicine during the Gupta period?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Saumilla"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Sudraka"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Shaunaka"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Sushruta"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Science and Technology During Ancient Period",
+      "1996"
+    ]
+  },
+  {
+    "id": "ac-1995-146",
+    "year": 1995,
+    "subject": "Art & Culture",
+    "topic": "Science and Technology During Ancient Period",
+    "subtopic": "Science and Technology During Ancient Period",
+    "paper": "GS-1",
+    "question": "Who among the following anticipated Newton by declaring that all things gravitate to the earth?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Aryabhata"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Varahamihira"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Buddha Gupta"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Brahmagupta"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Science and Technology During Ancient Period",
+      "1995"
+    ]
+  },
+  {
+    "id": "ac-1995-147",
+    "year": 1995,
+    "subject": "Art & Culture",
+    "topic": "Miscellaneous",
+    "subtopic": "Miscellaneous",
+    "paper": "GS-1",
+    "question": "Who among the following were famous jurists of medieval India?\nI. Vijnanesvara\nII. Hemadri\nIII. Rajasekhara\nIV. Jimutavahana Choose the correct answer from the codes given below:",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "I, II and III"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "II, III and IV"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "I, II and IV"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "I and IV only"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Miscellaneous",
+      "1995"
+    ]
+  },
+  {
+    "id": "ac-1996-148",
+    "year": 1996,
+    "subject": "Art & Culture",
+    "topic": "Science and Technology During Ancient Period",
+    "subtopic": "Science and Technology During Ancient Period",
+    "paper": "GS-1",
+    "question": "Match List I with List II and select the correct answer using the codes given below:\nList I\n1. Visakhadatta\n2. Varahamihira\n3. Charaka\n4. Brahmagupta\nList II A. Medicine B. Drama C. Astronomy D. Mathematics\nCodes:",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "I-A, II-C, III-D, IV-B"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "I-B, II-A, III-C, IV-D"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "I-B, II-C, III-A, IV-D"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "I-C, II-B, III-A, IV-B"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Science and Technology During Ancient Period",
+      "1996"
+    ]
+  },
+  {
+    "id": "ac-2026-149",
+    "year": 2026,
+    "subject": "Art & Culture",
+    "topic": "Literature",
+    "subtopic": "Literature",
+    "paper": "GS-1",
+    "question": "Consider the following statements relating to the use of the place-value system in India:\n1. The earliest epigraphic use of the place-value system in India is found in the Mankani plates from Gujarat (AD 595-596).\n2. In the ninth century, place-values become general in inscriptions all over India.\n3. The place-values have been found in Sanskrit inscriptions in South-east Asia as early as the seventh century.\nWhich of the statements given above are correct?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "1 and 2 only"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "1 and 3 only"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "2 and 3 only"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "",
+    "difficulty": "Hard",
+    "important": true,
+    "conceptTags": [
+      "Art & Culture",
+      "Literature",
+      "2026"
+    ]
+  },
+  {
+    "id": "ac-2019-150",
+    "year": 2019,
+    "subject": "Art & Culture",
+    "topic": "Buddhism and Jainism",
+    "subtopic": "Buddhism and Jainism",
+    "paper": "GS-1",
+    "question": "In which of the following relief sculpture inscriptions is ‘Ranyo Ashoka’ (King Ashoka) mentioned along with the stone portrait of Ashoka?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Kanganahalli"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Sanchi"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Shahbazgarhi"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Sohgaura"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": true,
+    "conceptTags": [
+      "Art & Culture",
+      "Buddhism and Jainism",
+      "2019"
+    ]
+  },
+  {
+    "id": "ac-2018-151",
+    "year": 2018,
+    "subject": "Art & Culture",
+    "topic": "Literature",
+    "subtopic": "Literature",
+    "paper": "GS-1",
+    "question": "Consider the following pairs: Craft Heritage of\n1. Puthukkuli shawls Tamil Nadu\n2. Sujni embroidery Maharashtra\n3. Uppada Jamdani saris Karnataka\nSelect the correct answer using the codes below.",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "1 only"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "1 and 2"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "3 only"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "2 and 3"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Literature",
+      "2018"
+    ]
+  },
+  {
+    "id": "ac-1998-152",
+    "year": 1998,
+    "subject": "Art & Culture",
+    "topic": "Science and Technology During Ancient Period",
+    "subtopic": "Science and Technology During Ancient Period",
+    "paper": "GS-1",
+    "question": "Which one of the following ancient Indian records is the earliest royal order to preserve food grains to be utilised during the crises in the country?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Sohgaura Copper Plate"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Rummindei Pillar Edict"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Prayaga-Prasasti"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Mehrauli Iron Pillar Inscription"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Science and Technology During Ancient Period",
+      "1998"
+    ]
+  },
+  {
+    "id": "ac-2022-153",
+    "year": 2022,
+    "subject": "Art & Culture",
+    "topic": "Sculpture",
+    "subtopic": "Sculpture",
+    "paper": "GS-1",
+    "question": "The world’s second tallest statue in the sitting pose of Ramanuja was inaugurated by the Prime Minister of India at Hyderabad recently. Which one of the following statements correctly represents the teachings of Ramanuja",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "The best means of salvation was devotion."
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Vedas are eternal, self-existent and wholly authoritative."
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Logical arguments were essential means for the highest bliss."
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Salvation was to be obtained through meditation."
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": true,
+    "conceptTags": [
+      "Art & Culture",
+      "Sculpture",
+      "2022"
+    ]
+  },
+  {
+    "id": "ac-2014-154",
+    "year": 2014,
+    "subject": "Art & Culture",
+    "topic": "Culture in India",
+    "subtopic": "Culture in India",
+    "paper": "GS-1",
+    "question": "Which one of the following pairs does not form part of the six systems of Indian Philosophy?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Mimamsa and Vedanta"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Nyaya and Vaisheshika"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Lokayata and Kapalika"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Sankhya and Yoga"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Culture in India",
+      "2014"
+    ]
+  },
+  {
+    "id": "ac-1996-155",
+    "year": 1996,
+    "subject": "Art & Culture",
+    "topic": "Culture in India",
+    "subtopic": "Culture in India",
+    "paper": "GS-1",
+    "question": "Which one of the following was a Saiva sect in ancient India?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Ajivika"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Mattamayura"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Mayamata"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Isanasivagurudevapaddhati"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Culture in India",
+      "1996"
+    ]
+  },
+  {
+    "id": "ac-1996-156",
+    "year": 1996,
+    "subject": "Art & Culture",
+    "topic": "Miscellaneous",
+    "subtopic": "Miscellaneous",
+    "paper": "GS-1",
+    "question": "According to ancient Indian cosmogonic ideas, the sequential order of the cycle of four Yugas is:",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Dvapara, Krita, Treta, Kali"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Krita, Dvapara, Treta, Kali"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Krita, Treta, Dvapara, Kali"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Treta, Dvapara, Kali, Krita"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Miscellaneous",
+      "1996"
+    ]
+  },
+  {
+    "id": "ac-1995-157",
+    "year": 1995,
+    "subject": "Art & Culture",
+    "topic": "Culture in India",
+    "subtopic": "Culture in India",
+    "paper": "GS-1",
+    "question": "According to the Mimamsa system of philosophy, liberation is possible by means of",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Jnana"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Bhakti"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Yoga"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Karma"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Culture in India",
+      "1995"
+    ]
+  },
+  {
+    "id": "ac-2018-158",
+    "year": 2018,
+    "subject": "Art & Culture",
+    "topic": "Indian Dance Forms",
+    "subtopic": "Indian Dance Forms",
+    "paper": "GS-1",
+    "question": "Consider the following pairs: Tradition State\n1. Chapchar Kut festival Mizoram\n2. Khongjom Parba ballad Manipur\n3. Thang-Ta dance Sikkim\nWhich of the pairs given above is/are correct?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "1 only"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "1 and 2"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "3 only"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "2 and 3"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Indian Dance Forms",
+      "2018"
+    ]
+  },
+  {
+    "id": "ac-2017-159",
+    "year": 2017,
+    "subject": "Art & Culture",
+    "topic": "Culture in India",
+    "subtopic": "Culture in India",
+    "paper": "GS-1",
+    "question": "Consider the following pairs: Traditions Communities\n1. Chaliha Sahib Festival Sindhis\n2. Nanda Raj Jaat Yatra Gonds\n3. Wari-Warkari Santhals\nWhich of the pairs given above is/are correctly matched?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "1 only"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "2 and 3 only"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "1 and 3 only"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Culture in India",
+      "2017"
+    ]
+  },
+  {
+    "id": "ac-2002-160",
+    "year": 2002,
+    "subject": "Art & Culture",
+    "topic": "Culture in India",
+    "subtopic": "Culture in India",
+    "paper": "GS-1",
+    "question": "Chapchar Kut is a festival celebrated in the state of:",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Arunachal Pradesh"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Assam"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Mizoram"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Sikkim"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Culture in India",
+      "2002"
+    ]
+  },
+  {
+    "id": "ac-2014-161",
+    "year": 2014,
+    "subject": "Art & Culture",
+    "topic": "Sculpture",
+    "subtopic": "Sculpture",
+    "paper": "GS-1",
+    "question": "With reference to India's culture and tradition, what is 'Kalaripayattu'?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "It is an ancient Bhakti cult of Shaivism still prevalent in some parts of South India"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "It is an ancient style bronze and brasswork still found in southern part of Coromandel area"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "It is an ancient form of dance-drama and a living tradition in the northern part of Malabar"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "It is an ancient martial art and a living tradition in some parts of South India"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Sculpture",
+      "2014"
+    ]
+  },
+  {
+    "id": "ac-2024-162",
+    "year": 2024,
+    "subject": "Art & Culture",
+    "topic": "Indian Architecture",
+    "subtopic": "Indian Architecture",
+    "paper": "GS-1",
+    "question": "In which of the above rows is the given information correctly matched? Archaeological Site State Description\n1. Chandraketugarh Odisha Trading Port town\n2. Inamgaon Maharashtra Chalcolithic site\n3. Mangadu Kerala Megalithic site\n4. Salihundum Andhra Pradesh Rock-cut shrine In which of the above rows is the given information correctly matched?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "1 and 2"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "2 and 3"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "3 and 4"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "1 and 4"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": true,
+    "conceptTags": [
+      "Art & Culture",
+      "Indian Architecture",
+      "2024"
+    ]
+  },
+  {
+    "id": "ac-2020-163",
+    "year": 2020,
+    "subject": "Art & Culture",
+    "topic": "Miscellaneous",
+    "subtopic": "Miscellaneous",
+    "paper": "GS-1",
+    "question": "With references to the history of India, consider the following pairs: Famous Place Present State\n1. Bhilsa Madhya Pradesh\n2. Dwarasamudra Maharashtra\n3. Girinagar Gujarat\n4. Sthanesvara Uttar Pradesh\nWhich of the pairs given above are correctly matched?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "1 and 3 only"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "1 and 4 only"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "2 and 3 only"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "2 and 4 only"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": true,
+    "conceptTags": [
+      "Art & Culture",
+      "Miscellaneous",
+      "2020"
+    ]
+  },
+  {
+    "id": "ac-2019-164",
+    "year": 2019,
+    "subject": "Art & Culture",
+    "topic": "Miscellaneous",
+    "subtopic": "Miscellaneous",
+    "paper": "GS-1",
+    "question": "Consider the following pairs: Famous place River\n1. Pandharpur Chandrabhaga\n2. Tiruchirappalli Cauvery\n3. Hampi Malaprabha\nWhich of the pairs given above are correctly matched?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "1 and 2 only"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "2 and 3 only"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "1 and 3 only"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": true,
+    "conceptTags": [
+      "Art & Culture",
+      "Miscellaneous",
+      "2019"
+    ]
+  },
+  {
+    "id": "ac-2006-165",
+    "year": 2006,
+    "subject": "Art & Culture",
+    "topic": "Miscellaneous",
+    "subtopic": "Miscellaneous",
+    "paper": "GS-1",
+    "question": "Which one of the following pairs is not correctly matched?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Dhankar Monastery: Himachal Pradesh"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Rumtek Monastery: Sikkim"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Tabo Monastery: Himachal Pradesh"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Kye Monastery: Arunachal Pradesh"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Miscellaneous",
+      "2006"
+    ]
+  },
+  {
+    "id": "ac-2006-166",
+    "year": 2006,
+    "subject": "Art & Culture",
+    "topic": "Buddhism and Jainism",
+    "subtopic": "Buddhism and Jainism",
+    "paper": "GS-1",
+    "question": "Which one of the following pairs is correctly matched?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Vikramsila Monastery – Uttar Pradesh"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Hemkund Gurudwara – Himachal Pradesh"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Udayagiri Caves – Maharashtra"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Amaravati Buddhist Stupa – Andhra Pradesh"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Buddhism and Jainism",
+      "2006"
+    ]
+  },
+  {
+    "id": "ac-2005-167",
+    "year": 2005,
+    "subject": "Art & Culture",
+    "topic": "Temple Architecture",
+    "subtopic": "Temple Architecture",
+    "paper": "GS-1",
+    "question": "Consider the following sites/monuments:\n1. Champaner‑Pavagadh Archaeological Park\n2. Chhatrapati Shivaji Railway Station, Mumbai\n3. Mamallapuram\n4. Sun Temple (Konark Temple)\nWhich of the above are included in the World Heritage List of UNESCO?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "1, 2 and 3"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "1, 3 and 4"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "2 and 4"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "1, 2, 3 and 4"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Temple Architecture",
+      "2005"
+    ]
+  },
+  {
+    "id": "ac-2001-168",
+    "year": 2001,
+    "subject": "Art & Culture",
+    "topic": "Indian Architecture",
+    "subtopic": "Indian Architecture",
+    "paper": "GS-1",
+    "question": "Which one of the following pairs is correctly matched?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Harappan Civilisation — Painted Grey Ware"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "The Kushans — Gandhara School of Art"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "The Mughals — Ajanta Paintings"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "The Marathas — Pahari School of Painting"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Indian Architecture",
+      "2001"
+    ]
+  },
+  {
+    "id": "ac-1998-169",
+    "year": 1998,
+    "subject": "Art & Culture",
+    "topic": "Buddhism and Jainism",
+    "subtopic": "Buddhism and Jainism",
+    "paper": "GS-1",
+    "question": "Which of the following pairs are correctly matched?\nI. Lothal: Ancient dockyard\nII. Sarnath: First Sermon of Buddha\nIII. Rajgir: Lion capital of Asoka\nIV. Nalanda: Great seat of Buddhist learning\nSelect the correct answer using the codes given below:",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "I, II, III and IV"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "III and IV"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "I, II and IV"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "I and II"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Buddhism and Jainism",
+      "1998"
+    ]
+  },
+  {
+    "id": "ac-2024-170",
+    "year": 2024,
+    "subject": "Art & Culture",
+    "topic": "Indian Dance Forms",
+    "subtopic": "Indian Dance Forms",
+    "paper": "GS-1",
+    "question": "Which one of the following was the latest inclusion in the Intangible Cultural Heritage List of UNESCO?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Chhau dance"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Durga Puja"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Garba dance"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Kumbh mela"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": true,
+    "conceptTags": [
+      "Art & Culture",
+      "Indian Dance Forms",
+      "2024"
+    ]
+  },
+  {
+    "id": "ac-2014-171",
+    "year": 2014,
+    "subject": "Art & Culture",
+    "topic": "Culture in India",
+    "subtopic": "Culture in India",
+    "paper": "GS-1",
+    "question": "Chaitra 1 of the national calendar based on the Saka Era corresponds to which one of the following dates of the Gregorian calendar in a normal year of 365 days?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "22 March (or 21st March)"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "15th May (or 16th May)"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "31st March (or 30th March)"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "21st April (or 20th April"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Culture in India",
+      "2014"
+    ]
+  },
+  {
+    "id": "ac-2012-172",
+    "year": 2012,
+    "subject": "Art & Culture",
+    "topic": "Miscellaneous",
+    "subtopic": "Miscellaneous",
+    "paper": "GS-1",
+    "question": "With reference to the scientific progress of ancient India, which of the statements given below are correct?\n1. Different kinds of specialised surgical instruments were in common use by the 1 st century AD.\n2. Transplant of internal organs in the human body had begun by the beginning of 3 rd century AD.\n3. The concept of sine of an angle was known in 5 th century AD.\n4. The concept of cyclic quadrilaterals was known in the 7 th century AD.\nSelect the correct answer using the code given below:",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "1 and 2 only"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "3 and 4 only"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "1, 3 and 4 only"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "1, 2, 3 and 4"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Hard",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Miscellaneous",
+      "2012"
+    ]
+  },
+  {
+    "id": "ac-2009-173",
+    "year": 2009,
+    "subject": "Art & Culture",
+    "topic": "Indian Painting",
+    "subtopic": "Indian Painting",
+    "paper": "GS-1",
+    "question": "Consider the following pairs: Tradition State\n1. Gatka, a traditional martial art Kerala\n2. Madhubani, a traditional painting Bihar\n3. Singhey Khababs Sindhu Darshan Festival Jammu and Kashmir\nWhich of the pairs given above is/are correctly matched?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "1 and 2 only"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "3 only"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "2 and 3 only"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Indian Painting",
+      "2009"
+    ]
+  },
+  {
+    "id": "ac-2006-174",
+    "year": 2006,
+    "subject": "Art & Culture",
+    "topic": "Miscellaneous",
+    "subtopic": "Miscellaneous",
+    "paper": "GS-1",
+    "question": "Match List I (Centre of Handicrafts) with List II (State) and select the correct answer using the codes given below the Lists: Centre of Handicrafts State\nI. Mon A. Arunachal Pradesh\nII. Nalbari B. Assam\nIII. Pasighat C. Meghalaya\nIV. Tura D. Nagaland\nCodes:",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "I-D, II-B, III-A, IV-C"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "I-A, II-C, III-D, IV-B"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "I-D, II-C, III-A, IV-B"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "I-A, II-B, III-D, IV-C"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Miscellaneous",
+      "2006"
+    ]
+  },
+  {
+    "id": "ac-2008-175",
+    "year": 2008,
+    "subject": "Art & Culture",
+    "topic": "Miscellaneous",
+    "subtopic": "Miscellaneous",
+    "paper": "GS-1",
+    "question": "What does the Baudhayan theorem (Baudhayan Sulva Sutra) relate to?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Lengths of sides of a right-angled triangle"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Calculation of the value of pi"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Logarithmic calculations"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Normal distribution curve"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Miscellaneous",
+      "2008"
+    ]
+  },
+  {
+    "id": "ac-2004-176",
+    "year": 2004,
+    "subject": "Art & Culture",
+    "topic": "Miscellaneous",
+    "subtopic": "Miscellaneous",
+    "paper": "GS-1",
+    "question": "The Archaeological Survey of India is an attached office of which one of the following Ministries?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Culture"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Tourism"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Science and Technology"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Human Resource Development"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Miscellaneous",
+      "2004"
+    ]
+  },
+  {
+    "id": "ac-1996-177",
+    "year": 1996,
+    "subject": "Art & Culture",
+    "topic": "Temple Architecture",
+    "subtopic": "Temple Architecture",
+    "paper": "GS-1",
+    "question": "Which one of the following temples figured in the news regarding the institution of the Devadasis?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Jagannath Temple, Puri"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Pashupatinath Temple, Kathmandu"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Kandariya Mahadev Temple, Khajuraho"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Chausath Yogini Temple, Bheraghat"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Temple Architecture",
+      "1996"
+    ]
+  },
+  {
+    "id": "ac-1999-178",
+    "year": 1999,
+    "subject": "Art & Culture",
+    "topic": "Miscellaneous",
+    "subtopic": "Miscellaneous",
+    "paper": "GS-1",
+    "question": "The first feature film (talkie) to be produced in India was:",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Hatimtai"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Alam Ara"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Pundalik"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Raja Harishchandra"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Art & Culture",
+      "Miscellaneous",
+      "1999"
     ]
   }
 ]

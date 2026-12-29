@@ -17,7 +17,7 @@ export async function GET(request: NextRequest) {
       .from("newspaper_clips")
       .select("*")
       .eq("user_id", sessionUser.id)
-      .order("created_at", { ascending: false })
+      .order("clipped_at", { ascending: false })
       .limit(20);
 
     if (error || !data || data.length === 0) {

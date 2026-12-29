@@ -17,17 +17,17 @@ import AdminCommandPalette from "@/components/admin/AdminCommandPalette";
 import { sound } from "@/lib/audio/sound-engine";
 
 const INITIAL_STATS: PlatformLiveStats = {
-  liveNow: 1,
-  activeToday: 1,
-  newUsersToday: 1,
+  liveNow: 0,
+  activeToday: 0,
+  newUsersToday: 0,
   totalStudyHours: 0,
   pyqsAttemptedToday: 0,
   revisionsDoneToday: 0,
-  mockTestsActive: 10,
+  mockTestsActive: 0,
   chillZoneActivePlayers: 0,
-  platformHealthPercent: 99.9,
+  platformHealthPercent: 100,
   healthStatus: "EXCELLENT",
-  dbLatencyMs: 16,
+  dbLatencyMs: 0,
 };
 
 export default function AdminPage() {

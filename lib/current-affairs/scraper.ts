@@ -1,32 +1,9 @@
 import { CurrentAffairsArticle } from "../core/types";
 import { getDateKey } from "../core/utils";
+import { CURRENT_AFFAIRS_SOURCES } from "./sources/feed-sources";
+import { runCurrentAffairsPipeline } from "./pipeline";
 
-const FEED_SOURCES = [
-  {
-    name: "The Indian Express Explained",
-    url: "https://indianexpress.com/section/explained/feed/",
-    category: "Editorial Analysis",
-    defaultPaper: "GS-2" as const,
-  },
-  {
-    name: "The Indian Express UPSC Essentials",
-    url: "https://indianexpress.com/section/upsc-current-affairs/feed/",
-    category: "UPSC Focus",
-    defaultPaper: "GS-3" as const,
-  },
-  {
-    name: "PIB National Releases",
-    url: "https://pib.gov.in/RssMain.aspx?ModId=6",
-    category: "Government Policy & Schemes",
-    defaultPaper: "GS-2" as const,
-  },
-  {
-    name: "PRS Legislative Research",
-    url: "https://prsindia.org/feed",
-    category: "Parliament & Governance",
-    defaultPaper: "GS-2" as const,
-  },
-];
+const FEED_SOURCES = CURRENT_AFFAIRS_SOURCES.filter((s) => s.enabled);
 
 /**
  * Strips HTML tags, entities, and excessive whitespace.
@@ -257,8 +234,14 @@ export async function scrapeMultiSourceCurrentAffairs(): Promise<CurrentAffairsA
     } catch {}
   }
 
-  // If live feeds gathered articles, return them
+  // If live feeds gathered articles, validate, deduplicate, and normalize via pipeline
   if (articles.length >= 3) {
+    const report = await runCurrentAffairsPipeline(
+      articles.map((a) => ({ ...a, url: a.sourceUrl }))
+    );
+    if (report.publishedArticles.length > 0) {
+      return report.publishedArticles;
+    }
     return articles;
   }
 

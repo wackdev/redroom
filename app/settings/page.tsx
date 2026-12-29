@@ -10,14 +10,42 @@ import { dexieDb } from "@/lib/db/dexie";
 
 export default function SettingsPage() {
   const [isMuted, setIsMuted] = useState(false);
-  const [selectedModel, setSelectedModel] = useState("moon-primary");
-  const [leaderboardPrivacy, setLeaderboardPrivacy] = useState(false);
+  const [selectedModel, setSelectedModel] = useState("groq-llama-3.3-70b");
   const [exporting, setExporting] = useState(false);
+  const [tgStatus, setTgStatus] = useState<{
+    loading: boolean;
+    configured: boolean;
+    linked: boolean;
+    chatIdMasked?: string | null;
+    botUsername?: string | null;
+    deepLink?: string | null;
+  }>({ loading: true, configured: false, linked: false });
   const { isSyncing, lastSyncTime, triggerManualSync } = useCloudSync();
+
+  const loadTelegramStatus = async () => {
+    try {
+      const res = await fetch("/api/telegram/link", { cache: "no-store" });
+      const json = await res.json().catch(() => ({}));
+      if (res.ok && json.success && json.data) {
+        setTgStatus({ loading: false, ...json.data });
+        return;
+      }
+    } catch {}
+    setTgStatus({ loading: false, configured: false, linked: false });
+  };
 
   useEffect(() => {
     setIsMuted(sound.getMuted());
+    void loadTelegramStatus();
   }, []);
+
+  const handleUnlinkTelegram = async () => {
+    sound.playClick();
+    try {
+      await fetch("/api/telegram/link", { method: "DELETE" });
+      await loadTelegramStatus();
+    } catch {}
+  };
 
   const handleToggleSound = () => {
     const nextState = sound.toggleMute();
@@ -163,7 +191,68 @@ export default function SettingsPage() {
               </div>
             </div>
 
-            {/* 4. DATA EXPORT & BACKUP */}
+            {/* 4. TELEGRAM DAILY COACH */}
+            <div className="rounded-3xl border border-white/10 bg-[#0d0d0d] p-6 shadow-xl space-y-4">
+              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div>
+                  <h3 className="font-mono text-sm font-bold text-white">Telegram Daily Coach</h3>
+                  <p className="text-xs text-white/50 mt-0.5">
+                    Get daily editorial briefs, interactive PYQ/CSAT quizzes, SM-2 revision nudges, weekly printable digests, and save quick notes with <code>/note</code>.
+                  </p>
+                  <p className="font-mono text-[11px] text-[#F4C95D] mt-2">
+                    {tgStatus.loading
+                      ? "Checking link status..."
+                      : !tgStatus.configured
+                      ? "Bot not configured on server yet (set TELEGRAM_BOT_TOKEN in Vercel)."
+                      : tgStatus.linked
+                      ? `✓ Connected (${tgStatus.chatIdMasked || "linked"}) ${tgStatus.botUsername ? `· @${tgStatus.botUsername}` : ""}`
+                      : "Not connected yet"}
+                  </p>
+                </div>
+
+                <div className="flex items-center gap-2 shrink-0">
+                  {tgStatus.configured && !tgStatus.linked && tgStatus.deepLink && (
+                    <a
+                      href={tgStatus.deepLink}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="rounded-2xl bg-[#229ED9] px-5 py-2.5 font-mono text-xs font-black text-white shadow-lg hover:opacity-90 transition"
+                    >
+                      Connect Telegram ↗
+                    </a>
+                  )}
+                  {tgStatus.linked && (
+                    <button
+                      onClick={handleUnlinkTelegram}
+                      className="rounded-2xl border border-red-500/30 bg-red-500/10 hover:bg-red-500/20 px-4 py-2.5 font-mono text-xs font-bold text-red-300 transition"
+                    >
+                      Unlink
+                    </button>
+                  )}
+                  <button
+                    onClick={() => void loadTelegramStatus()}
+                    className="rounded-2xl border border-white/10 bg-white/5 hover:bg-white/10 px-4 py-2.5 font-mono text-xs font-bold text-white transition"
+                  >
+                    Refresh
+                  </button>
+                </div>
+              </div>
+              <div className="flex flex-wrap gap-2 pt-2 border-t border-white/5 font-mono text-[10px] text-white/60">
+                <span>/daily_quiz</span>
+                <span>· /prelims_pyq polity</span>
+                <span>· /csat_drill</span>
+                <span>· /today_news</span>
+                <span>· /vocab</span>
+                <span>· /quote</span>
+                <span>· /streak</span>
+                <span>· /today_plan</span>
+                <span>· /due_revision</span>
+                <span>· /note &lt;text&gt;</span>
+                <span>· /add_task &lt;task&gt;</span>
+              </div>
+            </div>
+
+            {/* 5. DATA EXPORT & BACKUP */}
             <div className="rounded-3xl border border-white/10 bg-[#0d0d0d] p-6 shadow-xl space-y-4">
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                 <div>

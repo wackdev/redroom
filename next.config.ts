@@ -13,6 +13,11 @@ const nextConfig: NextConfig = {
         destination: "/tests",
         permanent: true,
       },
+      {
+        source: "/answer-lab",
+        destination: "/mains-writing",
+        permanent: true,
+      },
     ];
   },
 };

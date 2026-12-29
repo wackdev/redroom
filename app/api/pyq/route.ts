@@ -1,8 +1,6 @@
 import { NextRequest } from "next/server";
 import {
   getAllPYQs,
-  recordPYQAttempt,
-  getUserPYQAttempts,
   analyzeUserMistakes,
   ALL_TAXONOMY_SUBJECTS,
   getTaxonomyProgressSummary,
@@ -10,11 +8,12 @@ import {
 import { mergeIngestedQuestions } from "@/lib/study/pyq-importer";
 import { apiSuccess, apiError } from "@/lib/core/api-response";
 import { requireAdminSession, getServerSession } from "@/lib/auth/server-session";
+import { createAdminClient, isSupabaseConfigured } from "@/lib/db/supabase";
+import { MistakeType, PYQAttempt } from "@/lib/core/types";
 
 export async function GET(request: NextRequest) {
   try {
     const { searchParams } = new URL(request.url);
-    const userId = searchParams.get("userId") || undefined;
     const subject = searchParams.get("subject") || undefined;
     const chapter = searchParams.get("chapter") || undefined;
     const year = searchParams.get("year") || undefined;
@@ -41,11 +40,35 @@ export async function GET(request: NextRequest) {
     let analytics: ReturnType<typeof analyzeUserMistakes> | undefined = undefined;
     let taxonomySummary: ReturnType<typeof getTaxonomyProgressSummary> | undefined = undefined;
 
-    if (userId) {
-      const attempts = await getUserPYQAttempts(userId);
-      analytics = analyzeUserMistakes(attempts, questions);
-      if (includeTaxonomy) {
-        taxonomySummary = getTaxonomyProgressSummary(questions, attempts);
+    const sessionUser = await getServerSession(request);
+    if (sessionUser && isSupabaseConfigured()) {
+      try {
+        const supabase = createAdminClient();
+        const { data: rows } = await supabase
+          .from("pyq_attempts")
+          .select("id, user_id, pyq_id, selected_option, is_correct, time_spent_seconds, mistake_type, notes, attempted_at")
+          .eq("user_id", sessionUser.id)
+          .order("attempted_at", { ascending: false })
+          .limit(500);
+
+        const attempts: PYQAttempt[] = (rows || []).map((r) => ({
+          id: r.id,
+          userId: r.user_id,
+          pyqId: r.pyq_id,
+          selectedOption: r.selected_option as "A" | "B" | "C" | "D",
+          isCorrect: Boolean(r.is_correct),
+          timeSpentSeconds: r.time_spent_seconds || 0,
+          mistakeType: (r.mistake_type as MistakeType) || undefined,
+          notes: r.notes || undefined,
+          attemptedAt: r.attempted_at,
+        }));
+
+        analytics = analyzeUserMistakes(attempts, questions);
+        if (includeTaxonomy) {
+          taxonomySummary = getTaxonomyProgressSummary(questions, attempts);
+        }
+      } catch {
+        // Keep returning PYQ bank if telemetry lookup fails
       }
     }
 
@@ -97,20 +120,36 @@ export async function POST(request: NextRequest) {
     }
 
     const sessionUser = await getServerSession(request);
-    const resolvedUserId = sessionUser?.id || "local-user";
+    if (!sessionUser) {
+      return apiSuccess({ recorded: false, synced: false, localOnly: true });
+    }
 
-    await recordPYQAttempt({
-      userId: resolvedUserId,
-      pyqId,
-      selectedOption,
-      isCorrect: Boolean(isCorrect),
-      mistakeType,
-      timeSpentSeconds: timeSpentSeconds || 0,
-      notes,
-      attemptedAt: new Date().toISOString(),
-    });
+    const numericPyqId = Number(pyqId);
+    let synced = false;
 
-    return apiSuccess({ recorded: true });
+    if (
+      isSupabaseConfigured() &&
+      Number.isInteger(numericPyqId) &&
+      numericPyqId > 0
+    ) {
+      try {
+        const supabase = createAdminClient();
+        const { error } = await supabase.from("pyq_attempts").insert({
+          user_id: sessionUser.id,
+          pyq_id: numericPyqId,
+          selected_option: String(selectedOption).toUpperCase().slice(0, 2),
+          is_correct: Boolean(isCorrect),
+          time_spent_seconds: Math.max(0, Number(timeSpentSeconds) || 0),
+          mistake_type: mistakeType || null,
+          notes: notes || null,
+        });
+        synced = !error;
+      } catch {
+        synced = false;
+      }
+    }
+
+    return apiSuccess({ recorded: true, synced });
   } catch (error: unknown) {
     const message = error instanceof Error ? error.message : "Failed to record PYQ attempt";
     return apiError("PYQ_RECORD_ERROR", message, error, 500);

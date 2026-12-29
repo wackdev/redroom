@@ -60,31 +60,31 @@ export const SUBJECT_ICONS: Record<string, string> = {
 
 export const DEFAULT_AI_MODELS = [
   {
-    id: "moon-primary",
-    name: "Qwen 2.5 72B / DeepSeek V3",
-    provider: "moon" as const,
-    modelParam: "Qwen/Qwen2.5-72B-Instruct",
+    id: "groq-llama-3.3-70b",
+    name: "Llama 3.3 70B Versatile (Groq)",
+    provider: "groq" as const,
+    modelParam: "llama-3.3-70b-versatile",
     isPreferred: true,
   },
   {
-    id: "hf-llama",
-    name: "Llama 3.3 70B Instruct",
+    id: "gemini-2.5-flash",
+    name: "Gemini 2.5 Flash (Google AI Studio)",
+    provider: "gemini" as const,
+    modelParam: "gemini-2.5-flash",
+    isPreferred: false,
+  },
+  {
+    id: "hf-qwen-2.5-72b",
+    name: "Qwen 2.5 72B Instruct (Hugging Face)",
+    provider: "huggingface" as const,
+    modelParam: "Qwen/Qwen2.5-72B-Instruct",
+    isPreferred: false,
+  },
+  {
+    id: "hf-llama-3.3-70b",
+    name: "Llama 3.3 70B Instruct (Hugging Face)",
     provider: "huggingface" as const,
     modelParam: "meta-llama/Llama-3.3-70B-Instruct",
-    isPreferred: false,
-  },
-  {
-    id: "hf-mistral",
-    name: "Mistral Small 24B",
-    provider: "huggingface" as const,
-    modelParam: "mistralai/Mistral-Small-24B-Instruct-2501",
-    isPreferred: false,
-  },
-  {
-    id: "hf-qwen-coder",
-    name: "Qwen 2.5 7B Instruct",
-    provider: "huggingface" as const,
-    modelParam: "Qwen/Qwen2.5-7B-Instruct",
     isPreferred: false,
   },
 ];
@@ -101,36 +101,36 @@ export interface AppRoute {
 export const APP_ROUTES: AppRoute[] = [
   // 1. Core Routine & Tactical HUD
   { path: "/dashboard", label: "Command Centre", icon: "⚡", description: "Central tactical HUD, priority missions & readiness radar.", sector: "core", badge: "OS HUB" },
-  { path: "/knowledge", label: "Universal Knowledge Vault", icon: "🏛️", description: "One Topic • All Sources • 38+ Subjects • Connected Knowledge Graph & Source Notes.", sector: "routine", badge: "KNOWLEDGE" },
-  { path: "/syllabus", label: "Syllabus Matrix", icon: "📚", description: "GS-1 to GS-4 micro-topic tracker with yield analysis & PYQ cross-links.", sector: "routine", badge: "MATRIX" },
-  { path: "/current-affairs", label: "Current Affairs & Editorials", icon: "📰", description: "The Hindu & Indian Express editorial digests, audio briefs & live news quizzes.", sector: "routine", badge: "DAILY" },
+  { path: "/knowledge", label: "Universal Knowledge Vault", icon: "🏛️", description: "Unified UPSC topic notes, source chunks, knowledge graph & flashcards.", sector: "routine", badge: "KNOWLEDGE" },
+  { path: "/syllabus", label: "Syllabus Matrix", icon: "📚", description: "GS-1 to GS-4 & CSAT micro-topic tracker with yield analysis & PYQ cross-links.", sector: "routine", badge: "MATRIX" },
+  { path: "/current-affairs", label: "Current Affairs & Editorials", icon: "📰", description: "The Hindu, Indian Express, PIB & PRS daily digests with news quizzes.", sector: "routine", badge: "DAILY" },
   { path: "/study-plan", label: "Study Plan & Sanctuary", icon: "📅", description: "Dynamic daily schedule, Pomodoro sprints & active study tracker.", sector: "routine", badge: "ROUTINE" },
-  { path: "/notes", label: "Notes & Mindmaps", icon: "✍️", description: "Offline notes vault, Markdown editor & Graph mindmap canvas.", sector: "routine", badge: "NOTES" },
+  { path: "/notes", label: "Notes & Mindmaps", icon: "✍️", description: "Offline notes vault, Markdown editor & graph mindmap canvas.", sector: "routine", badge: "NOTES" },
 
   // 2. Prelims Sector
-  { path: "/pyqs", label: "Prelims PYQ Arena", icon: "📝", description: "30-Year UPSC Question Archive with trap diagnostics & elimination radar.", sector: "prelims", badge: "PRELIMS" },
-  { path: "/tests", label: "Mock Test Series", icon: "🎯", description: "Subject-wise multi-statement test series with elimination techniques.", sector: "prelims", badge: "TESTS" },
-  { path: "/csat", label: "CSAT Logic & Math Lab", icon: "📐", description: "Speed Math trainer, Syllogisms Venn Studio & Formula Blitz drawer.", sector: "prelims", badge: "CSAT" },
+  { path: "/pyqs", label: "Prelims PYQ Arena", icon: "📝", description: "Chapter-wise UPSC Prelims archive with trap diagnostics & elimination lab.", sector: "prelims", badge: "PRELIMS" },
+  { path: "/tests", label: "Mock Test Series", icon: "🎯", description: "Timed sectional & yearly mock tests with negative marking analytics.", sector: "prelims", badge: "TESTS" },
+  { path: "/csat", label: "CSAT Logic & Math Lab", icon: "📐", description: "Speed Math trainer, Syllogisms Venn Studio & Paper II drills.", sector: "prelims", badge: "CSAT" },
   { path: "/performance", label: "Performance & Mistake Diagnostics", icon: "📊", description: "6-Axis GS Radar, Mistake Anatomy Lab, Cut-off Comparator & Trend Forecaster.", sector: "prelims", badge: "RADAR" },
-  { path: "/3d-zone", label: "3D Simulation Zone", icon: "🌌", description: "10 Interactive 3D Visual Labs: Geography Globe, History Tunnel & Constitutional Atlas.", sector: "prelims", badge: "3D LABS" },
+  { path: "/3d-zone", label: "Interactive Visual Labs", icon: "🌌", description: "Canvas-based interactive atlases: Geography, History, Economy & Polity.", sector: "prelims", badge: "VISUAL LABS" },
 
   // 3. Mains Sector
-  { path: "/mains-pyqs", label: "Mains PYQ Command Center", icon: "🏛️", description: "Authentic UPSC Mains Archive with directive breakdowns, syllabus tags & rubrics.", sector: "mains", badge: "MAINS PYQ" },
-  { path: "/mains-writing", label: "Mains Speed Lab & QCAB", icon: "⏱️", description: "Timed 10 & 15-marker answer lab with real-time WPM, diagram studio & QCAB sheets.", sector: "mains", badge: "SPEED LAB" },
-  { path: "/essay", label: "Essay Studio & Lab", icon: "🖋️", description: "250-mark UPSC Essay frameworks, thesis hooks & AI multi-dimensional grading.", sector: "mains", badge: "ESSAY" },
+  { path: "/mains-pyqs", label: "Mains PYQ Command Center", icon: "🏛️", description: "UPSC Mains workspace with directive breakdowns, rubrics & JSON/PDF import.", sector: "mains", badge: "MAINS PYQ" },
+  { path: "/mains-writing", label: "Mains Speed Lab & QCAB", icon: "⏱️", description: "Timed 10 & 15-marker answer lab with WPM tracking, diagram studio & QCAB export.", sector: "mains", badge: "SPEED LAB" },
+  { path: "/essay", label: "Essay Studio & Lab", icon: "🖋️", description: "250-mark UPSC Essay frameworks, quotes vault & AI rubric grading.", sector: "mains", badge: "ESSAY" },
   { path: "/ethics", label: "Ethics & Dilemma Simulator", icon: "⚖️", description: "GS-4 Case Studies, stakeholder mapping, ethical dilemmas & Nolan principles.", sector: "mains", badge: "ETHICS" },
-  { path: "/optional", label: "500-Mark Optional Hub", icon: "🏛️", description: "25 Optional subjects catalogue, Paper 1 & 2 breakdown & Topper blueprints.", sector: "mains", badge: "OPTIONAL" },
+  { path: "/optional", label: "500-Mark Optional Hub", icon: "🏛️", description: "25 Optional subjects catalogue, strategy notes & Paper 1/2 guides.", sector: "mains", badge: "OPTIONAL" },
 
   // 4. Recall & Community Sanctuary
   { path: "/revision", label: "SM-2 Spaced Revision", icon: "🔄", description: "Spaced repetition flashcards & forgetting curve memory drills.", sector: "routine", badge: "SM-2 MEMORY" },
-  { path: "/study-room", label: "Virtual Peer Study Sanctuary", icon: "👥", description: "24/7 Peer accountability study halls with synchronized Pomodoro & ambient sound.", sector: "peer", badge: "PEER HALL" },
-  { path: "/voice-notes", label: "Voice Notes & Audio Studio", icon: "🎙️", description: "AI speech-to-text dictation for rapid revision and walk-and-learn study.", sector: "routine", badge: "AUDIO" },
-  { path: "/leaderboard", label: "National Cadet Leaderboard", icon: "🏆", description: "All-India cadet rankings, XP badges, streaks, and peer comparison.", sector: "peer", badge: "RANKINGS" },
+  { path: "/study-room", label: "Virtual Peer Study Sanctuary", icon: "👥", description: "Peer accountability study halls with Realtime presence, Pomodoro & ambient sound.", sector: "peer", badge: "PEER HALL" },
+  { path: "/voice-notes", label: "Voice Notes & Audio Studio", icon: "🎙️", description: "Speech-to-text dictation for rapid revision and walk-and-learn study.", sector: "routine", badge: "AUDIO" },
+  { path: "/leaderboard", label: "National Cadet Leaderboard", icon: "🏆", description: "Cadet rankings, XP badges, streaks, and peer comparison.", sector: "peer", badge: "RANKINGS" },
 
   // 5. Personality & Mentorship
-  { path: "/interview", label: "Personality Test Simulator", icon: "🎙️", description: "DAF Profiler & 5-Member Board Room Viva audio simulator.", sector: "peer", badge: "INTERVIEW" },
-  { path: "/chill-zone", label: "Cognitive Arcade", icon: "🎮", description: "6 Cognitive reaction games, spatial puzzles & Cadet Leaderboard.", sector: "system", badge: "ARCADE" },
-  { path: "/assistant", label: "AI Strategic Mentor", icon: "🤖", description: "Direct conversational AI mentor for strategy, answers & doubt clearance.", sector: "system", badge: "AI MENTOR" },
+  { path: "/interview", label: "Personality Test Simulator", icon: "🎙️", description: "DAF Profiler & board viva simulator with AI follow-up questions.", sector: "peer", badge: "INTERVIEW" },
+  { path: "/chill-zone", label: "Cognitive Arcade", icon: "🎮", description: "Focus & reaction study-break games with score tracking.", sector: "system", badge: "ARCADE" },
+  { path: "/assistant", label: "AI Strategic Mentor", icon: "🤖", description: "Conversational AI mentor for strategy, answers & doubt clearance.", sector: "system", badge: "AI MENTOR" },
 
   // 6. System & Management
   { path: "/profile", label: "Cadet Dossier & DAF", icon: "👤", description: "Cadet DAF details, optional subject, target year & rank telemetry.", sector: "system", badge: "DOSSIER" },

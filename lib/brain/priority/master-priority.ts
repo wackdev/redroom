@@ -81,9 +81,9 @@ export async function computeMasterPriority(userId?: string): Promise<DailyIntel
     dueRevisionsCount,
     recommendedPYQSubject,
     dailyStudyHoursTarget: 6.0,
-    streakDays: 4,
+    streakDays: 0,
     backlogWarnings,
-    overallSyllabusProgressPercent: 34,
-    recentTestAccuracy: mistakeAnalysis.overallAccuracy || 70,
+    overallSyllabusProgressPercent: 0,
+    recentTestAccuracy: mistakeAnalysis.overallAccuracy || 0,
   };
 }

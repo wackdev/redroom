@@ -1,24 +1,50 @@
 import { NextRequest, NextResponse } from "next/server";
 import { ApiResponse } from "@/lib/core/types";
 import { requireAdminSession } from "@/lib/auth/server-session";
+import { createAdminClient, isSupabaseConfigured } from "@/lib/db/supabase";
+import { normalizeBotToken, registerTelegramCommands } from "@/lib/telegram/bot-utils";
+
+interface StatusData {
+  botName?: string;
+  username?: string;
+  isOnline: boolean;
+  configured: boolean;
+  channelConfigured?: boolean;
+  subscriberCount?: number;
+  webhookInfo?: unknown;
+}
 
 export async function GET(
   request: NextRequest
-): Promise<NextResponse<ApiResponse<{ botName?: string; username?: string; isOnline: boolean; configured: boolean; webhookInfo?: any }>>> {
+): Promise<NextResponse<ApiResponse<StatusData>>> {
   const auth = await requireAdminSession(request, "canManageSystem");
   if (auth.response) {
-    return auth.response as NextResponse<ApiResponse<{ botName?: string; username?: string; isOnline: boolean; configured: boolean; webhookInfo?: any }>>;
+    return auth.response as NextResponse<ApiResponse<StatusData>>;
   }
 
-  const rawToken = process.env.TELEGRAM_BOT_TOKEN;
-  const token = rawToken ? rawToken.replace(/^:+/, "").trim() : "";
+  const token = normalizeBotToken(process.env.TELEGRAM_BOT_TOKEN);
+  const channelConfigured = Boolean(process.env.TELEGRAM_CHANNEL_ID?.trim());
 
-  if (!token || token.includes("placeholder")) {
+  let subscriberCount = 0;
+  if (isSupabaseConfigured()) {
+    try {
+      const supabase = createAdminClient();
+      const { count } = await supabase
+        .from("profiles")
+        .select("id", { count: "exact", head: true })
+        .not("telegram_chat_id", "is", null);
+      subscriberCount = Number(count) || 0;
+    } catch {}
+  }
+
+  if (!token) {
     return NextResponse.json({
       success: true,
       data: {
         isOnline: false,
         configured: false,
+        channelConfigured,
+        subscriberCount,
       },
     });
   }
@@ -32,7 +58,7 @@ export async function GET(
     let botName = "";
     let username = "";
     let isOnline = false;
-    let webhookInfo = null;
+    let webhookInfo: unknown = null;
 
     if (meRes.status === "fulfilled") {
       const data = await meRes.value.json().catch(() => ({}));
@@ -57,6 +83,8 @@ export async function GET(
         username,
         isOnline,
         configured: true,
+        channelConfigured,
+        subscriberCount,
         webhookInfo,
       },
     });
@@ -66,24 +94,27 @@ export async function GET(
       data: {
         isOnline: false,
         configured: true,
+        channelConfigured,
+        subscriberCount,
       },
     });
   }
 }
 
 /**
- * POST: Registers or Updates Telegram Webhook URL (Admin-only, restricted to TELEGRAM_PUBLIC_URL)
+ * POST: Registers webhook (with callback_query support + secret_token) AND syncs Telegram /commands menu.
  */
 export async function POST(
   request: NextRequest
-): Promise<NextResponse<ApiResponse<{ registered: boolean; webhookUrl: string; telegramResult: any }>>> {
+): Promise<NextResponse<ApiResponse<{ registered: boolean; commandsSynced: boolean; webhookUrl: string; telegramResult: unknown }>>> {
   const auth = await requireAdminSession(request, "canManageSystem");
   if (auth.response) {
-    return auth.response as NextResponse<ApiResponse<{ registered: boolean; webhookUrl: string; telegramResult: any }>>;
+    return auth.response as NextResponse<
+      ApiResponse<{ registered: boolean; commandsSynced: boolean; webhookUrl: string; telegramResult: unknown }>
+    >;
   }
 
-  const rawToken = process.env.TELEGRAM_BOT_TOKEN;
-  const token = rawToken ? rawToken.replace(/^:+/, "").trim() : "";
+  const token = normalizeBotToken(process.env.TELEGRAM_BOT_TOKEN);
   const publicUrl = process.env.TELEGRAM_PUBLIC_URL?.trim();
   const webhookSecret = process.env.TELEGRAM_WEBHOOK_SECRET?.trim();
 
@@ -116,16 +147,19 @@ export async function POST(
       body: JSON.stringify({
         url: webhookUrl,
         secret_token: webhookSecret,
+        allowed_updates: ["message", "callback_query"],
       }),
     });
 
     const data = await res.json().catch(() => ({}));
 
     if (data.ok) {
+      const commandsSynced = await registerTelegramCommands(token);
       return NextResponse.json({
         success: true,
         data: {
           registered: true,
+          commandsSynced,
           webhookUrl,
           telegramResult: data,
         },

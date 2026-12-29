@@ -7,7 +7,6 @@ const PUBLIC_ROUTES = [
   "/pyqs",
   "/mains-pyqs",
   "/mains-writing",
-  "/answer-lab",
   "/csat",
   "/essay",
   "/ethics",

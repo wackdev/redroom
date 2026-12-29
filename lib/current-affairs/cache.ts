@@ -1,13 +1,16 @@
 import { CurrentAffairsArticle } from "../core/types";
 import { getDateKey } from "../core/utils";
-import { createAdminClient } from "../db/supabase";
+import { createAdminClient, isSupabaseConfigured } from "../db/supabase";
 import { scrapeMultiSourceCurrentAffairs } from "./scraper";
 
 const memoryCache = new Map<string, { articles: CurrentAffairsArticle[]; timestamp: number }>();
-const CACHE_TTL_MS = 1000 * 60 * 15; // 15 mins
+const CACHE_TTL_MS = 1000 * 60 * 30; // 30 mins
 
 /**
- * Retrieves daily Current Affairs articles with force-refresh capability.
+ * Retrieves daily Current Affairs articles with layered caching:
+ * 1. In-memory TTL cache
+ * 2. Supabase current_affairs_cache (date, articles JSONB)
+ * 3. Live multi-source RSS scrape + pipeline normalization (persisted to Supabase)
  */
 export async function getDailyCurrentAffairs(
   dateStr: string = getDateKey(),
@@ -21,48 +24,47 @@ export async function getDailyCurrentAffairs(
     }
   }
 
-  // 2. Fetch fresh multi-source feed from live news & policy outlets
+  // 2. Check Supabase JSONB cache before hitting external RSS feeds
+  if (!forceRefresh && isSupabaseConfigured()) {
+    try {
+      const supabase = createAdminClient();
+      const { data, error } = await supabase
+        .from("current_affairs_cache")
+        .select("articles")
+        .eq("date", dateStr)
+        .maybeSingle();
+
+      if (!error && data && Array.isArray(data.articles) && data.articles.length > 0) {
+        const dbArticles = data.articles as CurrentAffairsArticle[];
+        memoryCache.set(dateStr, { articles: dbArticles, timestamp: Date.now() });
+        return dbArticles;
+      }
+    } catch (dbErr) {
+      console.warn("[CurrentAffairsCache] Database read error:", dbErr);
+    }
+  }
+
+  // 3. Scrape fresh multi-source feeds (normalized & deduplicated via pipeline)
   const freshArticles = await scrapeMultiSourceCurrentAffairs();
 
   if (freshArticles.length > 0) {
     memoryCache.set(dateStr, { articles: freshArticles, timestamp: Date.now() });
-    return freshArticles;
-  }
 
-  // 3. Fallback to Supabase database cache if available
-  try {
-    const supabase = createAdminClient();
-    const { data, error } = await supabase
-      .from("current_affairs_cache")
-      .select("*")
-      .eq("date", dateStr)
-      .order("created_at", { ascending: true });
-
-    if (!error && data && data.length > 0) {
-      const dbArticles: CurrentAffairsArticle[] = data.map((row) => ({
-        id: row.id,
-        title: row.title,
-        date: row.date,
-        source: row.source || "The Indian Express",
-        sourceUrl: row.source_url,
-        category: row.category || "General",
-        gsPaper: row.gs_paper || "GS-2",
-        summary: row.summary,
-        context: row.context,
-        whyInNews: row.why_in_news,
-        keyFacts: row.key_facts || [],
-        prelimsPoints: row.prelims_points || [],
-        mainsAngle: row.mains_angle,
-        tags: row.tags || [],
-        rawContent: row.raw_content,
-        quiz: row.quiz_json || undefined,
-      }));
-
-      memoryCache.set(dateStr, { articles: dbArticles, timestamp: Date.now() });
-      return dbArticles;
+    if (isSupabaseConfigured()) {
+      try {
+        const supabase = createAdminClient();
+        await supabase.from("current_affairs_cache").upsert(
+          {
+            date: dateStr,
+            articles: freshArticles,
+            updated_at: new Date().toISOString(),
+          },
+          { onConflict: "date" }
+        );
+      } catch (writeErr) {
+        console.warn("[CurrentAffairsCache] Database upsert error:", writeErr);
+      }
     }
-  } catch (dbErr) {
-    console.warn("[CurrentAffairsCache] Database query error:", dbErr);
   }
 
   return freshArticles;

@@ -1,94 +1,12 @@
 [
   {
-    "id": "mh-ch1-q1",
-    "year": 2022,
-    "subject": "Medieval History",
-    "topic": "Early Medieval Period",
-    "chapterNumber": 1,
-    "paper": "GS-1",
-    "question": "1. Consider the following pairs: (2022)\nKing : Dynasty\n1. Nannuka : Chandela\n2. Jayashakti : Paramara\n3. Nagabhata II : Gurjara-Pratihara\n4. Bhoja : Rashtrakuta\n\nHow many pairs given above are correctly matched?",
-    "options": [
-      {
-        "id": "a",
-        "key": "A",
-        "text": "Only one pair"
-      },
-      {
-        "id": "b",
-        "key": "B",
-        "text": "Only two pairs"
-      },
-      {
-        "id": "c",
-        "key": "C",
-        "text": "Only three pairs"
-      },
-      {
-        "id": "d",
-        "key": "D",
-        "text": "All four pairs"
-      }
-    ],
-    "correctAnswer": "B",
-    "explanation": "Pair 1 is correct: Nannuka founded the Chandela dynasty in Bundelkhand.\nPair 3 is correct: Nagabhata II was a powerful Gurjara-Pratihara emperor.\nPair 2 is incorrect: Jayashakti (Jeja) was a Chandela ruler after whom Jejakabhukti was named.\nPair 4 is incorrect: King Bhoja / Mihira Bhoja was a Gurjara-Pratihara ruler (or Bhoja of Malwa was Paramara), not Rashtrakuta.",
-    "difficulty": "Medium",
-    "important": true,
-    "conceptTags": [
-      "Medieval History",
-      "Early Medieval Dynasties",
-      "Chandelas",
-      "Gurjara-Pratiharas"
-    ]
-  },
-  {
-    "id": "mh-ch1-q2",
-    "year": 2020,
-    "subject": "Medieval History",
-    "topic": "Early Medieval Period",
-    "chapterNumber": 1,
-    "paper": "GS-1",
-    "question": "2. Which of the following phrases defines the nature of the ‘Hundi’ generally referred to in the sources of the post-Harsha period? (2020)",
-    "options": [
-      {
-        "id": "a",
-        "key": "A",
-        "text": "An advisory issued by the king to his subordinates"
-      },
-      {
-        "id": "b",
-        "key": "B",
-        "text": "A diary to be maintained for daily accounts"
-      },
-      {
-        "id": "c",
-        "key": "C",
-        "text": "A bill of exchange"
-      },
-      {
-        "id": "d",
-        "key": "D",
-        "text": "An order from the feudal lord to his subordinates"
-      }
-    ],
-    "correctAnswer": "C",
-    "explanation": "A Hundi was a traditional Indian financial credit instrument and bill of exchange used to transfer money safely and obtain credit in merchant networks.",
-    "difficulty": "Easy",
-    "important": true,
-    "conceptTags": [
-      "Medieval History",
-      "Hundi",
-      "Bill of Exchange",
-      "Trade & Commerce"
-    ]
-  },
-  {
-    "id": "mh-ch2-q6",
+    "id": "mh-2022-1",
     "year": 2022,
     "subject": "Medieval History",
     "topic": "The Delhi Sultanate",
-    "chapterNumber": 2,
+    "subtopic": "The Delhi Sultanate",
     "paper": "GS-1",
-    "question": "6. With reference to Indian history, consider the following statements: (2022)\n1. The first Mongol invasion of India happened during the reign of Jalalud-din Khalji.\n2. During the reign of Ala-ud-din Khalji, one Mongol assault marched up to Delhi and besieged the city.\n3. Muhammad-bin-Tughlaq temporarily lost portions of the north-west of his kingdom to Mongols.\n\nWhich of the statements given above is/are correct?",
+    "question": "With reference to Indian history, consider the following statements:\n1. The first Mongol invasion of India happened during the reign of Jalal-ud-din Khalji.\n2. During the reign of Ala-ud-din Khalji, one Mongol assault marched up to Delhi and besieged the city.\n3. Muhammad-bin-Tughlaq temporarily lost portions of the north-west of his kingdom to Mongols.\nWhich of the statements given above is/are correct?",
     "options": [
       {
         "id": "a",
@@ -112,25 +30,743 @@
       }
     ],
     "correctAnswer": "B",
-    "explanation": "Statement 2 is correct: Targhi's Mongol army marched up to Delhi and besieged it during Alauddin Khalji's reign in 1303.\nStatement 1 is incorrect: The first Mongol incursion on the Indus occurred under Shamsuddin Iltutmish (1221) pursuing Jalaluddin Mangabarni.\nStatement 3 is incorrect: Muhammad bin Tughlaq repulsed the invasion of Tarmashirin and maintained frontier control.",
-    "superHint": "Earlier Delhi Sultans like Iltutmish faced Genghis Khan in early 1200s, far earlier than Jalaluddin Khalji.",
-    "difficulty": "Medium",
+    "explanation": "",
+    "difficulty": "Hard",
     "important": true,
     "conceptTags": [
       "Medieval History",
-      "Delhi Sultanate",
-      "Mongol Invasions",
-      "Alauddin Khalji"
+      "The Delhi Sultanate",
+      "2022"
     ]
   },
   {
-    "id": "mh-ch4-q40",
+    "id": "mh-2022-2",
+    "year": 2022,
+    "subject": "Medieval History",
+    "topic": "Miscellaneous",
+    "subtopic": "Miscellaneous",
+    "paper": "GS-1",
+    "question": "With reference to Indian history, which of the following were known as “Kulah-Daran”?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Arab merchants"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Qalandars"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Persian calligraphists"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Sayyids"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": true,
+    "conceptTags": [
+      "Medieval History",
+      "Miscellaneous",
+      "2022"
+    ]
+  },
+  {
+    "id": "mh-2021-3",
+    "year": 2021,
+    "subject": "Medieval History",
+    "topic": "The Delhi Sultanate",
+    "subtopic": "The Delhi Sultanate",
+    "paper": "GS-1",
+    "question": "Consider the following statements:\n1. It was during the reign of Iltutmish that Chengiz Khan reached the Indus in pursuit of the fugitive Khwarezm prince.\n2. It was during the reign of Muhammad bin Tughlug that Taimur occupied Multan and crossed the Indus.\n3. It was during the reign of Deva Raya II of the Vijayanagara Empire that Vasco da Gama reached the coast of Kerala.\nWhich of the statements given above is/are correct?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "1 only"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "1 and 2"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "3 only"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "2 and 3"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "",
+    "difficulty": "Hard",
+    "important": true,
+    "conceptTags": [
+      "Medieval History",
+      "The Delhi Sultanate",
+      "2021"
+    ]
+  },
+  {
+    "id": "mh-2019-4",
+    "year": 2019,
+    "subject": "Medieval History",
+    "topic": "The Delhi Sultanate",
+    "subtopic": "The Delhi Sultanate",
+    "paper": "GS-1",
+    "question": "Consider the following statements:\n1. In the revenue administration of Delhi Sultanate, the in-charge of revenue collection was known as ‘Amil’.\n2. The iqta system of the Sultans of Delhi was an ancient indigenous institution.\n3. The office of ‘Mir Bakshi’ came into existence during the reign of Khalji Sultans of Delhi.\nWhich of the statements given above is/are correct?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "1 only"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "1 and 2 only"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "3 only"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "",
+    "difficulty": "Hard",
+    "important": true,
+    "conceptTags": [
+      "Medieval History",
+      "The Delhi Sultanate",
+      "2019"
+    ]
+  },
+  {
+    "id": "mh-2006-5",
+    "year": 2006,
+    "subject": "Medieval History",
+    "topic": "The Delhi Sultanate",
+    "subtopic": "The Delhi Sultanate",
+    "paper": "GS-1",
+    "question": "Consider the following statements\n1. Assertion (A): Muhammad bin Tughlaq issued a new gold coin which was called Dinar by Ibn Battuta.\n2. Reason (R): Muhammad bin Tughlaq wanted to issue token currency in gold coins to promote trade with West Asian and North African countries.\nSelect the correct answer using the code given below:",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Both A and R are individually true and R is the correct explanation of A."
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Both A and R are individually true but R is not the correct explanation of A."
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "A is true but R is false."
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "A is false but R is true."
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": false,
+    "conceptTags": [
+      "Medieval History",
+      "The Delhi Sultanate",
+      "2006"
+    ]
+  },
+  {
+    "id": "mh-2006-6",
+    "year": 2006,
+    "subject": "Medieval History",
+    "topic": "The Delhi Sultanate",
+    "subtopic": "The Delhi Sultanate",
+    "paper": "GS-1",
+    "question": "Which one of the following is the correct chronological order of the Afghan rulers of Delhi?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Sikandar Lodi – Ibrahim Lodi – Bahlol Lodi"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Sikandar Lodi – Bahlol Lodi – Ibrahim Lodi"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Bahlol Lodi – Sikandar Lodi – Ibrahim Lodi"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Bahlol Lodi – Ibrahim Lodi – Sikandar Lodi"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Medieval History",
+      "The Delhi Sultanate",
+      "2006"
+    ]
+  },
+  {
+    "id": "mh-2004-7",
+    "year": 2004,
+    "subject": "Medieval History",
+    "topic": "The Delhi Sultanate",
+    "subtopic": "The Delhi Sultanate",
+    "paper": "GS-1",
+    "question": "Who was the last ruler of the Tughluq dynasty of the Delhi Sultanate?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Firuz Shah Tughluq"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Ghiyas-ud-din Tughluq Shah II"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Nasir-ud-din Mahmud"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Nasrat Shah"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Medieval History",
+      "The Delhi Sultanate",
+      "2004"
+    ]
+  },
+  {
+    "id": "mh-2003-8",
+    "year": 2003,
+    "subject": "Medieval History",
+    "topic": "Early Medieval Period",
+    "subtopic": "Early Medieval Period",
+    "paper": "GS-1",
+    "question": "How did Sultan Qutb‑ud‑din Aibak die?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "He was treacherously stabbed to death by one of his ambitious nobles"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "He was killed in a battle with Taj‑u‑din Yildiz, the ruler of Ghazni who entered into a contest with him over the capture of Punjab"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "He sustained injuries while besieging the fortress of Kalinjar in Bundelkhand and succumbed to death later"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "He died after a fall from his horse while playing Chaugan"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Medieval History",
+      "Early Medieval Period",
+      "2003"
+    ]
+  },
+  {
+    "id": "mh-2002-9",
+    "year": 2002,
+    "subject": "Medieval History",
+    "topic": "The Delhi Sultanate",
+    "subtopic": "The Delhi Sultanate",
+    "paper": "GS-1",
+    "question": "With reference to medieval Indian rulers, which one of the following statements is correct?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Alauddin Khalji first set up a separate Ariz’s department"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Balban introduced the branding system of horses of military"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Muhammad bin Tughlaq was succeeded by his uncle to the Delhi throne"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Firuz Tughlaq set up a separate department of slaves"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Medieval History",
+      "The Delhi Sultanate",
+      "2002"
+    ]
+  },
+  {
+    "id": "mh-2002-10",
+    "year": 2002,
+    "subject": "Medieval History",
+    "topic": "The Delhi Sultanate",
+    "subtopic": "The Delhi Sultanate",
+    "paper": "GS-1",
+    "question": "The historian Barani refused to consider the state in India under Delhi Sultans as truly Islamic because:",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "the majority of the population did not follow Islam"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "the Muslims theologists were often disregarded"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "the Sultan supplemented the Muslim law by framing his own regulations"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "religious freedom was accorded to non‑Muslims"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Medieval History",
+      "The Delhi Sultanate",
+      "2002"
+    ]
+  },
+  {
+    "id": "mh-2002-11",
+    "year": 2002,
+    "subject": "Medieval History",
+    "topic": "The Delhi Sultanate",
+    "subtopic": "The Delhi Sultanate",
+    "paper": "GS-1",
+    "question": "Consider the following statements:\n1. Assertion (A): Muhammad bin Tughlaq left Delhi, and, for two years lived in a camp called Swargadwari.\n2. Reason (R): At that time, Delhi was ravaged by a form of plague, and many people died. Options:",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Both A and R are individually true and R is the correct explanation of A"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Both A and R are individually true but R is not a correct explanation of A"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "A is true, but R is false"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "A is false, but R is true"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": false,
+    "conceptTags": [
+      "Medieval History",
+      "The Delhi Sultanate",
+      "2002"
+    ]
+  },
+  {
+    "id": "mh-2001-12",
+    "year": 2001,
+    "subject": "Medieval History",
+    "topic": "The Delhi Sultanate",
+    "subtopic": "The Delhi Sultanate",
+    "paper": "GS-1",
+    "question": "Which of the following pairs is correctly matched?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Dewan-i-bandagani … Tughlaq"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Dewan-i-Mustakhraj … Balban"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Dewan-i-Kohi … Alauddin Khilji"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Dewan-i-Arz … Muhammad Tughlaq"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Medieval History",
+      "The Delhi Sultanate",
+      "2001"
+    ]
+  },
+  {
+    "id": "mh-2001-13",
+    "year": 2001,
+    "subject": "Medieval History",
+    "topic": "The Delhi Sultanate",
+    "subtopic": "The Delhi Sultanate",
+    "paper": "GS-1",
+    "question": "The Mongols under Genghis Khan invaded India during the reign of",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Balban"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Feroze Tughlaq"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Iltutmish"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Muhammad bin Tughlaq"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Medieval History",
+      "The Delhi Sultanate",
+      "2001"
+    ]
+  },
+  {
+    "id": "mh-1999-14",
+    "year": 1999,
+    "subject": "Medieval History",
+    "topic": "Miscellaneous",
+    "subtopic": "Miscellaneous",
+    "paper": "GS-1",
+    "question": "The first writer to use Urdu as the medium of poetic expression was:",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Amir Khusru"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Mirza Ghalib"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Bahadur Shah Zafar"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Faiz"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Medieval History",
+      "Miscellaneous",
+      "1999"
+    ]
+  },
+  {
+    "id": "mh-1999-15",
+    "year": 1999,
+    "subject": "Medieval History",
+    "topic": "The Delhi Sultanate",
+    "subtopic": "The Delhi Sultanate",
+    "paper": "GS-1",
+    "question": "“The king was freed from his people and they from their king”. On whose death did Badauni comment thus?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Balban"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Ala-ud-din Khalji"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Muhammad-bin-Tughlaq"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Feroze Shah Tughlaq"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Medieval History",
+      "The Delhi Sultanate",
+      "1999"
+    ]
+  },
+  {
+    "id": "mh-1998-16",
+    "year": 1998,
+    "subject": "Medieval History",
+    "topic": "The Delhi Sultanate",
+    "subtopic": "The Delhi Sultanate",
+    "paper": "GS-1",
+    "question": "The Sultan of Delhi who is reputed to have built the biggest network of canals in India was",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Iltutmish"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Ghiyasuddin Tughlaq"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Feroz Shah Tughlaq"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Sikandar Lodi"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Medieval History",
+      "The Delhi Sultanate",
+      "1998"
+    ]
+  },
+  {
+    "id": "mh-1998-17",
+    "year": 1998,
+    "subject": "Medieval History",
+    "topic": "The Delhi Sultanate",
+    "subtopic": "The Delhi Sultanate",
+    "paper": "GS-1",
+    "question": "Fawazil in the Sultanate period meant",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "extra payment made to the nobles"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "revenue assigned in lieu of salary"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "excess amount paid to the exchequer by the iqtadars"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "illegal exactions extracted from the peasants"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Medieval History",
+      "The Delhi Sultanate",
+      "1998"
+    ]
+  },
+  {
+    "id": "mh-1998-18",
+    "year": 1998,
+    "subject": "Medieval History",
+    "topic": "Miscellaneous",
+    "subtopic": "Miscellaneous",
+    "paper": "GS-1",
+    "question": "Consider the following statements:\n1. Assertion (A): At first, the Turkish administration in India was essentially military.\n2. Reason (R): The country was parcelled out as ‘Iqtas’ among leading military leaders.\nSelect the correct answer using the code given below:",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Both A and R are true, and R is the correct explanation of A"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Both A and R are true, but R is not a correct explanation of A"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "A is true, but R is false"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "A is false, but R is true"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": false,
+    "conceptTags": [
+      "Medieval History",
+      "Miscellaneous",
+      "1998"
+    ]
+  },
+  {
+    "id": "mh-1997-19",
+    "year": 1997,
+    "subject": "Medieval History",
+    "topic": "The Delhi Sultanate",
+    "subtopic": "The Delhi Sultanate",
+    "paper": "GS-1",
+    "question": "After consolidating his power, Balban assumed the grand title of",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Tute-i-Hind"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Kaisar-i-Hind"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Zil-i-Ilahi"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Din-i-Ilahi"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Medieval History",
+      "The Delhi Sultanate",
+      "1997"
+    ]
+  },
+  {
+    "id": "mh-2024-20",
     "year": 2024,
     "subject": "Medieval History",
     "topic": "Vijayanagara Empire",
-    "chapterNumber": 4,
+    "subtopic": "Vijayanagara Empire",
     "paper": "GS-1",
-    "question": "40. Who of the following rulers of medieval India gave permission to the Portuguese to build a fort at Bhatkal? (2024)",
+    "question": "Who of the following rulers of medieval India gave permission to the Portuguese to build a fort at Bhatkal?",
     "options": [
       {
         "id": "a",
@@ -154,25 +790,23 @@
       }
     ],
     "correctAnswer": "A",
-    "explanation": "Emperor Krishnadevaraya of the Tuluva dynasty granted permission to Portuguese Viceroy Afonso de Albuquerque in 1510 to build a fort at Bhatkal in exchange for a monopoly on Portuguese warhorse supplies.",
+    "explanation": "",
     "difficulty": "Easy",
     "important": true,
     "conceptTags": [
       "Medieval History",
-      "Vijayanagara",
-      "Krishnadevaraya",
-      "Portuguese",
-      "Bhatkal Fort"
+      "Vijayanagara Empire",
+      "2024"
     ]
   },
   {
-    "id": "mh-ch4-q41",
+    "id": "mh-2023-21",
     "year": 2023,
     "subject": "Medieval History",
-    "topic": "Vijayanagara Empire",
-    "chapterNumber": 4,
+    "topic": "Miscellaneous",
+    "subtopic": "Miscellaneous",
     "paper": "GS-1",
-    "question": "41. Who among the following rulers of Vijayanagara Empire constructed a large dam across Tungabhadra River and a canal-cum-aqueduct several kilometres long from the river to the capital city? (2023)",
+    "question": "Who among the following rulers of Vijayanagara Empire constructed a large dam across Tungabhadra River and canal- cum-aqueduct several a kilometres long from the river to the capital city?",
     "options": [
       {
         "id": "a",
@@ -196,15 +830,2013 @@
       }
     ],
     "correctAnswer": "A",
-    "explanation": "Deva Raya I (1406–1422 CE) of the Sangama dynasty built a massive barrage across the Tungabhadra river and a stone aqueduct bringing fresh water directly into Vijayanagara (Hampi).",
+    "explanation": "",
     "difficulty": "Medium",
     "important": true,
     "conceptTags": [
       "Medieval History",
-      "Vijayanagara",
-      "Deva Raya I",
-      "Tungabhadra Dam",
-      "Hampi"
+      "Miscellaneous",
+      "2023"
+    ]
+  },
+  {
+    "id": "mh-2021-22",
+    "year": 2021,
+    "subject": "Medieval History",
+    "topic": "Miscellaneous",
+    "subtopic": "Miscellaneous",
+    "paper": "GS-1",
+    "question": "According to Portuguese writer Nuniz, the women in Vijayanagara Empire were experts in which of the following areas?\n1. Wrestling\n2. Astrology\n3. Accounting\n4. Soothsaying\nSelect the correct answer using the code given below.",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "1, 2 and 3 only"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "1, 3 and 4 only"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "2 and 4 only"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "1, 2, 3 and 4"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": true,
+    "conceptTags": [
+      "Medieval History",
+      "Miscellaneous",
+      "2021"
+    ]
+  },
+  {
+    "id": "mh-2019-23",
+    "year": 2019,
+    "subject": "Medieval History",
+    "topic": "Early Medieval Period",
+    "subtopic": "Early Medieval Period",
+    "paper": "GS-1",
+    "question": "Building ‘Kalyana Mandapas’ was a notable feature in the temple construction in the kingdom of",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Chalukya"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Chandela"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Rashtrakuta"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Vijayanagara"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": true,
+    "conceptTags": [
+      "Medieval History",
+      "Early Medieval Period",
+      "2019"
+    ]
+  },
+  {
+    "id": "mh-2016-24",
+    "year": 2016,
+    "subject": "Medieval History",
+    "topic": "Vijayanagara Empire",
+    "subtopic": "Vijayanagara Empire",
+    "paper": "GS-1",
+    "question": "Regarding the taxation systems of Krishna Deva, the ruler of Vijayanagar, consider the following statements:\n1. The tax rate of land was fixed depending on the quality of the land.\n2. Private owners of workshops paid an industry tax.\nWhich of the statements given above is/are correct?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "1 only"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "2 only"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Both 1 and 2"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Neither 1 nor 2"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": false,
+    "conceptTags": [
+      "Medieval History",
+      "Vijayanagara Empire",
+      "2016"
+    ]
+  },
+  {
+    "id": "mh-2015-25",
+    "year": 2015,
+    "subject": "Medieval History",
+    "topic": "Vijayanagara Empire",
+    "subtopic": "Vijayanagara Empire",
+    "paper": "GS-1",
+    "question": "Who of the following founded a new city on the south bank of a tributary to river Krishna and undertook to rule his new kingdom as the agent of a deity to whom all the land south of the river Krishna was supposed to belong?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Amoghavarsha I"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Ballala II"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Harihara I"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Prataparudra II"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": false,
+    "conceptTags": [
+      "Medieval History",
+      "Vijayanagara Empire",
+      "2015"
+    ]
+  },
+  {
+    "id": "mh-2006-26",
+    "year": 2006,
+    "subject": "Medieval History",
+    "topic": "Vijayanagara Empire",
+    "subtopic": "Vijayanagara Empire",
+    "paper": "GS-1",
+    "question": "When Raja Wodeyar founded the kingdom of Mysore, who was the ruler of the Vijayanagar Empire?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Sadashiv"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Tirumala"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Ranga II"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Venkata II"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Medieval History",
+      "Vijayanagara Empire",
+      "2006"
+    ]
+  },
+  {
+    "id": "mh-2004-27",
+    "year": 2004,
+    "subject": "Medieval History",
+    "topic": "Vijayanagara Empire",
+    "subtopic": "Vijayanagara Empire",
+    "paper": "GS-1",
+    "question": "Consider the following statements:\n1. Narasimha Saluva ended the Sangama dynasty and seized the throne for himself and started the Saluva dynasty.\n2. Vira Narasimha deposed the last Saluva ruler and seized the throne for himself.\n3. Vira Narasimha was succeeded by his younger brother, Krishnadeva Raya.\n4. Krishnadeva Raya was succeeded by his half-brother, Achyuta Raya.\nWhich of the statements given above are correct?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "1, 2 and 3"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "2, 3 and 4"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "1 and 4"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "1, 2, 3 and 4"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "",
+    "difficulty": "Hard",
+    "important": false,
+    "conceptTags": [
+      "Medieval History",
+      "Vijayanagara Empire",
+      "2004"
+    ]
+  },
+  {
+    "id": "mh-2003-28",
+    "year": 2003,
+    "subject": "Medieval History",
+    "topic": "Vijayanagara Empire",
+    "subtopic": "Vijayanagara Empire",
+    "paper": "GS-1",
+    "question": "Consider the following statements:\n1. Assertion (A): Saluva Narasimha put an end to the old dynasty and assumed the royal title.\n2. Reason (R): He wanted to save the kingdom from further degeneration and disintegration. Options:",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Both A and R are individually true and R is the correct explanation of A"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Both A and R are individually true but R is NOT the correct explanation of A"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "A is true but R is false"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "A is false but R is true"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": false,
+    "conceptTags": [
+      "Medieval History",
+      "Vijayanagara Empire",
+      "2003"
+    ]
+  },
+  {
+    "id": "mh-2021-29",
+    "year": 2021,
+    "subject": "Medieval History",
+    "topic": "Miscellaneous",
+    "subtopic": "Miscellaneous",
+    "paper": "GS-1",
+    "question": "With reference to medieval India, which one of the following is the correct sequence in ascending order in terms of size?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Paragana—Sarkar—Suba"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Sarkar—Paragana—Suba"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Suba—Sarkar—Paragana"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Paragana—Suba—Sarkar"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": true,
+    "conceptTags": [
+      "Medieval History",
+      "Miscellaneous",
+      "2021"
+    ]
+  },
+  {
+    "id": "mh-2019-30",
+    "year": 2019,
+    "subject": "Medieval History",
+    "topic": "Mughal Period",
+    "subtopic": "Mughal Period",
+    "paper": "GS-1",
+    "question": "With reference to Mughal India, what is/are the difference/differences between Jagirdar and Zamindar?\n1. Jagirdars were holders of land assignments in lieu of judicial and police duties, whereas Zamindars were holders of revenue rights without obligation to perform any duty other than revenue collection.\n2. Land assignments to Jagirdars were hereditary, and revenue rights of Zamindars were not hereditary.\nSelect the correct answer using the code given below.",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "1 only"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "2 only"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Both 1 and 2"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Neither 1 nor 2"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "",
+    "difficulty": "Hard",
+    "important": true,
+    "conceptTags": [
+      "Medieval History",
+      "Mughal Period",
+      "2019"
+    ]
+  },
+  {
+    "id": "mh-2015-31",
+    "year": 2015,
+    "subject": "Medieval History",
+    "topic": "Mughal Period",
+    "subtopic": "Mughal Period",
+    "paper": "GS-1",
+    "question": "Consider the following: The arrival of Babur into India led to the\n1. introduction of gunpowder in the subcontinent\n2. introduction of the arch and dome in the region’s architecture\n3. establishment of Timurid dynasty in the region\nSelect the correct answer using the code given below:",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "1 and 2 only"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "3 only"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "1 and 3 only"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": false,
+    "conceptTags": [
+      "Medieval History",
+      "Mughal Period",
+      "2015"
+    ]
+  },
+  {
+    "id": "mh-2014-32",
+    "year": 2014,
+    "subject": "Medieval History",
+    "topic": "Mughal Period",
+    "subtopic": "Mughal Period",
+    "paper": "GS-1",
+    "question": "Ibadat Khana at Fatehpur Sikri was",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "the mosque for the use of Royal Family"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Akbar's private chamber for prayer"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "the hall in which Akbar held discussions with scholars of various religions."
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "the room in which the nobles belonging to different religions gathered to discuss religious affairs"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Medieval History",
+      "Mughal Period",
+      "2014"
+    ]
+  },
+  {
+    "id": "mh-2006-33",
+    "year": 2006,
+    "subject": "Medieval History",
+    "topic": "Mughal Period",
+    "subtopic": "Mughal Period",
+    "paper": "GS-1",
+    "question": "In Indian history, who was Abdul Hamid Lahori?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Military commander during Akbar’s reign"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Official historian of Shah Jahan"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Noble under Aurangzeb"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Chronicler under Muhammad Shah"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Medieval History",
+      "Mughal Period",
+      "2006"
+    ]
+  },
+  {
+    "id": "mh-2004-34",
+    "year": 2004,
+    "subject": "Medieval History",
+    "topic": "Mughal Period",
+    "subtopic": "Mughal Period",
+    "paper": "GS-1",
+    "question": "How did the dynasty of Nizam Shahis of Ahmednagar come to an end?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Ahmednagar was annexed into Mughal empire and Husain Shah was consigned to life imprisonment."
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Mughal troops destroyed Daulatabad fort and killed Nizam-ul Mulk of Ahmednagar."
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Fateh Khan usurped the throne from Nizam-ul Mulk."
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Malik Ambar was defeated in a battle with Mughals in 1631 and the entire royal family was killed by the Mughal troops."
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Medieval History",
+      "Mughal Period",
+      "2004"
+    ]
+  },
+  {
+    "id": "mh-2003-35",
+    "year": 2003,
+    "subject": "Medieval History",
+    "topic": "Mughal Period",
+    "subtopic": "Mughal Period",
+    "paper": "GS-1",
+    "question": "The battle of Dharmat was fought between",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Muhammad Gori and Jai Chand"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Babar and the Afghans"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Aurangzeb and Dara Shikoh"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Ahmad Shah Durrani and the Marathas"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Medieval History",
+      "Mughal Period",
+      "2003"
+    ]
+  },
+  {
+    "id": "mh-2003-36",
+    "year": 2003,
+    "subject": "Medieval History",
+    "topic": "Miscellaneous",
+    "subtopic": "Miscellaneous",
+    "paper": "GS-1",
+    "question": "In which one of the following regions was Alam Khan, one of those who invited Babar to invade India, was",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "An uncle of Ibrahim Lodhi and a pretender to the throne of Delhi"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "A cousin of Ibrahim Lodhi who was ill-treated and expelled from the country"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "The father of Dilawar Khan, to whom cruel treatment was meted out by Ibrahim Lodhi"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "A high official in Punjab province who was very much discontented with Ibrahim Lodhi’s treatment of his"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Medieval History",
+      "Miscellaneous",
+      "2003"
+    ]
+  },
+  {
+    "id": "mh-2003-37",
+    "year": 2003,
+    "subject": "Medieval History",
+    "topic": "Mughal Period",
+    "subtopic": "Mughal Period",
+    "paper": "GS-1",
+    "question": "How did the Mughal Emperor Jahandar Shah’s reign come to an early end?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "He was deposed by his wazir"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "He died due to a slip while climbing down steps"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "He was defeated by his nephew in a battle"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "He died of sickness due to too much consumption of wine"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Medieval History",
+      "Mughal Period",
+      "2003"
+    ]
+  },
+  {
+    "id": "mh-2003-38",
+    "year": 2003,
+    "subject": "Medieval History",
+    "topic": "Mughal Period",
+    "subtopic": "Mughal Period",
+    "paper": "GS-1",
+    "question": "Consider the following statements:\n1. Assertion (A): Emperor Akbar marched towards Afghanistan in 1581 with a huge army.\n2. Reason (R): He was on his way to reclaim his ancestral country of Ferghana in Central Asia. Options:",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Both A and R are individually true and R is the correct explanation of A"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Both A and R are individually true but R is NOT the correct explanation of A"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "A is true but R is false"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "A is false but R is true"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": false,
+    "conceptTags": [
+      "Medieval History",
+      "Mughal Period",
+      "2003"
+    ]
+  },
+  {
+    "id": "mh-2003-39",
+    "year": 2003,
+    "subject": "Medieval History",
+    "topic": "Miscellaneous",
+    "subtopic": "Miscellaneous",
+    "paper": "GS-1",
+    "question": "Consider the following statements:\n1. Assertion (A): Shah Alam II spent the initial years as an Emperor far away from his capital.\n2. Reason (R): There was always a lurking danger of foreign invasion from the north‑west frontier. Options:",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Both A and R are individually true and R is the correct explanation of A"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Both A and R are individually true but R is NOT the correct explanation of A"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "A is true but R is false"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "A is false but R is true"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": false,
+    "conceptTags": [
+      "Medieval History",
+      "Miscellaneous",
+      "2003"
+    ]
+  },
+  {
+    "id": "mh-2002-40",
+    "year": 2002,
+    "subject": "Medieval History",
+    "topic": "Mughal Period",
+    "subtopic": "Mughal Period",
+    "paper": "GS-1",
+    "question": "The motive behind Shahjahan’s Balkh campaign was to:",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "secure a friendly ruler in Balkh and Badakhshan which bordered Kabul"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "conquer Samarqand and Farghana, the Mughal homelands"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "fix the Mughal frontier on the ‘scientific line’, the Amu Daria"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "expand the Mughal Empire beyond the sub‑continent"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Medieval History",
+      "Mughal Period",
+      "2002"
+    ]
+  },
+  {
+    "id": "mh-2001-41",
+    "year": 2001,
+    "subject": "Medieval History",
+    "topic": "Mughal Period",
+    "subtopic": "Mughal Period",
+    "paper": "GS-1",
+    "question": "Which among the following ports was called Babul Makka (Gate of Makka) during the Mughal Period?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Calicut"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Broach"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Cambay"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Surat"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Medieval History",
+      "Mughal Period",
+      "2001"
+    ]
+  },
+  {
+    "id": "mh-2001-42",
+    "year": 2001,
+    "subject": "Medieval History",
+    "topic": "The Delhi Sultanate",
+    "subtopic": "The Delhi Sultanate",
+    "paper": "GS-1",
+    "question": "Consider the following statements:\n1. Assertion (A): The Battle of Khanua was certainly more decisive and significant than the First Battle of Panipat.\n2. Reason (R): Rana Sanga, the Rajput hero, was certainly a more formidable adversary than Ibrahim Lodi. Options:",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Both A and R are individually true, and R is the correct explanation of A"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Both A and R are individually true, but R is NOT a correct explanation of A"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "A is true, but R is false"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "A is false, but R is true"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": false,
+    "conceptTags": [
+      "Medieval History",
+      "The Delhi Sultanate",
+      "2001"
+    ]
+  },
+  {
+    "id": "mh-1999-43",
+    "year": 1999,
+    "subject": "Medieval History",
+    "topic": "Mughal Period",
+    "subtopic": "Mughal Period",
+    "paper": "GS-1",
+    "question": "Which one of the following pairs is not correctly matched?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Jahangir: William Hawkins"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Akbar: Sir Thomas Roe"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Shahjahan: Tavernier"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Aurangzeb: Manucci"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Medieval History",
+      "Mughal Period",
+      "1999"
+    ]
+  },
+  {
+    "id": "mh-1999-44",
+    "year": 1999,
+    "subject": "Medieval History",
+    "topic": "Mughal Period",
+    "subtopic": "Mughal Period",
+    "paper": "GS-1",
+    "question": "Consider the following statements: a. Assertion (A): During the time of Akbar, for every ten cavalrymen, the mansabdars had to maintain twenty horses. b. Reason (R): Horses had to be rested while on march and replacements were necessary in times of war. Options:",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Both A and R are true, and R is the correct explanation of A"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Both A and R are true, but R is not a correct explanation of A"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "A is true, but R is false"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "A is false, but R is true"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": false,
+    "conceptTags": [
+      "Medieval History",
+      "Mughal Period",
+      "1999"
+    ]
+  },
+  {
+    "id": "mh-1998-45",
+    "year": 1998,
+    "subject": "Medieval History",
+    "topic": "Mughal Period",
+    "subtopic": "Mughal Period",
+    "paper": "GS-1",
+    "question": "The loss of Qandahar was a big blow to the Mughal empire from the view point of",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "natural resources"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "buffer territory"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "communication"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "strategic stronghold"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Medieval History",
+      "Mughal Period",
+      "1998"
+    ]
+  },
+  {
+    "id": "mh-1998-46",
+    "year": 1998,
+    "subject": "Medieval History",
+    "topic": "Miscellaneous",
+    "subtopic": "Miscellaneous",
+    "paper": "GS-1",
+    "question": "Consider the following statements:\n1. Assertion (A): During the reign of Shahjahan, Dara Sikoh was sent on expedition to Balkh, Badakhshan and Qandahar.\n2. Reason (R): The expedition sent by Shahjahan to the Middle East was a marvellous success.\nSelect the correct answer using the code given below:",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Both A and R are true, and R is the correct explanation of A"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Both A and R are true, but R is NOT a correct explanation of A"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "A is true, but R is false"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "A is false, but R is true"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": false,
+    "conceptTags": [
+      "Medieval History",
+      "Miscellaneous",
+      "1998"
+    ]
+  },
+  {
+    "id": "mh-1998-47",
+    "year": 1998,
+    "subject": "Medieval History",
+    "topic": "Miscellaneous",
+    "subtopic": "Miscellaneous",
+    "paper": "GS-1",
+    "question": "Consider the following statements: Ahadis were those troopers who\nI. offered their services singly.\nII. did not attach themselves to any chief.\nIII. had the emperor as their immediate colonel.\nIV. attached themselves to Mirzas. Of these statements:",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "I, III and IV are correct"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "I, II and III are correct"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "II and III are correct"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "I and IV are correct"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": false,
+    "conceptTags": [
+      "Medieval History",
+      "Miscellaneous",
+      "1998"
+    ]
+  },
+  {
+    "id": "mh-1997-48",
+    "year": 1997,
+    "subject": "Medieval History",
+    "topic": "Mughal Period",
+    "subtopic": "Mughal Period",
+    "paper": "GS-1",
+    "question": "The head of the military department under the reorganised central machinery of administration during Akbar’s reign was",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Diwan"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Mir Bakshi"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Mir Saman"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Bakshi"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Medieval History",
+      "Mughal Period",
+      "1997"
+    ]
+  },
+  {
+    "id": "mh-1997-49",
+    "year": 1997,
+    "subject": "Medieval History",
+    "topic": "The Delhi Sultanate",
+    "subtopic": "The Delhi Sultanate",
+    "paper": "GS-1",
+    "question": "The medieval Indian writer who refers to the discovery of America is",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Malik Muhammad Jayasi"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Amir Khusrau"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Raskhan"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Abul Fazl"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Medieval History",
+      "The Delhi Sultanate",
+      "1997"
+    ]
+  },
+  {
+    "id": "mh-2010-50",
+    "year": 2010,
+    "subject": "Medieval History",
+    "topic": "The Delhi Sultanate",
+    "subtopic": "The Delhi Sultanate",
+    "paper": "GS-1",
+    "question": "What was the immediate reason for Ahmad Shah Abdali to invade India and fight the Third Battle of Panipat?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "He wanted to avenge the expulsion by Marathas of his viceroy Timur Shah from Lahore"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "The frustrated governor of Jalandhar, Adina Beg Khan invited him to invade Punjab"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "He wanted to punish Mughal administration for non-payment of the revenues of the Chahar Mahal"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "He wanted to annex all the fertile plains of Punjab up to the borders of Delhi to his kingdom"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Medieval History",
+      "The Delhi Sultanate",
+      "2010"
+    ]
+  },
+  {
+    "id": "mh-2003-51",
+    "year": 2003,
+    "subject": "Medieval History",
+    "topic": "Mughal Period",
+    "subtopic": "Mughal Period",
+    "paper": "GS-1",
+    "question": "Consider the following statements:\n1. Assertion (A): Marathas emerged as the strongest native power in India after the decline of Mughal empire.\n2. Reason (R): Marathas were the first to have clear concept of a united Indian nation. Options:",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Both A and R are individually true and R is the correct explanation of A"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Both A and R are individually true but R is NOT the correct explanation of A"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "A is true but R is false"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "A is false but R is true"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": false,
+    "conceptTags": [
+      "Medieval History",
+      "Mughal Period",
+      "2003"
+    ]
+  },
+  {
+    "id": "mh-2000-52",
+    "year": 2000,
+    "subject": "Medieval History",
+    "topic": "Regional Kingdoms",
+    "subtopic": "Regional Kingdoms",
+    "paper": "GS-1",
+    "question": "Who streamlined the Maratha administration after Sambhaji?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Raja Ram"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Balaji Viswanath"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Ganga Bai"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Nanaji Deshmukh"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Medieval History",
+      "Regional Kingdoms",
+      "2000"
+    ]
+  },
+  {
+    "id": "mh-1998-53",
+    "year": 1998,
+    "subject": "Medieval History",
+    "topic": "Regional Kingdoms",
+    "subtopic": "Regional Kingdoms",
+    "paper": "GS-1",
+    "question": "The member of Shivaji’s Ashta Pradhana who looked after foreign affairs was",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Peshwa"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Sachiv"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Pandit Rao"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Sumant"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Medieval History",
+      "Regional Kingdoms",
+      "1998"
+    ]
+  },
+  {
+    "id": "mh-1995-54",
+    "year": 1995,
+    "subject": "Medieval History",
+    "topic": "Vijayanagara Empire",
+    "subtopic": "Vijayanagara Empire",
+    "paper": "GS-1",
+    "question": "Ashtapradhan was a Council of Ministers",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Gupta"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Chola"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Vijayanagar"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Maratha"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Medieval History",
+      "Vijayanagara Empire",
+      "1995"
+    ]
+  },
+  {
+    "id": "mh-2025-55",
+    "year": 2025,
+    "subject": "Medieval History",
+    "topic": "Miscellaneous",
+    "subtopic": "Miscellaneous",
+    "paper": "GS-1",
+    "question": "The irrigation device called ‘Araghatta’ was",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "a water bag made of leather pulled over a pulley"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "a large wheel with earthen pots tied to the outer ends of its spokes"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "a larger earthen pot driven by bullocks"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "a large water bucket pulled up by rope directly by hand"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": true,
+    "conceptTags": [
+      "Medieval History",
+      "Miscellaneous",
+      "2025"
+    ]
+  },
+  {
+    "id": "mh-2022-56",
+    "year": 2022,
+    "subject": "Medieval History",
+    "topic": "Miscellaneous",
+    "subtopic": "Miscellaneous",
+    "paper": "GS-1",
+    "question": "In medieval India, the term “Fanam” referred to:",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Clothing"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Coins"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Ornaments"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Weapons"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": true,
+    "conceptTags": [
+      "Medieval History",
+      "Miscellaneous",
+      "2022"
+    ]
+  },
+  {
+    "id": "mh-2021-57",
+    "year": 2021,
+    "subject": "Medieval History",
+    "topic": "Miscellaneous",
+    "subtopic": "Miscellaneous",
+    "paper": "GS-1",
+    "question": "With reference to Indian history, which of the following statements is/are correct?\n1. The Nizamat of Arcot emerged out of Hyderabad State.\n2. The Mysore Kingdom emerged out of Vijayanagara Empire.\n3. Rohilkhand Kingdom was formed out of the territories occupied by Ahmad Shah Durrani.\nSelect the correct answer using the code given below.",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "1 and 2"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "2 only"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "2 and 3"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "3 only"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": true,
+    "conceptTags": [
+      "Medieval History",
+      "Miscellaneous",
+      "2021"
+    ]
+  },
+  {
+    "id": "mh-2020-58",
+    "year": 2020,
+    "subject": "Medieval History",
+    "topic": "Early Medieval Period",
+    "subtopic": "Early Medieval Period",
+    "paper": "GS-1",
+    "question": "Which of the following phrases defines the nature of the ‘Hundi’ generally referred to in sources of the post-Harsha period?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "An advisory issued by the king to his subordinates"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "A diary to be maintained for daily routine"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "A bill of exchange"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "An order from the feudal lord to his subordinates"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": true,
+    "conceptTags": [
+      "Medieval History",
+      "Early Medieval Period",
+      "2020"
+    ]
+  },
+  {
+    "id": "mh-2017-59",
+    "year": 2017,
+    "subject": "Medieval History",
+    "topic": "Miscellaneous",
+    "subtopic": "Miscellaneous",
+    "paper": "GS-1",
+    "question": "Which one of the following was a very important seaport in the Kakatiya kingdom?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Kakinada"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Motupalli"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Machilipatnam (Masulipatnam)"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Nelluru"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Medieval History",
+      "Miscellaneous",
+      "2017"
+    ]
+  },
+  {
+    "id": "mh-2016-60",
+    "year": 2016,
+    "subject": "Medieval History",
+    "topic": "Miscellaneous",
+    "subtopic": "Miscellaneous",
+    "paper": "GS-1",
+    "question": "With reference to the economic history of medieval India, the term ‘Araghatta’ refers to",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Bonded labour"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Land grants made to military officers"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Waterwheel used in the irrigation of land"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Wasteland converted to cultivated land"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Medieval History",
+      "Miscellaneous",
+      "2016"
+    ]
+  },
+  {
+    "id": "mh-2016-61",
+    "year": 2016,
+    "subject": "Medieval History",
+    "topic": "Miscellaneous",
+    "subtopic": "Miscellaneous",
+    "paper": "GS-1",
+    "question": "Banjaras during the medieval period of Indian history were",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Agriculture"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Warriors"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Weavers"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Traders"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Medieval History",
+      "Miscellaneous",
+      "2016"
+    ]
+  },
+  {
+    "id": "mh-2015-62",
+    "year": 2015,
+    "subject": "Medieval History",
+    "topic": "Early Medieval Period",
+    "subtopic": "Early Medieval Period",
+    "paper": "GS-1",
+    "question": "With reference to Indian history, which of the following is/are the essential element/ elements of the feudal system?\n1. A very strong centralised political authority and a very weak provincial or local political authority.\n2. Emergence of administrative structure based on control and possession of land.\n3. Creation of lord-vassal relationship between the feudal lord and his overlord.\nSelect the correct answer using the code given below:",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "1 and 2 only"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "2 and 3 only"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "3 only"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "1, 2 and 3"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "",
+    "difficulty": "Hard",
+    "important": false,
+    "conceptTags": [
+      "Medieval History",
+      "Early Medieval Period",
+      "2015"
+    ]
+  },
+  {
+    "id": "mh-2015-63",
+    "year": 2015,
+    "subject": "Medieval History",
+    "topic": "Miscellaneous",
+    "subtopic": "Miscellaneous",
+    "paper": "GS-1",
+    "question": "Consider the following Pairs: Medieval Indian State Present Region\n1. Champaka Central India\n2. Durgara Jammu\n3. Kuluta Malabar\nWhich of the above pairs is/ are correctly matched?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "1 and 2"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "2 only"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "1 and 3"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "3 only"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": false,
+    "conceptTags": [
+      "Medieval History",
+      "Miscellaneous",
+      "2015"
+    ]
+  },
+  {
+    "id": "mh-2014-64",
+    "year": 2014,
+    "subject": "Medieval History",
+    "topic": "Miscellaneous",
+    "subtopic": "Miscellaneous",
+    "paper": "GS-1",
+    "question": "In medieval India, the designations 'Mahattara' and 'Pattakila' were used for",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "military officers"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "village headmen"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "specialists in Vedic rituals"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "chiefs of craft guilds"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "",
+    "difficulty": "Easy",
+    "important": false,
+    "conceptTags": [
+      "Medieval History",
+      "Miscellaneous",
+      "2014"
+    ]
+  },
+  {
+    "id": "mh-2004-65",
+    "year": 2004,
+    "subject": "Medieval History",
+    "topic": "The Delhi Sultanate",
+    "subtopic": "The Delhi Sultanate",
+    "paper": "GS-1",
+    "question": "Consider the following statements:\n1. In the Third Battle of Panipat, Ahmed Shah Abdali defeated Ibrahim Lodi.\n2. Tipu Sultan was killed in the Third Anglo Mysore War.\n3. Mir Jafar entered in a conspiracy with the English for the defeat of Nawab Siraj‑ud‑Daulah in the Battle of Plassey.\nWhich of the statements given above is/are correct?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "1, 2 and 3"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "3 only"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "2 and 3"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "None"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": false,
+    "conceptTags": [
+      "Medieval History",
+      "The Delhi Sultanate",
+      "2004"
+    ]
+  },
+  {
+    "id": "mh-2000-66",
+    "year": 2000,
+    "subject": "Medieval History",
+    "topic": "Early Medieval Period",
+    "subtopic": "Early Medieval Period",
+    "paper": "GS-1",
+    "question": "Which one of the following Muslim rulers was hailed as the ‘Jagadguru’ by his Muslim subjects because of his belief in secularism?",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "Husain Shah"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "Zain-ul-Abidin"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "Ibrahim Adil Shah"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "Mahmud II"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": false,
+    "conceptTags": [
+      "Medieval History",
+      "Early Medieval Period",
+      "2000"
+    ]
+  },
+  {
+    "id": "mh-2000-67",
+    "year": 2000,
+    "subject": "Medieval History",
+    "topic": "The Delhi Sultanate",
+    "subtopic": "The Delhi Sultanate",
+    "paper": "GS-1",
+    "question": "Arrange the following events in chronological order:\n1. Reign of Krishna Deva Raya\n2. Construction of Qutab Minar\n3. Arrival of Portuguese\n4. Death of Firoz Tughlaq\nSelect the correct answer using the code given below:",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "II, IV, III, I"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "II, IV, I, III"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "IV, II, I, III"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "IV, II, III, I"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": false,
+    "conceptTags": [
+      "Medieval History",
+      "The Delhi Sultanate",
+      "2000"
+    ]
+  },
+  {
+    "id": "mh-2000-68",
+    "year": 2000,
+    "subject": "Medieval History",
+    "topic": "The Delhi Sultanate",
+    "subtopic": "The Delhi Sultanate",
+    "paper": "GS-1",
+    "question": "Match List I with List II:\nList I List II\nI. Iqta A. Marathas\nII. Jagir B. Delhi Sultans\nIII. Amaram C. Mughals\nIV. Mokasa D. Vijayanagara\nSelect the correct answer using the code given below:",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "I-C, II-B, III-A, IV-D"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "I-B, II-C, III-D, IV-A"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "I-B, II-C, III-A, IV-D"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "I-C, II-B, III-D, IV-A"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": false,
+    "conceptTags": [
+      "Medieval History",
+      "The Delhi Sultanate",
+      "2000"
+    ]
+  },
+  {
+    "id": "mh-2000-69",
+    "year": 2000,
+    "subject": "Medieval History",
+    "topic": "Early Medieval Period",
+    "subtopic": "Early Medieval Period",
+    "paper": "GS-1",
+    "question": "Land Revenue Systems – Matching\nI. Land allotted to big feudal landlords a) Jagirdari System\nII. Land allotted to revenue farmers or rent collectors b) Ryotwari System\nIII. Land allotted to each peasant with the right to sublet, mortgage, transfer, gift or sell c) Mahalwari System\nIV. Revenue settlements made at the village level d) Zamindari System\nCodes:",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "I-A, II-C, III-B, IV-D"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "I-A, II-D, III-B, IV-C"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "I-C, II-D, III-A, IV-B"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "I-B, II-A, III-C, IV-D Option (b) is correct"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "",
+    "difficulty": "Hard",
+    "important": false,
+    "conceptTags": [
+      "Medieval History",
+      "Early Medieval Period",
+      "2000"
+    ]
+  },
+  {
+    "id": "mh-1999-70",
+    "year": 1999,
+    "subject": "Medieval History",
+    "topic": "Miscellaneous",
+    "subtopic": "Miscellaneous",
+    "paper": "GS-1",
+    "question": "One consistent feature found in the history of southern India was the growth of small regional kingdoms rather than large empires because of:",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "the absence of minerals like iron"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "too many divisions in the social structure"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "the absence of vast areas of fertile land"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "the scarcity of manpower"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": false,
+    "conceptTags": [
+      "Medieval History",
+      "Miscellaneous",
+      "1999"
+    ]
+  },
+  {
+    "id": "mh-1998-71",
+    "year": 1998,
+    "subject": "Medieval History",
+    "topic": "Mughal Period",
+    "subtopic": "Mughal Period",
+    "paper": "GS-1",
+    "question": "Match List I with List II and select the correct answer using the codes given below the lists:\nList I\nI. 1556\nII. 1600\nIII. 1686\nIV. 1739\nList II A. Battle of Haldighati B. Nadir Shah’s capture of Delhi C. Death of Shivaji D. Grant of Charter to East India Company E. Accession of Akbar\nCodes:",
+    "options": [
+      {
+        "id": "a",
+        "key": "A",
+        "text": "I-C, II-D, III-B, IV-A"
+      },
+      {
+        "id": "b",
+        "key": "B",
+        "text": "I-E, II-D, III-C, IV-B"
+      },
+      {
+        "id": "c",
+        "key": "C",
+        "text": "I-E, II-B, III-A, IV-D"
+      },
+      {
+        "id": "d",
+        "key": "D",
+        "text": "I-A, II-E, III-C, IV-B"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "",
+    "difficulty": "Medium",
+    "important": false,
+    "conceptTags": [
+      "Medieval History",
+      "Mughal Period",
+      "1998"
     ]
   }
 ]

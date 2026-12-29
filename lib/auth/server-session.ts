@@ -44,7 +44,7 @@ export function getMasterAdminConfig() {
   };
 }
 
-function getSessionSecret(): string | null {
+export function getSessionSecret(): string | null {
   const candidates = [
     process.env.SESSION_SECRET,
     process.env.ADMIN_PASSWORD,

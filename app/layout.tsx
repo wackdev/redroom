@@ -2,7 +2,6 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import GlobalBroadcastBanner from "@/components/GlobalBroadcastBanner";
 import GlobalLazyOverlays from "@/components/GlobalLazyOverlays";
-import RedroomCursor from "@/components/RedroomCursor";
 import PWAClientInitializer from "@/components/PWAClientInitializer";
 import TacticalRateLimitToast from "@/components/TacticalRateLimitToast";
 import RealtimePresenceTracker from "@/components/RealtimePresenceTracker";
@@ -45,7 +44,6 @@ export default function RootLayout({
       <body className="min-h-full flex flex-col bg-[#050505] text-[#F5F5F5] font-sans selection:bg-[#D8A63A] selection:text-black">
         <PWAClientInitializer />
         <RealtimePresenceTracker />
-        <RedroomCursor />
         <GlobalBroadcastBanner />
         <GlobalLazyOverlays />
         <TacticalRateLimitToast />
