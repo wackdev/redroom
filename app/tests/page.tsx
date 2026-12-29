@@ -24,6 +24,11 @@ import AppUniversalHeader from "@/components/AppUniversalHeader";
 import { UserSessionManager } from "@/lib/core/user-context";
 import { dexieDb } from "@/lib/db/dexie";
 import { trackActivityEvent } from "@/lib/brain/activity-events";
+import DynamicMockBuilder from "@/components/tests/DynamicMockBuilder";
+import {
+  getCombinedMistakeIds,
+  syncMockOutcomesToMistakesAndRevision,
+} from "@/lib/mock-tests/mistake-queue";
 
 const RESULT_STORAGE_KEY = "redroom_test_results";
 
@@ -34,6 +39,7 @@ export default function TestsPage() {
   // Core Datasets
   const [modules, setModules] = useState<MockTest[]>(STATIC_MOCK_MODULES);
   const [savedResults, setSavedResults] = useState<TestResultRecord[]>([]);
+  const [mistakeIds, setMistakeIds] = useState<string[]>([]);
 
   // Selection & Navigation State
   const [selectedSubject, setSelectedSubject] = useState<string>("All Subjects");
@@ -55,6 +61,11 @@ export default function TestsPage() {
 
   // Result & Review State
   const [result, setResult] = useState<TestResultRecord | null>(null);
+  const [reviewFilter, setReviewFilter] = useState<"all" | "wrong" | "skipped" | "correct">("all");
+  const [lastRevisionSync, setLastRevisionSync] = useState<{
+    addedToRevision: number;
+    clearedMistakes: number;
+  } | null>(null);
   const [reviewActiveTab, setReviewActiveTab] = useState<Record<string | number, "statements" | "elimination" | "takeaway" | "sources">>({});
   const [saving, setSaving] = useState<boolean>(false);
 
@@ -88,6 +99,7 @@ export default function TestsPage() {
       }
 
       setSavedResults(loaded);
+      setMistakeIds(getCombinedMistakeIds());
 
       // 2. Load custom imported modules
       const customModStr = localStorage.getItem(LOCAL_STORAGE_CUSTOM_MODULES_KEY);
@@ -263,6 +275,20 @@ export default function TestsPage() {
         accuracyPercent: attempted > 0 ? Math.round((correct / attempted) * 100) : 0,
       });
 
+      const activeUser = UserSessionManager.getActiveUser();
+      const revOutcome = await syncMockOutcomesToMistakesAndRevision(
+        selectedTest,
+        answers,
+        activeUser?.id || "local-user"
+      );
+      setLastRevisionSync({
+        addedToRevision: revOutcome.addedToRevision,
+        clearedMistakes: revOutcome.clearedMistakes,
+      });
+      setMistakeIds(getCombinedMistakeIds());
+      setReviewFilter(wrong + skipped > 0 ? "wrong" : "all");
+      broadcastSyncChange("revision");
+
       await saveResult(finalResult);
     },
     [selectedTest, answers, saveResult]
@@ -288,6 +314,37 @@ export default function TestsPage() {
     return () => clearInterval(timer);
   }, [started, finished, endTime]);
 
+  // Keyboard shortcuts during active test: A/B/C/D select, ArrowLeft/ArrowRight nav, F flag
+  useEffect(() => {
+    if (!started || finished || !selectedTest) return;
+    const qList = safeArray(selectedTest.questionList);
+    const activeQ = qList[currentQuestion];
+    if (!activeQ) return;
+
+    const onKeyDown = (e: KeyboardEvent) => {
+      const tag = (e.target as HTMLElement | null)?.tagName;
+      if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT") return;
+      const key = e.key.toUpperCase();
+      if (["A", "B", "C", "D"].includes(key)) {
+        const exists = safeArray(activeQ.options).some(
+          (o) => String(o.id).toUpperCase() === key
+        );
+        if (exists) {
+          setAnswers((prev) => ({ ...prev, [activeQ.id]: key }));
+        }
+      } else if (e.key === "ArrowRight") {
+        setCurrentQuestion((prev) => Math.min(qList.length - 1, prev + 1));
+      } else if (e.key === "ArrowLeft") {
+        setCurrentQuestion((prev) => Math.max(0, prev - 1));
+      } else if (key === "F") {
+        setMarked((prev) => ({ ...prev, [activeQ.id]: !prev[activeQ.id] }));
+      }
+    };
+
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [started, finished, selectedTest, currentQuestion]);
+
   const formatTime = (seconds: number) => {
     const min = Math.floor(seconds / 60);
     const sec = seconds % 60;
@@ -299,6 +356,8 @@ export default function TestsPage() {
     setStarted(true);
     setFinished(false);
     setResult(null);
+    setLastRevisionSync(null);
+    setReviewFilter("all");
     setCurrentQuestion(0);
     setAnswers({});
     setMarked({});
@@ -612,6 +671,9 @@ export default function TestsPage() {
                 </span>
                 <strong className="text-white">{qList.length - Object.keys(answers).length}</strong>
               </div>
+              <p className="pt-2 border-t border-white/10 text-[10px] text-white/35 font-mono">
+                Shortcuts: A/B/C/D answer · ←/→ move · F flag
+              </p>
             </div>
           </aside>
         </div>
@@ -681,38 +743,111 @@ export default function TestsPage() {
               </div>
             </div>
 
+            {lastRevisionSync && (lastRevisionSync.addedToRevision > 0 || lastRevisionSync.clearedMistakes > 0) && (
+              <div className="mt-4 flex flex-wrap items-center gap-3 rounded-2xl border border-[#D8A63A]/30 bg-[#D8A63A]/10 px-4 py-2.5 text-xs text-[#F4C95D]">
+                {lastRevisionSync.addedToRevision > 0 && (
+                  <span>🧠 Added <strong>{lastRevisionSync.addedToRevision}</strong> missed question(s) to your SM-2 Revision Queue</span>
+                )}
+                {lastRevisionSync.clearedMistakes > 0 && (
+                  <span className="text-emerald-300">✓ Cleared <strong>{lastRevisionSync.clearedMistakes}</strong> mastered mistake(s)</span>
+                )}
+              </div>
+            )}
+
             <div className="mt-6 flex flex-wrap items-center justify-between gap-3 border-t border-white/10 pt-4">
               <button
                 onClick={() => {
                   setFinished(false);
                   setSelectedTest(null);
                 }}
-                className="rounded-xl bg-white/10 px-5 py-2 text-xs font-bold text-white hover:bg-white/20 transition"
+                className="rounded-xl bg-white/10 px-5 py-2 text-xs font-bold text-white hover:bg-white/20 transition cursor-pointer"
               >
-                ← Back to All Modules
+                ← Back to Mock Hub
               </button>
 
-              <button
-                onClick={() => startTest(selectedTest)}
-                className="rounded-xl bg-gradient-to-r from-purple-600 to-pink-600 px-6 py-2 text-xs font-bold text-white shadow-lg hover:opacity-90 transition"
-              >
-                Retake This Module 🔄
-              </button>
+              <div className="flex flex-wrap items-center gap-2">
+                {result.wrong + result.skipped > 0 && (
+                  <button
+                    onClick={() => {
+                      const missedQuestions = safeArray(selectedTest.questionList).filter((q) => {
+                        const chosen = answers[q.id];
+                        return !chosen || chosen.toUpperCase() !== String(q.answer).toUpperCase();
+                      });
+                      if (missedQuestions.length === 0) return;
+                      startTest({
+                        ...selectedTest,
+                        id: `RETRY-${Date.now()}`,
+                        title: `Retry Missed (${missedQuestions.length} Qs) · ${selectedTest.subject}`,
+                        topic: "Wrong & Skipped Questions Recovery",
+                        questions: missedQuestions.length,
+                        duration: Math.max(5, Math.round(missedQuestions.length * 1.2)),
+                        questionList: missedQuestions,
+                      });
+                    }}
+                    className="rounded-xl border border-red-400/50 bg-red-500/20 px-5 py-2 text-xs font-black text-red-200 hover:bg-red-500/30 transition cursor-pointer"
+                  >
+                    Retry {result.wrong + result.skipped} Missed Qs →
+                  </button>
+                )}
+
+                <button
+                  onClick={() => startTest(selectedTest)}
+                  className="rounded-xl bg-gradient-to-r from-purple-600 to-pink-600 px-6 py-2 text-xs font-bold text-white shadow-lg hover:opacity-90 transition cursor-pointer"
+                >
+                  Retake Test 🔄
+                </button>
+              </div>
             </div>
           </div>
 
           {/* DETAILED QUESTION-BY-QUESTION SOLUTIONS */}
           <div className="space-y-6">
-            <h2 className="text-lg font-bold text-white/90">
-              Detailed Question Analysis & Explanations
-            </h2>
+            <div className="flex flex-wrap items-center justify-between gap-3">
+              <h2 className="text-lg font-bold text-white/90">
+                Detailed Question Analysis & Official Key
+              </h2>
+              <div className="flex flex-wrap gap-1.5 text-xs">
+                {(
+                  [
+                    { key: "all", label: `All (${result.total})` },
+                    { key: "wrong", label: `Wrong (${result.wrong})` },
+                    { key: "skipped", label: `Skipped (${result.skipped})` },
+                    { key: "correct", label: `Correct (${result.correct})` },
+                  ] as const
+                ).map((pill) => (
+                  <button
+                    key={pill.key}
+                    type="button"
+                    onClick={() => setReviewFilter(pill.key)}
+                    className={`rounded-xl px-3 py-1.5 font-bold transition cursor-pointer ${
+                      reviewFilter === pill.key
+                        ? "bg-purple-600 text-white"
+                        : "bg-white/5 text-white/60 hover:text-white"
+                    }`}
+                  >
+                    {pill.label}
+                  </button>
+                ))}
+              </div>
+            </div>
 
-            {safeArray(selectedTest.questionList).map((quest, qIdx) => {
-              const userAns = answers[quest.id];
-              const isCorrect = userAns && userAns.toUpperCase() === quest.answer.toUpperCase();
-              const isSkipped = !userAns;
-              const activeTab = reviewActiveTab[quest.id] || "statements";
-              const detailed = quest.detailedExplanation;
+            {safeArray(selectedTest.questionList)
+              .map((quest, qIdx) => ({ quest, qIdx }))
+              .filter(({ quest }) => {
+                const userAns = answers[quest.id];
+                const isSkipped = !userAns;
+                const isCorrect = Boolean(userAns && userAns.toUpperCase() === quest.answer.toUpperCase());
+                if (reviewFilter === "wrong") return !isSkipped && !isCorrect;
+                if (reviewFilter === "skipped") return isSkipped;
+                if (reviewFilter === "correct") return isCorrect;
+                return true;
+              })
+              .map(({ quest, qIdx }) => {
+                const userAns = answers[quest.id];
+                const isCorrect = userAns && userAns.toUpperCase() === quest.answer.toUpperCase();
+                const isSkipped = !userAns;
+                const activeTab = reviewActiveTab[quest.id] || "statements";
+                const detailed = quest.detailedExplanation;
 
               return (
                 <div
@@ -844,7 +979,10 @@ export default function TestsPage() {
                               </div>
                             ))
                           ) : (
-                            <p>{quest.explanation || "No detailed breakdown available."}</p>
+                            <p className="text-white/75">
+                              {quest.explanation ||
+                                `Official Answer Key: (${quest.answer}). Missed or skipped questions are automatically queued in Revision for spaced-repetition practice.`}
+                            </p>
                           )}
 
                           {detailed?.reference_sources && detailed.reference_sources.length > 0 && (
@@ -894,35 +1032,52 @@ export default function TestsPage() {
         {/* HERO SECTION */}
         <section className="grid gap-6 lg:grid-cols-[1fr_360px]">
           <div>
-            <p className="text-[11px] font-extrabold uppercase tracking-[0.25em] text-pink-400">
-              UPSC CSE PRELIMS · SECTIONAL MOCK TEST MODULES
+            <p className="text-[11px] font-extrabold uppercase tracking-[0.25em] text-[#F4C95D]">
+              UPSC CSE PRELIMS · DYNAMIC MOCK & RETRY ENGINE
             </p>
             <h1 className="mt-1.5 text-2xl font-black md:text-4xl text-white">
-              Subject-Wise Test Modules
+              Prelims Mock Tests & Error Recovery
             </h1>
             <p className="mt-2 text-xs sm:text-sm text-white/60 leading-relaxed max-w-2xl">
-              Master the syllabus sequentially through targeted, high-yield subject modules. Featuring authentic multi-statement pattern analysis, new-pattern pair matching, and statement-by-statement elimination breakdowns.
+              Launch full 100-question GS Paper-I simulations, official year-wise papers, or targeted subject/chapter drills built directly from your verified PYQ bank. Missed and skipped questions auto-feed into your Mistake-Retry Drill and SM-2 Revision Queue.
             </p>
           </div>
 
           <div className="rounded-3xl border border-white/10 bg-white/[0.03] p-5 flex flex-col justify-between shadow-xl">
             <div className="flex items-center justify-between text-xs">
-              <span className="font-extrabold uppercase tracking-wider text-white/60">Module Coverage</span>
-              <span className="font-black text-purple-300">{modules.length} Modules Available</span>
+              <span className="font-extrabold uppercase tracking-wider text-white/60">Test Telemetry</span>
+              <button
+                type="button"
+                onClick={() => setImportModalOpen(true)}
+                className="font-bold text-[#F4C95D] hover:underline cursor-pointer"
+              >
+                + Import JSON
+              </button>
             </div>
 
             <div className="mt-3 grid grid-cols-2 gap-2 text-center text-xs">
               <div className="rounded-2xl bg-black/40 p-3 border border-white/5">
-                <span className="text-xl font-black text-white">{modules.reduce((a, m) => a + m.questions, 0)}</span>
-                <p className="text-[10px] text-white/40 uppercase font-bold mt-0.5">Total Questions</p>
-              </div>
-              <div className="rounded-2xl bg-black/40 p-3 border border-white/5">
                 <span className="text-xl font-black text-emerald-400">{savedResults.length}</span>
                 <p className="text-[10px] text-white/40 uppercase font-bold mt-0.5">Tests Completed</p>
+              </div>
+              <div className="rounded-2xl bg-black/40 p-3 border border-white/5">
+                <span className="text-xl font-black text-red-400">{mistakeIds.length}</span>
+                <p className="text-[10px] text-white/40 uppercase font-bold mt-0.5">Mistake Queue</p>
               </div>
             </div>
           </div>
         </section>
+
+        {/* DYNAMIC PYQ MOCK GENERATOR & MISTAKE-RETRY HUB */}
+        <DynamicMockBuilder
+          mistakeCount={mistakeIds.length}
+          mistakeIds={mistakeIds}
+          onStartGeneratedTest={(generated) => startTest(generated)}
+        />
+
+        {/* CUSTOM IMPORTED MODULES (shown only when user has imported JSON modules) */}
+        {modules.length > 0 && (
+          <div className="space-y-6 border-t border-white/10 pt-8">
 
         {/* SUBJECT SELECTOR TABS */}
         <section className="flex flex-wrap gap-2">
@@ -1085,6 +1240,8 @@ export default function TestsPage() {
             })}
           </div>
         </section>
+          </div>
+        )}
       </div>
 
       {/* =======================================================================
