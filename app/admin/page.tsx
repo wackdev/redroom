@@ -201,7 +201,8 @@ export default function AdminPage() {
               <label className="text-[10px] text-[#8C8C8C] uppercase">Admin Identity (Email)</label>
               <input
                 type="email"
-                placeholder="whynotupsc@wacky.com"
+                autoComplete="email"
+                placeholder="Enter administrator email"
                 value={gateEmail}
                 onChange={(e) => setGateEmail(e.target.value)}
                 required
@@ -213,7 +214,8 @@ export default function AdminPage() {
               <label className="text-[10px] text-[#8C8C8C] uppercase">Security Clearance Key (Password)</label>
               <input
                 type="password"
-                placeholder="••••••••"
+                autoComplete="current-password"
+                placeholder="Enter password"
                 value={gatePassword}
                 onChange={(e) => setGatePassword(e.target.value)}
                 required

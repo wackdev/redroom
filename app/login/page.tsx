@@ -6,22 +6,40 @@ import { useRouter, useSearchParams } from "next/navigation";
 import { UserSessionManager, CadetProfile } from "@/lib/core/user-context";
 import { sound } from "@/lib/audio/sound-engine";
 
+function sanitizeRedirectPath(raw: string | null): string {
+  if (!raw || !raw.startsWith("/") || raw.startsWith("//")) {
+    return "/dashboard";
+  }
+  return raw;
+}
+
+const TARGET_YEARS = [2026, 2027, 2028, 2029, 2030];
+
 function LoginFormContent() {
   const router = useRouter();
   const searchParams = useSearchParams();
-  const redirectTarget = searchParams.get("redirect") || "/dashboard";
+  const redirectTarget = sanitizeRedirectPath(searchParams.get("redirect"));
 
   const [authMode, setAuthMode] = useState<"signin" | "signup">("signin");
   const [fullName, setFullName] = useState("");
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [confirmPassword, setConfirmPassword] = useState("");
-  const [targetYear, setTargetYear] = useState(2026);
-  const [optionalSubject, setOptionalSubject] = useState("PSIR / Political Science");
+  const [targetYear, setTargetYear] = useState(2027);
+  const [optionalSubject, setOptionalSubject] = useState("");
   const [showPassword, setShowPassword] = useState(false);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
   const [successMsg, setSuccessMsg] = useState("");
+
+  const switchMode = (nextMode: "signin" | "signup") => {
+    sound.playHover();
+    setAuthMode(nextMode);
+    setError("");
+    setSuccessMsg("");
+    setPassword("");
+    setConfirmPassword("");
+  };
 
   const handleAuthSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
@@ -42,7 +60,7 @@ function LoginFormContent() {
         return;
       }
       if (passTrimmed.length < 6) {
-        setError("Password must be at least 6 characters in length.");
+        setError("Password must be at least 6 characters long.");
         return;
       }
       if (passTrimmed !== confirmPassword.trim()) {
@@ -53,9 +71,9 @@ function LoginFormContent() {
 
     setLoading(true);
     sound.playHover();
+    let redirecting = false;
 
     try {
-      // 1. Call Server Auth API
       const endpoint = authMode === "signin" ? "/api/auth/login" : "/api/auth/register";
       const payload =
         authMode === "signin"
@@ -75,87 +93,41 @@ function LoginFormContent() {
         body: JSON.stringify(payload),
       });
 
-      const json = await res.json();
+      const json = await res.json().catch(() => ({}));
 
-      if (json.success && json.data?.user) {
+      if (res.ok && json.success && json.data?.user) {
         const cadet: CadetProfile = json.data.user;
         UserSessionManager.setActiveUser(cadet);
         sound.playVictory();
+        redirecting = true;
 
-        if (cadet.role === "SUPER_ADMIN" || cadet.role === "ADMIN") {
-          setSuccessMsg("Administrator verified. Entering Command Center...");
-          setTimeout(() => {
-            router.push(redirectTarget === "/dashboard" ? "/admin" : redirectTarget);
-          }, 400);
-          return;
-        }
+        const isAdmin = cadet.role === "SUPER_ADMIN" || cadet.role === "ADMIN";
+        const destination =
+          isAdmin && redirectTarget === "/dashboard" ? "/admin" : redirectTarget;
 
-        if (authMode === "signup") {
-          setSuccessMsg("Cadet profile initialized! Directing to command console...");
-        } else {
-          setSuccessMsg("Welcome back, Cadet. Access granted.");
-        }
+        setSuccessMsg(
+          isAdmin
+            ? "Administrator verified. Entering Command Center..."
+            : authMode === "signup"
+            ? "Account created successfully. Redirecting to workspace..."
+            : "Signed in successfully. Redirecting to workspace..."
+        );
 
-        setTimeout(() => {
-          router.push(redirectTarget);
-        }, 500);
+        router.push(destination);
+        router.refresh();
         return;
       }
 
-      // Do not fall back to local profiles on explicit auth/conflict/config rejections
-      if (res.status === 401 || res.status === 403 || res.status === 409 || res.status === 503) {
-        setError(json.error?.message || "Authentication failed. Please verify credentials.");
-        return;
-      }
-
-      // 2. Fallback: Local Client Authentication (only when account not found in cloud / offline)
-      if (authMode === "signin") {
-        const localAuth = await UserSessionManager.authenticateLocal(emailTrimmed, passTrimmed);
-        if (localAuth.success && localAuth.user) {
-          UserSessionManager.setActiveUser(localAuth.user);
-          sound.playVictory();
-          setSuccessMsg("Local offline profile verified. Accessing portal...");
-          setTimeout(() => {
-            router.push(redirectTarget);
-          }, 400);
-          return;
-        }
-      } else {
-        const localReg = await UserSessionManager.registerLocal({
-          email: emailTrimmed,
-          password: passTrimmed,
-          fullName,
-          targetYear,
-          optionalSubject,
-        });
-        if (localReg.success && localReg.user) {
-          UserSessionManager.setActiveUser(localReg.user);
-          sound.playVictory();
-          setSuccessMsg("Cadet profile created locally. Entering workspace...");
-          setTimeout(() => {
-            router.push(redirectTarget);
-          }, 400);
-          return;
-        }
-      }
-
-      // Show specific server error
-      setError(json.error?.message || "Authentication failed. Please verify credentials.");
+      setError(
+        json?.error?.message || "Authentication failed. Please check your email and password."
+      );
     } catch (err: unknown) {
-      console.warn("[Login] Auth error:", err);
-      // Try local auth as graceful offline fallback
-      if (authMode === "signin") {
-        const localRes = await UserSessionManager.authenticateLocal(emailTrimmed, passTrimmed);
-        if (localRes.success && localRes.user) {
-          UserSessionManager.setActiveUser(localRes.user);
-          sound.playVictory();
-          router.push(redirectTarget);
-          return;
-        }
-      }
-      setError("Network or server connection issue. Please retry.");
+      console.warn("[Login] Auth request failed:", err);
+      setError("Unable to reach the authentication server. Please try again.");
     } finally {
-      setLoading(false);
+      if (!redirecting) {
+        setLoading(false);
+      }
     }
   };
 
@@ -169,6 +141,7 @@ function LoginFormContent() {
         <Link
           href="/"
           className="flex h-8 w-8 items-center justify-center rounded-xl border border-[#D8A63A]/40 bg-[#D8A63A]/10 font-mono text-sm font-black text-[#D8A63A] hover:bg-[#D8A63A]/20 transition"
+          aria-label="Back to home"
         >
           ↑
         </Link>
@@ -178,20 +151,15 @@ function LoginFormContent() {
       </div>
 
       <p className="text-xs font-mono text-[#8C8C8C] mb-6">
-        Civil Services Operating System // Secure Cadet Portal
+        Civil Services Preparation OS // Account Portal
       </p>
 
       {/* Tab Switcher: SIGN IN vs CREATE ACCOUNT */}
       <div className="flex rounded-2xl border border-white/10 bg-white/5 p-1 mb-6 font-mono text-xs">
         <button
           type="button"
-          onClick={() => {
-            sound.playHover();
-            setAuthMode("signin");
-            setError("");
-            setSuccessMsg("");
-          }}
-          className={`flex-1 rounded-xl py-2 font-bold transition ${
+          onClick={() => switchMode("signin")}
+          className={`flex-1 rounded-xl py-2 font-bold transition cursor-pointer ${
             authMode === "signin"
               ? "bg-[#D8A63A] text-black shadow-[0_0_15px_rgba(216,166,58,0.3)]"
               : "text-[#8C8C8C] hover:text-white"
@@ -201,13 +169,8 @@ function LoginFormContent() {
         </button>
         <button
           type="button"
-          onClick={() => {
-            sound.playHover();
-            setAuthMode("signup");
-            setError("");
-            setSuccessMsg("");
-          }}
-          className={`flex-1 rounded-xl py-2 font-bold transition ${
+          onClick={() => switchMode("signup")}
+          className={`flex-1 rounded-xl py-2 font-bold transition cursor-pointer ${
             authMode === "signup"
               ? "bg-[#D8A63A] text-black shadow-[0_0_15px_rgba(216,166,58,0.3)]"
               : "text-[#8C8C8C] hover:text-white"
@@ -218,7 +181,10 @@ function LoginFormContent() {
       </div>
 
       {error && (
-        <div className="mb-4 rounded-2xl bg-red-500/10 border border-red-500/30 p-3 font-mono text-xs text-red-300 animate-fadeIn flex items-start gap-2">
+        <div
+          role="alert"
+          className="mb-4 rounded-2xl bg-red-500/10 border border-red-500/30 p-3 font-mono text-xs text-red-300 animate-fadeIn flex items-start gap-2"
+        >
           <span>⚠️</span>
           <span>{error}</span>
         </div>
@@ -234,10 +200,14 @@ function LoginFormContent() {
       <form onSubmit={handleAuthSubmit} className="space-y-4 font-mono text-xs">
         {authMode === "signup" && (
           <div>
-            <label className="text-[10px] text-[#8C8C8C] uppercase">Full Name</label>
+            <label htmlFor="full-name" className="text-[10px] text-[#8C8C8C] uppercase">
+              Full Name
+            </label>
             <input
+              id="full-name"
               type="text"
-              placeholder="e.g. Aarav Kumar"
+              autoComplete="name"
+              placeholder="Enter your full name"
               value={fullName}
               onChange={(e) => setFullName(e.target.value)}
               required
@@ -247,10 +217,14 @@ function LoginFormContent() {
         )}
 
         <div>
-          <label className="text-[10px] text-[#8C8C8C] uppercase">Email Address</label>
+          <label htmlFor="email" className="text-[10px] text-[#8C8C8C] uppercase">
+            Email Address
+          </label>
           <input
+            id="email"
             type="email"
-            placeholder="cadet@whynotupsc.org or your email"
+            autoComplete="email"
+            placeholder="Enter your email address"
             value={email}
             onChange={(e) => setEmail(e.target.value)}
             required
@@ -261,23 +235,31 @@ function LoginFormContent() {
         {authMode === "signup" && (
           <div className="grid grid-cols-2 gap-3">
             <div>
-              <label className="text-[10px] text-[#8C8C8C] uppercase">Target Exam Year</label>
+              <label htmlFor="target-year" className="text-[10px] text-[#8C8C8C] uppercase">
+                Target Exam Year
+              </label>
               <select
+                id="target-year"
                 value={targetYear}
                 onChange={(e) => setTargetYear(Number(e.target.value))}
                 className="mt-1 w-full rounded-xl bg-black/60 border border-white/10 px-3 py-2 text-xs text-[#F4C95D] font-bold outline-none focus:border-[#D8A63A]"
               >
-                <option value={2025}>CSE 2025</option>
-                <option value={2026}>CSE 2026</option>
-                <option value={2027}>CSE 2027</option>
+                {TARGET_YEARS.map((yr) => (
+                  <option key={yr} value={yr}>
+                    CSE {yr}
+                  </option>
+                ))}
               </select>
             </div>
 
             <div>
-              <label className="text-[10px] text-[#8C8C8C] uppercase">Optional Subject</label>
+              <label htmlFor="optional-subject" className="text-[10px] text-[#8C8C8C] uppercase">
+                Optional Subject
+              </label>
               <input
+                id="optional-subject"
                 type="text"
-                placeholder="e.g. PSIR / History"
+                placeholder="Optional (leave blank if undecided)"
                 value={optionalSubject}
                 onChange={(e) => setOptionalSubject(e.target.value)}
                 className="mt-1 w-full rounded-xl bg-black/60 border border-white/10 px-3 py-2 text-xs text-white outline-none focus:border-[#D8A63A]"
@@ -288,7 +270,9 @@ function LoginFormContent() {
 
         <div>
           <div className="flex items-center justify-between">
-            <label className="text-[10px] text-[#8C8C8C] uppercase">Password</label>
+            <label htmlFor="password" className="text-[10px] text-[#8C8C8C] uppercase">
+              Password
+            </label>
             <button
               type="button"
               onClick={() => setShowPassword(!showPassword)}
@@ -298,8 +282,11 @@ function LoginFormContent() {
             </button>
           </div>
           <input
+            id="password"
             type={showPassword ? "text" : "password"}
-            placeholder="••••••••"
+            autoComplete={authMode === "signin" ? "current-password" : "new-password"}
+            minLength={authMode === "signup" ? 6 : undefined}
+            placeholder={authMode === "signup" ? "Minimum 6 characters" : "Enter your password"}
             value={password}
             onChange={(e) => setPassword(e.target.value)}
             required
@@ -309,10 +296,15 @@ function LoginFormContent() {
 
         {authMode === "signup" && (
           <div>
-            <label className="text-[10px] text-[#8C8C8C] uppercase">Confirm Password</label>
+            <label htmlFor="confirm-password" className="text-[10px] text-[#8C8C8C] uppercase">
+              Confirm Password
+            </label>
             <input
+              id="confirm-password"
               type={showPassword ? "text" : "password"}
-              placeholder="••••••••"
+              autoComplete="new-password"
+              minLength={6}
+              placeholder="Re-enter your password"
               value={confirmPassword}
               onChange={(e) => setConfirmPassword(e.target.value)}
               required
@@ -327,19 +319,28 @@ function LoginFormContent() {
           className="mt-2 w-full rounded-2xl border border-[#D8A63A] bg-[#D8A63A] py-3.5 font-mono text-xs font-black text-black hover:bg-[#F4C95D] transition shadow-[0_0_20px_rgba(216,166,58,0.3)] disabled:opacity-50 cursor-pointer"
         >
           {loading
-            ? "VERIFYING CADET CLEARANCE..."
+            ? "VERIFYING..."
             : authMode === "signin"
             ? "SIGN IN TO WORKSPACE →"
-            : "CREATE CADET PROFILE & ENTER →"}
+            : "CREATE ACCOUNT & ENTER →"}
         </button>
       </form>
+
+      <div className="mt-6 border-t border-white/10 pt-4 text-center">
+        <Link
+          href="/"
+          className="font-mono text-xs text-[#8C8C8C] hover:text-[#D8A63A] transition"
+        >
+          ← Back to Home
+        </Link>
+      </div>
     </div>
   );
 }
 
 export default function LoginPage() {
   return (
-    <main className="min-h-screen flex flex-col items-center justify-center bg-[#050505] text-[#F5F5F5] px-4 py-8 font-sans select-none selection:bg-[#D8A63A]/30">
+    <main className="min-h-screen flex flex-col items-center justify-center bg-[#050505] text-[#F5F5F5] px-4 py-8 font-sans selection:bg-[#D8A63A]/30">
       <Suspense
         fallback={
           <div className="font-mono text-xs text-[#8C8C8C] flex items-center gap-2">

@@ -79,71 +79,90 @@ export async function POST(
       );
     }
 
-    let userId = `cadet_${Date.now()}_${Math.random().toString(36).slice(2, 7)}`;
-    let userCreatedAt = new Date().toISOString();
-
-    if (isSupabaseConfigured()) {
-      const supabaseAdmin = createAdminClient();
-
-      const { data: newUser, error: createError } = await supabaseAdmin.auth.admin.createUser({
-        email,
-        password,
-        email_confirm: true,
-        user_metadata: {
-          full_name: fullName,
-          target_year: targetYear,
-          optional_subject: optionalSubject,
+    if (!isSupabaseConfigured()) {
+      return NextResponse.json(
+        {
+          success: false,
+          error: {
+            code: "AUTH_UNCONFIGURED",
+            message: "Registration service is not configured on the server.",
+          },
         },
-      });
+        { status: 503 }
+      );
+    }
 
-      if (createError || !newUser?.user) {
-        const errMsg = createError?.message || "";
-        const isDuplicate =
-          createError?.status === 422 ||
-          /already\s*(been\s*)?registered|already\s*exists|duplicate/i.test(errMsg);
-        if (isDuplicate) {
-          return NextResponse.json(
-            {
-              success: false,
-              error: {
-                code: "EMAIL_EXISTS",
-                message: "An account with this email already exists. Please sign in instead.",
-              },
-            },
-            { status: 409 }
-          );
-        }
+    const supabaseAdmin = createAdminClient();
+
+    const { data: newUser, error: createError } = await supabaseAdmin.auth.admin.createUser({
+      email,
+      password,
+      email_confirm: true,
+      user_metadata: {
+        full_name: fullName,
+        target_year: targetYear,
+        optional_subject: optionalSubject,
+      },
+    });
+
+    if (createError || !newUser?.user) {
+      const errMsg = createError?.message || "";
+      const isDuplicate =
+        createError?.status === 422 ||
+        /already\s*(been\s*)?registered|already\s*exists|duplicate/i.test(errMsg);
+      if (isDuplicate) {
         return NextResponse.json(
           {
             success: false,
             error: {
-              code: "REGISTRATION_FAILED",
-              message: errMsg || "Failed to create account.",
+              code: "EMAIL_EXISTS",
+              message: "An account with this email already exists. Please sign in instead.",
             },
           },
-          { status: 400 }
+          { status: 409 }
         );
       }
+      return NextResponse.json(
+        {
+          success: false,
+          error: {
+            code: "REGISTRATION_FAILED",
+            message: errMsg || "Failed to create account.",
+          },
+        },
+        { status: 400 }
+      );
+    }
 
-      userId = newUser.user.id;
-      userCreatedAt = newUser.user.created_at || userCreatedAt;
+    const userId = newUser.user.id;
+    const userCreatedAt = newUser.user.created_at || new Date().toISOString();
 
-      try {
-        await supabaseAdmin.from("profiles").upsert({
-          id: userId,
-          email,
-          full_name: fullName,
-          target_year: targetYear,
-          optional_subject: optionalSubject,
-          updated_at: new Date().toISOString(),
-        });
+    try {
+      const { error: profileErr } = await supabaseAdmin.from("profiles").upsert({
+        id: userId,
+        email,
+        full_name: fullName,
+        target_year: targetYear,
+        optional_subject: optionalSubject,
+        updated_at: new Date().toISOString(),
+      });
+      if (profileErr) {
+        console.warn("[AuthRegister] Profile upsert warning:", profileErr.message);
+      }
 
-        await supabaseAdmin.from("user_roles").upsert({
+      const { error: roleErr } = await supabaseAdmin.from("user_roles").upsert(
+        {
           user_id: userId,
           role: "ASPIRANT",
           assigned_at: new Date().toISOString(),
-        });
-      } catch {}
+        },
+        { onConflict: "user_id" }
+      );
+      if (roleErr) {
+        console.warn("[AuthRegister] Role upsert warning:", roleErr.message);
+      }
+    } catch (syncErr) {
+      console.warn("[AuthRegister] Profile/role sync warning:", syncErr);
     }
 
     const cadet: CadetProfile = {
@@ -178,10 +197,21 @@ export async function POST(
       success: true,
       data: {
         user: cadet,
-        message: "Cadet profile registered and activated successfully.",
+        message: "Account registered and activated successfully.",
       },
     });
-    setSessionCookie(response, cadet);
+    if (!setSessionCookie(response, cadet)) {
+      return NextResponse.json(
+        {
+          success: false,
+          error: {
+            code: "SESSION_CONFIG_ERROR",
+            message: "Server session signing secret is not configured.",
+          },
+        },
+        { status: 503 }
+      );
+    }
     return response;
   } catch (err: unknown) {
     const message = err instanceof Error ? err.message : "Registration exception";

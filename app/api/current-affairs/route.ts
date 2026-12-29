@@ -26,11 +26,18 @@ export async function GET(request: NextRequest) {
 
     const articles = await getDailyCurrentAffairs(dateParam, forceRefresh);
 
-    return apiSuccess(articles, {
+    const res = apiSuccess(articles, {
       count: articles.length,
       date: dateParam,
       refreshedAt: new Date().toISOString(),
     });
+    if (forceRefresh || wantsRefresh) {
+      res.headers.set("Cache-Control", "private, no-store");
+    } else {
+      res.headers.set("Cache-Control", "public, max-age=60, stale-while-revalidate=300");
+      res.headers.set("Vercel-CDN-Cache-Control", "public, s-maxage=300, stale-while-revalidate=600");
+    }
+    return res;
   } catch (error: unknown) {
     const message =
       error instanceof Error ? error.message : "Failed to retrieve current affairs";

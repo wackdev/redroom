@@ -3,12 +3,11 @@
 import { useEffect, useState, useMemo, useRef } from "react";
 import { useRouter } from "next/navigation";
 import { APP_ROUTES } from "@/lib/core/constants";
-import { STATIC_PYQ_DATASET } from "@/lib/study/pyq-engine";
 import { STATIC_MAINS_PYQ_DATASET } from "@/lib/mains-pyq/static-dataset";
 import { UPSC_FULL_SYLLABUS } from "@/lib/syllabus/upsc-syllabus";
 import { sound } from "@/lib/audio/sound-engine";
 import { safeArray } from "@/lib/core/utils";
-import { SyllabusTopic } from "@/lib/core/types";
+import { PYQQuestion, SyllabusTopic } from "@/lib/core/types";
 
 
 interface CommandItem {
@@ -25,6 +24,8 @@ export default function CommandPalette({ defaultOpen = false }: { defaultOpen?: 
   const [isOpen, setIsOpen] = useState(defaultOpen);
   const [search, setSearch] = useState("");
   const [selectedIndex, setSelectedIndex] = useState(0);
+  const [recentPYQs, setRecentPYQs] = useState<PYQQuestion[]>([]);
+  const pyqFetchedRef = useRef(false);
   const inputRef = useRef<HTMLInputElement>(null);
 
   // Global Keyboard Listener for Ctrl+K / Cmd+K & Custom Event
@@ -56,12 +57,25 @@ export default function CommandPalette({ defaultOpen = false }: { defaultOpen?: 
     };
   }, [isOpen]);
 
-  // Focus input when opened
+  // Focus input and lazily load PYQ sample when opened
   useEffect(() => {
     if (isOpen) {
       setSearch("");
       setSelectedIndex(0);
       setTimeout(() => inputRef.current?.focus(), 50);
+      if (!pyqFetchedRef.current) {
+        pyqFetchedRef.current = true;
+        fetch("/api/pyq?limit=30")
+          .then((res) => res.json())
+          .then((json) => {
+            if (json?.success && Array.isArray(json.data?.questions)) {
+              setRecentPYQs(json.data.questions);
+            }
+          })
+          .catch(() => {
+            pyqFetchedRef.current = false;
+          });
+      }
     }
   }, [isOpen]);
 
@@ -248,8 +262,8 @@ export default function CommandPalette({ defaultOpen = false }: { defaultOpen?: 
     });
 
 
-    // 4. Prelims PYQs
-    STATIC_PYQ_DATASET.slice(0, 30).forEach((q) => {
+    // 4. Prelims PYQs (lazily fetched when palette opens)
+    recentPYQs.forEach((q) => {
       items.push({
         id: `pyq-${q.id}`,
         title: q.question.slice(0, 75) + (q.question.length > 75 ? "..." : ""),
@@ -281,7 +295,7 @@ export default function CommandPalette({ defaultOpen = false }: { defaultOpen?: 
     });
 
     return items;
-  }, [router]);
+  }, [router, recentPYQs]);
 
   // Filter items based on user search
   const filteredItems = useMemo(() => {

@@ -369,7 +369,7 @@ export default function UserManagementView() {
                   required
                   value={newName}
                   onChange={(e) => setNewName(e.target.value)}
-                  placeholder="e.g. Officer Vikram Singh"
+                  placeholder="Enter full name"
                   className="w-full rounded-xl border border-white/10 bg-black/50 p-2.5 text-white focus:border-[#D8A63A] focus:outline-none"
                 />
               </div>
@@ -381,7 +381,7 @@ export default function UserManagementView() {
                   required
                   value={newEmail}
                   onChange={(e) => setNewEmail(e.target.value)}
-                  placeholder="cadet@redroom.upsc"
+                  placeholder="Enter email address"
                   className="w-full rounded-xl border border-white/10 bg-black/50 p-2.5 text-white focus:border-[#D8A63A] focus:outline-none"
                 />
               </div>
@@ -393,7 +393,7 @@ export default function UserManagementView() {
                   required
                   value={newPassword}
                   onChange={(e) => setNewPassword(e.target.value)}
-                  placeholder="e.g. CadetPass@2026"
+                  placeholder="Enter temporary password"
                   className="w-full rounded-xl border border-white/10 bg-black/50 p-2.5 text-[#F4C95D] focus:border-[#D8A63A] focus:outline-none"
                 />
               </div>

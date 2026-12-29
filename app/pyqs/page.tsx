@@ -6,12 +6,12 @@ import { MistakeType, PYQQuestion } from "@/lib/core/types";
 import { safeArray } from "@/lib/core/utils";
 import {
   MISTAKE_TYPE_LABELS,
-  STATIC_PYQ_DATASET,
   diagnoseQuestionTraps,
   calculateEliminationProbability,
   getStoredPYQs,
+  mergePYQLists,
   saveUploadedPYQs,
-} from "@/lib/study/pyq-engine";
+} from "@/lib/study/pyq-client";
 import {
   broadcastSyncChange,
   subscribeToSyncChanges,
@@ -97,7 +97,7 @@ export default function PYQCommandCenter() {
   const { isSyncing, lastSyncTime, triggerManualSync } = useCloudSync();
 
   // Core Dataset & User State
-  const [questions, setQuestions] = useState<PYQQuestion[]>(STATIC_PYQ_DATASET);
+  const [questions, setQuestions] = useState<PYQQuestion[]>([]);
   const [completedIds, setCompletedIds] = useState<Set<string>>(new Set());
   const [bookmarkedIds, setBookmarkedIds] = useState<Set<string>>(new Set());
   const [userAttempts, setUserAttempts] = useState<Record<string, QuestionUserAttempt>>({});
@@ -188,7 +188,9 @@ export default function PYQCommandCenter() {
       if (savedStreak) setDailyStreak(parseInt(savedStreak, 10) || 1);
 
       getStoredPYQs().then((stored) => {
-        if (stored && stored.length > 0) setQuestions(stored);
+        if (stored && stored.length > 0) {
+          setQuestions((prev) => mergePYQLists(prev, stored));
+        }
       });
     } catch {}
   }, []);
@@ -205,7 +207,7 @@ export default function PYQCommandCenter() {
         return;
       }
       await saveUploadedPYQs(parsed);
-      setQuestions(parsed);
+      setQuestions((prev) => mergePYQLists(prev, parsed));
       sound.playVictory();
       alert(`Successfully imported ${parsed.length} authentic questions!`);
     } catch (err: any) {
@@ -214,13 +216,14 @@ export default function PYQCommandCenter() {
     }
   };
 
-  // Fetch remote questions in background
+  // Fetch remote questions from server API and merge any custom browser uploads
   const fetchRemoteQuestions = useCallback(async () => {
     try {
       const res = await fetch("/api/pyq");
       const json = await res.json();
       if (json.success && Array.isArray(json.data?.questions) && json.data.questions.length > 0) {
-        setQuestions(json.data.questions);
+        const custom = await getStoredPYQs();
+        setQuestions(mergePYQLists(json.data.questions, custom));
       }
     } catch {}
   }, []);
@@ -618,8 +621,8 @@ export default function PYQCommandCenter() {
 
   // Start Daily 5-MCQ Challenge
   const handleStartDailyChallenge = () => {
-    const pool = questions.length > 0 ? questions : STATIC_PYQ_DATASET;
-    const shuffled = [...pool].sort(() => 0.5 - Math.random()).slice(0, 5);
+    if (questions.length === 0) return;
+    const shuffled = [...questions].sort(() => 0.5 - Math.random()).slice(0, 5);
     setDailyQuestions(shuffled);
     setDailyIndex(0);
     setDailyAnswered({});

@@ -1,6 +1,6 @@
 {
   "name": "WHYNOTUPSC — Civil Services Operating System",
-  "short_name": "REDROOM",
+  "short_name": "WHYNOTUPSC",
   "description": "Strategic Civil Services Command Centre, AI Mentor, and Spaced Repetition OS for UPSC CSE Aspirants.",
   "start_url": "/dashboard",
   "display": "standalone",
@@ -19,11 +19,6 @@
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
-    },
-    {
-      "src": "/favicon.ico",
-      "sizes": "64x64 32x32 24x24 16x16",
-      "type": "image/x-icon"
     }
   ],
   "share_target": {

@@ -2,7 +2,7 @@
 
 import React, { useState, useEffect, useRef, useCallback } from "react";
 import { sound } from "@/lib/audio/sound-engine";
-import { STATIC_PYQ_DATASET } from "@/lib/study/pyq-engine";
+import { PYQQuestion } from "@/lib/core/types";
 import { UserSessionManager } from "@/lib/core/user-context";
 
 interface PeerOpponent {
@@ -114,8 +114,14 @@ export default function MultiplayerBattleArena({ onExit }: { onExit: () => void 
     const code = customCode || Math.floor(100000 + Math.random() * 900000).toString();
     setRoomCode(code);
 
-    const shuffled = [...STATIC_PYQ_DATASET].sort(() => 0.5 - Math.random()).slice(0, 5);
-    setRoundQuestions(shuffled);
+    void fetch("/api/pyq?limit=5&random=true")
+      .then((res) => res.json())
+      .then((json) => {
+        if (json?.success && Array.isArray(json.data?.questions)) {
+          setRoundQuestions(json.data.questions as PYQQuestion[]);
+        }
+      })
+      .catch(() => {});
 
     setTimeout(() => {
       const pool = livePeerPool.length > 0 ? livePeerPool : PEER_POOL;

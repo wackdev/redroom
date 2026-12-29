@@ -47,7 +47,7 @@
       ]
     },
     {
-      "source": "/api/(pyq|syllabus|optional/subjects|knowledge/topics)(.*)",
+      "source": "/api/(syllabus|optional/subjects|knowledge/topics)(.*)",
       "headers": [
         {
           "key": "Vercel-CDN-Cache-Control",
@@ -60,7 +60,7 @@
       ]
     },
     {
-      "source": "/api/(current-affairs|leaderboard)",
+      "source": "/api/leaderboard",
       "headers": [
         {
           "key": "Vercel-CDN-Cache-Control",

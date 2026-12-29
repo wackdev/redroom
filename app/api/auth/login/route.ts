@@ -167,7 +167,18 @@ export async function POST(
             success: true,
             data: { user: cadet },
           });
-          setSessionCookie(response, cadet);
+          if (!setSessionCookie(response, cadet)) {
+            return NextResponse.json(
+              {
+                success: false,
+                error: {
+                  code: "SESSION_CONFIG_ERROR",
+                  message: "Server session signing secret is not configured.",
+                },
+              },
+              { status: 503 }
+            );
+          }
           return response;
         }
 
@@ -185,19 +196,29 @@ export async function POST(
         }
       } catch (dbErr) {
         console.warn("[AuthLogin] Supabase sign in exception:", dbErr);
+        return NextResponse.json(
+          {
+            success: false,
+            error: {
+              code: "AUTH_SERVICE_ERROR",
+              message: "Authentication service is temporarily unavailable. Please try again.",
+            },
+          },
+          { status: 503 }
+        );
       }
     }
 
-    // 3. Fallback: User not found in cloud Supabase
+    // 3. Supabase not configured
     return NextResponse.json(
       {
         success: false,
         error: {
-          code: "USER_NOT_FOUND",
-          message: "No registered account found with this email. Please click CREATE ACCOUNT to register.",
+          code: "AUTH_UNCONFIGURED",
+          message: "Authentication service is not configured on the server.",
         },
       },
-      { status: 404 }
+      { status: 503 }
     );
   } catch (err: unknown) {
     const message = err instanceof Error ? err.message : "Authentication exception";

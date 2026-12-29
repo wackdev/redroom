@@ -14,19 +14,40 @@ export const viewport: Viewport = {
   initialScale: 1,
 };
 
+const APP_URL = (process.env.NEXT_PUBLIC_APP_URL || "https://whynotupsc.com").replace(/\/+$/, "");
+
 export const metadata: Metadata = {
-  title: "WHYNOTUPSC | Why Not You?",
+  metadataBase: new URL(APP_URL),
+  title: {
+    default: "WHYNOTUPSC | Free UPSC CSE Preparation OS",
+    template: "%s | WHYNOTUPSC",
+  },
   description:
-    "Every aspirant can dream of UPSC. The real question is — WHY NOT YOU? The digital operating system for UPSC Civil Services preparation.",
+    "Every aspirant can dream of UPSC. The real question is — WHY NOT YOU? Practice 2,200+ Prelims PYQs, track syllabus mastery, revise daily, and prepare smarter for free.",
   manifest: "/manifest.json",
+  openGraph: {
+    type: "website",
+    url: APP_URL,
+    siteName: "WHYNOTUPSC",
+    title: "WHYNOTUPSC | Free UPSC CSE Preparation OS",
+    description:
+      "Complete zero-cost UPSC Civil Services preparation platform: 2,200+ Prelims PYQs, syllabus tracker, current affairs, spaced repetition, and Telegram daily coach.",
+    images: [{ url: "/icon-512.png", width: 512, height: 512, alt: "WHYNOTUPSC" }],
+  },
+  twitter: {
+    card: "summary",
+    title: "WHYNOTUPSC | Free UPSC CSE Preparation OS",
+    description:
+      "Practice 2,200+ Prelims PYQs, track syllabus mastery, and prepare for UPSC CSE without coaching.",
+    images: ["/icon-512.png"],
+  },
   appleWebApp: {
     capable: true,
     statusBarStyle: "black-translucent",
-    title: "REDROOM",
+    title: "WHYNOTUPSC",
   },
   icons: {
     icon: [
-      { url: "/favicon.ico" },
       { url: "/icon-192.png", sizes: "192x192", type: "image/png" },
       { url: "/icon-512.png", sizes: "512x512", type: "image/png" },
     ],

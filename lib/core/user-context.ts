@@ -80,8 +80,15 @@ export class UserSessionManager {
 
     const current = this.getActiveUser();
     if (current) {
-      // Trigger background session refresh
-      void this.fetchRemoteSession();
+      // Refresh cached user against authoritative server session cookie
+      void this.fetchRemoteSession().then((res) => {
+        if (!res.checked) return;
+        if (res.user) {
+          this.setActiveUser(res.user);
+        } else {
+          this.clearLocalSession();
+        }
+      });
       return current;
     }
 
@@ -91,10 +98,10 @@ export class UserSessionManager {
 
     this.isHydrating = true;
     try {
-      const remoteUser = await this.fetchRemoteSession();
-      if (remoteUser) {
-        this.setActiveUser(remoteUser);
-        return remoteUser;
+      const res = await this.fetchRemoteSession();
+      if (res.checked && res.user) {
+        this.setActiveUser(res.user);
+        return res.user;
       }
     } catch (e) {
       console.warn("[UserSessionManager] Session hydration error:", e);
@@ -105,20 +112,33 @@ export class UserSessionManager {
     return null;
   }
 
+  private static clearLocalSession() {
+    if (typeof window === "undefined") return;
+    try {
+      this.cachedUser = null;
+      localStorage.removeItem(ACTIVE_USER_STORAGE_KEY);
+      sessionStorage.removeItem(ACTIVE_USER_STORAGE_KEY);
+      window.dispatchEvent(new CustomEvent("whynotupsc_user_changed", { detail: null }));
+    } catch {}
+  }
+
   /**
    * Queries the server session endpoint using HttpOnly session cookies
    */
-  private static async fetchRemoteSession(): Promise<CadetProfile | null> {
+  private static async fetchRemoteSession(): Promise<{
+    checked: boolean;
+    user: CadetProfile | null;
+  }> {
     try {
       const res = await fetch("/api/auth/session", { credentials: "same-origin" });
       if (res.ok) {
         const json = await res.json();
-        if (json.success && json.data?.user) {
-          return json.data.user;
+        if (json.success) {
+          return { checked: true, user: json.data?.user || null };
         }
       }
     } catch {}
-    return null;
+    return { checked: false, user: null };
   }
 
   /**

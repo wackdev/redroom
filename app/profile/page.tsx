@@ -10,10 +10,10 @@ import { UPSC_SUBJECTS } from "@/lib/core/constants";
 
 export default function ProfilePage() {
   const [user, setUser] = useState<CadetProfile | null>(() => UserSessionManager.getActiveUser());
-  const [fullName, setFullName] = useState(user?.fullName || "Cadet Aspirant");
-  const [targetYear, setTargetYear] = useState<number>(user?.targetYear || 2026);
-  const [optionalSubject, setOptionalSubject] = useState(user?.optionalSubject || "PSIR");
-  const [dailyGoalHours, setDailyGoalHours] = useState(6.0);
+  const [fullName, setFullName] = useState(user?.fullName || "");
+  const [targetYear, setTargetYear] = useState<number>(user?.targetYear || 2027);
+  const [optionalSubject, setOptionalSubject] = useState(user?.optionalSubject || "");
+  const [dailyGoalHours, setDailyGoalHours] = useState(user?.dailyGoalHours || 6.0);
   const [savedSuccess, setSavedSuccess] = useState(false);
 
   const optionalList = [
@@ -82,8 +82,8 @@ export default function ProfilePage() {
                   <CadetRankBadge />
                 </div>
                 <div>
-                  <h3 className="font-bold text-base text-white">{fullName}</h3>
-                  <p className="font-mono text-xs text-white/50">{user?.email || "cadet@whynotupsc.os"}</p>
+                  <h3 className="font-bold text-base text-white">{fullName || "—"}</h3>
+                  <p className="font-mono text-xs text-white/50">{user?.email || "—"}</p>
                 </div>
                 <div className="border-t border-white/5 pt-4 grid grid-cols-2 gap-2 text-center font-mono">
                   <div className="bg-white/5 p-3 rounded-2xl">

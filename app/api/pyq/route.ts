@@ -18,6 +18,11 @@ export async function GET(request: NextRequest) {
     const chapter = searchParams.get("chapter") || undefined;
     const year = searchParams.get("year") || undefined;
     const includeTaxonomy = searchParams.get("taxonomy") === "true";
+    const wantsRandom = searchParams.get("random") === "true";
+    const rawLimit = searchParams.get("limit");
+    const rawPage = searchParams.get("page");
+    const limit = rawLimit ? Math.min(2500, Math.max(1, parseInt(rawLimit, 10) || 0)) : 0;
+    const page = rawPage ? Math.max(1, parseInt(rawPage, 10) || 1) : 1;
 
     let questions = await getAllPYQs();
 
@@ -37,10 +42,14 @@ export async function GET(request: NextRequest) {
       questions = questions.filter((q) => String(q.year) === year);
     }
 
+    const totalFiltered = questions.length;
+
     let analytics: ReturnType<typeof analyzeUserMistakes> | undefined = undefined;
     let taxonomySummary: ReturnType<typeof getTaxonomyProgressSummary> | undefined = undefined;
 
     const sessionUser = await getServerSession(request);
+    const isPrivateResponse = Boolean(sessionUser) || includeTaxonomy;
+
     if (sessionUser && isSupabaseConfigured()) {
       try {
         const supabase = createAdminClient();
@@ -72,17 +81,41 @@ export async function GET(request: NextRequest) {
       }
     }
 
-    return apiSuccess(
+    let responseQuestions = questions;
+    if (wantsRandom && responseQuestions.length > 0) {
+      responseQuestions = [...responseQuestions];
+      for (let i = responseQuestions.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [responseQuestions[i], responseQuestions[j]] = [responseQuestions[j], responseQuestions[i]];
+      }
+    }
+
+    if (limit > 0) {
+      const start = (page - 1) * limit;
+      responseQuestions = responseQuestions.slice(start, start + limit);
+    }
+
+    const res = apiSuccess(
       {
-        questions,
+        questions: responseQuestions,
         analytics,
         taxonomy: includeTaxonomy ? ALL_TAXONOMY_SUBJECTS : undefined,
         taxonomySummary,
       },
       {
-        total: questions.length,
+        total: totalFiltered,
+        returned: responseQuestions.length,
+        page: limit > 0 ? page : 1,
       }
     );
+
+    if (isPrivateResponse || wantsRandom) {
+      res.headers.set("Cache-Control", "private, no-store");
+    } else {
+      res.headers.set("Cache-Control", "public, max-age=300, stale-while-revalidate=3600");
+      res.headers.set("Vercel-CDN-Cache-Control", "public, s-maxage=3600, stale-while-revalidate=86400");
+    }
+    return res;
   } catch (error: unknown) {
     const message = error instanceof Error ? error.message : "Failed to retrieve PYQs";
     return apiError("PYQ_FETCH_ERROR", message, error, 500);

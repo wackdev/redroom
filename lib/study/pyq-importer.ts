@@ -12,7 +12,7 @@ import {
   PYQChapter,
   PYQSubject,
 } from "@/lib/pyq/taxonomy";
-import { saveUploadedPYQs, getStoredPYQs } from "./pyq-engine";
+import { saveUploadedPYQs, getStoredPYQs } from "./pyq-client";
 
 export interface ParsedQuestionDraft {
   rawText: string;

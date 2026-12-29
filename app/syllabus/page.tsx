@@ -6,7 +6,6 @@ import Link from "next/link";
 import { UPSC_FULL_SYLLABUS } from "@/lib/syllabus/upsc-syllabus";
 import { SyllabusSubject, SyllabusTopic } from "@/lib/core/types";
 import { safeArray } from "@/lib/core/utils";
-import { STATIC_PYQ_DATASET } from "@/lib/study/pyq-engine";
 import {
   broadcastSyncChange,
   subscribeToSyncChanges,
