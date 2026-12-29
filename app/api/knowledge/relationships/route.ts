@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { getAllRelationships, saveRelationship } from "@/lib/knowledge/knowledge-engine";
 import { ApiResponse } from "@/lib/core/types";
 import { TopicRelationship } from "@/lib/knowledge/types";
+import { requireAdminSession } from "@/lib/auth/server-session";
 
 export async function GET(): Promise<NextResponse<ApiResponse<TopicRelationship[]>>> {
   try {
@@ -28,6 +29,11 @@ export async function GET(): Promise<NextResponse<ApiResponse<TopicRelationship[
 export async function POST(
   request: NextRequest
 ): Promise<NextResponse<ApiResponse<TopicRelationship>>> {
+  const auth = await requireAdminSession(request, "canManageContent");
+  if (auth.response) {
+    return auth.response as NextResponse<ApiResponse<TopicRelationship>>;
+  }
+
   try {
     const body = await request.json();
     const { fromTopicId, toTopicId, relationshipType, relevanceScore = 0.8, description, verificationStatus = "Admin Approved" } = body;

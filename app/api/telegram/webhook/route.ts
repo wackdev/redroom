@@ -7,17 +7,19 @@ import { STATIC_MAINS_PYQ_DATASET } from "@/lib/mains-pyq/static-dataset";
 import { createAdminClient } from "@/lib/db/supabase";
 import { addBroadcastToStore, AdminBroadcastMessage } from "@/lib/admin/broadcast-store";
 
+import { safeEqual } from "@/lib/auth/server-session";
+
 /**
  * Validates if the incoming Telegram message is from the authorized Admin.
+ * Fails closed when no admin chat ID or username is configured.
  */
 function isAuthorizedAdmin(chatId: string | number, username?: string): boolean {
   const adminChatId = process.env.ADMIN_TELEGRAM_CHAT_ID || process.env.TELEGRAM_CHAT_ID;
   const adminUsername = process.env.ADMIN_TELEGRAM_USERNAME;
 
-  // If no admin chat ID is set, allow initial configuration
-  if (!adminChatId) return true;
+  if (!adminChatId && !adminUsername) return false;
 
-  if (String(chatId) === String(adminChatId)) return true;
+  if (adminChatId && String(chatId) === String(adminChatId)) return true;
   if (adminUsername && username && username.toLowerCase() === adminUsername.toLowerCase()) return true;
 
   return false;
@@ -28,6 +30,17 @@ export async function POST(request: NextRequest): Promise<NextResponse> {
 
   if (!token) {
     return NextResponse.json({ ok: false, error: "Bot token not configured" }, { status: 400 });
+  }
+
+  // Verify Telegram webhook secret token header (fail closed in production if unset)
+  const expectedSecret = process.env.TELEGRAM_WEBHOOK_SECRET?.trim();
+  if (expectedSecret) {
+    const providedSecret = request.headers.get("x-telegram-bot-api-secret-token") || "";
+    if (!providedSecret || !safeEqual(providedSecret, expectedSecret)) {
+      return NextResponse.json({ ok: false, error: "Unauthorized webhook request" }, { status: 401 });
+    }
+  } else if (process.env.NODE_ENV === "production") {
+    return NextResponse.json({ ok: false, error: "Webhook secret not configured" }, { status: 503 });
   }
 
   try {
@@ -63,6 +76,11 @@ export async function POST(request: NextRequest): Promise<NextResponse> {
       text.startsWith("/alert") ||
       text.startsWith("/directive")
     ) {
+      if (!isAuthorizedAdmin(chatId, message.from?.username)) {
+        await sendMsg("⛔ *UNAUTHORIZED:* Only the configured administrator can publish broadcasts.");
+        return NextResponse.json({ ok: false, error: "Unauthorized" }, { status: 403 });
+      }
+
       let rawContent = text.replace(/^\/(broadcast|notice|alert|directive)\s*/i, "").trim();
       let title = "📢 OFFICIAL CADET DIRECTIVE";
       let priority: "Urgent" | "High" | "Normal" = "High";
@@ -106,17 +124,18 @@ export async function POST(request: NextRequest): Promise<NextResponse> {
       // 2. Persist to Database if Supabase is connected
       try {
         const supabaseAdmin = createAdminClient();
-        if (supabaseAdmin) {
-          await supabaseAdmin.from("broadcasts").insert({
-            id: newBroadcast.id,
-            title: newBroadcast.title,
-            message: newBroadcast.message,
-            type: newBroadcast.type,
-            priority: newBroadcast.priority,
-            author: newBroadcast.author,
-            is_active: true,
-          });
-        }
+        await supabaseAdmin.from("admin_broadcasts").insert({
+          id: newBroadcast.id,
+          title: newBroadcast.title,
+          message: newBroadcast.message,
+          type: newBroadcast.type,
+          priority: newBroadcast.priority,
+          action_link: newBroadcast.actionLink || null,
+          action_label: newBroadcast.actionLabel || null,
+          author: newBroadcast.author,
+          is_active: true,
+          created_at: newBroadcast.createdAt,
+        });
       } catch {}
 
       await sendMsg(
@@ -149,13 +168,23 @@ export async function POST(request: NextRequest): Promise<NextResponse> {
 
     // COMMAND: /status
     if (text === "/status") {
+      const dbMode = process.env.NEXT_PUBLIC_SUPABASE_URL && !process.env.NEXT_PUBLIC_SUPABASE_URL.includes("placeholder")
+        ? "Connected (Supabase Free)"
+        : "Offline / Local Cache Only";
+      const aiKeysCount = [
+        process.env.HF_TOKEN || process.env.HUGGINGFACE_API_KEY,
+        process.env.GROQ_API_KEY,
+        process.env.GEMINI_API_KEY || process.env.GOOGLE_API_KEY,
+        process.env.OPENROUTER_API_KEY,
+      ].filter((k) => Boolean(k && !k.includes("placeholder") && !k.includes("fake"))).length;
+
       const statusMsg =
         `⚡ *WHYNOTUPSC PLATFORM TELEMETRY*\n\n` +
-        `• *System Status*: OPERATIONAL (100%)\n` +
-        `• *Database Engine*: PostgreSQL (Supabase) + Client Dexie Cache\n` +
-        `• *AI Fallback Chain*: Qwen 2.5 72B / Llama 3.3 70B / Mistral 24B\n` +
-        `• *Active Hubs*: 25 Modules (Prelims, Mains, CSAT, 3D Zone, Optional, Study Room)\n` +
-        `• *Sync Outbox*: Zero-latency atomic synchronization active.`;
+        `• *Prelims PYQ Bank*: ${STATIC_PYQ_DATASET.length} verified questions\n` +
+        `• *Mains PYQ Bank*: ${STATIC_MAINS_PYQ_DATASET.length} structured prompts\n` +
+        `• *Database*: ${dbMode}\n` +
+        `• *Configured AI Providers*: ${aiKeysCount} (+ zero-auth fallback)\n` +
+        `• *Sync Outbox*: Offline-first Dexie queue active.`;
       await sendMsg(statusMsg);
       return NextResponse.json({ ok: true });
     }
@@ -206,16 +235,22 @@ export async function POST(request: NextRequest): Promise<NextResponse> {
       return NextResponse.json({ ok: true });
     }
 
-    // COMMAND: /daily_quiz
+    // COMMAND: /daily_quiz (deterministic daily pick from verified bank)
     if (text === "/daily_quiz") {
-      const quizMsg =
-        `🎯 *DAILY CURRENT AFFAIRS MCQ*\n\n` +
-        `*Q: With reference to the 'Mission Mausam' approved by the Union Cabinet, consider:*\n` +
-        `1. It is implemented by the Ministry of Earth Sciences.\n` +
-        `2. It incorporates AI and high-performance computing for next-gen weather forecasting.\n\n` +
-        `*Options:*\n(a) 1 only\n(b) 2 only\n(c) Both 1 and 2\n(d) Neither 1 nor 2\n\n` +
-        `_Answer:_ ||*(c) Both 1 and 2 are correct.*||`;
-      await sendMsg(quizMsg);
+      if (STATIC_PYQ_DATASET.length > 0) {
+        const dayIndex = Math.floor(Date.now() / (24 * 60 * 60 * 1000)) % STATIC_PYQ_DATASET.length;
+        const dailyQ = STATIC_PYQ_DATASET[dayIndex];
+        const quizMsg =
+          `🎯 *DAILY QUIZ (${dailyQ.year} — ${dailyQ.subject})*\n\n` +
+          `*Q: ${dailyQ.question}*\n\n` +
+          `*Options:*\n` +
+          (dailyQ.options || []).map((o) => `(${o.id.toLowerCase()}) ${o.text}`).join("\n") +
+          `\n\n_Answer:_ ||*${dailyQ.correctAnswer || (dailyQ as any).correct_answer}*||\n` +
+          `_Why:_ ${dailyQ.explanation}`;
+        await sendMsg(quizMsg);
+        return NextResponse.json({ ok: true });
+      }
+      await sendMsg("🎯 No quiz questions are currently loaded in the bank.");
       return NextResponse.json({ ok: true });
     }
 

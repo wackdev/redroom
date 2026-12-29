@@ -1,6 +1,8 @@
 import { NextRequest, NextResponse } from "next/server";
 import { createAdminClient, isSupabaseConfigured } from "@/lib/db/supabase";
 import { ApiResponse } from "@/lib/core/types";
+import { checkRateLimit } from "@/lib/ai/rate-limiter";
+import { getServerSession } from "@/lib/auth/server-session";
 
 interface LivePresenceRecord {
   userId: string;
@@ -10,11 +12,11 @@ interface LivePresenceRecord {
   ipHash?: string;
 }
 
-// In-memory fallback presence registry (cleans up entries older than 2 minutes)
+// In-memory fallback presence registry (cleans up entries older than 5 minutes)
 const presenceMemoryStore = new Map<string, LivePresenceRecord>();
 
 function cleanStalePresence() {
-  const cutoff = Date.now() - 2 * 60 * 1000; // 2 minutes
+  const cutoff = Date.now() - 5 * 60 * 1000; // 5 minutes (matches 3m heartbeat)
   for (const [key, val] of presenceMemoryStore.entries()) {
     if (new Date(val.lastSeenAt).getTime() < cutoff) {
       presenceMemoryStore.delete(key);
@@ -23,11 +25,21 @@ function cleanStalePresence() {
 }
 
 export async function POST(request: NextRequest): Promise<NextResponse<ApiResponse<{ liveNow: number; activeCadets: string[] }>>> {
+  const rl = await checkRateLimit(request, { maxRequests: 30, windowSeconds: 3600 });
+  if (!rl.allowed) {
+    return NextResponse.json(
+      { success: false, error: { code: "RATE_LIMITED", message: "Too many heartbeat requests." } },
+      { status: 429 }
+    );
+  }
+
   try {
     const body = await request.json().catch(() => ({}));
-    const userId = String(body.userId || "cadet_anon_" + (request.headers.get("x-forwarded-for") || "local").slice(0, 8)).trim();
-    const displayName = String(body.displayName || "Cadet Aspirant").trim();
-    const currentPath = String(body.currentPath || "/").trim();
+    const sessionUser = await getServerSession(request);
+    const anonFallback = "cadet_anon_" + (request.headers.get("x-forwarded-for") || "local").slice(0, 8);
+    const userId = sessionUser?.id || String(body.userId || anonFallback).trim().slice(0, 64);
+    const displayName = (sessionUser?.fullName || String(body.displayName || "Cadet Aspirant")).trim().slice(0, 64);
+    const currentPath = String(body.currentPath || "/").trim().slice(0, 128);
     const now = new Date().toISOString();
 
     const record: LivePresenceRecord = {
@@ -81,7 +93,7 @@ export async function GET(): Promise<NextResponse<ApiResponse<{ liveNow: number;
   if (isSupabaseConfigured()) {
     try {
       const supabase = createAdminClient();
-      const cutoff = new Date(Date.now() - 2 * 60 * 1000).toISOString();
+      const cutoff = new Date(Date.now() - 5 * 60 * 1000).toISOString();
       const { data } = await supabase
         .from("live_presence")
         .select("user_id, display_name")

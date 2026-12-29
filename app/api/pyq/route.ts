@@ -9,6 +9,7 @@ import {
 } from "@/lib/study/pyq-engine";
 import { mergeIngestedQuestions } from "@/lib/study/pyq-importer";
 import { apiSuccess, apiError } from "@/lib/core/api-response";
+import { requireAdminSession, getServerSession } from "@/lib/auth/server-session";
 
 export async function GET(request: NextRequest) {
   try {
@@ -71,7 +72,6 @@ export async function POST(request: NextRequest) {
     const {
       action,
       questions,
-      userId = "local-user",
       pyqId,
       selectedOption,
       isCorrect,
@@ -80,8 +80,11 @@ export async function POST(request: NextRequest) {
       notes,
     } = body;
 
-    // Handle bulk import from PDF parser or JSON upload
+    // Handle bulk import from PDF parser or JSON upload (admin only)
     if (action === "batch_import" && Array.isArray(questions)) {
+      const auth = await requireAdminSession(request, "canManageContent");
+      if (auth.response) return auth.response;
+
       const mergeResult = await mergeIngestedQuestions(questions);
       return apiSuccess({
         message: `Successfully ingested ${mergeResult.added} questions into question bank.`,
@@ -93,8 +96,11 @@ export async function POST(request: NextRequest) {
       return apiError("INVALID_PARAMS", "Missing pyqId or selectedOption", null, 400);
     }
 
+    const sessionUser = await getServerSession(request);
+    const resolvedUserId = sessionUser?.id || "local-user";
+
     await recordPYQAttempt({
-      userId: userId || "anonymous",
+      userId: resolvedUserId,
       pyqId,
       selectedOption,
       isCorrect: Boolean(isCorrect),

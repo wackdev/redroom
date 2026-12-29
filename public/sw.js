@@ -8,7 +8,7 @@
  * 5. Native Push Notifications & Interactive Action Handlers
  */
 
-const CACHE_NAME = "redroom-pwa-v3";
+const CACHE_NAME = "redroom-pwa-v5";
 
 const CORE_ASSETS = [
   "/",
@@ -26,6 +26,8 @@ const CORE_ASSETS = [
   "/chill-zone",
   "/manifest.json",
   "/favicon.ico",
+  "/icon-192.png",
+  "/icon-512.png",
 ];
 
 // 1. Install Event: Pre-cache core tactical routes
@@ -52,22 +54,29 @@ self.addEventListener("activate", (event) => {
   self.clients.claim();
 });
 
-// 3. Fetch Event: Stale-While-Revalidate for UI, pass-through for /api
+// 3. Fetch Event: Network-first for HTML, cache-first for immutable/data assets, never cache API/admin/auth
 self.addEventListener("fetch", (event) => {
   const { request } = event;
-  const url = new URL(request.url);
+  if (request.method !== "GET") return;
 
-  // Do not cache API mutations or telemetry (handled by Dexie Outbox)
-  if (url.pathname.startsWith("/api/")) {
+  const url = new URL(request.url);
+  if (url.origin !== self.location.origin) return;
+
+  // Never cache API routes, admin panels, or login flows
+  if (
+    url.pathname.startsWith("/api/") ||
+    url.pathname.startsWith("/admin") ||
+    url.pathname.startsWith("/login")
+  ) {
     return;
   }
 
-  // Navigation requests (HTML pages): Stale-While-Revalidate with offline fallback
+  // Navigation requests (HTML pages): Network-first with offline fallback
   if (request.mode === "navigate") {
     event.respondWith(
       fetch(request)
         .then((networkResponse) => {
-          if (networkResponse && networkResponse.status === 200) {
+          if (networkResponse && networkResponse.ok && networkResponse.type === "basic") {
             const responseClone = networkResponse.clone();
             caches.open(CACHE_NAME).then((cache) => cache.put(request, responseClone));
           }
@@ -83,21 +92,41 @@ self.addEventListener("fetch", (event) => {
     return;
   }
 
-  // Static Assets (CSS, JS, Fonts, Images): Cache-First with background revalidation
+  // Immutable hashed bundles & static datasets: Cache-first (saves Vercel Fast Data Transfer)
   if (
     url.pathname.startsWith("/_next/static/") ||
+    (url.pathname.startsWith("/data/") && url.pathname.endsWith(".json"))
+  ) {
+    event.respondWith(
+      caches.match(request).then((cached) => {
+        if (cached) return cached;
+        return fetch(request).then((networkResponse) => {
+          if (networkResponse && networkResponse.ok && networkResponse.type === "basic") {
+            const responseClone = networkResponse.clone();
+            caches.open(CACHE_NAME).then((cache) => cache.put(request, responseClone));
+          }
+          return networkResponse;
+        });
+      })
+    );
+    return;
+  }
+
+  // Other static assets (CSS, JS, Fonts, Images, manifest): Stale-While-Revalidate
+  if (
     url.pathname.endsWith(".js") ||
     url.pathname.endsWith(".css") ||
     url.pathname.endsWith(".svg") ||
     url.pathname.endsWith(".ico") ||
     url.pathname.endsWith(".png") ||
+    url.pathname.endsWith(".woff2") ||
     url.pathname.endsWith(".json")
   ) {
     event.respondWith(
       caches.match(request).then((cached) => {
         const fetchPromise = fetch(request)
           .then((networkResponse) => {
-            if (networkResponse && networkResponse.status === 200) {
+            if (networkResponse && networkResponse.ok && networkResponse.type === "basic") {
               const responseClone = networkResponse.clone();
               caches.open(CACHE_NAME).then((cache) => cache.put(request, responseClone));
             }

@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { createClient as createSupabaseClient } from "@supabase/supabase-js";
 import { ApiResponse, DayPlan, NoteItem, TestResultRecord, RevisionItem } from "@/lib/core/types";
 import { safeArray } from "@/lib/core/utils";
+import { getServerSession } from "@/lib/auth/server-session";
 
 export const runtime = "nodejs";
 
@@ -48,29 +49,28 @@ function getEdgeSupabaseClient(request: NextRequest) {
 }
 
 /**
- * Resolves user identity from Supabase Auth token, custom headers, or request body.
+ * Resolves user identity strictly from verified Supabase JWT or signed HttpOnly session cookie.
+ * Never trusts client-supplied x-cadet-id headers or body.userId.
  */
-async function resolveUserId(request: NextRequest, body?: SyncRequestBody): Promise<string> {
-  const supabase = getEdgeSupabaseClient(request);
-
+async function resolveUserId(request: NextRequest): Promise<string | null> {
   // 1. Try resolving from active Supabase JWT
-  try {
-    const authHeader = request.headers.get("Authorization");
-    if (authHeader) {
-      const token = authHeader.replace("Bearer ", "");
+  const authHeader = request.headers.get("Authorization");
+  if (authHeader?.startsWith("Bearer ")) {
+    try {
+      const supabase = getEdgeSupabaseClient(request);
+      const token = authHeader.slice(7).trim();
       const { data: { user } } = await supabase.auth.getUser(token);
       if (user?.id) return user.id;
-    }
-  } catch {}
+    } catch {}
+  }
 
-  // 2. Try cookie or custom header
-  const headerId = request.headers.get("x-cadet-id");
-  if (headerId && headerId !== "local-user") return headerId;
+  // 2. Try verified signed HttpOnly session cookie
+  const sessionUser = await getServerSession(request);
+  if (sessionUser?.id && sessionUser.id !== "local-user") {
+    return sessionUser.id;
+  }
 
-  // 3. Fallback to body payload or default cadet ID
-  if (body?.userId && body.userId !== "local-user") return body.userId;
-
-  return "local-user";
+  return null;
 }
 
 /**
@@ -81,12 +81,25 @@ export async function POST(
   request: NextRequest
 ): Promise<NextResponse<ApiResponse<{ syncedAt: string; status: string; processedCount: number }>>> {
   try {
+    const userId = await resolveUserId(request);
+    if (!userId) {
+      return NextResponse.json(
+        {
+          success: false,
+          error: {
+            code: "UNAUTHORIZED",
+            message: "Valid session required for cloud sync.",
+          },
+        },
+        { status: 401 }
+      );
+    }
+
     const body: SyncRequestBody = await request.json();
-    const userId = await resolveUserId(request, body);
     const supabase = getEdgeSupabaseClient(request);
     let processedCount = 0;
 
-    if (userId && userId !== "local-user") {
+    if (userId) {
       // ----------------------------------------------------------------------
       // 1. PROCESS DEXIE OUTBOX BATCH
       // ----------------------------------------------------------------------

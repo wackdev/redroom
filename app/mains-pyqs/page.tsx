@@ -18,12 +18,20 @@ import {
 } from "@/lib/sync/sync-engine";
 import { idb, DB_STORES } from "@/lib/db/indexed-db";
 import { sound } from "@/lib/audio/sound-engine";
-import MainsDiagramStudio from "@/components/MainsDiagramStudio";
-import EthicsDilemmaSimulator from "@/components/EthicsDilemmaSimulator";
-import EssayStudio from "@/components/EssayStudio";
-import MainsQCABGenerator from "@/components/MainsQCABGenerator";
-import TopperMirrorAnalyzer from "@/components/TopperMirrorAnalyzer";
+import dynamic from "next/dynamic";
 import { exportMainsAnswerBooklet } from "@/lib/mains-pyq/export";
+
+const StudioLoader = () => (
+  <div className="flex items-center justify-center min-h-[280px] rounded-2xl border border-[#D8A63A]/20 bg-black/40 text-sm text-[#D8A63A]/80 animate-pulse">
+    Loading studio workspace...
+  </div>
+);
+
+const MainsDiagramStudio = dynamic(() => import("@/components/MainsDiagramStudio"), { ssr: false, loading: StudioLoader });
+const EthicsDilemmaSimulator = dynamic(() => import("@/components/EthicsDilemmaSimulator"), { ssr: false, loading: StudioLoader });
+const EssayStudio = dynamic(() => import("@/components/EssayStudio"), { ssr: false, loading: StudioLoader });
+const MainsQCABGenerator = dynamic(() => import("@/components/MainsQCABGenerator"), { ssr: false, loading: StudioLoader });
+const TopperMirrorAnalyzer = dynamic(() => import("@/components/TopperMirrorAnalyzer"), { ssr: false, loading: StudioLoader });
 import AuthGuard from "@/components/auth/AuthGuard";
 import AppUniversalHeader from "@/components/AppUniversalHeader";
 import { UserSessionManager } from "@/lib/core/user-context";

@@ -15,13 +15,21 @@ const DEFAULT_CONFIG: SyncDispatcherConfig = {
   maxBatchSize: 25,
   maxRetries: 5,
   baseBackoffMs: 1500,
-  pollIntervalMs: 15000,
+  pollIntervalMs: 60000,
 };
 
 class SyncDispatcher {
   private isProcessing = false;
   private timer: NodeJS.Timeout | null = null;
   private config: SyncDispatcherConfig;
+  private boundOnline = () => {
+    void this.flushOutbox();
+  };
+  private boundVisibility = () => {
+    if (document.visibilityState === "visible") {
+      void this.flushOutbox();
+    }
+  };
 
   constructor(config: Partial<SyncDispatcherConfig> = {}) {
     this.config = { ...DEFAULT_CONFIG, ...config };
@@ -33,36 +41,38 @@ class SyncDispatcher {
   public start(): void {
     if (typeof window === "undefined") return;
 
+    window.removeEventListener("online", this.boundOnline);
+    document.removeEventListener("visibilitychange", this.boundVisibility);
+
     // Listen to online events for immediate reconnect sync
-    window.addEventListener("online", () => {
-      this.flushOutbox();
-    });
+    window.addEventListener("online", this.boundOnline);
 
     // Listen to document visibility changes
-    document.addEventListener("visibilitychange", () => {
-      if (document.visibilityState === "visible") {
-        this.flushOutbox();
-      }
-    });
+    document.addEventListener("visibilitychange", this.boundVisibility);
 
-    // Start background polling timer
+    // Start background polling timer (only fires when tab is visible)
     if (!this.timer) {
       this.timer = setInterval(() => {
-        this.flushOutbox();
+        if (document.hidden) return;
+        void this.flushOutbox();
       }, this.config.pollIntervalMs);
     }
 
     // Immediate initial sync
-    this.flushOutbox();
+    void this.flushOutbox();
   }
 
   /**
-   * Stops background polling.
+   * Stops background polling and removes listeners.
    */
   public stop(): void {
     if (this.timer) {
       clearInterval(this.timer);
       this.timer = null;
+    }
+    if (typeof window !== "undefined") {
+      window.removeEventListener("online", this.boundOnline);
+      document.removeEventListener("visibilitychange", this.boundVisibility);
     }
   }
 
@@ -132,22 +142,15 @@ class SyncDispatcher {
         updatedAt: new Date().toISOString(),
       });
 
-      // Get active cadet identity
+      // Get active cadet identity (server verifies identity strictly via HttpOnly session cookie)
       const activeUser = UserSessionManager.getActiveUser();
-      const headers: Record<string, string> = { "Content-Type": "application/json" };
-      if (activeUser?.id) {
-        headers["x-cadet-id"] = activeUser.id;
-      }
-      if (activeUser?.email) {
-        headers["x-cadet-email"] = activeUser.email;
-      }
 
       // Send to /api/sync endpoint
       const response = await fetch("/api/sync", {
         method: "POST",
-        headers,
+        headers: { "Content-Type": "application/json" },
+        credentials: "same-origin",
         body: JSON.stringify({
-          userId: activeUser?.id,
           batch: pendingItems.map((item) => ({
             id: item.id,
             entityType: item.entityType,

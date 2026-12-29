@@ -17,9 +17,11 @@ import {
   pushStateToCloud,
   useCloudSync,
 } from "@/lib/sync/sync-engine";
-import NotesMindMapCanvas from "@/components/NotesMindMapCanvas";
+import dynamic from "next/dynamic";
 import AuthGuard from "@/components/auth/AuthGuard";
 import AppUniversalHeader from "@/components/AppUniversalHeader";
+
+const NotesMindMapCanvas = dynamic(() => import("@/components/NotesMindMapCanvas"), { ssr: false });
 import { UserSessionManager } from "@/lib/core/user-context";
 import { useNotesStore } from "@/store/useNotesStore";
 import { findRelatedPrelimsForNote, findRelatedMainsForNote } from "@/lib/study/notes-engine";

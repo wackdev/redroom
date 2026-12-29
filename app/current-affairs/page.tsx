@@ -4,11 +4,13 @@ import { useEffect, useState, useMemo, useCallback } from "react";
 import { useRouter } from "next/navigation";
 import { CurrentAffairsArticle, CurrentAffairsQuizQuestion } from "@/lib/core/types";
 import { formatDate, safeArray } from "@/lib/core/utils";
-import DailyAudioBrief from "@/components/DailyAudioBrief";
-import EconomicSurveyVisualizer from "@/components/EconomicSurveyVisualizer";
-import GeopoliticsMapAtlas from "@/components/GeopoliticsMapAtlas";
+import dynamic from "next/dynamic";
 import AuthGuard from "@/components/auth/AuthGuard";
 import AppUniversalHeader from "@/components/AppUniversalHeader";
+
+const DailyAudioBrief = dynamic(() => import("@/components/DailyAudioBrief"), { ssr: false });
+const EconomicSurveyVisualizer = dynamic(() => import("@/components/EconomicSurveyVisualizer"), { ssr: false });
+const GeopoliticsMapAtlas = dynamic(() => import("@/components/GeopoliticsMapAtlas"), { ssr: false });
 import { sound } from "@/lib/audio/sound-engine";
 import { trackActivityEvent } from "@/lib/brain/activity-events";
 
@@ -160,6 +162,22 @@ export default function CurrentAffairsPage() {
   const [searchQuery, setSearchQuery] = useState("");
   const [showEconomicSurvey, setShowEconomicSurvey] = useState(false);
   const [showGeopoliticsAtlas, setShowGeopoliticsAtlas] = useState(false);
+  const [sharedArticle, setSharedArticle] = useState<{ title: string; content: string; url?: string } | null>(null);
+
+  useEffect(() => {
+    if (typeof window === "undefined") return;
+    const params = new URLSearchParams(window.location.search);
+    const title = (params.get("title") || "").trim();
+    const text = (params.get("text") || "").trim();
+    const url = (params.get("url") || "").trim();
+    if (title || text || url) {
+      setSharedArticle({
+        title: title || url || "Shared Current Affairs Article",
+        content: [text, url].filter(Boolean).join("\n"),
+        url: url || undefined,
+      });
+    }
+  }, []);
 
   const loadArticles = useCallback(async (isManualRefresh = false) => {
     if (isManualRefresh) {
@@ -210,6 +228,7 @@ export default function CurrentAffairsPage() {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           title: art.title,
+          content: art.summary,
           summary: art.summary,
           source: art.source,
         }),
@@ -331,6 +350,57 @@ export default function CurrentAffairsPage() {
           {refreshFeedback && (
             <div className="p-3 rounded-2xl bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 text-xs font-semibold text-center">
               ✓ {refreshFeedback}
+            </div>
+          )}
+
+          {/* PWA Web Share Target Card */}
+          {sharedArticle && (
+            <div className="p-4 rounded-2xl bg-[#D8A63A]/10 border border-[#D8A63A]/40 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div className="min-w-0">
+                <p className="text-[11px] font-bold uppercase tracking-wider text-[#F4C95D]">
+                  Shared Article Ready for UPSC Analysis
+                </p>
+                <p className="text-sm font-semibold text-white truncate">{sharedArticle.title}</p>
+                {sharedArticle.url && (
+                  <a
+                    href={sharedArticle.url}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="text-xs text-amber-200/80 underline break-all"
+                  >
+                    {sharedArticle.url}
+                  </a>
+                )}
+              </div>
+              <div className="flex items-center gap-2 shrink-0">
+                <button
+                  onClick={() => {
+                    void handleAnalyzeArticle({
+                      id: "shared-article",
+                      title: sharedArticle.title,
+                      summary: sharedArticle.content || sharedArticle.title,
+                      source: "Web Share",
+                      sourceUrl: sharedArticle.url || undefined,
+                      date: new Date().toISOString().split("T")[0],
+                      category: "Current Affairs",
+                      gsPaper: "GS-2",
+                      prelimsPoints: [],
+                      tags: [],
+                    });
+                    setSharedArticle(null);
+                  }}
+                  disabled={analyzingId === "shared-article"}
+                  className="px-3.5 py-2 rounded-xl text-xs font-bold text-black bg-[#D8A63A] hover:bg-[#F4C95D] transition-all"
+                >
+                  {analyzingId === "shared-article" ? "Analyzing..." : "Analyze with AI"}
+                </button>
+                <button
+                  onClick={() => setSharedArticle(null)}
+                  className="px-3 py-2 rounded-xl text-xs font-semibold text-gray-300 bg-white/10 hover:bg-white/20 transition-all"
+                >
+                  Dismiss
+                </button>
+              </div>
             </div>
           )}
 

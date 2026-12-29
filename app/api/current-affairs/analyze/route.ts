@@ -2,6 +2,7 @@ import { NextRequest } from "next/server";
 import { queryAI } from "@/lib/ai/client";
 import { buildCurrentAffairsAnalysisPrompt, UPSC_MENTOR_SYSTEM_PROMPT } from "@/lib/ai/prompts";
 import { apiSuccess, apiError } from "@/lib/core/api-response";
+import { checkRateLimit } from "@/lib/ai/rate-limiter";
 
 export interface AnalysisResponseData {
   summary: string;
@@ -13,6 +14,11 @@ export interface AnalysisResponseData {
 }
 
 export async function POST(request: NextRequest) {
+  const rl = await checkRateLimit(request, { maxRequests: 20, windowSeconds: 3600 });
+  if (!rl.allowed) {
+    return apiError("RATE_LIMITED", `Rate limit reached. Try again in ${rl.resetSeconds}s.`, null, 429);
+  }
+
   try {
     const body = await request.json().catch(() => ({}));
     const { title, content } = body;

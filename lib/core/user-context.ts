@@ -19,9 +19,8 @@ export interface StoredUserRecord extends CadetProfile {
   salt?: string;
 }
 
-export const SINGLE_ADMIN_CREDENTIALS = {
+export const MASTER_ADMIN_IDENTITY = {
   email: "whynotupsc@wacky.com",
-  password: "wacky@0808",
   role: "SUPER_ADMIN" as const,
   fullName: "WhyNotUPSC Master Administrator",
   id: "admin_whynotupsc_master",
@@ -31,7 +30,7 @@ const ACTIVE_USER_STORAGE_KEY = "whynotupsc_active_user";
 const CADET_PROFILES_REGISTRY_KEY = "whynotupsc_cadet_profiles";
 
 /**
- * SHA-256 hash helper with salt
+ * SHA-256 hash helper with salt (used strictly for local offline profiles in browser contexts).
  */
 export async function hashPassword(password: string, salt: string): Promise<string> {
   if (typeof window !== "undefined" && window.crypto && window.crypto.subtle) {
@@ -41,15 +40,7 @@ export async function hashPassword(password: string, salt: string): Promise<stri
     const hashArray = Array.from(new Uint8Array(hashBuffer));
     return hashArray.map((b) => b.toString(16).padStart(2, "0")).join("");
   }
-  // Deterministic fallback
-  let hash = 0;
-  const str = password + salt;
-  for (let i = 0; i < str.length; i++) {
-    const char = str.charCodeAt(i);
-    hash = (hash << 5) - hash + char;
-    hash |= 0;
-  }
-  return Math.abs(hash).toString(16);
+  throw new Error("Secure Web Crypto API is unavailable in this environment.");
 }
 
 export class UserSessionManager {
@@ -90,7 +81,7 @@ export class UserSessionManager {
     const current = this.getActiveUser();
     if (current) {
       // Trigger background session refresh
-      void this.fetchRemoteSession(current);
+      void this.fetchRemoteSession();
       return current;
     }
 
@@ -115,15 +106,11 @@ export class UserSessionManager {
   }
 
   /**
-   * Queries the server session endpoint
+   * Queries the server session endpoint using HttpOnly session cookies
    */
-  private static async fetchRemoteSession(hint?: CadetProfile | null): Promise<CadetProfile | null> {
+  private static async fetchRemoteSession(): Promise<CadetProfile | null> {
     try {
-      const headers: Record<string, string> = {};
-      if (hint?.id) headers["x-cadet-id"] = hint.id;
-      if (hint?.email) headers["x-cadet-email"] = hint.email;
-
-      const res = await fetch("/api/auth/session", { headers });
+      const res = await fetch("/api/auth/session", { credentials: "same-origin" });
       if (res.ok) {
         const json = await res.json();
         if (json.success && json.data?.user) {
@@ -135,15 +122,14 @@ export class UserSessionManager {
   }
 
   /**
-   * Check if current session is the authorized single admin
+   * Check if current client-cached session reflects an admin role (UI hint only; server always re-verifies)
    */
   public static isMasterAdmin(): boolean {
     const user = this.getActiveUser();
     if (!user) return false;
     const emailNorm = (user.email || "").toLowerCase();
     return (
-      emailNorm === SINGLE_ADMIN_CREDENTIALS.email.toLowerCase() ||
-      emailNorm === "wacky@admin.com" ||
+      emailNorm === MASTER_ADMIN_IDENTITY.email.toLowerCase() ||
       user.role === "SUPER_ADMIN" ||
       user.role === "ADMIN"
     );
@@ -176,6 +162,7 @@ export class UserSessionManager {
       this.cachedUser = null;
       localStorage.removeItem(ACTIVE_USER_STORAGE_KEY);
       sessionStorage.removeItem(ACTIVE_USER_STORAGE_KEY);
+      void fetch("/api/auth/logout", { method: "POST", credentials: "same-origin" });
       window.dispatchEvent(new CustomEvent("whynotupsc_user_changed", { detail: null }));
     } catch {}
   }
@@ -229,30 +216,15 @@ export class UserSessionManager {
   ): Promise<{ success: boolean; user?: CadetProfile; error?: string }> {
     const emailNorm = emailInput.trim().toLowerCase();
 
-    // 1. Check Master Single Admin
-    if (
-      emailNorm === SINGLE_ADMIN_CREDENTIALS.email.toLowerCase() &&
-      passwordInput === SINGLE_ADMIN_CREDENTIALS.password
-    ) {
-      const adminProfile: CadetProfile = {
-        id: SINGLE_ADMIN_CREDENTIALS.id,
-        email: SINGLE_ADMIN_CREDENTIALS.email,
-        fullName: SINGLE_ADMIN_CREDENTIALS.fullName,
-        targetYear: 2026,
-        optionalSubject: "Administration & Public Policy",
-        role: "SUPER_ADMIN",
-        createdAt: "2026-01-01T00:00:00.000Z",
-        lastActiveAt: new Date().toISOString(),
+    // Master administrator authentication must always go through the server API.
+    if (emailNorm === MASTER_ADMIN_IDENTITY.email.toLowerCase()) {
+      return {
+        success: false,
+        error: "Administrator sign-in must be verified by the server.",
       };
-      this.setActiveUser(adminProfile);
-      return { success: true, user: adminProfile };
     }
 
-    if (emailNorm === SINGLE_ADMIN_CREDENTIALS.email.toLowerCase()) {
-      return { success: false, error: "Invalid password for administrator account." };
-    }
-
-    // 2. Check Local Registered Users
+    // Check Local Registered Users
     if (typeof window === "undefined") {
       return { success: false, error: "Authentication service unavailable." };
     }
@@ -296,7 +268,7 @@ export class UserSessionManager {
   }): Promise<{ success: boolean; user?: CadetProfile; error?: string }> {
     const emailNorm = params.email.trim().toLowerCase();
 
-    if (emailNorm === SINGLE_ADMIN_CREDENTIALS.email.toLowerCase()) {
+    if (emailNorm === MASTER_ADMIN_IDENTITY.email.toLowerCase()) {
       return {
         success: false,
         error: "This email address is reserved for the platform administrator.",

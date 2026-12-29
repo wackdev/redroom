@@ -19,18 +19,26 @@ import {
   useCloudSync,
 } from "@/lib/sync/sync-engine";
 import { sound } from "@/lib/audio/sound-engine";
-import NeuralKnowledgeGraph from "@/components/NeuralKnowledgeGraph";
-import HistoryTimeTunnel from "@/components/HistoryTimeTunnel";
-import GeographyGlobe3D from "@/components/GeographyGlobe3D";
-import ConstitutionalAtlas from "@/components/ConstitutionalAtlas";
-import PrelimsEliminationLab from "@/components/PrelimsEliminationLab";
-import ArtCultureMuseum3D from "@/components/ArtCultureMuseum3D";
-import PredictiveForecastEngine from "@/components/PredictiveForecastEngine";
-import MnemonicIndexVault from "@/components/MnemonicIndexVault";
-import ReverseQuestionStudio from "@/components/ReverseQuestionStudio";
-import SpatialMapTrainer from "@/components/SpatialMapTrainer";
+import dynamic from "next/dynamic";
 import AuthGuard from "@/components/auth/AuthGuard";
 import AppUniversalHeader from "@/components/AppUniversalHeader";
+
+const LabLoader = () => (
+  <div className="flex items-center justify-center min-h-[320px] rounded-2xl border border-[#D8A63A]/20 bg-black/40 text-sm text-[#D8A63A]/80 animate-pulse">
+    Loading interactive lab...
+  </div>
+);
+
+const NeuralKnowledgeGraph = dynamic(() => import("@/components/NeuralKnowledgeGraph"), { ssr: false, loading: LabLoader });
+const HistoryTimeTunnel = dynamic(() => import("@/components/HistoryTimeTunnel"), { ssr: false, loading: LabLoader });
+const GeographyGlobe3D = dynamic(() => import("@/components/GeographyGlobe3D"), { ssr: false, loading: LabLoader });
+const ConstitutionalAtlas = dynamic(() => import("@/components/ConstitutionalAtlas"), { ssr: false, loading: LabLoader });
+const PrelimsEliminationLab = dynamic(() => import("@/components/PrelimsEliminationLab"), { ssr: false, loading: LabLoader });
+const ArtCultureMuseum3D = dynamic(() => import("@/components/ArtCultureMuseum3D"), { ssr: false, loading: LabLoader });
+const PredictiveForecastEngine = dynamic(() => import("@/components/PredictiveForecastEngine"), { ssr: false, loading: LabLoader });
+const MnemonicIndexVault = dynamic(() => import("@/components/MnemonicIndexVault"), { ssr: false, loading: LabLoader });
+const ReverseQuestionStudio = dynamic(() => import("@/components/ReverseQuestionStudio"), { ssr: false, loading: LabLoader });
+const SpatialMapTrainer = dynamic(() => import("@/components/SpatialMapTrainer"), { ssr: false, loading: LabLoader });
 import { UserSessionManager } from "@/lib/core/user-context";
 import { dexieDb } from "@/lib/db/dexie";
 import { trackActivityEvent } from "@/lib/brain/activity-events";
@@ -373,6 +381,7 @@ export default function PYQCommandCenter() {
     search,
     completedIds,
     bookmarkedIds,
+    matchQuestionSubject,
   ]);
 
   // Overall Metrics
@@ -526,10 +535,9 @@ export default function PYQCommandCenter() {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
-        ...(activeUser?.id ? { "x-cadet-id": activeUser.id } : {}),
       },
+      credentials: "same-origin",
       body: JSON.stringify({
-        userId: activeUser?.id,
         pyqId: strId,
         selectedOption: optionId,
         isCorrect,

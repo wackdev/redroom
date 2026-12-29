@@ -1,9 +1,15 @@
 import { NextRequest, NextResponse } from "next/server";
 import { ApiResponse } from "@/lib/core/types";
+import { requireAdminSession } from "@/lib/auth/server-session";
 
 export async function GET(
   request: NextRequest
 ): Promise<NextResponse<ApiResponse<{ botName?: string; username?: string; isOnline: boolean; configured: boolean; webhookInfo?: any }>>> {
+  const auth = await requireAdminSession(request, "canManageSystem");
+  if (auth.response) {
+    return auth.response as NextResponse<ApiResponse<{ botName?: string; username?: string; isOnline: boolean; configured: boolean; webhookInfo?: any }>>;
+  }
+
   const rawToken = process.env.TELEGRAM_BOT_TOKEN;
   const token = rawToken ? rawToken.replace(/^:+/, "").trim() : "";
 
@@ -54,7 +60,7 @@ export async function GET(
         webhookInfo,
       },
     });
-  } catch (err: unknown) {
+  } catch {
     return NextResponse.json({
       success: true,
       data: {
@@ -66,15 +72,20 @@ export async function GET(
 }
 
 /**
- * POST: Registers or Updates Telegram Webhook URL
+ * POST: Registers or Updates Telegram Webhook URL (Admin-only, restricted to TELEGRAM_PUBLIC_URL)
  */
 export async function POST(
   request: NextRequest
 ): Promise<NextResponse<ApiResponse<{ registered: boolean; webhookUrl: string; telegramResult: any }>>> {
+  const auth = await requireAdminSession(request, "canManageSystem");
+  if (auth.response) {
+    return auth.response as NextResponse<ApiResponse<{ registered: boolean; webhookUrl: string; telegramResult: any }>>;
+  }
+
   const rawToken = process.env.TELEGRAM_BOT_TOKEN;
   const token = rawToken ? rawToken.replace(/^:+/, "").trim() : "";
-  const publicUrl = process.env.TELEGRAM_PUBLIC_URL || "https://whynotupsc.vercel.app";
-  const webhookUrl = `${publicUrl.replace(/\/+$/, "")}/api/telegram/webhook`;
+  const publicUrl = process.env.TELEGRAM_PUBLIC_URL?.trim();
+  const webhookSecret = process.env.TELEGRAM_WEBHOOK_SECRET?.trim();
 
   if (!token) {
     return NextResponse.json(
@@ -83,12 +94,29 @@ export async function POST(
     );
   }
 
-  try {
-    const body = await request.json().catch(() => ({}));
-    const targetUrl = body.url || webhookUrl;
+  if (!publicUrl || !webhookSecret) {
+    return NextResponse.json(
+      {
+        success: false,
+        error: {
+          code: "MISSING_CONFIG",
+          message: "TELEGRAM_PUBLIC_URL and TELEGRAM_WEBHOOK_SECRET must be configured before registering webhook.",
+        },
+      },
+      { status: 400 }
+    );
+  }
 
-    const res = await fetch(`https://api.telegram.org/bot${token}/setWebhook?url=${encodeURIComponent(targetUrl)}`, {
-      method: "GET",
+  const webhookUrl = `${publicUrl.replace(/\/+$/, "")}/api/telegram/webhook`;
+
+  try {
+    const res = await fetch(`https://api.telegram.org/bot${token}/setWebhook`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        url: webhookUrl,
+        secret_token: webhookSecret,
+      }),
     });
 
     const data = await res.json().catch(() => ({}));
@@ -98,22 +126,22 @@ export async function POST(
         success: true,
         data: {
           registered: true,
-          webhookUrl: targetUrl,
+          webhookUrl,
           telegramResult: data,
         },
       });
-    } else {
-      return NextResponse.json(
-        {
-          success: false,
-          error: {
-            code: "TELEGRAM_API_ERROR",
-            message: data.description || "Failed to register webhook with Telegram API",
-          },
-        },
-        { status: 400 }
-      );
     }
+
+    return NextResponse.json(
+      {
+        success: false,
+        error: {
+          code: "TELEGRAM_API_ERROR",
+          message: data.description || "Failed to register webhook with Telegram API",
+        },
+      },
+      { status: 400 }
+    );
   } catch (err: unknown) {
     const msg = err instanceof Error ? err.message : "Webhook registration failed";
     return NextResponse.json(

@@ -2,9 +2,14 @@ import { NextRequest, NextResponse } from "next/server";
 import { AdminService } from "@/lib/admin/admin-service";
 import { ApiResponse } from "@/lib/core/types";
 import { QuestionDraft } from "@/lib/admin/types";
-import { SINGLE_ADMIN_CREDENTIALS } from "@/lib/core/user-context";
+import { requireAdminSession } from "@/lib/auth/server-session";
 
-export async function GET(): Promise<NextResponse<ApiResponse<QuestionDraft[]>>> {
+export async function GET(
+  request: NextRequest
+): Promise<NextResponse<ApiResponse<QuestionDraft[]>>> {
+  const auth = await requireAdminSession(request, "canManageContent");
+  if (auth.response) return auth.response as NextResponse<ApiResponse<QuestionDraft[]>>;
+
   try {
     const drafts = await AdminService.getQuestionDrafts();
     return NextResponse.json({ success: true, data: drafts });
@@ -17,10 +22,15 @@ export async function GET(): Promise<NextResponse<ApiResponse<QuestionDraft[]>>>
   }
 }
 
-export async function POST(request: NextRequest): Promise<NextResponse<ApiResponse<QuestionDraft>>> {
+export async function POST(
+  request: NextRequest
+): Promise<NextResponse<ApiResponse<QuestionDraft>>> {
+  const auth = await requireAdminSession(request, "canManageContent");
+  if (auth.response) return auth.response as NextResponse<ApiResponse<QuestionDraft>>;
+
   try {
     const body = await request.json();
-    const { draft, adminEmail = SINGLE_ADMIN_CREDENTIALS.email } = body;
+    const { draft } = body;
 
     if (!draft || !draft.question || !draft.subject) {
       return NextResponse.json(
@@ -29,7 +39,7 @@ export async function POST(request: NextRequest): Promise<NextResponse<ApiRespon
       );
     }
 
-    const saved = await AdminService.saveQuestionDraft(draft, adminEmail);
+    const saved = await AdminService.saveQuestionDraft(draft, auth.session.email);
     return NextResponse.json({ success: true, data: saved });
   } catch (error: unknown) {
     const msg = error instanceof Error ? error.message : "Failed to save question draft";
@@ -39,4 +49,3 @@ export async function POST(request: NextRequest): Promise<NextResponse<ApiRespon
     );
   }
 }
-

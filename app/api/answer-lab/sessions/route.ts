@@ -1,28 +1,30 @@
 import { NextRequest, NextResponse } from "next/server";
-import { createClient } from "@/lib/db/supabase";
+import { createAdminClient, isSupabaseConfigured } from "@/lib/db/supabase";
+import { getServerSession } from "@/lib/auth/server-session";
 
 export async function POST(req: NextRequest) {
   try {
-    const body = await req.json();
-    const { userId, wordCount, timeSpent, wpm, question, paper, marks, dimensionsFound, answerText } = body;
-
-    if (!userId) {
-      return NextResponse.json({ success: false, error: { message: "Missing userId" } }, { status: 400 });
+    const sessionUser = await getServerSession(req);
+    if (!sessionUser || !isSupabaseConfigured()) {
+      return NextResponse.json({ success: true, data: { status: "saved_locally_fallback" } });
     }
 
-    const supabase = createClient();
+    const body = await req.json();
+    const { wordCount, timeSpent, wpm, question, paper, marks, dimensionsFound, answerText } = body;
+
+    const supabase = createAdminClient();
     const { data, error } = await supabase
       .from("answer_writing_sessions")
       .insert({
-        user_id: userId,
+        user_id: sessionUser.id,
         question_text: question,
-        paper: paper,
-        marks: marks,
+        paper,
+        marks,
         word_count: wordCount,
         time_spent_seconds: timeSpent,
-        wpm: wpm,
+        wpm,
         dimensions_covered: dimensionsFound,
-        raw_answer: answerText
+        raw_answer: answerText,
       })
       .select()
       .single();
@@ -32,7 +34,7 @@ export async function POST(req: NextRequest) {
     }
 
     return NextResponse.json({ success: true, data });
-  } catch (err: any) {
+  } catch {
     return NextResponse.json({ success: true, data: { status: "saved_locally_fallback" } });
   }
 }

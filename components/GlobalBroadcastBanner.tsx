@@ -58,10 +58,11 @@ export default function GlobalBroadcastBanner() {
       }
     });
 
-    // Also poll every 45s for fresh master directives
+    // Poll every 5m (CDN-cached) only when tab is visible for ₹0 free-tier efficiency
     const interval = setInterval(() => {
+      if (typeof document !== "undefined" && document.hidden) return;
       void loadBroadcasts();
-    }, 45000);
+    }, 5 * 60 * 1000);
 
     return () => {
       unsubscribe();

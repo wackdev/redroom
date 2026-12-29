@@ -2,6 +2,7 @@
 
 import React, { useState, useEffect, useRef, useCallback } from "react";
 import { sound } from "@/lib/audio/sound-engine";
+import { subscribeToStudyHallPresence } from "@/lib/realtime/presence-channel";
 import { UserSessionManager } from "@/lib/core/user-context";
 
 const POMODORO_STORAGE_KEY = "whynotupsc_pomodoro_state";
@@ -75,7 +76,16 @@ export default function VirtualStudyHall() {
       setLoaded(true);
     }
 
-    // Fetch real-time active users currently browsing website
+    // Prefer zero-DB-write Supabase Realtime Presence; fall back to 60s HTTP poll when unconfigured
+    const unsubscribeRealtime = subscribeToStudyHallPresence("study-hall", (names) => {
+      if (names.length > 0) {
+        setActiveCadets(names);
+      }
+    });
+    if (unsubscribeRealtime) {
+      return unsubscribeRealtime;
+    }
+
     const fetchPresence = () => {
       fetch("/api/presence/heartbeat")
         .then((res) => res.json())
@@ -87,8 +97,13 @@ export default function VirtualStudyHall() {
         .catch(() => {});
     };
 
-    fetchPresence();
-    const interval = setInterval(fetchPresence, 10000); // Poll presence every 10s
+    const fetchIfVisible = () => {
+      if (typeof document !== "undefined" && document.hidden) return;
+      fetchPresence();
+    };
+
+    fetchIfVisible();
+    const interval = setInterval(fetchIfVisible, 60 * 1000); // Poll every 60s when visible
     return () => clearInterval(interval);
   }, []);
 

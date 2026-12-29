@@ -26,29 +26,34 @@ SUPABASE_SERVICE_ROLE_KEY=eyJhbGciOi...
 # AI PROVIDER API KEYS (Cascading Fallback Chain)
 OPENROUTER_API_KEY=sk-or-v1-...
 GROQ_API_KEY=gsk_...
-HUGGINGFACE_API_KEY=hf_...
+HF_TOKEN=hf_...
 GEMINI_API_KEY=AIzaSy...
 
 # TELEGRAM BOT & NOTIFICATION DISPATCH (Optional)
 TELEGRAM_BOT_TOKEN=123456789:ABCdef...
 ADMIN_TELEGRAM_CHAT_ID=987654321
 ADMIN_TELEGRAM_USERNAME=UPSCAdmin
+TELEGRAM_WEBHOOK_SECRET=your_random_webhook_secret
+
+# ADMIN & SESSION AUTH (Required for /admin and signed cookies)
+ADMIN_EMAIL=admin@example.com
+ADMIN_PASSWORD=your_strong_admin_password_here
+SESSION_SECRET=your_random_32_char_session_secret_here
+CRON_SECRET=your_random_16_char_cron_secret_here
 
 # APP CONFIGURATION
 NEXT_PUBLIC_APP_URL=https://whynotupsc.com
 NEXT_PUBLIC_APP_NAME="WHYNOTUPSC"
 ```
 
-### B. Database Migrations
-1. Run `supabase/full_production_schema.sql` on the PostgreSQL instance.
-2. Verify Row-Level Security (RLS) is active on:
-   - `user_profiles` (Owner access only)
-   - `study_plans` (Owner access only)
-   - `test_results` (Owner access only)
-   - `revision_items` (Owner access only)
-   - `notes` (Owner access only)
-   - `admin_broadcasts` (Public Read, Admin Write)
-3. Execute dataset seed:
+### B. Database Migrations (Supabase Free — 500 MB)
+1. For a **fresh install**, run `supabase/full_production_schema.sql` (v4 unified schema — includes hardened RLS, `pg_trgm` FTS, `search_upsc_knowledge` RPC, and `prune_ephemeral_telemetry()`).
+2. For an **existing database**, apply in order:
+   - `supabase/migrations/20261229_phase1_rls_security_and_perf.sql`
+   - `supabase/migrations/20261229_phase3_fts_search_and_perf.sql`
+3. Verify Row-Level Security (RLS) is active and no `FOR ALL USING (true)` policies exist on `admin_broadcasts` or `live_presence`.
+4. Confirm `vercel.json` pins `"regions": ["hnd1"]` (Tokyo, co-located with live Supabase `ap-northeast-1`) and uses Vercel `schedules` (`telegram-daily-brief` & `telegram-weekly-audit`, which runs weekly telemetry cleanup).
+5. Execute dataset seed (optional):
    ```bash
    npm run seed
    ```
@@ -66,14 +71,18 @@ npm run lint
 # 2. Complete Type Safety Check
 npm run typecheck
 
-# 3. Comprehensive Domain Test Suite (5/5 Engines)
+# 3. Comprehensive Domain & Security Test Suite (12/12 Engines)
 npm run test
 
-# 4. Optimized Webpack Bundle Compilation
-npm run build:webpack
+# 4. Optimized Webpack Bundle Compilation (strict TS enabled)
+npm run build
 ```
 
-### Step 2: Deployment Push
+### Step 2: Free Uptime & SEO Checks
+- Point a free uptime monitor (UptimeRobot / BetterStack) at `GET /api/health`.
+- Verify `/robots.txt` and `/sitemap.xml` respond with HTTP `200`.
+
+### Step 3: Deployment Push
 ```bash
 git add .
 git commit -m "chore(release): WHYNOTUPSC Production Release v1.0.0"

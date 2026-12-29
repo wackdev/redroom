@@ -1,6 +1,8 @@
 import { NextRequest, NextResponse } from "next/server";
+import { revalidateTag } from "next/cache";
 import { createAdminClient } from "@/lib/db/supabase";
 import { ApiResponse } from "@/lib/core/types";
+import { requireAdminSession } from "@/lib/auth/server-session";
 import {
   AdminBroadcastMessage,
   globalBroadcastStore,
@@ -10,95 +12,16 @@ import {
 
 export type { AdminBroadcastMessage };
 
-/**
- * Checks for recent messages sent to the Telegram bot via getUpdates fallback
- */
-async function fetchRecentTelegramUpdates(): Promise<AdminBroadcastMessage[]> {
-  const rawToken = process.env.TELEGRAM_BOT_TOKEN;
-  const token = rawToken ? rawToken.replace(/^:+/, "").trim() : "";
-
-  if (!token || token.includes("placeholder")) {
-    return [];
-  }
-
-  try {
-    const controller = new AbortController();
-    const timeout = setTimeout(() => controller.abort(), 1500);
-
-    const res = await fetch(`https://api.telegram.org/bot${token}/getUpdates?limit=5`, {
-      cache: "no-store",
-      signal: controller.signal,
-    });
-    clearTimeout(timeout);
-
-    const json = await res.json().catch(() => ({}));
-    if (json.ok && Array.isArray(json.result) && json.result.length > 0) {
-      const messages: AdminBroadcastMessage[] = [];
-
-      for (const update of json.result) {
-        const msg = update.message;
-        if (!msg || !msg.text) continue;
-
-        let text = msg.text.trim();
-        let title = "⚡ TELEGRAM DISPATCH";
-        let priority: "Urgent" | "High" | "Normal" = "High";
-        let type: "directive" | "announcement" | "alert" | "system" = "directive";
-
-        if (text.startsWith("/alert")) {
-          type = "alert";
-          priority = "Urgent";
-          text = text.replace(/^\/alert\s*/i, "");
-        } else if (text.startsWith("/broadcast")) {
-          text = text.replace(/^\/broadcast\s*/i, "");
-        } else if (text.startsWith("/notify") || text.startsWith("/msg")) {
-          text = text.replace(/^\/(notify|msg)\s*/i, "");
-        } else if (
-          text.startsWith("/start") ||
-          text.startsWith("/help") ||
-          text.startsWith("/stats") ||
-          text.startsWith("/telemetry") ||
-          text.startsWith("/brief") ||
-          text.startsWith("/quiz")
-        ) {
-          // Internal bot commands don't need to be broadcast banners
-          continue;
-        }
-
-        if (text.includes("|")) {
-          const parts = text.split("|");
-          title = parts[0].trim();
-          text = parts.slice(1).join("|").trim();
-        }
-
-        const authorName = msg.from?.username
-          ? `@${msg.from.username}`
-          : msg.from?.first_name || "Telegram Admin";
-
-        const broadcastItem: AdminBroadcastMessage = {
-          id: `tg-${update.update_id}`,
-          title: title,
-          message: text,
-          type: type,
-          priority: priority,
-          author: `Telegram (${authorName})`,
-          createdAt: msg.date ? new Date(msg.date * 1000).toISOString() : new Date().toISOString(),
-          isActive: true,
-        };
-
-        messages.push(broadcastItem);
-        addBroadcastToStore(broadcastItem);
-      }
-
-      return messages;
-    }
-  } catch {}
-
-  return [];
-}
+const BROADCAST_CACHE_HEADERS = {
+  "Vercel-CDN-Cache-Control": "public, s-maxage=300, stale-while-revalidate=600",
+  "Cache-Control": "public, max-age=60, stale-while-revalidate=300",
+  "Vercel-Cache-Tag": "broadcasts",
+};
 
 /**
  * GET /api/admin/broadcast
- * Returns all active broadcast announcements.
+ * Returns all active broadcast announcements (CDN-cached for ₹0 Vercel Hobby efficiency).
+ * Incoming Telegram commands are ingested strictly via /api/telegram/webhook instead of polling getUpdates here.
  */
 export async function GET(
   request: NextRequest
@@ -107,10 +30,6 @@ export async function GET(
     const { searchParams } = new URL(request.url);
     const all = searchParams.get("all") === "true";
 
-    // 1. Check for live Telegram updates
-    const tgUpdates = await fetchRecentTelegramUpdates();
-
-    // 2. Fetch from Supabase
     try {
       const supabase = createAdminClient();
       const { data, error } = await supabase
@@ -132,24 +51,28 @@ export async function GET(
           isActive: Boolean(row.is_active),
         }));
 
-        // Merge mapped with tgUpdates and in-memory store
-        const combined = [...tgUpdates, ...globalBroadcastStore, ...mapped];
+        const combined = [...globalBroadcastStore, ...mapped];
         const unique = Array.from(new Map(combined.map((item) => [item.id, item])).values());
         unique.sort((a, b) => new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime());
 
         const result = all ? unique : unique.filter((b) => b.isActive);
-        return NextResponse.json({ success: true, data: result });
+        return NextResponse.json(
+          { success: true, data: result },
+          { headers: all ? { "Cache-Control": "private, no-store" } : BROADCAST_CACHE_HEADERS }
+        );
       }
     } catch {
       // Offline fallback
     }
 
-    const combined = [...tgUpdates, ...globalBroadcastStore];
-    const unique = Array.from(new Map(combined.map((item) => [item.id, item])).values());
+    const unique = Array.from(new Map(globalBroadcastStore.map((item) => [item.id, item])).values());
     unique.sort((a, b) => new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime());
 
     const result = all ? unique : unique.filter((b) => b.isActive);
-    return NextResponse.json({ success: true, data: result });
+    return NextResponse.json(
+      { success: true, data: result },
+      { headers: all ? { "Cache-Control": "private, no-store" } : BROADCAST_CACHE_HEADERS }
+    );
   } catch (error: unknown) {
     const message = error instanceof Error ? error.message : "Failed to load broadcasts";
     return NextResponse.json(
@@ -166,6 +89,9 @@ export async function GET(
 export async function POST(
   request: NextRequest
 ): Promise<NextResponse<ApiResponse<AdminBroadcastMessage>>> {
+  const auth = await requireAdminSession(request);
+  if (auth.response) return auth.response as NextResponse<ApiResponse<AdminBroadcastMessage>>;
+
   try {
     const body = await request.json();
     const {
@@ -198,10 +124,8 @@ export async function POST(
       isActive: true,
     };
 
-    // Prepend to in-memory store
     addBroadcastToStore(newBroadcast);
 
-    // Persist to Supabase if connected
     try {
       const supabase = createAdminClient();
       await supabase.from("admin_broadcasts").insert({
@@ -220,6 +144,10 @@ export async function POST(
       // Safe offline fallback
     }
 
+    try {
+      revalidateTag("broadcasts", "max");
+    } catch {}
+
     return NextResponse.json({ success: true, data: newBroadcast });
   } catch (error: unknown) {
     const msg = error instanceof Error ? error.message : "Failed to post broadcast";
@@ -237,6 +165,9 @@ export async function POST(
 export async function DELETE(
   request: NextRequest
 ): Promise<NextResponse<ApiResponse<{ deleted: boolean }>>> {
+  const auth = await requireAdminSession(request);
+  if (auth.response) return auth.response as NextResponse<ApiResponse<{ deleted: boolean }>>;
+
   try {
     const { searchParams } = new URL(request.url);
     const id = searchParams.get("id");
@@ -253,6 +184,10 @@ export async function DELETE(
     try {
       const supabase = createAdminClient();
       await supabase.from("admin_broadcasts").delete().eq("id", id);
+    } catch {}
+
+    try {
+      revalidateTag("broadcasts", "max");
     } catch {}
 
     return NextResponse.json({ success: true, data: { deleted: true } });

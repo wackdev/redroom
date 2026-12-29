@@ -27,12 +27,15 @@ END$$;
 -- 1. HELPER FUNCTIONS & TRIGGERS
 -- ----------------------------------------------------------------------------
 CREATE OR REPLACE FUNCTION public.handle_updated_at()
-RETURNS TRIGGER AS $$
+RETURNS TRIGGER
+LANGUAGE plpgsql
+SET search_path = public, pg_temp
+AS $$
 BEGIN
   NEW.updated_at = now();
   RETURN NEW;
 END;
-$$ LANGUAGE plpgsql;
+$$;
 
 -- ----------------------------------------------------------------------------
 -- 2. ASPIRANT IDENTITY & PROFILES
@@ -74,7 +77,11 @@ CREATE TABLE IF NOT EXISTS public.live_presence (
 
 -- Trigger to create profile on Supabase Auth signup
 CREATE OR REPLACE FUNCTION public.handle_new_user()
-RETURNS TRIGGER AS $$
+RETURNS TRIGGER
+LANGUAGE plpgsql
+SECURITY DEFINER
+SET search_path = public, pg_temp
+AS $$
 BEGIN
   INSERT INTO public.profiles (id, email, full_name, avatar_url)
   VALUES (
@@ -88,7 +95,9 @@ BEGIN
     updated_at = now();
   RETURN NEW;
 END;
-$$ LANGUAGE plpgsql SECURITY DEFINER;
+$$;
+
+REVOKE EXECUTE ON FUNCTION public.handle_new_user() FROM PUBLIC, anon, authenticated;
 
 DROP TRIGGER IF EXISTS on_auth_user_created ON auth.users;
 CREATE TRIGGER on_auth_user_created
@@ -635,32 +644,43 @@ DROP POLICY IF EXISTS "Public can view feature_flags" ON public.feature_flags;
 CREATE POLICY "Public can view feature_flags" ON public.feature_flags FOR SELECT USING (true);
 
 DROP POLICY IF EXISTS "Public can view broadcasts" ON public.admin_broadcasts;
-CREATE POLICY "Public can view broadcasts" ON public.admin_broadcasts FOR SELECT USING (is_active = true);
+CREATE POLICY "Public can view broadcasts" ON public.admin_broadcasts FOR SELECT TO anon, authenticated USING (is_active = true);
 
 DROP POLICY IF EXISTS "Admin can manage broadcasts" ON public.admin_broadcasts;
-CREATE POLICY "Admin can manage broadcasts" ON public.admin_broadcasts FOR ALL USING (true);
 
 DROP POLICY IF EXISTS "Public can view presence" ON public.live_presence;
-CREATE POLICY "Public can view presence" ON public.live_presence FOR SELECT USING (true);
+CREATE POLICY "Public can view presence" ON public.live_presence FOR SELECT TO anon, authenticated USING (true);
 
 DROP POLICY IF EXISTS "Anyone can upsert presence" ON public.live_presence;
-CREATE POLICY "Anyone can upsert presence" ON public.live_presence FOR ALL USING (true);
 
 DROP POLICY IF EXISTS "Public can view current affairs" ON public.current_affairs_cache;
 CREATE POLICY "Public can view current affairs" ON public.current_affairs_cache FOR SELECT USING (true);
 
--- User-Owned Table Policies (Fast auth.uid() check)
+-- User-Owned Table Policies (Wrapped (select auth.uid()) + TO authenticated + WITH CHECK)
 CREATE OR REPLACE FUNCTION create_user_isolation_policies(tbl TEXT) RETURNS VOID AS $$
+DECLARE
+  uid_type TEXT;
+  predicate TEXT;
 BEGIN
+  SELECT data_type INTO uid_type
+  FROM information_schema.columns
+  WHERE table_schema = 'public' AND table_name = tbl AND column_name = 'user_id';
+
+  IF uid_type = 'uuid' THEN
+    predicate := '(select auth.uid()) = user_id';
+  ELSE
+    predicate := '(select auth.uid())::text = user_id';
+  END IF;
+
   EXECUTE format('DROP POLICY IF EXISTS "%s_select" ON public.%I', tbl, tbl);
   EXECUTE format('DROP POLICY IF EXISTS "%s_insert" ON public.%I', tbl, tbl);
   EXECUTE format('DROP POLICY IF EXISTS "%s_update" ON public.%I', tbl, tbl);
   EXECUTE format('DROP POLICY IF EXISTS "%s_delete" ON public.%I', tbl, tbl);
 
-  EXECUTE format('CREATE POLICY "%s_select" ON public.%I FOR SELECT USING (auth.uid() = user_id OR auth.uid()::text = user_id::text)', tbl, tbl);
-  EXECUTE format('CREATE POLICY "%s_insert" ON public.%I FOR INSERT WITH CHECK (auth.uid() = user_id OR auth.uid()::text = user_id::text)', tbl, tbl);
-  EXECUTE format('CREATE POLICY "%s_update" ON public.%I FOR UPDATE USING (auth.uid() = user_id OR auth.uid()::text = user_id::text)', tbl, tbl);
-  EXECUTE format('CREATE POLICY "%s_delete" ON public.%I FOR DELETE USING (auth.uid() = user_id OR auth.uid()::text = user_id::text)', tbl, tbl);
+  EXECUTE format('CREATE POLICY "%s_select" ON public.%I FOR SELECT TO authenticated USING (%s)', tbl, tbl, predicate);
+  EXECUTE format('CREATE POLICY "%s_insert" ON public.%I FOR INSERT TO authenticated WITH CHECK (%s)', tbl, tbl, predicate);
+  EXECUTE format('CREATE POLICY "%s_update" ON public.%I FOR UPDATE TO authenticated USING (%s) WITH CHECK (%s)', tbl, tbl, predicate, predicate);
+  EXECUTE format('CREATE POLICY "%s_delete" ON public.%I FOR DELETE TO authenticated USING (%s)', tbl, tbl, predicate);
 END;
 $$ LANGUAGE plpgsql;
 
@@ -689,13 +709,13 @@ SELECT create_user_isolation_policies('sync_audit_logs');
 
 -- Specific Profiles Policy
 DROP POLICY IF EXISTS "Users can read own profile" ON public.profiles;
-CREATE POLICY "Users can read own profile" ON public.profiles FOR SELECT USING (auth.uid() = id);
+CREATE POLICY "Users can read own profile" ON public.profiles FOR SELECT TO authenticated USING ((select auth.uid()) = id);
 
 DROP POLICY IF EXISTS "Users can update own profile" ON public.profiles;
-CREATE POLICY "Users can update own profile" ON public.profiles FOR UPDATE USING (auth.uid() = id);
+CREATE POLICY "Users can update own profile" ON public.profiles FOR UPDATE TO authenticated USING ((select auth.uid()) = id) WITH CHECK ((select auth.uid()) = id);
 
 DROP POLICY IF EXISTS "Users can insert own profile" ON public.profiles;
-CREATE POLICY "Users can insert own profile" ON public.profiles FOR INSERT WITH CHECK (auth.uid() = id);
+CREATE POLICY "Users can insert own profile" ON public.profiles FOR INSERT TO authenticated WITH CHECK ((select auth.uid()) = id);
 
 -- Clean up helper function
 DROP FUNCTION IF EXISTS create_user_isolation_policies(TEXT);
@@ -990,15 +1010,28 @@ CREATE POLICY "Public can view national_leaderboard" ON public.national_leaderbo
 
 -- User-scoped policies for new tables
 CREATE OR REPLACE FUNCTION create_user_isolation_policies_v2(tbl TEXT) RETURNS VOID AS $$
+DECLARE
+  uid_type TEXT;
+  predicate TEXT;
 BEGIN
+  SELECT data_type INTO uid_type
+  FROM information_schema.columns
+  WHERE table_schema = 'public' AND table_name = tbl AND column_name = 'user_id';
+
+  IF uid_type = 'uuid' THEN
+    predicate := '(select auth.uid()) = user_id';
+  ELSE
+    predicate := '(select auth.uid())::text = user_id';
+  END IF;
+
   EXECUTE format('DROP POLICY IF EXISTS "%s_select" ON public.%I', tbl, tbl);
   EXECUTE format('DROP POLICY IF EXISTS "%s_insert" ON public.%I', tbl, tbl);
   EXECUTE format('DROP POLICY IF EXISTS "%s_update" ON public.%I', tbl, tbl);
   EXECUTE format('DROP POLICY IF EXISTS "%s_delete" ON public.%I', tbl, tbl);
-  EXECUTE format('CREATE POLICY "%s_select" ON public.%I FOR SELECT USING (auth.uid() = user_id OR auth.uid()::text = user_id::text)', tbl, tbl);
-  EXECUTE format('CREATE POLICY "%s_insert" ON public.%I FOR INSERT WITH CHECK (auth.uid() = user_id OR auth.uid()::text = user_id::text)', tbl, tbl);
-  EXECUTE format('CREATE POLICY "%s_update" ON public.%I FOR UPDATE USING (auth.uid() = user_id OR auth.uid()::text = user_id::text)', tbl, tbl);
-  EXECUTE format('CREATE POLICY "%s_delete" ON public.%I FOR DELETE USING (auth.uid() = user_id OR auth.uid()::text = user_id::text)', tbl, tbl);
+  EXECUTE format('CREATE POLICY "%s_select" ON public.%I FOR SELECT TO authenticated USING (%s)', tbl, tbl, predicate);
+  EXECUTE format('CREATE POLICY "%s_insert" ON public.%I FOR INSERT TO authenticated WITH CHECK (%s)', tbl, tbl, predicate);
+  EXECUTE format('CREATE POLICY "%s_update" ON public.%I FOR UPDATE TO authenticated USING (%s) WITH CHECK (%s)', tbl, tbl, predicate, predicate);
+  EXECUTE format('CREATE POLICY "%s_delete" ON public.%I FOR DELETE TO authenticated USING (%s)', tbl, tbl, predicate);
 END;
 $$ LANGUAGE plpgsql;
 
@@ -1011,6 +1044,8 @@ SELECT create_user_isolation_policies_v2('study_room_members');
 SELECT create_user_isolation_policies_v2('study_room_messages');
 SELECT create_user_isolation_policies_v2('study_room_daily_logs');
 SELECT create_user_isolation_policies_v2('voice_notes');
+
+DROP FUNCTION IF EXISTS create_user_isolation_policies_v2(TEXT);
 
 -- ----------------------------------------------------------------------------
 -- 26. UNIVERSAL UPSC KNOWLEDGE ENGINE (One Topic • All Sources • 38+ Subjects)
@@ -1295,12 +1330,139 @@ CREATE POLICY "Public can view topic sources" ON public.topic_sources FOR SELECT
 CREATE POLICY "Public can view topic pyqs" ON public.topic_pyqs FOR SELECT USING (true);
 CREATE POLICY "Public can view topic revision cards" ON public.topic_revision_cards FOR SELECT USING (true);
 
-CREATE POLICY "Students manage their own topic progress" ON public.student_topic_progress
-  FOR ALL USING (auth.uid() = user_id);
+DROP POLICY IF EXISTS "Students manage their own topic progress" ON public.student_topic_progress;
+CREATE POLICY "Students manage their own topic progress"
+  ON public.student_topic_progress
+  FOR ALL
+  TO authenticated
+  USING ((select auth.uid()) = user_id)
+  WITH CHECK ((select auth.uid()) = user_id);
 
-CREATE POLICY "Students manage their own bookmarks" ON public.student_knowledge_bookmarks
-  FOR ALL USING (auth.uid() = user_id);
+DROP POLICY IF EXISTS "Students manage their own bookmarks" ON public.student_knowledge_bookmarks;
+CREATE POLICY "Students manage their own bookmarks"
+  ON public.student_knowledge_bookmarks
+  FOR ALL
+  TO authenticated
+  USING ((select auth.uid()) = user_id)
+  WITH CHECK ((select auth.uid()) = user_id);
+
+DROP POLICY IF EXISTS "Users can read own role" ON public.user_roles;
+CREATE POLICY "Users can read own role"
+  ON public.user_roles
+  FOR SELECT
+  TO authenticated
+  USING ((select auth.uid()) = user_id);
+
+-- Phase 1 retention indexes & cleanup helper
+CREATE INDEX IF NOT EXISTS idx_user_roles_role ON public.user_roles(role);
+CREATE INDEX IF NOT EXISTS idx_sync_audit_logs_processed_at ON public.sync_audit_logs(server_processed_at DESC);
+CREATE INDEX IF NOT EXISTS idx_knowledge_search_logs_created_at ON public.knowledge_search_logs(created_at DESC);
+
+CREATE OR REPLACE FUNCTION public.prune_ephemeral_telemetry()
+RETURNS VOID
+LANGUAGE plpgsql
+SECURITY INVOKER
+SET search_path = public, pg_temp
+AS $$
+BEGIN
+  DELETE FROM public.live_presence WHERE last_seen_at < now() - interval '15 minutes';
+  DELETE FROM public.sync_audit_logs WHERE server_processed_at < now() - interval '30 days';
+  DELETE FROM public.activity_events WHERE created_at < now() - interval '30 days';
+  DELETE FROM public.knowledge_search_logs WHERE created_at < now() - interval '30 days';
+END;
+$$;
+
+REVOKE EXECUTE ON FUNCTION public.prune_ephemeral_telemetry() FROM PUBLIC, anon, authenticated;
+
+-- Phase 3 zero-cost Full-Text Search (tsvector + GIN) & pg_trgm trigram search
+CREATE EXTENSION IF NOT EXISTS pg_trgm WITH SCHEMA extensions;
+
+ALTER TABLE public.pyqs
+  ADD COLUMN IF NOT EXISTS search_vector tsvector
+  GENERATED ALWAYS AS (
+    to_tsvector('english', coalesce(subject, '') || ' ' || coalesce(topic, '') || ' ' || coalesce(subtopic, '') || ' ' || coalesce(question, '') || ' ' || coalesce(explanation, ''))
+  ) STORED;
+CREATE INDEX IF NOT EXISTS idx_pyqs_search_vector ON public.pyqs USING GIN (search_vector);
+CREATE INDEX IF NOT EXISTS idx_pyqs_question_trgm ON public.pyqs USING GIN (question extensions.gin_trgm_ops);
+
+ALTER TABLE public.notes
+  ADD COLUMN IF NOT EXISTS search_vector tsvector
+  GENERATED ALWAYS AS (
+    to_tsvector('english', coalesce(subject, '') || ' ' || coalesce(topic, '') || ' ' || coalesce(title, '') || ' ' || coalesce(content, ''))
+  ) STORED;
+CREATE INDEX IF NOT EXISTS idx_notes_search_vector ON public.notes USING GIN (search_vector);
+CREATE INDEX IF NOT EXISTS idx_notes_title_trgm ON public.notes USING GIN (title extensions.gin_trgm_ops);
+
+ALTER TABLE public.topics
+  ADD COLUMN IF NOT EXISTS search_vector tsvector
+  GENERATED ALWAYS AS (
+    to_tsvector('english', coalesce(name, '') || ' ' || coalesce(description, '') || ' ' || coalesce(syllabus_code, ''))
+  ) STORED;
+CREATE INDEX IF NOT EXISTS idx_topics_search_vector ON public.topics USING GIN (search_vector);
+CREATE INDEX IF NOT EXISTS idx_topics_name_trgm ON public.topics USING GIN (name extensions.gin_trgm_ops);
+
+ALTER TABLE public.source_chunks
+  ADD COLUMN IF NOT EXISTS search_vector tsvector
+  GENERATED ALWAYS AS (
+    to_tsvector('english', coalesce(heading, '') || ' ' || coalesce(subheading, '') || ' ' || coalesce(searchable_content, ''))
+  ) STORED;
+CREATE INDEX IF NOT EXISTS idx_source_chunks_search_vector ON public.source_chunks USING GIN (search_vector);
+
+CREATE OR REPLACE FUNCTION public.search_upsc_knowledge(
+  query_text TEXT,
+  max_results INT DEFAULT 20
+)
+RETURNS TABLE (
+  entity_type TEXT,
+  entity_id TEXT,
+  title TEXT,
+  snippet TEXT,
+  subject TEXT,
+  rank REAL
+)
+LANGUAGE sql
+STABLE
+SECURITY INVOKER
+SET search_path = public, extensions, pg_temp
+AS $$
+  WITH q AS (
+    SELECT
+      websearch_to_tsquery('english', coalesce(trim(query_text), '')) AS tsq,
+      coalesce(trim(query_text), '') AS raw
+  )
+  (
+    SELECT
+      'topic'::TEXT AS entity_type,
+      t.id AS entity_id,
+      t.name AS title,
+      left(coalesce(t.description, ''), 200) AS snippet,
+      coalesce(t.subject_id, '') AS subject,
+      (ts_rank(t.search_vector, q.tsq) + similarity(t.name, q.raw) * 0.5)::REAL AS rank
+    FROM public.topics t, q
+    WHERE q.raw <> ''
+      AND (t.search_vector @@ q.tsq OR t.name % q.raw)
+    ORDER BY rank DESC
+    LIMIT GREATEST(1, LEAST(max_results, 50))
+  )
+  UNION ALL
+  (
+    SELECT
+      'pyq'::TEXT AS entity_type,
+      p.id::TEXT AS entity_id,
+      (p.year::TEXT || ' — ' || p.subject)::TEXT AS title,
+      left(p.question, 220) AS snippet,
+      p.subject AS subject,
+      (ts_rank(p.search_vector, q.tsq) + similarity(p.question, q.raw) * 0.35)::REAL AS rank
+    FROM public.pyqs p, q
+    WHERE q.raw <> ''
+      AND (p.search_vector @@ q.tsq OR p.question % q.raw)
+    ORDER BY rank DESC
+    LIMIT GREATEST(1, LEAST(max_results, 50))
+  )
+  ORDER BY rank DESC
+  LIMIT GREATEST(1, LEAST(max_results, 50));
+$$;
 
 -- ============================================================================
--- SCHEMA SETUP COMPLETE (v3 — Universal Knowledge Engine Unified)
+-- SCHEMA SETUP COMPLETE (v4 — Hardened RLS + Zero-Cost FTS/Trigram Unified)
 -- ============================================================================

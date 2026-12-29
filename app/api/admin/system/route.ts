@@ -1,13 +1,16 @@
 import { NextRequest, NextResponse } from "next/server";
 import { AdminService } from "@/lib/admin/admin-service";
 import { ApiResponse } from "@/lib/core/types";
-import { SINGLE_ADMIN_CREDENTIALS } from "@/lib/core/user-context";
+import { requireAdminSession } from "@/lib/auth/server-session";
 
-export async function GET(): Promise<NextResponse<ApiResponse<{
+export async function GET(request: NextRequest): Promise<NextResponse<ApiResponse<{
   flags: any[];
   maintenance: any;
   auditLogs: any[];
 }>>> {
+  const auth = await requireAdminSession(request, "canManageSystem");
+  if (auth.response) return auth.response as NextResponse<ApiResponse<{ flags: any[]; maintenance: any; auditLogs: any[] }>>;
+
   try {
     const [flags, maintenance, auditLogs] = await Promise.all([
       AdminService.getFeatureFlags(),
@@ -29,9 +32,13 @@ export async function GET(): Promise<NextResponse<ApiResponse<{
 }
 
 export async function POST(request: NextRequest): Promise<NextResponse<ApiResponse<{ updated: boolean }>>> {
+  const auth = await requireAdminSession(request, "canManageSystem");
+  if (auth.response) return auth.response as NextResponse<ApiResponse<{ updated: boolean }>>;
+
   try {
     const body = await request.json();
-    const { action, flagId, isEnabled, maintenanceConfig, adminEmail = SINGLE_ADMIN_CREDENTIALS.email } = body;
+    const { action, flagId, isEnabled, maintenanceConfig } = body;
+    const adminEmail = auth.session.email;
 
     if (action === "TOGGLE_FLAG" && flagId !== undefined) {
       const ok = await AdminService.toggleFeatureFlag(flagId, Boolean(isEnabled), adminEmail);
@@ -55,4 +62,3 @@ export async function POST(request: NextRequest): Promise<NextResponse<ApiRespon
     );
   }
 }
-

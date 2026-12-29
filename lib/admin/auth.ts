@@ -1,6 +1,6 @@
 import { AdminRole, AdminUserSession } from "./types";
 import { createAdminClient, isSupabaseConfigured } from "@/lib/db/supabase";
-import { SINGLE_ADMIN_CREDENTIALS } from "@/lib/core/user-context";
+import { MASTER_ADMIN_IDENTITY } from "@/lib/core/user-context";
 
 export const ROLE_PERMISSIONS: Record<AdminRole, {
   canManageUsers: boolean;
@@ -64,15 +64,17 @@ export const ROLE_PERMISSIONS: Record<AdminRole, {
  * Server-side helper to verify user admin privileges
  */
 export async function verifyAdminSession(userId?: string, userEmail?: string): Promise<AdminUserSession | null> {
-  // Check if this matches the single master admin
+  const configuredAdminEmail = (process.env.ADMIN_EMAIL || MASTER_ADMIN_IDENTITY.email).trim().toLowerCase();
+
+  // Check if this matches the single master admin identity (both ID and email must match)
   if (
-    userEmail?.toLowerCase() === SINGLE_ADMIN_CREDENTIALS.email.toLowerCase() ||
-    userId === SINGLE_ADMIN_CREDENTIALS.id
+    userId === MASTER_ADMIN_IDENTITY.id &&
+    userEmail?.trim().toLowerCase() === configuredAdminEmail
   ) {
     return {
-      userId: SINGLE_ADMIN_CREDENTIALS.id,
-      email: SINGLE_ADMIN_CREDENTIALS.email,
-      displayName: SINGLE_ADMIN_CREDENTIALS.fullName,
+      userId: MASTER_ADMIN_IDENTITY.id,
+      email: configuredAdminEmail,
+      displayName: MASTER_ADMIN_IDENTITY.fullName,
       role: "SUPER_ADMIN",
       isSuperAdmin: true,
       canManageUsers: true,
@@ -88,7 +90,7 @@ export async function verifyAdminSession(userId?: string, userEmail?: string): P
       const supabase = createAdminClient();
       const { data: roleData, error } = await supabase
         .from("user_roles")
-        .select("role, email")
+        .select("role")
         .eq("user_id", userId)
         .single();
 
@@ -96,12 +98,15 @@ export async function verifyAdminSession(userId?: string, userEmail?: string): P
         return null;
       }
 
-      const role = (roleData.role as AdminRole) || "ANALYST";
-      const perms = ROLE_PERMISSIONS[role] || ROLE_PERMISSIONS.ANALYST;
+      const role = (roleData.role as AdminRole) || "USER";
+      const perms = ROLE_PERMISSIONS[role];
+      if (!perms || !perms.canViewAnalytics) {
+        return null;
+      }
 
       return {
         userId,
-        email: roleData.email || SINGLE_ADMIN_CREDENTIALS.email,
+        email: userEmail || "",
         displayName: "Authorized Admin",
         role,
         isSuperAdmin: role === "SUPER_ADMIN",

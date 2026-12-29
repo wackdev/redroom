@@ -3,6 +3,7 @@ import { getDailyCurrentAffairs } from "@/lib/current-affairs/cache";
 import { ApiResponse, WeeklyReportSummary } from "@/lib/core/types";
 import { createAdminClient } from "@/lib/db/supabase";
 import { addBroadcastToStore } from "@/lib/admin/broadcast-store";
+import { requireAdminSession, safeEqual } from "@/lib/auth/server-session";
 
 /**
  * Generates a clean, formatted 1-page Sunday PDF / Text Document
@@ -329,6 +330,11 @@ async function executeDispatch(params: {
       is_active: true,
       created_at: broadcastRecord.createdAt,
     });
+
+    // Weekly DB retention cleanup to stay well inside Supabase Free 500 MB quota
+    if (params.type === "weekly_audit") {
+      await supabase.rpc("prune_ephemeral_telemetry");
+    }
   } catch {}
 
   return {
@@ -340,10 +346,33 @@ async function executeDispatch(params: {
   };
 }
 
+function isValidCronRequest(request: NextRequest): boolean {
+  const cronSecret = process.env.CRON_SECRET?.trim();
+  if (!cronSecret) return false;
+  const authHeader = request.headers.get("authorization") || "";
+  if (!authHeader.startsWith("Bearer ")) return false;
+  return safeEqual(authHeader.slice(7).trim(), cronSecret);
+}
+
 /**
- * GET Handler for Vercel Cron Invocations (07:00 AM IST)
+ * GET Handler for Vercel Cron / Schedule Invocations (07:00 AM IST)
  */
 export async function GET(request: NextRequest): Promise<NextResponse<ApiResponse<any>>> {
+  const cronSecret = process.env.CRON_SECRET?.trim();
+  if (!cronSecret) {
+    if (process.env.NODE_ENV === "production") {
+      return NextResponse.json(
+        { success: false, error: { code: "CRON_SECRET_MISSING", message: "CRON_SECRET must be configured." } },
+        { status: 503 }
+      );
+    }
+  } else if (!isValidCronRequest(request)) {
+    return NextResponse.json(
+      { success: false, error: { code: "UNAUTHORIZED", message: "Invalid cron authorization." } },
+      { status: 401 }
+    );
+  }
+
   try {
     const { searchParams } = new URL(request.url);
     const type = searchParams.get("type") || "daily_brief";
@@ -360,11 +389,18 @@ export async function GET(request: NextRequest): Promise<NextResponse<ApiRespons
 }
 
 /**
- * POST Handler for Manual Client or Telemetry Dispatches
+ * POST Handler for Manual Admin or Authorized Cron Dispatches
  */
 export async function POST(
   request: NextRequest
 ): Promise<NextResponse<ApiResponse<{ message: string; formattedText?: string }>>> {
+  if (!isValidCronRequest(request)) {
+    const auth = await requireAdminSession(request);
+    if (auth.response) {
+      return auth.response as NextResponse<ApiResponse<{ message: string; formattedText?: string }>>;
+    }
+  }
+
   try {
     const body = await request.json().catch(() => ({}));
     const result = await executeDispatch(body);

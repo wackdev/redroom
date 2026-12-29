@@ -31,11 +31,16 @@ export default function RealtimePresenceTracker() {
       } catch {}
     };
 
-    // Initial heartbeat on route change
-    sendHeartbeat();
+    const sendIfVisible = () => {
+      if (typeof document !== "undefined" && document.hidden) return;
+      sendHeartbeat();
+    };
 
-    // 30s heartbeat interval
-    const interval = setInterval(sendHeartbeat, 30000);
+    // Initial heartbeat on route change
+    sendIfVisible();
+
+    // 3m heartbeat interval (₹0 free-tier friendly; migrate to Supabase Realtime Presence for 0 DB writes)
+    const interval = setInterval(sendIfVisible, 3 * 60 * 1000);
     return () => clearInterval(interval);
   }, [pathname]);
 

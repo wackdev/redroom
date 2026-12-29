@@ -8,29 +8,42 @@ export interface AIProviderResult {
   error?: string;
 }
 
+function isValidApiKey(val?: string): val is string {
+  if (!val) return false;
+  const trimmed = val.trim();
+  return Boolean(
+    trimmed &&
+      !trimmed.includes("fake") &&
+      !trimmed.includes("your_token") &&
+      !trimmed.includes("placeholder")
+  );
+}
+
 /**
  * Resolves the appropriate API key from environment variables for a given model provider.
  */
 function resolveApiKey(model: ModelEndpointConfig): string {
-  let key = "";
-  if (model.envKeyName && process.env[model.envKeyName]) {
-    key = process.env[model.envKeyName] || "";
-  } else if (model.provider === "huggingface") {
-    key = process.env.HF_TOKEN || process.env.HUGGINGFACE_API_KEY || "";
-  } else if (model.provider === "openrouter") {
-    key = process.env.OPENROUTER_API_KEY || "";
-  } else if (model.provider === "groq") {
-    key = process.env.GROQ_API_KEY || "";
-  } else if (model.provider === "gemini") {
-    key = process.env.GEMINI_API_KEY || process.env.GOOGLE_API_KEY || "";
-  } else {
-    key = process.env.OPENAI_API_KEY || process.env.HF_TOKEN || "";
+  if (model.envKeyName && isValidApiKey(process.env[model.envKeyName])) {
+    return process.env[model.envKeyName]!.trim();
   }
 
-  if (key && (key.includes("fake") || key.includes("your_token") || key.trim() === "")) {
-    return "";
+  if (model.provider === "huggingface") {
+    const candidate = [process.env.HF_TOKEN, process.env.HUGGINGFACE_API_KEY].find(isValidApiKey);
+    return candidate ? candidate.trim() : "";
   }
-  return key;
+  if (model.provider === "openrouter") {
+    return isValidApiKey(process.env.OPENROUTER_API_KEY) ? process.env.OPENROUTER_API_KEY!.trim() : "";
+  }
+  if (model.provider === "groq") {
+    return isValidApiKey(process.env.GROQ_API_KEY) ? process.env.GROQ_API_KEY!.trim() : "";
+  }
+  if (model.provider === "gemini") {
+    const candidate = [process.env.GEMINI_API_KEY, process.env.GOOGLE_API_KEY].find(isValidApiKey);
+    return candidate ? candidate.trim() : "";
+  }
+
+  const candidate = [process.env.OPENAI_API_KEY, process.env.HF_TOKEN].find(isValidApiKey);
+  return candidate ? candidate.trim() : "";
 }
 
 /**

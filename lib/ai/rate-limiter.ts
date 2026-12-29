@@ -20,8 +20,8 @@ interface WindowRecord {
 
 const memoryStore = new Map<string, WindowRecord>();
 
-// Cleanup stale entries every 10 minutes
-setInterval(() => {
+// Cleanup stale entries every 10 minutes without blocking process exit
+const cleanupTimer = setInterval(() => {
   const now = Date.now();
   for (const [key, record] of memoryStore.entries()) {
     record.timestamps = record.timestamps.filter((ts) => now - ts < 3600 * 1000);
@@ -30,18 +30,17 @@ setInterval(() => {
     }
   }
 }, 10 * 60 * 1000);
+if (typeof cleanupTimer === "object" && "unref" in cleanupTimer) {
+  cleanupTimer.unref();
+}
 
 /**
- * Extracts a client identifier from headers or auth cookies.
+ * Extracts a non-spoofable client identifier from IP headers or provided verified ID.
  */
 function getClientIdentifier(request: NextRequest, customId?: string): string {
   if (customId) return customId;
 
-  // 1. Check custom cadet token/header
-  const cadetHeader = request.headers.get("x-cadet-id") || request.headers.get("Authorization");
-  if (cadetHeader) return cadetHeader.slice(0, 32);
-
-  // 2. Check IP headers provided by Vercel/Cloudflare
+  // Prefer platform-provided IP headers (never trust spoofable x-cadet-id)
   const ip =
     request.headers.get("x-forwarded-for")?.split(",")[0]?.trim() ||
     request.headers.get("x-real-ip") ||

@@ -3,7 +3,7 @@
 import { useState, useEffect, useCallback } from "react";
 import Link from "next/link";
 import { AdminRole, PlatformLiveStats, ActivityEvent } from "@/lib/admin/types";
-import { UserSessionManager, SINGLE_ADMIN_CREDENTIALS } from "@/lib/core/user-context";
+import { UserSessionManager } from "@/lib/core/user-context";
 import AdminHeader from "@/components/admin/AdminHeader";
 import AdminTabsNav, { AdminTab } from "@/components/admin/AdminTabsNav";
 import CommandCenterView from "@/components/admin/CommandCenterView";
@@ -45,10 +45,29 @@ export default function AdminPage() {
   const [gateError, setGateError] = useState("");
   const [gateLoading, setGateLoading] = useState(false);
 
-  // Check admin authorization on mount
+  // Check server-verified admin authorization on mount
   useEffect(() => {
-    const isMaster = UserSessionManager.isMasterAdmin();
-    setIsAuthenticatedAdmin(isMaster);
+    let active = true;
+    (async () => {
+      try {
+        const res = await fetch("/api/auth/session", { credentials: "same-origin" });
+        const json = await res.json();
+        const role = json?.data?.user?.role;
+        const isAdmin =
+          Boolean(json?.success) &&
+          (role === "SUPER_ADMIN" ||
+            role === "ADMIN" ||
+            role === "CONTENT_ADMIN" ||
+            role === "MODERATOR" ||
+            role === "ANALYST");
+        if (active) setIsAuthenticatedAdmin(isAdmin);
+      } catch {
+        if (active) setIsAuthenticatedAdmin(false);
+      }
+    })();
+    return () => {
+      active = false;
+    };
   }, []);
 
   const handleAdminGateSubmit = async (e: React.FormEvent) => {
@@ -56,25 +75,44 @@ export default function AdminPage() {
     setGateError("");
     setGateLoading(true);
 
-    const emailTrim = gateEmail.trim().toLowerCase();
-    const passTrim = gatePassword.trim();
+    try {
+      const res = await fetch("/api/auth/login", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        credentials: "same-origin",
+        body: JSON.stringify({
+          email: gateEmail.trim().toLowerCase(),
+          password: gatePassword.trim(),
+        }),
+      });
+      const json = await res.json();
+      const user = json?.data?.user;
+      const role = user?.role;
+      const isAdmin =
+        res.ok &&
+        json?.success &&
+        (role === "SUPER_ADMIN" ||
+          role === "ADMIN" ||
+          role === "CONTENT_ADMIN" ||
+          role === "MODERATOR" ||
+          role === "ANALYST");
 
-    if (
-      emailTrim === SINGLE_ADMIN_CREDENTIALS.email.toLowerCase() &&
-      passTrim === SINGLE_ADMIN_CREDENTIALS.password
-    ) {
-      const res = await UserSessionManager.authenticateLocal(emailTrim, passTrim);
-      if (res.success) {
+      if (isAdmin && user) {
+        UserSessionManager.setActiveUser(user);
         sound.playVictory();
         setIsAuthenticatedAdmin(true);
         setGateLoading(false);
         return;
       }
-    }
 
-    sound.playWrong();
-    setGateError("Access Denied: Invalid Administrator Credentials.");
-    setGateLoading(false);
+      sound.playWrong();
+      setGateError(json?.error?.message || "Access Denied: Invalid Administrator Credentials.");
+    } catch {
+      sound.playWrong();
+      setGateError("Unable to reach authentication server.");
+    } finally {
+      setGateLoading(false);
+    }
   };
 
   const fetchLiveTelemetry = useCallback(async () => {

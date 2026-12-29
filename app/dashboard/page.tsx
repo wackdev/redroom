@@ -12,13 +12,15 @@ import {
   useCloudSync,
 } from "@/lib/sync/sync-engine";
 import { sound } from "@/lib/audio/sound-engine";
-import PomodoroStudyTracker from "@/components/PomodoroStudyTracker";
-import FutureYouSimulator from "@/components/FutureYouSimulator";
-import AIStrategistWhy from "@/components/AIStrategistWhy";
-import RevisionHeatmap from "@/components/RevisionHeatmap";
+import dynamic from "next/dynamic";
 import CadetRankBadge from "@/components/CadetRankBadge";
 import AuthGuard from "@/components/auth/AuthGuard";
 import AppUniversalHeader from "@/components/AppUniversalHeader";
+
+const PomodoroStudyTracker = dynamic(() => import("@/components/PomodoroStudyTracker"), { ssr: false });
+const FutureYouSimulator = dynamic(() => import("@/components/FutureYouSimulator"), { ssr: false });
+const AIStrategistWhy = dynamic(() => import("@/components/AIStrategistWhy"), { ssr: false });
+const RevisionHeatmap = dynamic(() => import("@/components/RevisionHeatmap"), { ssr: false });
 import { UserSessionManager } from "@/lib/core/user-context";
 import { dexieDb } from "@/lib/db/dexie";
 import { calculateExamReadiness, ReadinessScoreResult } from "@/lib/brain/scoring/readiness-engine";

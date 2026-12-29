@@ -97,7 +97,7 @@ graph TD
 ---
 
 ### 6. 🌌 3D Possibility Core & Simulation Reality Labs ([`/3d-zone`](app/3d-zone/page.tsx))
-- 10 interactive Three.js 3D spatial simulations including:
+- Interactive HTML5 2D Canvas visual simulations including:
   - **The Possibility Core**: 60fps kinetic particle universe linking all 10 preparation sectors.
   - **3D Earth GIS Globe**: Tectonic plates, ocean currents, and maritime straits.
   - **History 3D Time Tunnel**: Visual journey from Indus Valley Civilization to 1947.
@@ -109,11 +109,11 @@ graph TD
 
 | Layer | Technologies Used |
 | :--- | :--- |
-| **Frontend Framework** | [Next.js 16.3.1](https://nextjs.org/) (App Router, Turbopack, React 19) |
+| **Frontend Framework** | [Next.js 16.3.1](https://nextjs.org/) (App Router, Webpack/Turbopack, React 19) |
 | **Styling & HUD** | [TailwindCSS v4](https://tailwindcss.com/), Custom Glassmorphism, Luxury Dark Theme |
 | **Database & Persistence** | [Supabase](https://supabase.com/) (PostgreSQL with Row Level Security), [Dexie.js](https://dexie.org/) (Client IndexedDB Cache) |
 | **Real-Time Sync** | HTML5 `BroadcastChannel` API, Custom Window Events, 20s Background Heartbeat |
-| **3D Graphics & Audio** | [Three.js](https://threejs.org/), Web Audio API Custom Sound Synthesis Engine |
+| **Canvas Graphics & Audio** | HTML5 2D Canvas, Web Audio API Custom Sound Synthesis Engine |
 | **Speech & Dictation** | Web Speech API (SpeechRecognition + SpeechSynthesis) |
 | **Bot & Webhooks** | Telegram Bot API Webhook Handler |
 
@@ -171,11 +171,13 @@ npm run build
 
 ---
 
-## 🛡️ Super Administrator Credentials
+## 🛡️ Super Administrator Configuration
 
-- **Email:** `whynotupsc@wacky.com`
-- **Password:** `wacky@0808`
-- **Role:** `SUPER_ADMIN` (Full access to `/admin`, broadcast dispatchers, and live telemetry)
+Administrator login is verified strictly server-side using environment variables (no hardcoded credentials exist in source code). Configure these in `.env.local` or your deployment platform:
+
+- **`ADMIN_EMAIL`** — Master administrator email address
+- **`ADMIN_PASSWORD`** — Strong server-side password for the master administrator account
+- **`SESSION_SECRET`** — Random 32+ character secret used to HMAC-sign `HttpOnly` session cookies
 
 ---
 

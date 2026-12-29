@@ -2,9 +2,14 @@ import { NextRequest, NextResponse } from "next/server";
 import { AdminService } from "@/lib/admin/admin-service";
 import { ApiResponse } from "@/lib/core/types";
 import { UserAdminSummary } from "@/lib/admin/types";
-import { SINGLE_ADMIN_CREDENTIALS } from "@/lib/core/user-context";
+import { requireAdminSession } from "@/lib/auth/server-session";
 
-export async function GET(request: NextRequest): Promise<NextResponse<ApiResponse<UserAdminSummary[]>>> {
+export async function GET(
+  request: NextRequest
+): Promise<NextResponse<ApiResponse<UserAdminSummary[]>>> {
+  const auth = await requireAdminSession(request, "canManageUsers");
+  if (auth.response) return auth.response as NextResponse<ApiResponse<UserAdminSummary[]>>;
+
   try {
     const { searchParams } = new URL(request.url);
     const query = searchParams.get("query") || undefined;
@@ -22,6 +27,9 @@ export async function GET(request: NextRequest): Promise<NextResponse<ApiRespons
 }
 
 export async function POST(request: NextRequest): Promise<NextResponse<ApiResponse<any>>> {
+  const auth = await requireAdminSession(request, "canManageUsers");
+  if (auth.response) return auth.response as NextResponse<ApiResponse<any>>;
+
   try {
     const body = await request.json();
     const {
@@ -33,8 +41,8 @@ export async function POST(request: NextRequest): Promise<NextResponse<ApiRespon
       role,
       targetYear,
       dailyGoalHours,
-      adminEmail = SINGLE_ADMIN_CREDENTIALS.email,
     } = body;
+    const adminEmail = auth.session.email;
 
     if (!action) {
       return NextResponse.json(

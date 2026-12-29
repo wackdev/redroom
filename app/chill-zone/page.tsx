@@ -9,13 +9,21 @@ import ChillZoneHero from "@/features/chill-zone/components/ChillZoneHero";
 import GamePortalCard from "@/features/chill-zone/components/GamePortalCard";
 import ChillLeaderboard from "@/features/chill-zone/components/ChillLeaderboard";
 import ChillStatsModal from "@/features/chill-zone/components/ChillStatsModal";
-import WhyNotReact from "@/features/chill-zone/games/react/WhyNotReact";
-import MemoryVault from "@/features/chill-zone/games/memory-vault/MemoryVault";
-import FocusFlow from "@/features/chill-zone/games/focus-flow/FocusFlow";
-import QuickDuel from "@/features/chill-zone/games/quick-duel/QuickDuel";
-import WordRush from "@/features/chill-zone/games/word-rush/WordRush";
-import BlinkGame from "@/features/chill-zone/games/blink/BlinkGame";
-import MultiplayerBattleArena from "@/components/chill-zone/MultiplayerBattleArena";
+import dynamic from "next/dynamic";
+
+const GameLoader = () => (
+  <div className="flex items-center justify-center min-h-[300px] rounded-2xl border border-[#D8A63A]/20 bg-black/40 text-sm text-[#D8A63A]/80 animate-pulse">
+    Loading game arena...
+  </div>
+);
+
+const WhyNotReact = dynamic(() => import("@/features/chill-zone/games/react/WhyNotReact"), { ssr: false, loading: GameLoader });
+const MemoryVault = dynamic(() => import("@/features/chill-zone/games/memory-vault/MemoryVault"), { ssr: false, loading: GameLoader });
+const FocusFlow = dynamic(() => import("@/features/chill-zone/games/focus-flow/FocusFlow"), { ssr: false, loading: GameLoader });
+const QuickDuel = dynamic(() => import("@/features/chill-zone/games/quick-duel/QuickDuel"), { ssr: false, loading: GameLoader });
+const WordRush = dynamic(() => import("@/features/chill-zone/games/word-rush/WordRush"), { ssr: false, loading: GameLoader });
+const BlinkGame = dynamic(() => import("@/features/chill-zone/games/blink/BlinkGame"), { ssr: false, loading: GameLoader });
+const MultiplayerBattleArena = dynamic(() => import("@/components/chill-zone/MultiplayerBattleArena"), { ssr: false, loading: GameLoader });
 import { sound } from "@/lib/audio/sound-engine";
 import AuthGuard from "@/components/auth/AuthGuard";
 import AppUniversalHeader from "@/components/AppUniversalHeader";

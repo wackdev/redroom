@@ -130,19 +130,11 @@ export async function pushStateToCloud(): Promise<boolean> {
     const revisionItems = revisionRaw ? JSON.parse(revisionRaw) : [];
     const pyqProgress = pyqRaw ? JSON.parse(pyqRaw) : [];
 
-    const headers: Record<string, string> = { "Content-Type": "application/json" };
-    if (activeUser?.id) {
-      headers["x-cadet-id"] = activeUser.id;
-    }
-    if (activeUser?.email) {
-      headers["x-cadet-email"] = activeUser.email;
-    }
-
     const res = await fetch("/api/sync", {
       method: "POST",
-      headers,
+      headers: { "Content-Type": "application/json" },
+      credentials: "same-origin",
       body: JSON.stringify({
-        userId: activeUser?.id,
         plans,
         notes,
         testResults,
@@ -171,14 +163,8 @@ export async function pullStateFromCloud(): Promise<boolean> {
   if (typeof window === "undefined") return false;
 
   try {
-    const activeUser = UserSessionManager.getActiveUser();
-    const headers: Record<string, string> = {};
-    if (activeUser?.id) {
-      headers["x-cadet-id"] = activeUser.id;
-    }
-
-    const res = await fetch(`/api/sync${activeUser?.id ? `?userId=${encodeURIComponent(activeUser.id)}` : ""}`, {
-      headers,
+    const res = await fetch("/api/sync", {
+      credentials: "same-origin",
     });
     const json = await res.json();
 
@@ -257,10 +243,11 @@ export function useCloudSync() {
       void performFullSync();
     }, 50);
 
-    // 20s High-frequency background sync
+    // 60s background sync check when tab is visible (mutations & reconnects still flush immediately)
     const intervalId = setInterval(() => {
+      if (typeof document !== "undefined" && document.hidden) return;
       void pushStateToCloud();
-    }, 20000);
+    }, 60 * 1000);
 
     // Sync on tab focus / visibility return
     const handleVisibility = () => {

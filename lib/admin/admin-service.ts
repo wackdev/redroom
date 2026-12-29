@@ -9,7 +9,7 @@ import {
   AdminRole,
 } from "./types";
 import { createAdminClient, isSupabaseConfigured } from "@/lib/db/supabase";
-import { UserSessionManager, CadetProfile, SINGLE_ADMIN_CREDENTIALS } from "@/lib/core/user-context";
+import { UserSessionManager, CadetProfile, MASTER_ADMIN_IDENTITY } from "@/lib/core/user-context";
 
 // In-Memory Fallback Stores
 let auditLogsStore: AdminAuditRecord[] = [];
@@ -185,7 +185,7 @@ export class AdminService {
     const newRecord: AdminAuditRecord = {
       id: `audit_${Date.now()}_${Math.random().toString(36).substring(2, 6)}`,
       ...record,
-      adminEmail: record.adminEmail || SINGLE_ADMIN_CREDENTIALS.email,
+      adminEmail: record.adminEmail || MASTER_ADMIN_IDENTITY.email,
       timestamp: new Date().toISOString(),
     };
 
@@ -196,7 +196,7 @@ export class AdminService {
         const supabase = createAdminClient();
         await supabase.from("admin_audit_logs").insert({
           admin_id: record.adminId || null,
-          admin_email: record.adminEmail || SINGLE_ADMIN_CREDENTIALS.email,
+          admin_email: record.adminEmail || MASTER_ADMIN_IDENTITY.email,
           admin_role: record.adminRole,
           action: record.action,
           target_type: record.targetType,
@@ -224,7 +224,7 @@ export class AdminService {
           return data.map((d) => ({
             id: d.id,
             adminId: d.admin_id || "admin",
-            adminEmail: d.admin_email || SINGLE_ADMIN_CREDENTIALS.email,
+            adminEmail: d.admin_email || MASTER_ADMIN_IDENTITY.email,
             adminRole: d.admin_role as any,
             action: d.action,
             targetType: d.target_type as any,
@@ -253,9 +253,9 @@ export class AdminService {
 
     // Master Admin Base
     const masterAdmin: UserAdminSummary = {
-      id: SINGLE_ADMIN_CREDENTIALS.id,
-      email: SINGLE_ADMIN_CREDENTIALS.email,
-      fullName: SINGLE_ADMIN_CREDENTIALS.fullName,
+      id: MASTER_ADMIN_IDENTITY.id,
+      email: MASTER_ADMIN_IDENTITY.email,
+      fullName: MASTER_ADMIN_IDENTITY.fullName,
       role: "SUPER_ADMIN",
       accountStatus: "ACTIVE",
       joinedAt: "2026-01-01",
@@ -471,7 +471,7 @@ export class AdminService {
       // 4. Audit Log
       await this.logAuditAction({
         adminId: "admin_acting",
-        adminEmail: adminEmail || SINGLE_ADMIN_CREDENTIALS.email,
+        adminEmail: adminEmail || MASTER_ADMIN_IDENTITY.email,
         adminRole: "SUPER_ADMIN",
         action: "CREATE_CADET_USER",
         targetType: "USER",
@@ -550,7 +550,7 @@ export class AdminService {
       // 4. Audit Log
       await this.logAuditAction({
         adminId: "admin_acting",
-        adminEmail: adminEmail || SINGLE_ADMIN_CREDENTIALS.email,
+        adminEmail: adminEmail || MASTER_ADMIN_IDENTITY.email,
         adminRole: "SUPER_ADMIN",
         action: "UPDATE_CADET_ACCOUNT",
         targetType: "USER",
@@ -583,7 +583,7 @@ export class AdminService {
 
       await this.logAuditAction({
         adminId: "admin_acting",
-        adminEmail: adminEmail || SINGLE_ADMIN_CREDENTIALS.email,
+        adminEmail: adminEmail || MASTER_ADMIN_IDENTITY.email,
         adminRole: "SUPER_ADMIN",
         action: "DELETE_CADET_PERMANENT",
         targetType: "USER",
@@ -598,11 +598,11 @@ export class AdminService {
     }
   }
 
-  public static async updateUserRole(userId: string, newRole: AdminRole, adminEmail: string = SINGLE_ADMIN_CREDENTIALS.email): Promise<boolean> {
+  public static async updateUserRole(userId: string, newRole: AdminRole, adminEmail: string = MASTER_ADMIN_IDENTITY.email): Promise<boolean> {
     return (await this.updateUser({ userId, role: newRole, adminEmail })).success;
   }
 
-  public static async toggleUserSuspension(userId: string, adminEmail: string = SINGLE_ADMIN_CREDENTIALS.email): Promise<boolean> {
+  public static async toggleUserSuspension(userId: string, adminEmail: string = MASTER_ADMIN_IDENTITY.email): Promise<boolean> {
     if (isSupabaseConfigured()) {
       try {
         const supabase = createAdminClient();

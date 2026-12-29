@@ -6,10 +6,12 @@ import { sound } from "@/lib/audio/sound-engine";
 import { mutateWithOutbox, dexieDb } from "@/lib/db/dexie";
 import rawCsatQuestions from "@/data/csat-questions.json";
 import { getCompleteCSATQuestionBank, CSATQuestionItem } from "@/lib/csat/csat-bank";
-import SyllogismVennVisualizer from "@/components/SyllogismVennVisualizer";
-import CSATSpeedMathTrainer from "@/components/CSATSpeedMathTrainer";
+import dynamic from "next/dynamic";
 import AuthGuard from "@/components/auth/AuthGuard";
 import AppUniversalHeader from "@/components/AppUniversalHeader";
+
+const SyllogismVennVisualizer = dynamic(() => import("@/components/SyllogismVennVisualizer"), { ssr: false });
+const CSATSpeedMathTrainer = dynamic(() => import("@/components/CSATSpeedMathTrainer"), { ssr: false });
 
 type CSATQuestion = CSATQuestionItem;
 

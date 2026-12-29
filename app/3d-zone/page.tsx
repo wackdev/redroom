@@ -3,21 +3,28 @@
 import { useState, useEffect, Suspense } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
 import Link from "next/link";
+import dynamic from "next/dynamic";
 import { sound } from "@/lib/audio/sound-engine";
 import AuthGuard from "@/components/auth/AuthGuard";
 import AppUniversalHeader from "@/components/AppUniversalHeader";
 
-// 3D & Spatial Simulators
-import GeographyGlobe3D from "@/components/GeographyGlobe3D";
-import HistoryTimeTunnel from "@/components/HistoryTimeTunnel";
-import ArtCultureMuseum3D from "@/components/ArtCultureMuseum3D";
-import ConstitutionalAtlas from "@/components/ConstitutionalAtlas";
-import SpatialMapTrainer from "@/components/SpatialMapTrainer";
-import SyllabusNeuralMindmap from "@/components/SyllabusNeuralMindmap";
-import UniverseCommandCenter from "@/components/UniverseCommandCenter";
-import MnemonicIndexVault from "@/components/MnemonicIndexVault";
-import PredictiveForecastEngine from "@/components/PredictiveForecastEngine";
-import PrelimsEliminationLab from "@/components/PrelimsEliminationLab";
+const LabLoadingFallback = () => (
+  <div className="flex items-center justify-center min-h-[420px] rounded-2xl border border-[#D8A63A]/20 bg-black/40 text-sm text-[#D8A63A]/80 animate-pulse">
+    Loading interactive simulation lab...
+  </div>
+);
+
+// Lazily loaded 3D & Spatial Simulators (split out of initial /3d-zone bundle)
+const GeographyGlobe3D = dynamic(() => import("@/components/GeographyGlobe3D"), { ssr: false, loading: LabLoadingFallback });
+const HistoryTimeTunnel = dynamic(() => import("@/components/HistoryTimeTunnel"), { ssr: false, loading: LabLoadingFallback });
+const ArtCultureMuseum3D = dynamic(() => import("@/components/ArtCultureMuseum3D"), { ssr: false, loading: LabLoadingFallback });
+const ConstitutionalAtlas = dynamic(() => import("@/components/ConstitutionalAtlas"), { ssr: false, loading: LabLoadingFallback });
+const SpatialMapTrainer = dynamic(() => import("@/components/SpatialMapTrainer"), { ssr: false, loading: LabLoadingFallback });
+const SyllabusNeuralMindmap = dynamic(() => import("@/components/SyllabusNeuralMindmap"), { ssr: false, loading: LabLoadingFallback });
+const UniverseCommandCenter = dynamic(() => import("@/components/UniverseCommandCenter"), { ssr: false, loading: LabLoadingFallback });
+const MnemonicIndexVault = dynamic(() => import("@/components/MnemonicIndexVault"), { ssr: false, loading: LabLoadingFallback });
+const PredictiveForecastEngine = dynamic(() => import("@/components/PredictiveForecastEngine"), { ssr: false, loading: LabLoadingFallback });
+const PrelimsEliminationLab = dynamic(() => import("@/components/PrelimsEliminationLab"), { ssr: false, loading: LabLoadingFallback });
 
 export type LabCategory = "all" | "geography" | "history" | "polity" | "strategy";
 

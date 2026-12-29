@@ -2,13 +2,14 @@ import { NextRequest, NextResponse } from "next/server";
 import { updateStudentTopicProgress } from "@/lib/knowledge/knowledge-engine";
 import { ApiResponse } from "@/lib/core/types";
 import { StudentTopicProgress } from "@/lib/knowledge/types";
+import { getServerSession } from "@/lib/auth/server-session";
 
 export async function POST(
   request: NextRequest
 ): Promise<NextResponse<ApiResponse<StudentTopicProgress>>> {
   try {
     const body = await request.json();
-    const { userId = "guest-cadet", topicId, status, timeSpentSeconds = 0, pyqsAttempted = 0, pyqsCorrect = 0 } = body;
+    const { topicId, status, timeSpentSeconds = 0, pyqsAttempted = 0, pyqsCorrect = 0 } = body;
 
     if (!topicId) {
       return NextResponse.json(
@@ -22,6 +23,10 @@ export async function POST(
         { status: 400 }
       );
     }
+
+    // Never trust arbitrary client-supplied userId; scope to verified session or guest-cadet
+    const sessionUser = await getServerSession(request);
+    const userId = sessionUser?.id || "guest-cadet";
 
     const updated = updateStudentTopicProgress(userId, topicId, {
       status,

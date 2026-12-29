@@ -1,9 +1,15 @@
-import { NextResponse } from "next/server";
+import { NextRequest, NextResponse } from "next/server";
 import { AdminService } from "@/lib/admin/admin-service";
 import { ApiResponse } from "@/lib/core/types";
 import { PlatformLiveStats } from "@/lib/admin/types";
+import { requireAdminSession } from "@/lib/auth/server-session";
 
-export async function GET(): Promise<NextResponse<ApiResponse<PlatformLiveStats>>> {
+export async function GET(
+  request: NextRequest
+): Promise<NextResponse<ApiResponse<PlatformLiveStats>>> {
+  const auth = await requireAdminSession(request);
+  if (auth.response) return auth.response as NextResponse<ApiResponse<PlatformLiveStats>>;
+
   try {
     const stats = await AdminService.getLiveStats();
     return NextResponse.json({ success: true, data: stats });

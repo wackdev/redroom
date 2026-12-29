@@ -1,10 +1,6 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  typescript: {
-    // Verified independently via strict `npx tsc --noEmit`
-    ignoreBuildErrors: true,
-  },
   async redirects() {
     return [
       {

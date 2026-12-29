@@ -3,6 +3,11 @@ import { getTopicUnifiedView } from "@/lib/knowledge/knowledge-engine";
 import { ApiResponse } from "@/lib/core/types";
 import { TopicUnifiedView } from "@/lib/knowledge/types";
 
+const PUBLIC_TOPIC_CACHE_HEADERS = {
+  "Vercel-CDN-Cache-Control": "public, s-maxage=3600, stale-while-revalidate=86400",
+  "Cache-Control": "public, max-age=300, stale-while-revalidate=3600",
+};
+
 export async function GET(
   request: NextRequest,
   context: { params: Promise<{ slug: string }> }
@@ -10,7 +15,8 @@ export async function GET(
   try {
     const { slug } = await context.params;
     const { searchParams } = new URL(request.url);
-    const userId = searchParams.get("userId") || "guest-cadet";
+    const customUserId = searchParams.get("userId");
+    const userId = customUserId || "guest-cadet";
 
     const unifiedView = getTopicUnifiedView(slug, userId);
 
@@ -27,10 +33,13 @@ export async function GET(
       );
     }
 
-    return NextResponse.json({
-      success: true,
-      data: unifiedView,
-    });
+    return NextResponse.json(
+      {
+        success: true,
+        data: unifiedView,
+      },
+      { headers: customUserId ? { "Cache-Control": "private, no-store" } : PUBLIC_TOPIC_CACHE_HEADERS }
+    );
   } catch (error: unknown) {
     const message = error instanceof Error ? error.message : "Failed to load unified topic view";
     return NextResponse.json(

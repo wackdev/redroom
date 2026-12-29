@@ -3,7 +3,7 @@
 import { useState, Suspense } from "react";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
-import { UserSessionManager, CadetProfile, SINGLE_ADMIN_CREDENTIALS } from "@/lib/core/user-context";
+import { UserSessionManager, CadetProfile } from "@/lib/core/user-context";
 import { sound } from "@/lib/audio/sound-engine";
 
 function LoginFormContent() {
@@ -55,24 +55,7 @@ function LoginFormContent() {
     sound.playHover();
 
     try {
-      // 1. Direct Single Master Admin Login
-      if (
-        emailTrimmed === SINGLE_ADMIN_CREDENTIALS.email.toLowerCase() &&
-        passTrimmed === SINGLE_ADMIN_CREDENTIALS.password
-      ) {
-        const authResult = await UserSessionManager.authenticateLocal(emailTrimmed, passTrimmed);
-        if (authResult.success && authResult.user) {
-          UserSessionManager.setActiveUser(authResult.user);
-          sound.playVictory();
-          setSuccessMsg("Administrator verified. Entering Command Center...");
-          setTimeout(() => {
-            router.push(redirectTarget === "/dashboard" ? "/admin" : redirectTarget);
-          }, 400);
-          return;
-        }
-      }
-
-      // 2. Call Server Auth API
+      // 1. Call Server Auth API
       const endpoint = authMode === "signin" ? "/api/auth/login" : "/api/auth/register";
       const payload =
         authMode === "signin"
@@ -88,6 +71,7 @@ function LoginFormContent() {
       const res = await fetch(endpoint, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
+        credentials: "same-origin",
         body: JSON.stringify(payload),
       });
 
@@ -97,6 +81,14 @@ function LoginFormContent() {
         const cadet: CadetProfile = json.data.user;
         UserSessionManager.setActiveUser(cadet);
         sound.playVictory();
+
+        if (cadet.role === "SUPER_ADMIN" || cadet.role === "ADMIN") {
+          setSuccessMsg("Administrator verified. Entering Command Center...");
+          setTimeout(() => {
+            router.push(redirectTarget === "/dashboard" ? "/admin" : redirectTarget);
+          }, 400);
+          return;
+        }
 
         if (authMode === "signup") {
           setSuccessMsg("Cadet profile initialized! Directing to command console...");
@@ -110,7 +102,13 @@ function LoginFormContent() {
         return;
       }
 
-      // 3. Fallback: Local Client Authentication
+      // Do not fall back to local profiles on explicit auth/conflict/config rejections
+      if (res.status === 401 || res.status === 403 || res.status === 409 || res.status === 503) {
+        setError(json.error?.message || "Authentication failed. Please verify credentials.");
+        return;
+      }
+
+      // 2. Fallback: Local Client Authentication (only when account not found in cloud / offline)
       if (authMode === "signin") {
         const localAuth = await UserSessionManager.authenticateLocal(emailTrimmed, passTrimmed);
         if (localAuth.success && localAuth.user) {

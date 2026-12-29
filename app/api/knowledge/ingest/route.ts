@@ -3,10 +3,16 @@ import { ingestSourceIntoEngine } from "@/lib/knowledge/knowledge-engine";
 import { extractKnowledgeEntities, classifyChunkType, generateChunkKeywords } from "@/lib/knowledge/semantic-chunker";
 import { ApiResponse } from "@/lib/core/types";
 import { KnowledgeSource, SourceChunk } from "@/lib/knowledge/types";
+import { requireAdminSession } from "@/lib/auth/server-session";
 
 export async function POST(
   request: NextRequest
 ): Promise<NextResponse<ApiResponse<{ source: KnowledgeSource; chunksCreated: number }>>> {
+  const auth = await requireAdminSession(request, "canManageContent");
+  if (auth.response) {
+    return auth.response as NextResponse<ApiResponse<{ source: KnowledgeSource; chunksCreated: number }>>;
+  }
+
   try {
     const body = await request.json();
     const {

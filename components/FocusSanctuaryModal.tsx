@@ -12,8 +12,8 @@ const FOCUS_TIMER_PERSIST_KEY = "whynotupsc_focus_sanctuary_timer";
 
 type SoundscapeType = "none" | "alpha_waves" | "rain" | "brown_noise";
 
-export default function FocusSanctuaryModal() {
-  const [isOpen, setIsOpen] = useState(false);
+export default function FocusSanctuaryModal({ defaultOpen = false }: { defaultOpen?: boolean } = {}) {
+  const [isOpen, setIsOpen] = useState(defaultOpen);
   const [targetMinutes, setTargetMinutes] = useState(25);
   const [secondsRemaining, setSecondsRemaining] = useState(25 * 60);
   const [isRunning, setIsRunning] = useState(false);

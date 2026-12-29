@@ -13,6 +13,8 @@ import { runQuotesEngineTests } from "../../tests/quotes-engine.test";
 import { runModernHistoryEngineTests } from "../../tests/modern-history-engine.test";
 import { runEconomicsEngineTests } from "../../tests/economics-engine.test";
 import { runPrelimsTaxonomyTests } from "../../tests/pyq-taxonomy.test";
+import { runServerSessionTests } from "../../tests/server-session.test";
+import { runRateLimiterTests } from "../../tests/rate-limiter.test";
 
 async function runAllSuites() {
   console.log("=================================================");
@@ -34,6 +36,8 @@ async function runAllSuites() {
     { name: "Modern Indian History (1498–1947) Master Engine", fn: runModernHistoryEngineTests },
     { name: "Indian Economy & Macroeconomics Master Engine", fn: runEconomicsEngineTests },
     { name: "UPSC Prelims 126-Chapter Taxonomy & PDF Ingestion Engine", fn: runPrelimsTaxonomyTests },
+    { name: "Server Session Signing & Timing-Safe Auth Engine", fn: runServerSessionTests },
+    { name: "Sliding-Window Rate Limiter & Header Spoofing Guard", fn: runRateLimiterTests },
   ];
 
   for (const suite of suites) {

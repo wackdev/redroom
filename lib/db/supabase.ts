@@ -56,10 +56,14 @@ export function getBrowserClient(): SupabaseClient {
 }
 
 /**
- * Creates a server-side administrative client with service-role permissions if available.
+ * Creates a server-side administrative client with service-role permissions.
+ * Throws if SUPABASE_SERVICE_ROLE_KEY is missing so callers never silently downgrade to anon key.
  */
 export function createAdminClient(): SupabaseClient {
-  const serviceKey = process.env.SUPABASE_SERVICE_ROLE_KEY || getSupabaseAnonKey();
+  const serviceKey = process.env.SUPABASE_SERVICE_ROLE_KEY?.trim();
+  if (!serviceKey || serviceKey.includes("placeholder")) {
+    throw new Error("SUPABASE_SERVICE_ROLE_KEY is required for server admin database operations.");
+  }
   return createSupabaseJsClient(getSupabaseUrl(), serviceKey, {
     auth: {
       persistSession: false,
