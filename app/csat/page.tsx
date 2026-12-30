@@ -239,7 +239,7 @@ export default function CSATMatrixArena() {
 
 
   return (
-    <AuthGuard>
+    <AuthGuard allowGuest>
       <main className="relative flex min-h-screen w-full flex-col bg-[#050505] text-[#F5F5F5] font-sans selection:bg-[#D8A63A] selection:text-black">
         {/* UNIVERSAL LUXURY HUD HEADER */}
         <AppUniversalHeader moduleName="CSAT Speed & Logic" moduleBadge="PAPER-II MATRIX" />

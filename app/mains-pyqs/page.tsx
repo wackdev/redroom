@@ -534,7 +534,7 @@ export default function MainsPYQCommandCenter() {
   ).padStart(2, "0")}`;
 
   return (
-    <AuthGuard>
+    <AuthGuard allowGuest>
       <main className="min-h-screen bg-[#07040e] text-white">
         {/* UNIVERSAL LUXURY HUD HEADER */}
         <AppUniversalHeader moduleName="Mains Answer Lab" moduleBadge="GS 1-4 & ESSAY" />

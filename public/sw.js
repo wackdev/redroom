@@ -1,14 +1,16 @@
 /**
- * WHYNOTUPSC / REDROOM — TACTICAL OFFLINE SERVICE WORKER (PWA)
+ * WHYNOTUPSC — OFFLINE-FIRST SERVICE WORKER (PWA v6)
  * Strategy:
- * 1. Cache-First for static assets (JS, CSS, fonts, icons)
- * 2. Stale-While-Revalidate for app routes & navigation
- * 3. Network-Only for /api/* requests with Dexie outbox handling offline fallback
- * 4. Periodic Background Sync (Morning Editorial Downloads & Spaced Repetition Scheduling)
- * 5. Native Push Notifications & Interactive Action Handlers
+ * 1. Network-first with offline fallback for HTML navigation
+ * 2. Cache-first for immutable hashed bundles & static datasets
+ * 3. Selective Stale-While-Revalidate for public GET /api/pyq?subject=... (library/airplane mode)
+ * 4. Network-only for all other /api/*, /admin, /login routes
+ * 5. Explicit CACHE_SUBJECT_PYQS message handler for 1-click subject offline download
+ * 6. Periodic background sync & push notifications (zero broken /favicon.ico refs)
  */
 
-const CACHE_NAME = "redroom-pwa-v5";
+const CACHE_NAME = "whynotupsc-pwa-v6";
+const PYQ_DATA_CACHE = "whynotupsc-pyq-offline-v1";
 
 const CORE_ASSETS = [
   "/",
@@ -20,41 +22,79 @@ const CORE_ASSETS = [
   "/revision",
   "/notes",
   "/tests",
-  "/performance",
   "/current-affairs",
-  "/assistant",
-  "/chill-zone",
   "/manifest.json",
-  "/favicon.ico",
   "/icon-192.png",
   "/icon-512.png",
 ];
 
-// 1. Install Event: Pre-cache core tactical routes
+// 1. Install Event: Pre-cache core study routes (resilient per-item)
 self.addEventListener("install", (event) => {
   event.waitUntil(
-    caches.open(CACHE_NAME).then((cache) => {
-      return cache.addAll(CORE_ASSETS).catch((err) => {
-        console.warn("[Service Worker] Pre-caching partial warning:", err);
-      });
+    caches.open(CACHE_NAME).then(async (cache) => {
+      await Promise.allSettled(
+        CORE_ASSETS.map((url) =>
+          cache.add(url).catch((err) => {
+            console.warn("[SW] Skipped pre-cache asset:", url, err);
+          })
+        )
+      );
     })
   );
   self.skipWaiting();
 });
 
-// 2. Activate Event: Clean up stale caches
+// 2. Activate Event: Clean up stale caches while preserving offline PYQ cache
 self.addEventListener("activate", (event) => {
   event.waitUntil(
-    caches.keys().then((keys) => {
-      return Promise.all(
-        keys.filter((key) => key !== CACHE_NAME).map((key) => caches.delete(key))
-      );
-    })
+    caches.keys().then((keys) =>
+      Promise.all(
+        keys
+          .filter((key) => key !== CACHE_NAME && key !== PYQ_DATA_CACHE)
+          .map((key) => caches.delete(key))
+      )
+    )
   );
   self.clients.claim();
 });
 
-// 3. Fetch Event: Network-first for HTML, cache-first for immutable/data assets, never cache API/admin/auth
+// 3. Explicit client messages (e.g., save active subject PYQs for offline study)
+self.addEventListener("message", (event) => {
+  const data = event.data;
+  if (!data || typeof data !== "object") return;
+
+  if (data.type === "CACHE_SUBJECT_PYQS" && typeof data.subject === "string" && data.subject.trim()) {
+    const subjectUrl = `/api/pyq?subject=${encodeURIComponent(data.subject.trim())}`;
+    event.waitUntil(
+      (async () => {
+        try {
+          const res = await fetch(subjectUrl);
+          if (res.ok) {
+            const cache = await caches.open(PYQ_DATA_CACHE);
+            await cache.put(subjectUrl, res.clone());
+            if (event.source && "postMessage" in event.source) {
+              event.source.postMessage({
+                type: "SUBJECT_PYQS_CACHED",
+                subject: data.subject.trim(),
+                ok: true,
+              });
+            }
+          }
+        } catch {
+          if (event.source && "postMessage" in event.source) {
+            event.source.postMessage({
+              type: "SUBJECT_PYQS_CACHED",
+              subject: data.subject.trim(),
+              ok: false,
+            });
+          }
+        }
+      })()
+    );
+  }
+});
+
+// 4. Fetch Event
 self.addEventListener("fetch", (event) => {
   const { request } = event;
   if (request.method !== "GET") return;
@@ -62,12 +102,36 @@ self.addEventListener("fetch", (event) => {
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
 
-  // Never cache API routes, admin panels, or login flows
+  // Never cache admin, login, or auth flows
   if (
-    url.pathname.startsWith("/api/") ||
     url.pathname.startsWith("/admin") ||
-    url.pathname.startsWith("/login")
+    url.pathname.startsWith("/login") ||
+    url.pathname.startsWith("/auth")
   ) {
+    return;
+  }
+
+  // Selective offline caching for public subject-filtered PYQ bank
+  if (url.pathname === "/api/pyq" && url.searchParams.has("subject") && !url.searchParams.has("random")) {
+    event.respondWith(
+      caches.open(PYQ_DATA_CACHE).then(async (cache) => {
+        const cached = await cache.match(request);
+        const networkPromise = fetch(request)
+          .then((res) => {
+            if (res && res.ok) {
+              cache.put(request, res.clone());
+            }
+            return res;
+          })
+          .catch(() => cached);
+        return cached || networkPromise;
+      })
+    );
+    return;
+  }
+
+  // All other API routes stay network-only (Dexie outbox handles offline mutations)
+  if (url.pathname.startsWith("/api/")) {
     return;
   }
 
@@ -85,14 +149,13 @@ self.addEventListener("fetch", (event) => {
         .catch(async () => {
           const cachedResponse = await caches.match(request);
           if (cachedResponse) return cachedResponse;
-          const dashboardFallback = await caches.match("/dashboard");
-          return dashboardFallback || caches.match("/");
+          return (await caches.match("/pyqs")) || (await caches.match("/dashboard")) || caches.match("/");
         })
     );
     return;
   }
 
-  // Immutable hashed bundles & static datasets: Cache-first (saves Vercel Fast Data Transfer)
+  // Immutable hashed bundles & static datasets: Cache-first
   if (
     url.pathname.startsWith("/_next/static/") ||
     (url.pathname.startsWith("/data/") && url.pathname.endsWith(".json"))
@@ -112,12 +175,11 @@ self.addEventListener("fetch", (event) => {
     return;
   }
 
-  // Other static assets (CSS, JS, Fonts, Images, manifest): Stale-While-Revalidate
+  // Other static assets: Stale-While-Revalidate
   if (
     url.pathname.endsWith(".js") ||
     url.pathname.endsWith(".css") ||
     url.pathname.endsWith(".svg") ||
-    url.pathname.endsWith(".ico") ||
     url.pathname.endsWith(".png") ||
     url.pathname.endsWith(".woff2") ||
     url.pathname.endsWith(".json")
@@ -133,21 +195,18 @@ self.addEventListener("fetch", (event) => {
             return networkResponse;
           })
           .catch(() => cached);
-
         return cached || fetchPromise;
       })
     );
   }
 });
 
-// 4. PERIODIC BACKGROUND SYNC API
-// Allows background execution while device is asleep/charging
+// 5. Periodic Background Sync
 self.addEventListener("periodicsync", (event) => {
   if (event.tag === "morning-editorial-sync") {
     event.waitUntil(
       (async () => {
         try {
-          // Pre-cache daily current affairs updates
           const res = await fetch("/api/current-affairs?limit=10");
           if (res.ok) {
             const cache = await caches.open(CACHE_NAME);
@@ -162,30 +221,28 @@ self.addEventListener("periodicsync", (event) => {
     event.waitUntil(
       (async () => {
         try {
-          // Notify cadet of due flashcards if permissions granted
           if (self.Notification && self.Notification.permission === "granted") {
-            await self.registration.showNotification("🎯 Spaced Repetition Due", {
-              body: "You have pending flashcards ready for today's active recall revision.",
-              icon: "/favicon.ico",
-              badge: "/favicon.ico",
+            await self.registration.showNotification("WHYNOTUPSC · Revision Due", {
+              body: "You have pending SM-2 flashcards ready for today's active recall.",
+              icon: "/icon-192.png",
+              badge: "/icon-192.png",
               tag: "spaced-repetition-alert",
               data: { url: "/revision" },
             });
           }
         } catch (err) {
-          console.warn("[PWA Periodic Sync] Spaced repetition schedule warning:", err);
+          console.warn("[PWA Periodic Sync] Spaced repetition warning:", err);
         }
       })()
     );
   }
 });
 
-// 5. ONE-SHOT BACKGROUND SYNC (OUTBOX MUTATION FLUSH)
+// 6. One-shot Background Sync (outbox flush)
 self.addEventListener("sync", (event) => {
   if (event.tag === "sync-outbox") {
     event.waitUntil(
       (async () => {
-        // Broadcast message to all active window clients to trigger immediate outbox flush
         const allClients = await self.clients.matchAll({ includeUncontrolled: true });
         for (const client of allClients) {
           client.postMessage({ type: "TRIGGER_OUTBOX_FLUSH" });
@@ -195,10 +252,10 @@ self.addEventListener("sync", (event) => {
   }
 });
 
-// 6. NATIVE WEB PUSH NOTIFICATIONS
+// 7. Web Push Notifications
 self.addEventListener("push", (event) => {
   let data = {
-    title: "⚡ REDROOM OS Alert",
+    title: "WHYNOTUPSC Study Alert",
     body: "Time for your scheduled UPSC study session.",
     url: "/dashboard",
   };
@@ -215,12 +272,12 @@ self.addEventListener("push", (event) => {
 
   const options = {
     body: data.body,
-    icon: "/favicon.ico",
-    badge: "/favicon.ico",
+    icon: "/icon-192.png",
+    badge: "/icon-192.png",
     vibrate: [100, 50, 100],
     data: { url: data.url || "/dashboard" },
     actions: [
-      { action: "open_app", title: "🚀 Open Cadet Station" },
+      { action: "open_app", title: "Open WHYNOTUPSC" },
       { action: "dismiss", title: "Dismiss" },
     ],
   };
@@ -228,16 +285,12 @@ self.addEventListener("push", (event) => {
   event.waitUntil(self.registration.showNotification(data.title, options));
 });
 
-// 7. NOTIFICATION CLICK HANDLER
+// 8. Notification Click Handler
 self.addEventListener("notificationclick", (event) => {
   event.notification.close();
-
-  if (event.action === "dismiss") {
-    return;
-  }
+  if (event.action === "dismiss") return;
 
   const targetUrl = event.notification.data?.url || "/dashboard";
-
   event.waitUntil(
     self.clients.matchAll({ type: "window", includeUncontrolled: true }).then((clientList) => {
       for (const client of clientList) {

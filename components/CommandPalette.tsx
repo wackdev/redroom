@@ -13,7 +13,7 @@ import { PYQQuestion, SyllabusTopic } from "@/lib/core/types";
 interface CommandItem {
   id: string;
   title: string;
-  category: "Navigation" | "Action" | "Syllabus" | "Prelims PYQ" | "Mains PYQ";
+  category: "Navigation" | "Action" | "Syllabus" | "Knowledge" | "Current Affairs" | "Notes" | "Prelims PYQ" | "Mains PYQ";
   subtitle?: string;
   icon: string;
   onSelect: () => void;
@@ -25,6 +25,8 @@ export default function CommandPalette({ defaultOpen = false }: { defaultOpen?: 
   const [search, setSearch] = useState("");
   const [selectedIndex, setSelectedIndex] = useState(0);
   const [recentPYQs, setRecentPYQs] = useState<PYQQuestion[]>([]);
+  const [remoteItems, setRemoteItems] = useState<CommandItem[]>([]);
+  const [isSearchingRemote, setIsSearchingRemote] = useState(false);
   const pyqFetchedRef = useRef(false);
   const inputRef = useRef<HTMLInputElement>(null);
 
@@ -61,6 +63,7 @@ export default function CommandPalette({ defaultOpen = false }: { defaultOpen?: 
   useEffect(() => {
     if (isOpen) {
       setSearch("");
+      setRemoteItems([]);
       setSelectedIndex(0);
       setTimeout(() => inputRef.current?.focus(), 50);
       if (!pyqFetchedRef.current) {
@@ -78,6 +81,93 @@ export default function CommandPalette({ defaultOpen = false }: { defaultOpen?: 
       }
     }
   }, [isOpen]);
+
+  // Debounced full-text global search backed by Postgres tsvector + pg_trgm RPC
+  useEffect(() => {
+    const q = search.trim();
+    if (!isOpen || q.length < 2) {
+      setRemoteItems([]);
+      setIsSearchingRemote(false);
+      return;
+    }
+
+    const controller = new AbortController();
+    const timer = setTimeout(async () => {
+      setIsSearchingRemote(true);
+      try {
+        const res = await fetch(`/api/knowledge/search?q=${encodeURIComponent(q)}`, {
+          signal: controller.signal,
+        });
+        const json = await res.json();
+        const next: CommandItem[] = [];
+        if (json?.success && json.data?.categories) {
+          const cats = json.data.categories;
+          for (const topic of safeArray<{ id: string; title: string; subject?: string; sourceName?: string }>(cats.topics).slice(0, 4)) {
+            next.push({
+              id: `fts-topic-${topic.id}`,
+              title: topic.title,
+              category: "Knowledge",
+              subtitle: `${topic.subject || "General Studies"} · ${topic.sourceName || "Knowledge Vault"}`,
+              icon: "🏛️",
+              onSelect: () => {
+                setIsOpen(false);
+                router.push(`/knowledge?q=${encodeURIComponent(topic.title)}`);
+              },
+            });
+          }
+          for (const pyq of safeArray<{ id: string; title: string; subject?: string; sourceName?: string }>(cats.pyqs).slice(0, 5)) {
+            next.push({
+              id: `fts-pyq-${pyq.id}`,
+              title: pyq.title.slice(0, 80) + (pyq.title.length > 80 ? "..." : ""),
+              category: "Prelims PYQ",
+              subtitle: `${pyq.subject || "GS"} · ${pyq.sourceName || "FTS Search"}`,
+              icon: "🎯",
+              onSelect: () => {
+                setIsOpen(false);
+                router.push(`/pyqs?search=${encodeURIComponent(q)}`);
+              },
+            });
+          }
+          for (const ca of safeArray<{ id: string; title: string; subject?: string }>(cats.currentAffairs).slice(0, 3)) {
+            next.push({
+              id: `fts-ca-${ca.id}`,
+              title: ca.title,
+              category: "Current Affairs",
+              subtitle: `${ca.subject || "Daily Brief"}`,
+              icon: "📰",
+              onSelect: () => {
+                setIsOpen(false);
+                router.push(`/current-affairs`);
+              },
+            });
+          }
+          for (const note of safeArray<{ id: string; title: string; subject?: string }>(cats.notes).slice(0, 3)) {
+            next.push({
+              id: `fts-note-${note.id}`,
+              title: note.title,
+              category: "Notes",
+              subtitle: `${note.subject || "Personal Notes"}`,
+              icon: "✍️",
+              onSelect: () => {
+                setIsOpen(false);
+                router.push(`/notes`);
+              },
+            });
+          }
+        }
+        setRemoteItems(next);
+      } catch {
+        // Ignore abort errors
+      } finally {
+        setIsSearchingRemote(false);
+      }
+    }, 200);
+
+    return () => {
+      clearTimeout(timer);
+      controller.abort();
+    };
+  }, [search, isOpen, router]);
 
   // Pre-compiled Searchable Dataset
   const allCommands = useMemo<CommandItem[]>(() => {
@@ -297,20 +387,21 @@ export default function CommandPalette({ defaultOpen = false }: { defaultOpen?: 
     return items;
   }, [router, recentPYQs]);
 
-  // Filter items based on user search
+  // Filter items based on user search + merge remote Postgres FTS results
   const filteredItems = useMemo(() => {
     if (!search.trim()) return allCommands.slice(0, 10);
 
     const q = search.toLowerCase();
-    return allCommands
+    const localMatches = allCommands
       .filter(
         (item) =>
           item.title.toLowerCase().includes(q) ||
           item.category.toLowerCase().includes(q) ||
           (item.subtitle && item.subtitle.toLowerCase().includes(q))
       )
-      .slice(0, 12);
-  }, [allCommands, search]);
+      .slice(0, 10);
+    return [...remoteItems, ...localMatches].slice(0, 16);
+  }, [allCommands, remoteItems, search]);
 
   const handleKeyDown = (e: React.KeyboardEvent) => {
     if (e.key === "ArrowDown") {
@@ -335,12 +426,12 @@ export default function CommandPalette({ defaultOpen = false }: { defaultOpen?: 
           setIsOpen(true);
         }}
         data-cursor="SEARCH"
-        className="fixed bottom-6 right-6 z-40 flex items-center gap-2 rounded-full border border-[#D8A63A]/40 bg-[#0d0d0d]/95 px-4 py-2.5 font-mono text-xs font-black text-[#F4C95D] shadow-[0_0_20px_rgba(216,166,58,0.3)] backdrop-blur-xl transition-all hover:scale-105 hover:border-[#D8A63A] hover:bg-[#1a1405]"
-        title="WHYNOTUPSC Command Palette (Ctrl + K)"
+        className="fixed bottom-20 right-4 md:bottom-6 md:right-6 z-40 flex items-center gap-2 rounded-full border border-[#D8A63A]/40 bg-[#0d0d0d]/95 px-3.5 py-2.5 font-mono text-xs font-black text-[#F4C95D] shadow-[0_0_20px_rgba(216,166,58,0.3)] backdrop-blur-xl transition-all hover:scale-105 hover:border-[#D8A63A] hover:bg-[#1a1405]"
+        title="WHYNOTUPSC Global Search & Command Palette (Ctrl + K)"
       >
         <span>⚡</span>
-        <span className="hidden sm:inline">COMMAND</span>
-        <kbd className="rounded-md bg-black/60 px-1.5 py-0.5 font-mono text-[10px] text-white/70">
+        <span className="hidden sm:inline">SEARCH</span>
+        <kbd className="hidden sm:inline rounded-md bg-black/60 px-1.5 py-0.5 font-mono text-[10px] text-[#E4E4E7]">
           Ctrl K
         </kbd>
       </button>
@@ -362,16 +453,19 @@ export default function CommandPalette({ defaultOpen = false }: { defaultOpen?: 
           <input
             ref={inputRef}
             type="text"
-            placeholder="Type a topic, question, clue, or command... (e.g. 'Basic Structure', 'GS-2', 'Monsoon')"
+            placeholder="Search PYQs, notes, current affairs, knowledge topics... (e.g. 'Basic Structure', 'Monsoon')"
             value={search}
             onChange={(e) => {
               setSearch(e.target.value);
               setSelectedIndex(0);
             }}
             onKeyDown={handleKeyDown}
-            className="flex-1 bg-transparent text-sm text-white outline-none placeholder:text-white/30 font-sans"
+            className="flex-1 bg-transparent text-sm text-white outline-none placeholder:text-[#A1A1AA] font-sans"
           />
-          <kbd className="hidden rounded-lg border border-white/10 bg-white/5 px-2 py-0.5 text-[10px] font-bold text-white/40 sm:inline-block">
+          {isSearchingRemote && (
+            <span className="text-[10px] font-mono text-[#F4C95D] animate-pulse">FTS...</span>
+          )}
+          <kbd className="hidden rounded-lg border border-white/10 bg-white/5 px-2 py-0.5 text-[10px] font-bold text-[#A1A1AA] sm:inline-block">
             ESC to close
           </kbd>
         </div>
@@ -379,8 +473,8 @@ export default function CommandPalette({ defaultOpen = false }: { defaultOpen?: 
         {/* RESULTS LIST */}
         <div className="max-h-[380px] overflow-y-auto p-2">
           {filteredItems.length === 0 ? (
-            <div className="p-8 text-center text-xs text-white/40">
-              No matching modules, PYQs, or syllabus topics found for &ldquo;{search}&rdquo;.
+            <div className="p-8 text-center text-xs text-[#A1A1AA]">
+              No matching modules, PYQs, notes, or knowledge topics found for &ldquo;{search}&rdquo;.
             </div>
           ) : (
             <div className="space-y-1">

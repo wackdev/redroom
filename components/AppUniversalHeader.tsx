@@ -9,6 +9,10 @@ import { useCloudSync } from "@/lib/sync/sync-engine";
 import { APP_ROUTES } from "@/lib/core/constants";
 import { createClient } from "@/lib/db/supabase";
 import ReadingThemeToggle from "@/components/ReadingThemeToggle";
+import LocaleToggle, { useAppLocale } from "@/components/LocaleToggle";
+import { getUiDictionary } from "@/lib/i18n/locale";
+
+const BREAK_ZONE_PATHS = new Set(["/3d-zone", "/chill-zone", "/voice-notes"]);
 
 interface AppUniversalHeaderProps {
   moduleName?: string;
@@ -22,6 +26,8 @@ export default function AppUniversalHeader({
 }: AppUniversalHeaderProps) {
   const router = useRouter();
   const pathname = usePathname();
+  const locale = useAppLocale();
+  const t = getUiDictionary(locale).nav;
   const { isSyncing, lastSyncTime, triggerManualSync } = useCloudSync();
 
   const [activeUser, setActiveUser] = useState<CadetProfile | null>(() =>
@@ -63,15 +69,20 @@ export default function AppUniversalHeader({
   const activeTitle = moduleName || currentRoute?.label || "Command Centre";
   const activeBadge = moduleBadge || (pathname === "/admin" ? "MASTER ADMIN" : "CIVIL SERVICES OS");
 
-  const filteredRoutes = useMemo(() => {
-    if (!searchFilter.trim()) return APP_ROUTES;
-    const q = searchFilter.toLowerCase();
-    return APP_ROUTES.filter(
-      (r) =>
-        r.label.toLowerCase().includes(q) ||
-        r.description.toLowerCase().includes(q) ||
-        r.path.toLowerCase().includes(q)
-    );
+  const { coreRoutes, breakRoutes } = useMemo(() => {
+    const q = searchFilter.trim().toLowerCase();
+    const matches = q
+      ? APP_ROUTES.filter(
+          (r) =>
+            r.label.toLowerCase().includes(q) ||
+            r.description.toLowerCase().includes(q) ||
+            r.path.toLowerCase().includes(q)
+        )
+      : APP_ROUTES;
+    return {
+      coreRoutes: matches.filter((r) => !BREAK_ZONE_PATHS.has(r.path)),
+      breakRoutes: matches.filter((r) => BREAK_ZONE_PATHS.has(r.path)),
+    };
   }, [searchFilter]);
 
   const handleToggleSound = () => {
@@ -97,6 +108,36 @@ export default function AppUniversalHeader({
     } catch {}
     UserSessionManager.logout();
     router.push("/login");
+  };
+
+  const renderRouteLink = (r: (typeof APP_ROUTES)[number]) => {
+    const isActive = pathname === r.path;
+    return (
+      <Link
+        key={r.path}
+        href={r.path}
+        onClick={() => {
+          sound.playWarp();
+          setDropdownOpen(false);
+        }}
+        className={`flex min-h-[40px] items-center justify-between rounded-xl px-3 py-2 transition ${
+          isActive
+            ? "bg-[#D8A63A]/20 text-[#F4C95D] border border-[#D8A63A]/40 font-bold"
+            : "hover:bg-white/5 text-[#A1A1AA] hover:text-white"
+        }`}
+      >
+        <div className="flex items-center gap-2.5 min-w-0">
+          <span className="text-base shrink-0">{r.icon}</span>
+          <div className="min-w-0">
+            <p className="font-bold text-white text-xs truncate">{r.label}</p>
+            <p className="text-[10px] text-[#A1A1AA] truncate max-w-[200px]">
+              {r.description}
+            </p>
+          </div>
+        </div>
+        {isActive && <span className="text-[10px] text-[#F4C95D] shrink-0 ml-1">● ACTIVE</span>}
+      </Link>
+    );
   };
 
   return (
@@ -126,6 +167,7 @@ export default function AppUniversalHeader({
                 sound.playHover();
                 setDropdownOpen(!dropdownOpen);
               }}
+              aria-expanded={dropdownOpen}
               className="flex min-h-[38px] items-center gap-1.5 sm:gap-2 rounded-xl border border-white/10 bg-white/5 px-2.5 py-1.5 font-mono text-xs font-bold text-white hover:border-[#D8A63A]/50 hover:bg-[#D8A63A]/10 transition shadow cursor-pointer"
             >
               <span className="text-sm">{currentRoute?.icon || "⚡"}</span>
@@ -140,11 +182,12 @@ export default function AppUniversalHeader({
               <div className="fixed sm:absolute top-14 sm:top-full left-3 sm:left-0 right-3 sm:right-auto sm:w-96 rounded-2xl border border-white/15 bg-[#0c0c0c] p-3 text-white shadow-[0_15px_50px_rgba(0,0,0,0.95)] z-50 animate-in fade-in duration-150">
                 <div className="mb-2.5 flex items-center justify-between border-b border-white/10 pb-2">
                   <span className="font-mono text-[10px] font-black tracking-widest text-[#F4C95D] uppercase">
-                    27-SYSTEM COMMAND DIRECTORY
+                    Core UPSC Command Directory
                   </span>
                   <button
                     onClick={() => setDropdownOpen(false)}
-                    className="font-mono text-xs text-[#8C8C8C] hover:text-white p-1"
+                    aria-label="Close directory"
+                    className="font-mono text-xs text-[#A1A1AA] hover:text-white p-1"
                   >
                     ✕
                   </button>
@@ -155,40 +198,26 @@ export default function AppUniversalHeader({
                   placeholder="Jump to module..."
                   value={searchFilter}
                   onChange={(e) => setSearchFilter(e.target.value)}
-                  className="mb-2.5 w-full min-h-[38px] rounded-xl border border-white/10 bg-black/60 px-3 py-1.5 font-mono text-xs text-white placeholder:text-white/40 focus:border-[#D8A63A] focus:outline-none"
+                  className="mb-2.5 w-full min-h-[38px] rounded-xl border border-white/10 bg-black/60 px-3 py-1.5 font-mono text-xs text-white placeholder:text-[#A1A1AA] focus:border-[#D8A63A] focus:outline-none"
                   autoFocus
                 />
 
                 <div className="max-h-72 sm:max-h-80 overflow-y-auto space-y-1 pr-1 font-mono text-xs">
-                  {filteredRoutes.map((r) => {
-                    const isActive = pathname === r.path;
-                    return (
-                      <Link
-                        key={r.path}
-                        href={r.path}
-                        onClick={() => {
-                          sound.playWarp();
-                          setDropdownOpen(false);
-                        }}
-                        className={`flex min-h-[40px] items-center justify-between rounded-xl px-3 py-2 transition ${
-                          isActive
-                            ? "bg-[#D8A63A]/20 text-[#F4C95D] border border-[#D8A63A]/40 font-bold"
-                            : "hover:bg-white/5 text-[#8C8C8C] hover:text-white"
-                        }`}
-                      >
-                        <div className="flex items-center gap-2.5 min-w-0">
-                          <span className="text-base shrink-0">{r.icon}</span>
-                          <div className="min-w-0">
-                            <p className="font-bold text-white text-xs truncate">{r.label}</p>
-                            <p className="text-[10px] text-white/50 truncate max-w-[200px]">
-                              {r.description}
-                            </p>
-                          </div>
-                        </div>
-                        {isActive && <span className="text-[10px] text-[#F4C95D] shrink-0 ml-1">● ACTIVE</span>}
-                      </Link>
-                    );
-                  })}
+                  {coreRoutes.map(renderRouteLink)}
+
+                  {breakRoutes.length > 0 && (
+                    <details
+                      open={Boolean(searchFilter.trim()) || BREAK_ZONE_PATHS.has(pathname || "")}
+                      className="mt-2 border-t border-white/10 pt-2"
+                    >
+                      <summary className="cursor-pointer rounded-xl px-3 py-2 text-[10px] font-black uppercase tracking-widest text-[#A1A1AA] hover:bg-white/5 hover:text-[#F4C95D] select-none">
+                        {t.breakZone} ({breakRoutes.length})
+                      </summary>
+                      <div className="mt-1 space-y-1">
+                        {breakRoutes.map(renderRouteLink)}
+                      </div>
+                    </details>
+                  )}
                 </div>
               </div>
             )}
@@ -200,7 +229,7 @@ export default function AppUniversalHeader({
         </div>
 
         {/* Right: Actions, Sync, Profile, Command Shortcut */}
-        <div className="flex items-center gap-1.5 sm:gap-2.5 font-mono text-xs">
+        <div className="flex items-center gap-1.5 sm:gap-2 font-mono text-xs">
           {/* Cloud Sync Status */}
           <button
             onClick={() => void triggerManualSync()}
@@ -208,12 +237,12 @@ export default function AppUniversalHeader({
             className={`flex min-h-[38px] items-center gap-1 rounded-xl border px-2 sm:px-2.5 py-1.5 font-semibold transition cursor-pointer ${
               isSyncing
                 ? "border-[#D8A63A]/50 bg-[#D8A63A]/15 text-[#F4C95D] animate-pulse"
-                : "border-white/10 bg-white/5 text-white/70 hover:bg-white/10 hover:text-white"
+                : "border-white/10 bg-white/5 text-[#D4D4D8] hover:bg-white/10 hover:text-white"
             }`}
           >
             <span>{isSyncing ? "🔄" : "☁️"}</span>
             <span className="hidden xl:inline text-[11px]">
-              {isSyncing ? "SYNCING..." : lastSyncTime ? `SYNCED (${lastSyncTime})` : "SYNC"}
+              {isSyncing ? "SYNCING..." : lastSyncTime ? `SYNCED (${lastSyncTime})` : t.sync}
             </span>
           </button>
 
@@ -221,20 +250,24 @@ export default function AppUniversalHeader({
           <button
             onClick={handleOpenFocusModal}
             title="Launch Deep Work Focus Sanctuary"
-            className="flex min-h-[38px] items-center gap-1 rounded-xl border border-white/10 bg-white/5 px-2 sm:px-2.5 py-1.5 text-white/70 hover:border-[#D8A63A]/40 hover:text-white transition cursor-pointer"
+            className="flex min-h-[38px] items-center gap-1 rounded-xl border border-white/10 bg-white/5 px-2 sm:px-2.5 py-1.5 text-[#D4D4D8] hover:border-[#D8A63A]/40 hover:text-white transition cursor-pointer"
           >
             <span>🧘</span>
-            <span className="hidden md:inline text-[11px]">FOCUS</span>
+            <span className="hidden md:inline text-[11px]">{t.focus}</span>
           </button>
 
           {/* Sound Toggle */}
           <button
             onClick={handleToggleSound}
             title={isMuted ? "Sound Muted" : "Sound Enabled"}
-            className="flex min-h-[38px] items-center gap-1 rounded-xl border border-white/10 bg-white/5 px-2 sm:px-2.5 py-1.5 text-white/70 hover:text-white transition cursor-pointer"
+            aria-label={isMuted ? "Unmute sound effects" : "Mute sound effects"}
+            className="flex min-h-[38px] items-center gap-1 rounded-xl border border-white/10 bg-white/5 px-2 sm:px-2.5 py-1.5 text-[#D4D4D8] hover:text-white transition cursor-pointer"
           >
             <span>{isMuted ? "🔇" : "🔊"}</span>
           </button>
+
+          {/* Hindi / English Locale Toggle */}
+          <LocaleToggle />
 
           {/* Paper / Dark Reading Theme Toggle */}
           <ReadingThemeToggle />
@@ -242,7 +275,7 @@ export default function AppUniversalHeader({
           {/* Omnibox / Command Palette Trigger */}
           <button
             onClick={handleOpenCommandPalette}
-            title="Global Command Palette (Ctrl+K)"
+            title="Global Search & Command Palette (Ctrl+K)"
             className="hidden sm:flex min-h-[38px] items-center gap-1.5 rounded-xl border border-[#D8A63A]/40 bg-[#D8A63A]/10 px-2.5 py-1.5 font-bold text-[#F4C95D] hover:bg-[#D8A63A]/20 transition shadow cursor-pointer"
           >
             <span>⚡</span>
@@ -271,9 +304,9 @@ export default function AppUniversalHeader({
               <button
                 onClick={handleLogout}
                 title="Sign Out of Cadet Session"
-                className="min-h-[38px] rounded-xl border border-white/10 bg-white/5 px-2 sm:px-2.5 py-1.5 text-white/60 hover:border-red-500/50 hover:bg-red-500/10 hover:text-red-300 transition cursor-pointer text-[11px]"
+                className="min-h-[38px] rounded-xl border border-white/10 bg-white/5 px-2 sm:px-2.5 py-1.5 text-[#D4D4D8] hover:border-red-500/50 hover:bg-red-500/10 hover:text-red-300 transition cursor-pointer text-[11px]"
               >
-                Exit
+                {t.exit}
               </button>
             </div>
           ) : (
@@ -281,7 +314,7 @@ export default function AppUniversalHeader({
               href="/login"
               className="min-h-[38px] flex items-center rounded-xl border border-[#D8A63A] bg-[#D8A63A] px-3 py-1.5 font-bold text-black hover:bg-[#F4C95D] transition text-[11px]"
             >
-              Sign In
+              {t.signIn}
             </Link>
           )}
         </div>

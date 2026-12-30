@@ -18,6 +18,7 @@ import { runRateLimiterTests } from "../../tests/rate-limiter.test";
 import { runTelegramUtilsTests } from "../../tests/telegram-utils.test";
 import { runDynamicMocksTests } from "../../tests/dynamic-mocks.test";
 import { runContentExpansionTests } from "../../tests/content-expansion.test";
+import { runP3UxSeoRetentionTests } from "../../tests/p3-ux-seo-retention.test";
 
 async function runAllSuites() {
   console.log("=================================================");
@@ -44,6 +45,7 @@ async function runAllSuites() {
     { name: "Telegram Bot Utilities, HTML Safety & HMAC Linking", fn: runTelegramUtilsTests },
     { name: "Dynamic Mock Tests & Mistake-Retry Generator", fn: runDynamicMocksTests },
     { name: "Content Expansion: References, Magazine & Mains Prompts", fn: runContentExpansionTests },
+    { name: "P3 UX, SEO Catalog, Error Notebook & i18n", fn: runP3UxSeoRetentionTests },
   ];
 
   for (const suite of suites) {
