@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { createClient } from "@/lib/db/supabase";
+import { createClient, isSupabaseConfigured } from "@/lib/db/supabase";
 import anthropologyData from "@/data/optional/anthropology.json";
 import sociologyData from "@/data/optional/sociology.json";
 
@@ -9,6 +9,13 @@ const FOCUSED_SUBJECTS = [anthropologyData, sociologyData];
 
 export async function GET() {
   try {
+    if (!isSupabaseConfigured()) {
+      return NextResponse.json({
+        success: true,
+        data: FOCUSED_SUBJECTS,
+      });
+    }
+
     const supabase = createClient();
     const { data, error } = await supabase
       .from("optional_subjects")

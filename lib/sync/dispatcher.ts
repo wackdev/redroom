@@ -135,15 +135,19 @@ class SyncDispatcher {
         return { processed: 0, errors: 0 };
       }
 
+      // Skip cloud flush while signed out so queued edits wait safely for login
+      const activeUser = UserSessionManager.getActiveUser();
+      if (!activeUser?.id || activeUser.id === "local-user") {
+        this.isProcessing = false;
+        return { processed: 0, errors: 0 };
+      }
+
       // Mark items as processing
       const itemIds = pendingItems.map((i) => i.id!).filter(Boolean);
       await dexieDb.sync_outbox.where("id").anyOf(itemIds).modify({
         status: "processing",
         updatedAt: new Date().toISOString(),
       });
-
-      // Get active cadet identity (server verifies identity strictly via HttpOnly session cookie)
-      const activeUser = UserSessionManager.getActiveUser();
 
       // Send to /api/sync endpoint
       const response = await fetch("/api/sync", {

@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { createClient } from "@/lib/db/supabase";
+import { createClient, isSupabaseConfigured } from "@/lib/db/supabase";
 
 const ROOMS_CACHE_HEADERS = {
   "Vercel-CDN-Cache-Control": "public, s-maxage=300, stale-while-revalidate=600",
@@ -8,6 +8,10 @@ const ROOMS_CACHE_HEADERS = {
 
 export async function GET() {
   try {
+    if (!isSupabaseConfigured()) {
+      return NextResponse.json({ success: true, data: [] }, { headers: ROOMS_CACHE_HEADERS });
+    }
+
     const supabase = createClient();
     const { data, error } = await supabase
       .from("study_rooms")

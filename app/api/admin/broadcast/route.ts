@@ -1,6 +1,6 @@
 import { NextRequest, NextResponse } from "next/server";
 import { revalidateTag } from "next/cache";
-import { createAdminClient } from "@/lib/db/supabase";
+import { createAdminClient, isSupabaseConfigured } from "@/lib/db/supabase";
 import { ApiResponse } from "@/lib/core/types";
 import { requireAdminSession } from "@/lib/auth/server-session";
 import {
@@ -30,39 +30,41 @@ export async function GET(
     const { searchParams } = new URL(request.url);
     const all = searchParams.get("all") === "true";
 
-    try {
-      const supabase = createAdminClient();
-      const { data, error } = await supabase
-        .from("admin_broadcasts")
-        .select("*")
-        .order("created_at", { ascending: false });
+    if (isSupabaseConfigured()) {
+      try {
+        const supabase = createAdminClient();
+        const { data, error } = await supabase
+          .from("admin_broadcasts")
+          .select("*")
+          .order("created_at", { ascending: false });
 
-      if (!error && data && data.length > 0) {
-        const mapped: AdminBroadcastMessage[] = data.map((row) => ({
-          id: row.id,
-          title: row.title,
-          message: row.message,
-          type: row.type || "directive",
-          priority: row.priority || "Normal",
-          actionLink: row.action_link,
-          actionLabel: row.action_label,
-          createdAt: row.created_at,
-          author: row.author || "Admin",
-          isActive: Boolean(row.is_active),
-        }));
+        if (!error && data && data.length > 0) {
+          const mapped: AdminBroadcastMessage[] = data.map((row) => ({
+            id: row.id,
+            title: row.title,
+            message: row.message,
+            type: row.type || "directive",
+            priority: row.priority || "Normal",
+            actionLink: row.action_link,
+            actionLabel: row.action_label,
+            createdAt: row.created_at,
+            author: row.author || "Admin",
+            isActive: Boolean(row.is_active),
+          }));
 
-        const combined = [...globalBroadcastStore, ...mapped];
-        const unique = Array.from(new Map(combined.map((item) => [item.id, item])).values());
-        unique.sort((a, b) => new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime());
+          const combined = [...globalBroadcastStore, ...mapped];
+          const unique = Array.from(new Map(combined.map((item) => [item.id, item])).values());
+          unique.sort((a, b) => new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime());
 
-        const result = all ? unique : unique.filter((b) => b.isActive);
-        return NextResponse.json(
-          { success: true, data: result },
-          { headers: all ? { "Cache-Control": "private, no-store" } : BROADCAST_CACHE_HEADERS }
-        );
+          const result = all ? unique : unique.filter((b) => b.isActive);
+          return NextResponse.json(
+            { success: true, data: result },
+            { headers: all ? { "Cache-Control": "private, no-store" } : BROADCAST_CACHE_HEADERS }
+          );
+        }
+      } catch {
+        // Offline fallback
       }
-    } catch {
-      // Offline fallback
     }
 
     const unique = Array.from(new Map(globalBroadcastStore.map((item) => [item.id, item])).values());
@@ -126,22 +128,24 @@ export async function POST(
 
     addBroadcastToStore(newBroadcast);
 
-    try {
-      const supabase = createAdminClient();
-      await supabase.from("admin_broadcasts").insert({
-        id: newBroadcast.id,
-        title: newBroadcast.title,
-        message: newBroadcast.message,
-        type: newBroadcast.type,
-        priority: newBroadcast.priority,
-        action_link: newBroadcast.actionLink || null,
-        action_label: newBroadcast.actionLabel || null,
-        author: newBroadcast.author,
-        is_active: true,
-        created_at: newBroadcast.createdAt,
-      });
-    } catch {
-      // Safe offline fallback
+    if (isSupabaseConfigured()) {
+      try {
+        const supabase = createAdminClient();
+        await supabase.from("admin_broadcasts").insert({
+          id: newBroadcast.id,
+          title: newBroadcast.title,
+          message: newBroadcast.message,
+          type: newBroadcast.type,
+          priority: newBroadcast.priority,
+          action_link: newBroadcast.actionLink || null,
+          action_label: newBroadcast.actionLabel || null,
+          author: newBroadcast.author,
+          is_active: true,
+          created_at: newBroadcast.createdAt,
+        });
+      } catch {
+        // Safe offline fallback
+      }
     }
 
     try {
@@ -181,10 +185,12 @@ export async function DELETE(
 
     removeBroadcastFromStore(id);
 
-    try {
-      const supabase = createAdminClient();
-      await supabase.from("admin_broadcasts").delete().eq("id", id);
-    } catch {}
+    if (isSupabaseConfigured()) {
+      try {
+        const supabase = createAdminClient();
+        await supabase.from("admin_broadcasts").delete().eq("id", id);
+      } catch {}
+    }
 
     try {
       revalidateTag("broadcasts", "max");

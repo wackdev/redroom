@@ -311,14 +311,14 @@ export default function CurrentAffairsPage() {
           </div>
 
           {/* Navigation Bar: 5 Unified Tabs */}
-          <div className="flex items-center justify-between gap-3 border-b border-white/10 pb-4 overflow-x-auto custom-scrollbar">
-            <div className="flex items-center gap-2">
+          <div className="flex flex-wrap items-center justify-between gap-3 border-b border-white/10 pb-4">
+            <div className="flex flex-wrap items-center gap-2">
               {[
-                { id: "newspaper", label: "📰 Newspaper Editorial Digest", count: "4 Deep Dives" },
-                { id: "feed", label: "⚡ Live Flash Feed (PIB/Express)", count: `${articles.length} Updates` },
+                { id: "newspaper", label: "📰 Editorial Digest", count: "4 Deep Dives" },
+                { id: "feed", label: "⚡ Live Feed (PIB/Express)", count: `${articles.length} Updates` },
                 { id: "audio", label: "🎙️ Audio Briefs", count: "Daily Podcast" },
                 { id: "quiz", label: "🎯 Daily MCQ Quiz", count: quizQuestions ? `${quizQuestions.length} Active` : "Generate" },
-                { id: "atlas", label: "🌐 Geopolitics & Survey Atlas", count: "Visual" }
+                { id: "atlas", label: "🌐 Geopolitics Atlas", count: "Visual" }
               ].map((tab) => (
                 <button
                   key={tab.id}
@@ -326,7 +326,7 @@ export default function CurrentAffairsPage() {
                     sound.playSelect();
                     setActiveMainTab(tab.id as any);
                   }}
-                  className="px-4 py-2.5 rounded-2xl text-xs font-bold transition-all whitespace-nowrap flex items-center gap-2"
+                  className="px-3 py-2 rounded-2xl text-xs font-bold transition-all whitespace-nowrap flex items-center gap-1.5"
                   style={{
                     background: activeMainTab === tab.id ? "rgba(234,179,8,0.25)" : "rgba(255,255,255,0.03)",
                     border: activeMainTab === tab.id ? "1px solid rgba(234,179,8,0.5)" : "1px solid rgba(255,255,255,0.06)",
@@ -343,14 +343,14 @@ export default function CurrentAffairsPage() {
                 href={`/api/current-affairs/magazine?month=${new Date().toISOString().slice(0, 7)}`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="px-4 py-2 rounded-xl text-xs font-bold text-[#F4C95D] border border-[#D8A63A]/40 bg-[#D8A63A]/10 hover:bg-[#D8A63A]/20 transition-all flex items-center gap-1.5 whitespace-nowrap"
+                className="px-3.5 py-2 rounded-xl text-xs font-bold text-[#F4C95D] border border-[#D8A63A]/40 bg-[#D8A63A]/10 hover:bg-[#D8A63A]/20 transition-all flex items-center gap-1.5 whitespace-nowrap"
               >
                 <span>📄 Monthly Magazine</span>
               </a>
               <button
                 onClick={() => loadArticles(true)}
                 disabled={refreshing}
-                className="px-4 py-2 rounded-xl text-xs font-bold text-black bg-[#D8A63A] hover:bg-[#F4C95D] transition-all flex items-center gap-2 shrink-0 shadow-lg">
+                className="px-3.5 py-2 rounded-xl text-xs font-bold text-black bg-[#D8A63A] hover:bg-[#F4C95D] transition-all flex items-center gap-1.5 shrink-0 shadow-lg whitespace-nowrap">
                 <span>{refreshing ? "🔄 Syncing..." : "⚡ Refresh Feed"}</span>
               </button>
             </div>

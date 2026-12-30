@@ -79,8 +79,12 @@ export default function RootLayout({
         <TacticalRateLimitToast />
         {children}
         <MobileBottomNav />
-        <Analytics />
-        <SpeedInsights />
+        {process.env.VERCEL === "1" && (
+          <>
+            <Analytics />
+            <SpeedInsights />
+          </>
+        )}
       </body>
     </html>
   );

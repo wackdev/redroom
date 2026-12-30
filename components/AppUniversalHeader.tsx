@@ -232,17 +232,33 @@ export default function AppUniversalHeader({
         <div className="flex items-center gap-1.5 sm:gap-2 font-mono text-xs">
           {/* Cloud Sync Status */}
           <button
-            onClick={() => void triggerManualSync()}
-            title="Cloud Sync State"
+            onClick={() => {
+              if (!activeUser || activeUser.id === "local-user") {
+                router.push("/login");
+                return;
+              }
+              void triggerManualSync();
+            }}
+            title={
+              !activeUser || activeUser.id === "local-user"
+                ? "Progress saved locally — sign in to sync across devices"
+                : "Cloud Sync State"
+            }
             className={`flex min-h-[38px] items-center gap-1 rounded-xl border px-2 sm:px-2.5 py-1.5 font-semibold transition cursor-pointer ${
               isSyncing
                 ? "border-[#D8A63A]/50 bg-[#D8A63A]/15 text-[#F4C95D] animate-pulse"
                 : "border-white/10 bg-white/5 text-[#D4D4D8] hover:bg-white/10 hover:text-white"
             }`}
           >
-            <span>{isSyncing ? "🔄" : "☁️"}</span>
+            <span>{isSyncing ? "🔄" : !activeUser || activeUser.id === "local-user" ? "💾" : "☁️"}</span>
             <span className="hidden xl:inline text-[11px]">
-              {isSyncing ? "SYNCING..." : lastSyncTime ? `SYNCED (${lastSyncTime})` : t.sync}
+              {!activeUser || activeUser.id === "local-user"
+                ? "LOCAL"
+                : isSyncing
+                  ? "SYNCING..."
+                  : lastSyncTime
+                    ? `SYNCED (${lastSyncTime})`
+                    : t.sync}
             </span>
           </button>
 

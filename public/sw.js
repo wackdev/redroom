@@ -9,16 +9,21 @@
  * 6. Periodic background sync & push notifications (zero broken /favicon.ico refs)
  */
 
-const CACHE_NAME = "whynotupsc-pwa-v6";
+const CACHE_NAME = "whynotupsc-pwa-v7";
 const PYQ_DATA_CACHE = "whynotupsc-pyq-offline-v1";
 
 const CORE_ASSETS = [
   "/",
   "/dashboard",
   "/syllabus",
+  "/reference",
+  "/optional",
   "/pyqs",
   "/mains-pyqs",
   "/csat",
+  "/ethics",
+  "/essay",
+  "/knowledge",
   "/revision",
   "/notes",
   "/tests",

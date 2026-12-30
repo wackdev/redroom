@@ -108,14 +108,18 @@ export function subscribeToSyncChanges(callback: (type: SyncEntityType) => void)
   };
 }
 
+function hasSignedInUser(): boolean {
+  const activeUser = UserSessionManager.getActiveUser();
+  return Boolean(activeUser?.id && activeUser.id !== "local-user");
+}
+
 /**
  * Pushes all current local state to the cloud (Supabase backend).
  */
 export async function pushStateToCloud(): Promise<boolean> {
-  if (typeof window === "undefined") return false;
+  if (typeof window === "undefined" || !hasSignedInUser()) return false;
 
   try {
-    const activeUser = UserSessionManager.getActiveUser();
     const plansRaw = localStorage.getItem(STORAGE_KEYS.STUDY_PLAN);
     const notesRaw = localStorage.getItem(STORAGE_KEYS.NOTES);
     const testsRaw = localStorage.getItem(STORAGE_KEYS.TEST_RESULTS);
@@ -144,6 +148,7 @@ export async function pushStateToCloud(): Promise<boolean> {
       }),
     });
 
+    if (!res.ok) return false;
     const json = await res.json();
     if (json.success) {
       localStorage.setItem(STORAGE_KEYS.LAST_SYNC, new Date().toISOString());
@@ -160,12 +165,13 @@ export async function pushStateToCloud(): Promise<boolean> {
  * Pulls latest state from the cloud and merges into local storage.
  */
 export async function pullStateFromCloud(): Promise<boolean> {
-  if (typeof window === "undefined") return false;
+  if (typeof window === "undefined" || !hasSignedInUser()) return false;
 
   try {
     const res = await fetch("/api/sync", {
       credentials: "same-origin",
     });
+    if (!res.ok) return false;
     const json = await res.json();
 
     if (json.success && json.data) {
@@ -227,11 +233,19 @@ export function useCloudSync() {
   const [lastSyncTime, setLastSyncTime] = useState<string | null>(null);
 
   const performFullSync = useCallback(async () => {
+    if (!hasSignedInUser()) {
+      setLastSyncTime(null);
+      return;
+    }
     setIsSyncing(true);
     try {
-      await pullStateFromCloud();
-      await pushStateToCloud();
-      setLastSyncTime(new Date().toLocaleTimeString("en-IN", { hour: "2-digit", minute: "2-digit", second: "2-digit" }));
+      const pulled = await pullStateFromCloud();
+      const pushed = await pushStateToCloud();
+      if (pulled || pushed) {
+        setLastSyncTime(
+          new Date().toLocaleTimeString("en-IN", { hour: "2-digit", minute: "2-digit", second: "2-digit" })
+        );
+      }
     } finally {
       setIsSyncing(false);
     }
@@ -240,18 +254,21 @@ export function useCloudSync() {
   useEffect(() => {
     // Initial sync deferred to next tick to avoid cascading render lint warning
     const initialSyncTimer = setTimeout(() => {
-      void performFullSync();
+      if (hasSignedInUser()) {
+        void performFullSync();
+      }
     }, 50);
 
-    // 60s background sync check when tab is visible (mutations & reconnects still flush immediately)
+    // 60s background sync check when tab is visible and signed in
     const intervalId = setInterval(() => {
       if (typeof document !== "undefined" && document.hidden) return;
+      if (!hasSignedInUser()) return;
       void pushStateToCloud();
     }, 60 * 1000);
 
     // Sync on tab focus / visibility return
     const handleVisibility = () => {
-      if (document.visibilityState === "visible") {
+      if (document.visibilityState === "visible" && hasSignedInUser()) {
         void performFullSync();
       }
     };
@@ -259,15 +276,28 @@ export function useCloudSync() {
 
     // Sync when coming back online
     const handleOnline = () => {
-      void performFullSync();
+      if (hasSignedInUser()) {
+        void performFullSync();
+      }
     };
     window.addEventListener("online", handleOnline);
+
+    // Trigger immediate sync on sign-in or reset timestamp on sign-out
+    const handleUserChanged = () => {
+      if (hasSignedInUser()) {
+        void performFullSync();
+      } else {
+        setLastSyncTime(null);
+      }
+    };
+    window.addEventListener("whynotupsc_user_changed", handleUserChanged);
 
     return () => {
       clearTimeout(initialSyncTimer);
       clearInterval(intervalId);
       document.removeEventListener("visibilitychange", handleVisibility);
       window.removeEventListener("online", handleOnline);
+      window.removeEventListener("whynotupsc_user_changed", handleUserChanged);
     };
   }, [performFullSync]);
 

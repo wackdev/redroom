@@ -23,10 +23,14 @@ export function subscribeToStudyHallPresence(
   try {
     const supabase = getBrowserClient();
     const user = UserSessionManager.getActiveUser();
-    const userId =
-      user?.id ||
-      localStorage.getItem("whynotupsc_cadet_anon_id") ||
-      `cadet_${Math.random().toString(36).slice(2, 9)}`;
+    let anonId = localStorage.getItem("whynotupsc_cadet_anon_id");
+    if (!anonId) {
+      anonId = `cadet_${Math.random().toString(36).slice(2, 9)}`;
+      try {
+        localStorage.setItem("whynotupsc_cadet_anon_id", anonId);
+      } catch {}
+    }
+    const userId = user?.id || anonId;
     const displayName =
       user?.fullName || (user?.email ? user.email.split("@")[0] : "Cadet Aspirant");
 
