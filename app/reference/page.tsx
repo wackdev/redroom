@@ -2,8 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import AppUniversalHeader from "@/components/AppUniversalHeader";
 import ReferenceHubClient from "@/components/reference/ReferenceHubClient";
+import { getAppBaseUrl } from "@/lib/core/url";
 
-const APP_URL = (process.env.NEXT_PUBLIC_APP_URL || "https://whynotupsc.com").replace(/\/+$/, "");
+const APP_URL = getAppBaseUrl();
 
 const TITLE = "UPSC Reference & Schemes Hub — Free Compendiums, Constitution & NCERT Tracker";
 const DESCRIPTION =

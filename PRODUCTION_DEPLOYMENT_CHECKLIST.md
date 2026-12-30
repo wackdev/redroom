@@ -42,7 +42,7 @@ SESSION_SECRET=your_random_32_char_session_secret_here
 CRON_SECRET=your_random_16_char_cron_secret_here
 
 # APP CONFIGURATION
-NEXT_PUBLIC_APP_URL=https://whynotupsc.com
+NEXT_PUBLIC_APP_URL=https://whynotupsc.vercel.app
 NEXT_PUBLIC_APP_NAME="WHYNOTUPSC"
 ```
 

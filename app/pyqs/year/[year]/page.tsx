@@ -3,8 +3,9 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getQuestionsByYear, getSeoYears, slugifySubject } from "@/lib/pyq/seo-catalog";
 import AppUniversalHeader from "@/components/AppUniversalHeader";
+import { getAppBaseUrl } from "@/lib/core/url";
 
-const APP_URL = (process.env.NEXT_PUBLIC_APP_URL || "https://whynotupsc.com").replace(/\/+$/, "");
+const APP_URL = getAppBaseUrl();
 
 export function generateStaticParams() {
   return getSeoYears().map((y) => ({ year: String(y.year) }));

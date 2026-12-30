@@ -7,8 +7,9 @@ import {
 } from "@/lib/pyq/seo-catalog";
 import { getStudyReferencesForSubject } from "@/lib/pyq/study-references";
 import AppUniversalHeader from "@/components/AppUniversalHeader";
+import { getAppBaseUrl } from "@/lib/core/url";
 
-const APP_URL = (process.env.NEXT_PUBLIC_APP_URL || "https://whynotupsc.com").replace(/\/+$/, "");
+const APP_URL = getAppBaseUrl();
 
 export function generateStaticParams() {
   return getSeoSubjects().map((s) => ({ subject: s.slug }));

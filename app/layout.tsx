@@ -8,6 +8,7 @@ import RealtimePresenceTracker from "@/components/RealtimePresenceTracker";
 import MobileBottomNav from "@/components/MobileBottomNav";
 import { Analytics } from "@vercel/analytics/react";
 import { SpeedInsights } from "@vercel/speed-insights/next";
+import { getAppBaseUrl } from "@/lib/core/url";
 
 export const viewport: Viewport = {
   themeColor: "#D8A63A",
@@ -15,7 +16,7 @@ export const viewport: Viewport = {
   initialScale: 1,
 };
 
-const APP_URL = (process.env.NEXT_PUBLIC_APP_URL || "https://whynotupsc.com").replace(/\/+$/, "");
+const APP_URL = getAppBaseUrl();
 
 export const metadata: Metadata = {
   metadataBase: new URL(APP_URL),

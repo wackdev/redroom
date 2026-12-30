@@ -1,0 +1,43 @@
+-- Phase 4: Add covering B-tree indexes for all 40 unindexed foreign keys
+-- Idempotent (IF NOT EXISTS) — safe to re-run anytime.
+
+CREATE INDEX IF NOT EXISTS idx_activity_events_user_id ON public.activity_events (user_id);
+CREATE INDEX IF NOT EXISTS idx_admin_audit_logs_admin_id ON public.admin_audit_logs (admin_id);
+CREATE INDEX IF NOT EXISTS idx_admin_broadcasts_created_by ON public.admin_broadcasts (created_by);
+CREATE INDEX IF NOT EXISTS idx_exam_papers_exam_id ON public.exam_papers (exam_id);
+CREATE INDEX IF NOT EXISTS idx_feature_flags_updated_by ON public.feature_flags (updated_by);
+CREATE INDEX IF NOT EXISTS idx_game_scores_session_id ON public.game_scores (session_id);
+CREATE INDEX IF NOT EXISTS idx_game_scores_user_id ON public.game_scores (user_id);
+CREATE INDEX IF NOT EXISTS idx_game_sessions_user_id ON public.game_sessions (user_id);
+CREATE INDEX IF NOT EXISTS idx_interview_transcripts_user_id ON public.interview_transcripts (user_id);
+CREATE INDEX IF NOT EXISTS idx_knowledge_search_logs_user_id ON public.knowledge_search_logs (user_id);
+CREATE INDEX IF NOT EXISTS idx_knowledge_subjects_paper_id ON public.knowledge_subjects (paper_id);
+CREATE INDEX IF NOT EXISTS idx_mains_answers_question_id ON public.mains_answers (question_id);
+CREATE INDEX IF NOT EXISTS idx_multiplayer_room_players_user_id ON public.multiplayer_room_players (user_id);
+CREATE INDEX IF NOT EXISTS idx_multiplayer_rooms_created_by ON public.multiplayer_rooms (created_by);
+CREATE INDEX IF NOT EXISTS idx_ocr_corrections_corrected_by ON public.ocr_corrections (corrected_by);
+CREATE INDEX IF NOT EXISTS idx_ocr_corrections_source_id ON public.ocr_corrections (source_id);
+CREATE INDEX IF NOT EXISTS idx_optional_answers_question_id ON public.optional_answers (question_id);
+CREATE INDEX IF NOT EXISTS idx_push_subscriptions_user_id ON public.push_subscriptions (user_id);
+CREATE INDEX IF NOT EXISTS idx_pyq_attempts_pyq_id ON public.pyq_attempts (pyq_id);
+CREATE INDEX IF NOT EXISTS idx_pyq_batch_imports_imported_by ON public.pyq_batch_imports (imported_by);
+CREATE INDEX IF NOT EXISTS idx_sources_primary_subject_id ON public.sources (primary_subject_id);
+CREATE INDEX IF NOT EXISTS idx_student_knowledge_bookmarks_chunk_id ON public.student_knowledge_bookmarks (chunk_id);
+CREATE INDEX IF NOT EXISTS idx_student_knowledge_bookmarks_source_id ON public.student_knowledge_bookmarks (source_id);
+CREATE INDEX IF NOT EXISTS idx_student_knowledge_bookmarks_topic_id ON public.student_knowledge_bookmarks (topic_id);
+CREATE INDEX IF NOT EXISTS idx_student_knowledge_bookmarks_user_id ON public.student_knowledge_bookmarks (user_id);
+CREATE INDEX IF NOT EXISTS idx_student_topic_progress_topic_id ON public.student_topic_progress (topic_id);
+CREATE INDEX IF NOT EXISTS idx_study_room_daily_logs_user_id ON public.study_room_daily_logs (user_id);
+CREATE INDEX IF NOT EXISTS idx_study_room_messages_reply_to ON public.study_room_messages (reply_to);
+CREATE INDEX IF NOT EXISTS idx_study_room_messages_user_id ON public.study_room_messages (user_id);
+CREATE INDEX IF NOT EXISTS idx_study_rooms_created_by ON public.study_rooms (created_by);
+CREATE INDEX IF NOT EXISTS idx_sync_audit_logs_user_id ON public.sync_audit_logs (user_id);
+CREATE INDEX IF NOT EXISTS idx_topic_aliases_topic_id ON public.topic_aliases (topic_id);
+CREATE INDEX IF NOT EXISTS idx_topic_pyqs_mains_pyq_id ON public.topic_pyqs (mains_pyq_id);
+CREATE INDEX IF NOT EXISTS idx_topic_pyqs_pyq_id ON public.topic_pyqs (pyq_id);
+CREATE INDEX IF NOT EXISTS idx_topic_pyqs_topic_id ON public.topic_pyqs (topic_id);
+CREATE INDEX IF NOT EXISTS idx_topic_sources_source_id ON public.topic_sources (source_id);
+CREATE INDEX IF NOT EXISTS idx_topics_paper_id ON public.topics (paper_id);
+CREATE INDEX IF NOT EXISTS idx_user_pyq_progress_pyq_id ON public.user_pyq_progress (pyq_id);
+CREATE INDEX IF NOT EXISTS idx_user_roles_assigned_by ON public.user_roles (assigned_by);
+CREATE INDEX IF NOT EXISTS idx_voice_notes_synced_note_id ON public.voice_notes (synced_note_id);

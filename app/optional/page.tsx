@@ -2,8 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import AppUniversalHeader from "@/components/AppUniversalHeader";
 import OptionalHubClient from "@/components/optional/OptionalHubClient";
+import { getAppBaseUrl } from "@/lib/core/url";
 
-const APP_URL = (process.env.NEXT_PUBLIC_APP_URL || "https://whynotupsc.com").replace(/\/+$/, "");
+const APP_URL = getAppBaseUrl();
 
 const TITLE = "UPSC Optional Hub — Anthropology & Sociology Syllabus, PYQs & Model Answers";
 const DESCRIPTION =

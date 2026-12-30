@@ -1,6 +1,6 @@
 -- ============================================================================
--- WHYNOTUPSC / REDROOM -- EXPANDED SEED DATA v2
--- 150+ UPSC Prelims PYQs, 25+ Optional Subjects, Vocabulary, Feature Flags
+-- WHYNOTUPSC -- PRODUCTION SEED DATA v3
+-- Games, Feature Flags, Focused Optional Subjects (ANTH & SOC), Vocabulary
 -- ============================================================================
 
 -- 1. SEED GAMES FOR CHILL ZONE
@@ -36,38 +36,17 @@ ON CONFLICT (key) DO UPDATE SET
   is_enabled = EXCLUDED.is_enabled;
 
 -- ============================================================================
--- 3. OPTIONAL SUBJECTS CATALOGUE (25 Subjects)
+-- 3. OPTIONAL SUBJECTS CATALOGUE (Strictly Anthropology & Sociology)
+--    Run supabase/seeds/01-optional-anth-soc.sql for full syllabi & 72 PYQs.
 -- ============================================================================
 INSERT INTO public.optional_subjects (id, name, code, is_popular, strategy_notes)
 VALUES
-('opt-psir', 'Political Science & International Relations', 'PSIR', true, 'Highest overlap with GS-2. Strong for social science background. Theory section needs deep reading of Easton, Dahl, Laski. IR section highly current-affairs driven.'),
-('opt-history', 'History', 'HIST', true, 'Highest scoring optional historically. 50% overlap with GS-1 syllabus. Needs consistent answer writing practice.'),
-('opt-geography', 'Geography', 'GEO', true, 'Best optional for science graduates. 70% overlap with GS-1 Geography. Maps are critical. Diagram-based answers score very high.'),
-('opt-sociology', 'Sociology', 'SOC', true, 'Excellent for humanities background. Very relevant to GS-1 and GS-4 themes. Thinkers section is high-yield.'),
-('opt-pub-admin', 'Public Administration', 'PADM', true, 'High GS-2 overlap. Ideal for governance-related aspirants. Administrative Thinkers are key scoring areas.'),
-('opt-philosophy', 'Philosophy', 'PHIL', false, 'Best for humanities/arts background. Very scoring but needs rigorous conceptual clarity. Ethics section directly aids GS-4.'),
-('opt-anthropology', 'Anthropology', 'ANTH', false, 'Scoring optional with good overlap to Environment and Tribal sections of GS-1. Needs fieldwork orientation.'),
-('opt-law', 'Law', 'LAW', false, 'Good for law graduates. Direct relevance to GS-2 polity and justice sections.'),
-('opt-economics', 'Economics', 'ECO', false, 'High GS-3 overlap. Best for economics graduates. Statistics and quantitative sections require regular practice.'),
-('opt-mathematics', 'Mathematics', 'MATH', false, 'Highest possible marks in theory. Very scoring for those with strong base. Requires extensive daily practice.'),
-('opt-medical-science', 'Medical Science', 'MEDSCI', false, 'For MBBS graduates. Very high marks possible. Community Medicine and Preventive Health are high-scoring.'),
-('opt-civil-engineering', 'Civil Engineering', 'CIVIL', false, 'Best for civil engineering graduates. Structural Analysis, Fluid Mechanics are high-scoring.'),
-('opt-electrical-engineering', 'Electrical Engineering', 'EE', false, 'Best for electrical/electronics engineering graduates. Control Systems, Power Systems are consistently high-scoring.'),
-('opt-mechanical-engineering', 'Mechanical Engineering', 'ME', false, 'Best for mechanical engineering graduates. Thermodynamics, Fluid Mechanics and Machine Design are scoring.'),
-('opt-commerce', 'Commerce & Accountancy', 'COMM', false, 'Best for commerce graduates. Accountancy section is highly mechanical and rewarding.'),
-('opt-agriculture', 'Agriculture', 'AGRI', false, 'Best for agricultural science graduates. High relevance to GS-3 agriculture topics.'),
-('opt-botany', 'Botany', 'BOT', false, 'Best for biology graduates. Biochemistry and Genetics sections have very high marks density.'),
-('opt-zoology', 'Zoology', 'ZOO', false, 'Best for zoology/biology graduates. Animal Diversity and Biochemistry sections are high-scoring.'),
-('opt-chemistry', 'Chemistry', 'CHEM', false, 'Best for chemistry graduates. Physical Chemistry and Organic Chemistry are high-scoring.'),
-('opt-physics', 'Physics', 'PHY', false, 'Best for physics graduates. Quantum Mechanics and Classical Mechanics are high-scoring. Daily numerical practice essential.'),
-('opt-english-literature', 'English Literature', 'ENGL', false, 'Best for English/Humanities graduates. Poetry and Drama sections are high-scoring.'),
-('opt-hindi-literature', 'Hindi Literature', 'HINDI', false, 'Best for Hindi medium aspirants. Modern period and Kavya sections are most important.'),
-('opt-urdu-literature', 'Urdu Literature', 'URDU', false, 'Best for Urdu-medium aspirants. Ghazal and Nazm forms are high-scoring.'),
-('opt-telugu-literature', 'Telugu Literature', 'TEL', false, 'Best for Telugu-medium aspirants from Andhra Pradesh and Telangana.'),
-('opt-tamil-literature', 'Tamil Literature', 'TAM', false, 'Best for Tamil-medium aspirants. Sangam literature and Thirukkural are key scoring areas.')
+('opt-anthropology', 'Anthropology', 'ANTH', true, 'Concise, scientific, high-scoring optional with strong overlap to Tribal, Society, and Environment themes. Diagrams and case studies drive high Paper 1 & 2 marks.'),
+('opt-sociology', 'Sociology', 'SOC', true, 'High-yield humanities optional with deep overlap to GS-1 Indian Society, GS-2 Social Justice, GS-4 Ethics, and Essay. Thinkers + contemporary Indian examples excel.')
 ON CONFLICT (id) DO UPDATE SET
   name = EXCLUDED.name,
-  is_popular = EXCLUDED.is_popular;
+  is_popular = EXCLUDED.is_popular,
+  strategy_notes = EXCLUDED.strategy_notes;
 
 -- ============================================================================
 -- 4. PRELIMS PYQ BANK (Cleared — load subject-wise via data/pyqs/prelims/ & npm run seed:db)

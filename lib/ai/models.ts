@@ -44,7 +44,7 @@ export const AI_MODELS_PRIORITY_LIST: ModelEndpointConfig[] = [
     authHeaderPrefix: "Bearer",
     envKeyName: "OPENROUTER_API_KEY",
     extraHeaders: {
-      "HTTP-Referer": "https://whynotupsc.com",
+      "HTTP-Referer": "https://whynotupsc.vercel.app",
       "X-Title": "WHYNOTUPSC",
     },
   },
@@ -57,7 +57,7 @@ export const AI_MODELS_PRIORITY_LIST: ModelEndpointConfig[] = [
     authHeaderPrefix: "Bearer",
     envKeyName: "OPENROUTER_API_KEY",
     extraHeaders: {
-      "HTTP-Referer": "https://whynotupsc.com",
+      "HTTP-Referer": "https://whynotupsc.vercel.app",
       "X-Title": "WHYNOTUPSC",
     },
   },

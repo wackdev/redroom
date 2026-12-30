@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { getSeoSubjects, getSeoYears } from "@/lib/pyq/seo-catalog";
+import { getAppBaseUrl } from "@/lib/core/url";
 
 /**
  * Only publicly crawlable, guest-accessible routes belong in the sitemap.
@@ -23,7 +24,7 @@ const PUBLIC_ROUTES = [
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = (process.env.NEXT_PUBLIC_APP_URL || "https://whynotupsc.com").replace(/\/+$/, "");
+  const baseUrl = getAppBaseUrl();
   const now = new Date();
 
   const staticEntries: MetadataRoute.Sitemap = PUBLIC_ROUTES.map((route) => ({
