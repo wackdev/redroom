@@ -96,7 +96,7 @@ async function executeDispatch(params: {
     dispatchType === "emergency_alert" ||
     dispatchType === "broadcast"
   ) {
-    const alertTitle = params.title || "⚠️ REDROOM CADET ALERT";
+    const alertTitle = params.title || "⚠️ WHYNOTUPSC ASPIRANT ALERT";
     const alertMsg = params.message || "System notification triggered.";
     const alertPri = params.priority || "NORMAL";
     broadcastTitle = alertTitle;

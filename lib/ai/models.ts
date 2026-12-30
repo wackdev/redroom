@@ -45,7 +45,7 @@ export const AI_MODELS_PRIORITY_LIST: ModelEndpointConfig[] = [
     envKeyName: "OPENROUTER_API_KEY",
     extraHeaders: {
       "HTTP-Referer": "https://whynotupsc.com",
-      "X-Title": "WHYNOTUPSC REDROOM",
+      "X-Title": "WHYNOTUPSC",
     },
   },
   {
@@ -58,7 +58,7 @@ export const AI_MODELS_PRIORITY_LIST: ModelEndpointConfig[] = [
     envKeyName: "OPENROUTER_API_KEY",
     extraHeaders: {
       "HTTP-Referer": "https://whynotupsc.com",
-      "X-Title": "WHYNOTUPSC REDROOM",
+      "X-Title": "WHYNOTUPSC",
     },
   },
   // 4. Qwen 2.5 72B via Hugging Face Serverless Router

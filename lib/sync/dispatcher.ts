@@ -214,7 +214,7 @@ class SyncDispatcher {
                 method: "POST",
                 headers: { "Content-Type": "application/json" },
                 body: JSON.stringify({
-                  title: "⚠️ REDROOM SYNC OUTBOX ALERT",
+                  title: "⚠️ WHYNOTUPSC SYNC OUTBOX ALERT",
                   message: `Cadet Outbox Sync Failure\nEntity: ${item.entityType}\nAction: ${item.action}\nRetry Count: ${nextRetry}\nError: ${errorMessage.slice(0, 200)}`,
                   priority: "HIGH",
                 }),

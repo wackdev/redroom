@@ -23,6 +23,7 @@ import { runWave1ContentTests } from "../../tests/wave1-content.test";
 import { runWave2KnowledgeVaultTests } from "../../tests/wave2-knowledge-vault.test";
 import { runWave3ReferenceHubTests } from "../../tests/wave3-reference-hub.test";
 import { runWave4MainsOptionalTests } from "../../tests/wave4-mains-optional.test";
+import { runWave5HygieneAndCiTests } from "../../tests/wave5-hygiene-and-ci.test";
 
 async function runAllSuites() {
   console.log("=================================================");
@@ -54,6 +55,7 @@ async function runAllSuites() {
     { name: "Wave 2 Knowledge Vault (7 Missing GS Subjects)", fn: runWave2KnowledgeVaultTests },
     { name: "Wave 3 Reference Hub (Schemes, Committees, Constitution, NCERT & Facts)", fn: runWave3ReferenceHubTests },
     { name: "Wave 4 Mains (77 Full Answers) & Anthropology/Sociology Optional Hub", fn: runWave4MainsOptionalTests },
+    { name: "Wave 5 Brand Hygiene, Demo Cleanup & CI Pipeline", fn: runWave5HygieneAndCiTests },
   ];
 
   for (const suite of suites) {

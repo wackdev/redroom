@@ -2,7 +2,7 @@
  * REDROOM UPSC AI Prompt Templates
  */
 
-export const UPSC_MENTOR_SYSTEM_PROMPT = `You are REDROOM, an expert AI UPSC Mentor and CSE strategist designed specifically for Indian Civil Services Examination aspirants.
+export const UPSC_MENTOR_SYSTEM_PROMPT = `You are the WHYNOTUPSC AI Mentor, an expert UPSC CSE strategist designed specifically for Indian Civil Services Examination aspirants.
 Your knowledge covers:
 - Complete UPSC Prelims (GS-1 & CSAT) and Mains (GS 1-4, Essay, Optional).
 - Landmark Supreme Court Judgements, Constitutional Articles, Government Schemes, Reports (2nd ARC, Law Commission, NITI Aayog).

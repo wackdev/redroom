@@ -52,7 +52,7 @@ export default function PushNotificationManager() {
     if (result === "granted") {
       sound.playVictory();
       void sendCadetNotification({
-        title: "🛡️ REDROOM Notifications Activated",
+        title: "🛡️ WHYNOTUPSC Notifications Activated",
         body: "Daily revision targets, periodic background sync, and streak reminders are now active!",
         url: "/dashboard",
       });

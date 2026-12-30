@@ -43,5 +43,8 @@ jobs:
       - name: Domain Test Suites
         run: npm run test
 
+      - name: Content & Seed Pipeline Validation
+        run: npm run seed
+
       - name: Next.js Production Build
         run: npm run build

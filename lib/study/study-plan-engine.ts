@@ -16,7 +16,7 @@ export const DEFAULT_DAILY_STUDY_BLOCKS: StudyTask[] = [
     id: "task-revision",
     subject: "Revision",
     title: "Spaced Repetition & Flashcard Recall",
-    description: "Review due topics in REDROOM Revision queue to beat the Ebbinghaus forgetting curve.",
+    description: "Review due topics in the WHYNOTUPSC Revision queue to beat the Ebbinghaus forgetting curve.",
     hours: 1.5,
     completed: false,
     taskType: "Revision",

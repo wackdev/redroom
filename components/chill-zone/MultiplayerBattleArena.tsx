@@ -19,13 +19,13 @@ interface PeerOpponent {
 }
 
 const PEER_POOL: Omit<PeerOpponent, "hp" | "score" | "streak" | "currentAnswer" | "isReady">[] = [
-  { id: "peer-1", name: "Ananya Sharma", avatar: "👩‍💼", rank: "AIR 14 Contender", city: "Delhi NCR" },
-  { id: "peer-2", name: "Rohan Verma", avatar: "👨‍💼", rank: "AIR 42 Contender", city: "Prayagraj" },
-  { id: "peer-3", name: "Pooja Hegde", avatar: "👩‍⚖️", rank: "AIR 68 Contender", city: "Bengaluru" },
-  { id: "peer-4", name: "Vikram Rathore", avatar: "👮‍♂️", rank: "AIR 89 Contender", city: "Patna" },
-  { id: "peer-5", name: "Aditi Deshmukh", avatar: "👩‍🎓", rank: "AIR 104 Contender", city: "Pune" },
-  { id: "peer-6", name: "Siddharth Rao", avatar: "👨‍💻", rank: "AIR 120 Contender", city: "Hyderabad" },
-  { id: "peer-7", name: "Meera Nair", avatar: "👩‍🔬", rank: "AIR 150 Contender", city: "Thiruvananthapuram" }
+  { id: "bot-1", name: "AI Bot · Polity", avatar: "🤖", rank: "Practice Tier I", city: "Simulated" },
+  { id: "bot-2", name: "AI Bot · Economy", avatar: "🤖", rank: "Practice Tier II", city: "Simulated" },
+  { id: "bot-3", name: "AI Bot · History", avatar: "🤖", rank: "Practice Tier II", city: "Simulated" },
+  { id: "bot-4", name: "AI Bot · Geography", avatar: "🤖", rank: "Practice Tier III", city: "Simulated" },
+  { id: "bot-5", name: "AI Bot · Environment", avatar: "🤖", rank: "Practice Tier III", city: "Simulated" },
+  { id: "bot-6", name: "AI Bot · Sci & Tech", avatar: "🤖", rank: "Practice Tier IV", city: "Simulated" },
+  { id: "bot-7", name: "AI Bot · Ethics", avatar: "🤖", rank: "Practice Tier IV", city: "Simulated" }
 ];
 
 const ARTICLE_SNIPER_BANK = [
@@ -257,16 +257,16 @@ export default function MultiplayerBattleArena({ onExit }: { onExit: () => void 
   const startBattleRoyale = () => {
     sound.playSelect();
     const mock10 = [
-      { name: userName, city: "Active Terminal", alive: true },
-      { name: "Aarav K.", city: "Delhi", alive: true },
-      { name: "Priya S.", city: "Lucknow", alive: true },
-      { name: "Rajat M.", city: "Patna", alive: true },
-      { name: "Divya N.", city: "Bengaluru", alive: true },
-      { name: "Kunal J.", city: "Pune", alive: true },
-      { name: "Sneha G.", city: "Jaipur", alive: true },
-      { name: "Harsh V.", city: "Prayagraj", alive: true },
-      { name: "Anil B.", city: "Hyderabad", alive: true },
-      { name: "Kavya T.", city: "Chennai", alive: true },
+      { name: userName, city: "You", alive: true },
+      { name: "AI Bot · GS-1", city: "Simulated", alive: true },
+      { name: "AI Bot · Polity", city: "Simulated", alive: true },
+      { name: "AI Bot · History", city: "Simulated", alive: true },
+      { name: "AI Bot · Geography", city: "Simulated", alive: true },
+      { name: "AI Bot · Economy", city: "Simulated", alive: true },
+      { name: "AI Bot · Env & Eco", city: "Simulated", alive: true },
+      { name: "AI Bot · Sci & Tech", city: "Simulated", alive: true },
+      { name: "AI Bot · IR", city: "Simulated", alive: true },
+      { name: "AI Bot · Ethics", city: "Simulated", alive: true },
     ];
     setBrCadets(mock10);
     setBrAliveCount(10);

@@ -76,8 +76,8 @@ function getCircuitBreakerChain(): StreamProviderCandidate[] {
       apiKey: openRouterKey,
       model: "meta-llama/llama-3.3-70b-instruct:free",
       extraHeaders: {
-        "HTTP-Referer": "https://redroom.upsc",
-        "X-Title": "REDROOM UPSC OS",
+        "HTTP-Referer": process.env.NEXT_PUBLIC_APP_URL || "https://whynotupsc.com",
+        "X-Title": "WHYNOTUPSC",
       },
     });
   }
