@@ -1045,5 +1045,264 @@
       ],
       "fullModelAnswer": "Money laundering—converting illicit proceeds through **placement, layering, and integration**—serves as the indispensable financial lifeline sustaining terrorism, narcotics cartels, cybercrime, and grand corruption.\n\n**Modern Threat Channels:** Alongside informal *hawala* networks, shell firms, and trade mis-invoicing, syndicates increasingly exploit **Virtual Digital Assets (VDAs)**, unhosted crypto wallets, darknet tumblers, and cross-border online betting platforms for near-instant, pseudonymous value transfer.\n\n**India's Response:**\n• **Statutory Core:** The **Prevention of Money Laundering Act (PMLA), 2002**—expanded in 2023 to cover VDA exchanges and custodians—empowers asset attachment and KYC scrutiny.\n• **Financial Intelligence:** **FIU-IND**, **ED**, **CBDT**, and **NIA** coordinate suspicious-transaction reporting across banks and reporting entities, reinforcing strong **FATF** compliance.\n\n**Way Forward:** Deepen real-time blockchain analytics, accelerate **Mutual Legal Assistance Treaties (MLATs)** to dismantle overseas safe havens, maintain transparent judicial safeguards against misuse, and close shell-company beneficial-ownership loopholes.\n\n**Conclusion:** Choking illicit financial flows turns enforcement from catching foot-soldiers to dismantling entire transnational criminal architectures."
     }
+  },
+  {
+    "id": "mains-gs3-eco-7",
+    "year": 2019,
+    "paper": "GS-3",
+    "subject": "Indian Economy",
+    "topic": "Monetary Policy & Inflation Targeting",
+    "question": "Critically examine India's Flexible Inflation Targeting (FIT) framework under the MPC, especially during supply-side food and fuel shocks.",
+    "marks": 15,
+    "wordLimit": 250,
+    "directive": "Critically Examine",
+    "directiveGuidance": "Cover Urjit Patel Committee, 4% ± 2% CPI mandate, anchored expectations vs blunt repo rate limits on monsoon/food shocks.",
+    "syllabusTags": [
+      "GS-3",
+      "Economy",
+      "RBI",
+      "Inflation"
+    ],
+    "framework": {
+      "introduction": "Define FIT (amended RBI Act 1934, 2016; Urjit Patel Committee): 6-member Monetary Policy Committee targeting 4% ± 2% headline CPI.",
+      "dimensions": [
+        {
+          "heading": "Achievements",
+          "points": [
+            "Lowered & anchored inflation expectations vs volatile pre-2016 era",
+            "Greater institutional transparency, minutes publication & global bond-investor credibility"
+          ]
+        },
+        {
+          "heading": "Limitations in India",
+          "points": [
+            "High food weight (~45.9% of CPI basket) driven by monsoon/supply shocks insensitive to interest-rate hikes",
+            "Repo hikes risk hurting MSME investment, housing & jobs during stagflationary supply shocks"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "Urjit Patel Committee (2014)",
+        "RBI Act Sec. 45ZB (MPC)",
+        "2022–23 Tolerance Breach Report"
+      ],
+      "conclusion": "Conclude that synchronized monetary discipline + supply-side fiscal/buffer-stock action keeps inflation low without sacrificing growth.",
+      "keywords": [
+        "FIT",
+        "MPC",
+        "headline CPI",
+        "supply shock",
+        "repo rate"
+      ],
+      "fullModelAnswer": "Adopted in 2016 following the **Urjit Patel Committee**, India's **Flexible Inflation Targeting (FIT)** framework mandates the six-member **Monetary Policy Committee (MPC)** to keep **headline CPI at 4% (±2%)** while supporting growth.\n\n**Strengths:** FIT institutionalized clear, rule-based transparency—anchoring long-term inflation expectations, moderating average inflation below pre-2014 peaks, and reinforcing sovereign credibility.\n\n**Structural Challenges:**\n1. **Supply-Side Insensitivity:** Food accounts for nearly **46% of India's CPI basket**. Raising repo rates curbs *demand*, yet does little to lower prices driven by erratic monsoons, tomato/onion spikes, or global crude shocks.\n2. **Growth Trade-Off:** Aggressive tightening during imported supply shocks squeezes MSME credit, housing, and job recovery.\n3. **Headline vs. Core Debate:** Some economists urge tracking *core inflation* (excluding food/fuel), though critics warn households actually feel food prices hardest—meaning ignoring them erodes central-bank trust.\n\n**Balanced Way Forward:** Preserve the headline anchor for credibility while pairing MPC agility with **supply-side government buffers** (cold chains, pulse/oilseed diversification, timely stock management) and updated CPI basket weights reflecting modern spending.\n\n**Conclusion:** Low, predictable inflation protects the poor most effectively—achieved best when monetary and fiscal tools pull in tandem."
+    }
+  },
+  {
+    "id": "mains-gs3-eco-8",
+    "year": 2018,
+    "paper": "GS-3",
+    "subject": "Indian Economy",
+    "topic": "Land Reforms & Digitization",
+    "question": "Why did land reforms yield uneven results across Indian states? Discuss the contemporary relevance of DILRMP and presumptive vs conclusive land titling.",
+    "marks": 10,
+    "wordLimit": 150,
+    "directive": "Discuss",
+    "directiveGuidance": "Cover zamindari abolition success vs tenancy/ceiling evasion, and how Bhu-Aadhaar/conclusive titling cuts court backlogs & unlocks credit.",
+    "syllabusTags": [
+      "GS-3",
+      "Economy",
+      "Land Reforms",
+      "DILRMP"
+    ],
+    "framework": {
+      "introduction": "Frame land reforms as essential for equity, agricultural productivity, and unlocking dead capital trapped in litigated titles.",
+      "dimensions": [
+        {
+          "heading": "Legacy Gaps",
+          "points": [
+            "Success: Zamindari abolition largely ended feudal intermediaries",
+            "Unevenness: benami ceiling evasion, concealed tenancies & weak computerization (exceptions: Kerala, WB Operation Barga)"
+          ]
+        },
+        {
+          "heading": "Modern Digitization Reforms",
+          "points": [
+            "DILRMP, ULPIN (Bhu-Aadhaar), SVAMITVA drone surveys & Aadhaar-seeded registries",
+            "Shift from presumptive (deed-based, litigated) to conclusive (Torrens) land titling"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "DILRMP",
+        "SVAMITVA Scheme",
+        "NITI Aayog Model Land Titling Bill"
+      ],
+      "conclusion": "Conclude that clean, transparent land titles fuel both agrarian dignity and faster infrastructure execution.",
+      "keywords": [
+        "DILRMP",
+        "ULPIN",
+        "SVAMITVA",
+        "conclusive titling",
+        "Operation Barga"
+      ],
+      "fullModelAnswer": "Post-Independence land reforms successfully abolished **zamindari intermediaries**, yet **tenancy protection and land-ceiling laws** produced uneven outcomes—effective in Kerala and West Bengal (*Operation Barga*), but weakened elsewhere by *benami* transfers, oral leases, and poor records.\n\n**Modern Relevance:** Unclear **presumptive titles** fuel over half of India's civil court disputes, deter formal tenant credit, and stall highways and industrial parks.\n\n**Key Digital Reforms:**\n• **DILRMP & ULPIN (Bhu-Aadhaar):** Digitizing textual records, cadastral maps, and assigning unique 14-digit geo-referenced parcel IDs.\n• **SVAMITVA:** Drone-mapping rural *abadi* plots to grant clear property cards unlocking bank credit.\n• **Towards Conclusive Titling:** Gradually adopting state-guaranteed *Torrens* titles alongside transparent land-leasing models.\n\n**Conclusion:** Clean, dispute-free land registries protect smallholders while unleashing productive credit and investment across rural and urban India."
+    }
+  },
+  {
+    "id": "mains-gs3-sci-5",
+    "year": 2020,
+    "paper": "GS-3",
+    "subject": "Science & Technology",
+    "topic": "Quantum Computing & National Mission",
+    "question": "What is quantum computing? Discuss the objectives of India's National Quantum Mission and the strategic cybersecurity implications of quantum supremacy.",
+    "marks": 10,
+    "wordLimit": 150,
+    "directive": "Discuss",
+    "directiveGuidance": "Explain qubits/superposition/entanglement simply, outline NQM 4 thematic hubs, and highlight post-quantum cryptography urgency.",
+    "syllabusTags": [
+      "GS-3",
+      "S&T",
+      "Quantum",
+      "Cybersecurity"
+    ],
+    "framework": {
+      "introduction": "Define quantum computing using qubits exploiting superposition and entanglement to solve complex optimization/molecular problems exponentially faster.",
+      "dimensions": [
+        {
+          "heading": "National Quantum Mission (2023–31)",
+          "points": [
+            "Target intermediate-scale 50–1000 physical qubit machines, satellite QKD comms & 4 Thematic Hubs",
+            "Applications: drug discovery, battery chemistry, weather modeling & logistics"
+          ]
+        },
+        {
+          "heading": "Cybersecurity Risk",
+          "points": [
+            "Future fault-tolerant quantum machines could break RSA/ECC public-key encryption ('harvest now, decrypt later')",
+            "Urgent shift to Post-Quantum Cryptography (PQC) & Quantum Key Distribution (QKD)"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "National Quantum Mission (₹6,003 Cr)",
+        "QKD & PQC standards"
+      ],
+      "conclusion": "Conclude that early sovereign investment keeps India future-ready in deep-tech security and innovation.",
+      "keywords": [
+        "qubit",
+        "superposition",
+        "NQM",
+        "QKD",
+        "post-quantum cryptography"
+      ],
+      "fullModelAnswer": "Unlike classical computers processing binary `0` or `1` bits, **quantum computers** harness **qubits** using *superposition* and *entanglement*—enabling dramatic speedups for molecular simulation, materials design, cryptography, and optimization.\n\n**National Quantum Mission (2023–31):** With ₹6,003 crore outlay, NQM focuses on four **Thematic Hubs**—*Quantum Computing* (scaling toward 50–1,000 physical qubits), *Quantum Communications* (satellite-linked secure links over 2,000 km), *Sensing/Metrology*, and *Quantum Materials*—accelerating drug discovery, green catalysts, and defence navigation.\n\n**Cybersecurity Implications:** Powerful quantum machines running Shor's algorithm threaten widely used **RSA/ECC encryption** guarding banking, UPI, and defence networks (*'harvest now, decrypt later'*). India must proactively migrate critical infrastructure toward **Post-Quantum Cryptography (PQC)** algorithms and **Quantum Key Distribution (QKD)**.\n\n**Conclusion:** Early sovereign mastery of quantum hardware and cryptography safeguards both scientific leadership and national security."
+    }
+  },
+  {
+    "id": "mains-gs3-env-5",
+    "year": 2019,
+    "paper": "GS-3",
+    "subject": "Environment",
+    "topic": "Biodiversity Loss & Kunming-Montreal GBF",
+    "question": "Discuss India's strategy to meet the Kunming–Montreal Global Biodiversity Framework (30×30 target) while balancing indigenous forest rights and economic growth.",
+    "marks": 10,
+    "wordLimit": 150,
+    "directive": "Discuss",
+    "directiveGuidance": "Explain 30x30 (30% land/sea protection by 2030), OECMs, Community Reserves, FRA 2006 synergy, and Biological Diversity Amendment 2023.",
+    "syllabusTags": [
+      "GS-3",
+      "Environment",
+      "Biodiversity",
+      "CBD"
+    ],
+    "framework": {
+      "introduction": "Locate the Kunming–Montreal GBF (COP15, 2022) 30×30 target: conserving 30% of terrestrial, inland-water, and coastal/marine ecosystems by 2030.",
+      "dimensions": [
+        {
+          "heading": "India's Balanced Strategy",
+          "points": [
+            "Combine Protected Areas (PAs) with OECMs, Ramsar wetlands, Sacred Groves & Community Reserves",
+            "Empower Biodiversity Management Committees (BMCs) & People's Biodiversity Registers (PBRs)"
+          ]
+        },
+        {
+          "heading": "Coexistence With Rights & Growth",
+          "points": [
+            "Avoid fortress eviction—pair conservation with FRA 2006 rights, eco-tourism & ABS",
+            "Green infrastructure corridors (wildlife underpasses) & NBSAP financing"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "Kunming–Montreal GBF (2022)",
+        "NBSAP",
+        "Biological Diversity Act 2002/2023"
+      ],
+      "conclusion": "Frame local communities as frontline biodiversity guardians rather than threats.",
+      "keywords": [
+        "30x30",
+        "OECMs",
+        "NBSAP",
+        "ABS",
+        "BMC",
+        "Sacred Groves"
+      ],
+      "fullModelAnswer": "Adopted at COP15 (2022), the **Kunming–Montreal Global Biodiversity Framework** commits nations to protect **30% of land and marine areas by 2030** (*30×30*).\n\n**India's Multi-Tier Strategy:**\n• **Beyond Fortress Parks:** Alongside National Parks and Tiger Reserves, India scales **OECMs** (Other Effective Area-Based Conservation Measures)—recognizing traditional **Sacred Groves**, mangroves, Ramsar wetlands, and marine community areas.\n• **Decentralized Data:** Strengthening village **Biodiversity Management Committees (BMCs)** and *People's Biodiversity Registers*.\n• **Balancing Rights & Growth:** Instead of exclusionary displacement, integrate **Forest Rights Act (2006)** stewardship, fair **Access-and-Benefit Sharing (ABS)** for traditional knowledge, wildlife-friendly linear infrastructure (underpasses/overpasses), and restored degraded lands (*MISHTI* mangroves).\n\n**Conclusion:** Treating indigenous communities as co-custodians turns conservation into resilient rural livelihoods aligned with both growth and India's **Updated NBSAP**."
+    }
+  },
+  {
+    "id": "mains-gs3-sec-4",
+    "year": 2025,
+    "paper": "GS-3",
+    "subject": "Internal Security",
+    "topic": "Maritime Security & Indian Ocean",
+    "question": "What are India's primary maritime security threats in the Indian Ocean Region (IOR)? Discuss how SAGAR/MAHASAGAR and naval modernization address them.",
+    "marks": 15,
+    "wordLimit": 250,
+    "directive": "Discuss",
+    "directiveGuidance": "Cover chokepoints (Hormuz, Bab-el-Mandeb, Malacca), piracy/IUU/subsea cables, China's dual-use ports, IFC-IOR, and indigenous blue-water fleet.",
+    "syllabusTags": [
+      "GS-3",
+      "Internal Security",
+      "Maritime",
+      "IOR"
+    ],
+    "framework": {
+      "introduction": "Cite India's ~7,500+ km coastline, ~1,300 islands, and ~95% trade-by-volume transiting critical Indian Ocean Sea Lanes of Communication (SLOCs).",
+      "dimensions": [
+        {
+          "heading": "Key Threat Vectors",
+          "points": [
+            "Asymmetric: piracy, Red Sea drone attacks, narco-arms smuggling, IUU fishing & terrorism (26/11 lessons)",
+            "Geostrategic: increasing extra-regional naval presence & dual-use ports",
+            "Infra risk: subsea fibre-optic cables & offshore energy platforms"
+          ]
+        },
+        {
+          "heading": "India's Multi-Layered Response",
+          "points": [
+            "Vision SAGAR → MAHASAGAR: capacity building, HADR & net security provider ethos",
+            "Domain Awareness: IFC-IOR (Gurugram), coastal radar chains, white-shipping agreements & IPMDA satellites",
+            "Force Modernization: INS Vikrant, nuclear submarines, P-8I patrol & ICG synergy"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "IFC-IOR (Gurugram)",
+        "UNCLOS",
+        "SAGAR / MAHASAGAR",
+        "INS Vikrant"
+      ],
+      "conclusion": "Conclude that resilient maritime domain awareness paired with trusted regional partnerships secures a free, open Indian Ocean.",
+      "keywords": [
+        "SLOCs",
+        "IFC-IOR",
+        "IUU fishing",
+        "SAGAR",
+        "subsea cables",
+        "blue-water navy"
+      ],
+      "fullModelAnswer": "With over 7,500 km of coastline and roughly **95% of trade by volume** crossing the **Indian Ocean Region (IOR)**, maritime security directly governs India's economic lifeline and strategic autonomy.\n\n**Primary Threats:**\n1. **Chokepoint & Asymmetric Risks:** Escalating drone/missile threats around the Red Sea and Bab-el-Mandeb, Somali piracy resurgence, maritime terrorism (post-26/11 vulnerability), narco-arms smuggling, and illegal, unreported & unregulated (**IUU**) fishing.\n2. **Critical Subsea Assets:** Exposure of trans-oceanic internet cables, LNG tankers, and offshore energy rigs.\n3. **Strategic Competition:** Expanding extra-regional naval patrols and dual-use port footprints across littorals challenging strategic balance.\n\n**India's Response Architecture:**\n• **Net Security Vision (*SAGAR → MAHASAGAR*):** Deepening trust through joint EEZ patrols, hydrographic mapping, ship transfers, and swift HADR.\n• **Maritime Domain Awareness:** Integrating coastal radar chains, **NC3I**, white-shipping pacts, **IFC-IOR (Gurugram)**, and Quad **IPMDA** satellite tracking.\n• **Indigenous Modernization:** Bolstering three-dimensional deterrence via **INS Vikrant**, nuclear submarines, P-8I aircraft, unmanned surface/aerial systems, and seamless **Navy–Coast Guard–Coastal Police** drills.\n\n**Conclusion:** Combining sovereign blue-water capability with inclusive regional diplomacy anchors a peaceful, rules-based Indian Ocean."
+    }
   }
 ]

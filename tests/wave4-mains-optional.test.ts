@@ -11,8 +11,8 @@ export function runWave4MainsOptionalTests() {
 
   // 1. Mains stats & 12 directive guidelines
   const stats = getMainsDatasetStats();
-  assert.strictEqual(stats.total, 77, `Expected 77 Mains Qs, got ${stats.total}`);
-  assert.strictEqual(stats.withFullModelAnswer, 77, "Every Mains question must have a fullModelAnswer");
+  assert.strictEqual(stats.total, 100, `Expected 100 Mains Qs, got ${stats.total}`);
+  assert.strictEqual(stats.withFullModelAnswer, 100, "Every Mains question must have a fullModelAnswer");
   assert.strictEqual(Object.keys(DIRECTIVE_GUIDELINES).length, 12, "Expected 12 UPSC Mains directives");
   console.log(
     `    ✔ Mains bank verified: ${stats.total} Qs, ${stats.withFullModelAnswer} full written model answers, 12 directives`
@@ -39,11 +39,11 @@ export function runWave4MainsOptionalTests() {
       assert.ok(u.subtopics.length >= 2, `${expectedCode} ${u.unitCode}: needs >=2 subtopics`);
     }
 
-    assert.strictEqual(data.pyqs.length, 24, `${expectedCode}: expected 24 PYQs`);
+    assert.strictEqual(data.pyqs.length, 36, `${expectedCode}: expected 36 PYQs`);
     const p1Count = data.pyqs.filter((p) => p.paper === 1).length;
     const p2Count = data.pyqs.filter((p) => p.paper === 2).length;
-    assert.strictEqual(p1Count, 12, `${expectedCode}: expected 12 Paper 1 PYQs`);
-    assert.strictEqual(p2Count, 12, `${expectedCode}: expected 12 Paper 2 PYQs`);
+    assert.strictEqual(p1Count, 18, `${expectedCode}: expected 18 Paper 1 PYQs`);
+    assert.strictEqual(p2Count, 18, `${expectedCode}: expected 18 Paper 2 PYQs`);
 
     const seenIds = new Set<string>();
     for (const p of data.pyqs) {
@@ -59,7 +59,7 @@ export function runWave4MainsOptionalTests() {
     assert.ok(data.booklist.length >= 5, `${expectedCode}: expected >=5 books`);
     assert.ok(data.gsOverlap.length >= 4, `${expectedCode}: expected >=4 GS overlap entries`);
     console.log(
-      `    ✔ ${data.name} (${data.code}) verified: ${validUnits.size} syllabus units, 24 unit-mapped PYQs (12 P1 + 12 P2) & ${data.thinkers.length} thinkers`
+      `    ✔ ${data.name} (${data.code}) verified: ${validUnits.size} syllabus units, 36 unit-mapped PYQs (18 P1 + 18 P2) & ${data.thinkers.length} thinkers`
     );
   }
 

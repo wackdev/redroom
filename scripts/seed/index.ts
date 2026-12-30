@@ -3,6 +3,7 @@ import { seedPYQs } from "./pyqs";
 import { seedCurrentAffairs } from "./current-affairs";
 import { seedTests } from "./tests";
 import { seedMains } from "./mains";
+import { seedOptionalSubjects } from "./optional";
 
 async function main() {
   const args = process.argv.slice(2);
@@ -29,6 +30,9 @@ async function main() {
 
   // 5. Mains Question Bank
   results.push(await seedMains(isDryRun));
+
+  // 6. Optional Subjects & PYQs (Anthropology & Sociology)
+  results.push(await seedOptionalSubjects(isDryRun));
 
   console.log(`\n========================================================`);
   console.log(`  FINAL SEEDING & VALIDATION SUMMARY`);

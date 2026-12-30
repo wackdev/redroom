@@ -54,7 +54,7 @@ async function runAllSuites() {
     { name: "Wave 1 Content: CSAT (100), Ethics (15) & Essay (24)", fn: runWave1ContentTests },
     { name: "Wave 2 Knowledge Vault (7 Missing GS Subjects)", fn: runWave2KnowledgeVaultTests },
     { name: "Wave 3 Reference Hub (Schemes, Committees, Constitution, NCERT & Facts)", fn: runWave3ReferenceHubTests },
-    { name: "Wave 4 Mains (77 Full Answers) & Anthropology/Sociology Optional Hub", fn: runWave4MainsOptionalTests },
+    { name: "Wave 4 Mains (100 Full Answers) & Anthropology/Sociology Optional Hub", fn: runWave4MainsOptionalTests },
     { name: "Wave 5 Brand Hygiene, Demo Cleanup & CI Pipeline", fn: runWave5HygieneAndCiTests },
   ];
 

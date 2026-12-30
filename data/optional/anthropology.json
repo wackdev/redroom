@@ -1025,6 +1025,302 @@
         "conclusion": "Highlight contemporary shift toward **politicized caste pride & affirmative assertion** over Sanskritic emulation."
       },
       "fullModelAnswer": "Coined by **M.N. Srinivas** in his Coorg study (1952), **Sanskritization** describes the process by which a lower *jati*, tribe, or group alters its customs, rituals, diet, and pantheon in the direction of a higher—often *twice-born* or locally **Dominant Caste**—to claim upward status over one or two generations.\n\n**Key Limitations:**\n• **Positional, Not Structural:** Shifts a group's rung without dismantling caste hierarchy itself.\n• **Gender Cost:** Historically tightened patriarchal restrictions (dowry, seclusion, banning widow remarriage) in emulating upper-caste norms.\n• **Counter-Currents:** Fails to explain **De-Sanskritization**—asserting tribal/Dalit/OBC pride and seeking affirmative-action classification.\n\n**Contrast with Westernization & Modernization:**\n• **Westernization** denotes institutional, technological, and value changes triggered directly by **British colonial contact** (secular law, print, education).\n• **Modernization** represents broader global transitions toward **rationality, scientific temper, individual rights, and industrial democracy**.\n\n**Conclusion:** While Sanskritization clarified pre-1970s cultural mobility, democratic reservations, education, and media today power far more assertive **egalitarian identity politics**."
+    },
+    {
+      "id": "anth-p1-13",
+      "paper": 1,
+      "year": 2020,
+      "unitCode": "P1-1",
+      "unitTitle": "Prehistoric Dating & Archaeology",
+      "marks": 15,
+      "question": "Distinguish between relative and absolute dating methods in Prehistoric Archaeology, detailing Radiocarbon (C-14) and Potassium–Argon (K–Ar) techniques.",
+      "thinkersOrCaseStudies": [
+        "Willard Libby (C-14, 1949)",
+        "Stratigraphy & Fluorine test",
+        "Olduvai Gorge K–Ar dating"
+      ],
+      "diagramHint": "Two-column tree: Relative (Stratigraphy, Typology, Fluorine, Pollen) vs Absolute (C-14, K-Ar, TL, Dendrochronology, ESR).",
+      "framework": {
+        "introduction": "Explain why chronology anchors archaeology—ordering artefacts either sequentially (relative) or in calendar years BP (absolute).",
+        "dimensions": [
+          "Relative Dating: Law of Superposition (stratigraphy), typology, fluorine-nitrogen-uranium bone tests & palynology.",
+          "Radiocarbon (C-14): Half-life ~5,730 yrs; dates organic wood/charcoal/bone up to ~50 ka; calibration needed via tree rings.",
+          "Potassium–Argon (K–Ar): Half-life ~1.25 billion yrs; dates volcanic ash/tuff >100 ka — crucial for early hominins (Olduvai, Hadar)."
+        ],
+        "conclusion": "Conclude that combining complementary methods eliminates single-method contamination errors."
+      },
+      "fullModelAnswer": "Accurate chronology turns isolated stone tools and bones into human history. Prehistoric archaeology deploys **relative** and **absolute (chronometric)** dating in tandem.\n\n**Relative Dating** establishes *'older than / younger than'* order without exact years: **Stratigraphy** (Law of Superposition), **Typology** (seriation of tool styles), **Fluorine/Uranium uptake** in buried bone, and **Pollen analysis (palynology)**.\n\n**Absolute Dating** yields numerical age ranges:\n• **Radiocarbon (C-14, Willard Libby):** Living organisms absorb atmospheric C-14; after death it decays into N-14 with a **half-life of ~5,730 years**. Ideal for charcoal, wood, and bone up to **~50,000 years** (Neolithic, Harappan, Upper Palaeolithic), calibrated against **dendrochronology**.\n• **Potassium–Argon (K–Ar):** Measures decay of radioactive K-40 to Ar-40 (**half-life ~1.25 billion years**) trapped in volcanic rocks/ash. Indispensable for early hominin sites like **Olduvai Gorge** and *Australopithecus afarensis* (**Lucy**, >3 Ma).\n• **Other Key Tools:** Thermoluminescence (pottery), Uranium-series (cave calcite), and Electron Spin Resonance (tooth enamel).\n\n**Conclusion:** Cross-checking relative context with multiple chronometric clocks ensures reliable reconstruction of human evolution."
+    },
+    {
+      "id": "anth-p1-14",
+      "paper": 1,
+      "year": 2019,
+      "unitCode": "P1-1",
+      "unitTitle": "Primate Erect Posture & Bipedalism",
+      "marks": 15,
+      "question": "Discuss the anatomical and skeletal changes associated with erect posture and habitual bipedalism in humans, along with evolutionary advantages.",
+      "thinkersOrCaseStudies": [
+        "Laetoli footprints (3.6 Ma)",
+        "Australopithecus afarensis",
+        "Owen Lovejoy (provisioning) & Peter Wheeler (thermoregulation)"
+      ],
+      "diagramHint": "Sketch side-by-side pelvis (tall narrow ape vs short wide bowl human), S-shaped spine, foramen magnum shift & valgus knee.",
+      "framework": {
+        "introduction": "Define habitual bipedalism as the foundational anatomical hallmark separating earliest hominins from apes—predating large brains.",
+        "dimensions": [
+          "Key Skeletal Shifts: Central *foramen magnum*, S-shaped vertebral column, short basin-shaped *pelvis*, elongated femur with *valgus knee angle*, arched non-opposable foot & shortened big toe.",
+          "Adaptive Theories: Savanna visibility, thermoregulation (Wheeler — less solar radiation), freeing hands for tool/food carrying (Lovejoy) & energetic efficiency."
+        ],
+        "conclusion": "Note evolutionary trade-offs: lower back pain, hernias, varicose veins & narrower birth canal (*obstetrical dilemma*)."
+      },
+      "fullModelAnswer": "Evidence such as the **3.6 Ma Laetoli footprints** confirms **habitual bipedalism** preceded brain expansion in hominin evolution.\n\n**Major Skeletal Modifications:**\n• **Skull:** *Foramen magnum* shifts centrally beneath the cranium to balance the head upright.\n• **Spine & Ribcage:** Straight ape spine evolves into an **S-shaped curve** (cervical/lumbar lordosis) absorbing vertical shock; ribcage flattens.\n• **Pelvis:** Elongated blade shortens into a **broad, basin-shaped bowl** supporting internal viscera and anchoring *gluteal abductors*.\n• **Lower Limbs & Foot:** Longer femur angled inward (**valgus knee**), robust patella, **non-opposable hallux (big toe)**, and longitudinal/transverse **arches** acting as spring levers.\n\n**Evolutionary Advantages:** Freed hands for carrying infants, food, and tools; cut midday solar heat load (**Peter Wheeler**); enhanced long-distance endurance efficiency; and widened horizon visibility across woodland–savanna mosaics.\n\n**Trade-Offs:** Bipedalism carried biomechanical costs—chronic lower-back pain, knee wear, varicose veins, and the **obstetrical dilemma** (narrower pelvis vs large infant cranium).\n\n**Conclusion:** Erect posture was the pivotal gateway enabling technological mastery and human global dispersal."
+    },
+    {
+      "id": "anth-p1-15",
+      "paper": 1,
+      "year": 2018,
+      "unitCode": "P1-2",
+      "unitTitle": "Marriage & Incest Taboo",
+      "marks": 10,
+      "question": "Critically examine the major anthropological theories explaining the universality of the incest taboo.",
+      "thinkersOrCaseStudies": [
+        "Edward Westermarck",
+        "Sigmund Freud",
+        "Bronisław Malinowski",
+        "Claude Lévi-Strauss",
+        "Leslie White"
+      ],
+      "diagramHint": "5-row mini matrix: Biological (Inbreeding) | Psychological (Westermarck/Freud) | Functional (Malinowski) | Alliance (Lévi-Strauss).",
+      "framework": {
+        "introduction": "Define the incest taboo as the near-universal prohibition on sexual relations/marriage among primary nuclear kin (with rare royal exceptions like Inca/Egypt).",
+        "dimensions": [
+          "Biological Theory: Avoids lethal recessive homozygosity (inbreeding depression) — though criticized because pre-modern societies lacked Mendelian knowledge.",
+          "Westermarck Effect: Early childhood proximity breeds natural sexual aversion (*Israeli Kibbutzim, Taiwanese sim-pua* studies).",
+          "Functional & Alliance Theories: Malinowski (prevents role confusion inside nuclear family); **Lévi-Strauss** (forces exogamy creating inter-group survival alliances — 'marry out or die out')."
+        ],
+        "conclusion": "Conclude no single cause suffices; **bio-cultural convergence** explains its remarkable universality."
+      },
+      "fullModelAnswer": "The **incest taboo**—prohibiting sexual union between close primary kin—stands as one of humanity's closest cultural universals.\n\n**Major Explanations:**\n1. **Biological / Inbreeding Avoidance:** Suppresses harmful recessive homozygosity—though early humans lacked explicit genetic awareness.\n2. **Westermarck Effect:** Children raised closely together develop innate sexual aversion, corroborated by *Taiwanese minor-marriage* and *Israeli kibbutz* studies.\n3. **Psychoanalytic (Freud):** Supposedly represses Oedipal desires—widely viewed as unprovable.\n4. **Functional (Malinowski):** Protects nuclear-family role clarity, authority, and cooperation from sexual rivalry.\n5. **Alliance Theory (Lévi-Strauss / E.B. Tylor):** The decisive social engine—compelling exogamy (*'marry out or die out'*) to forge peace, trade, and kinship alliances across bands.\n\n**Conclusion:** Biological selection, childhood psychology, and alliance solidarity reinforce one another—making the incest taboo humanity's foundational bridge from **nature to culture**."
+    },
+    {
+      "id": "anth-p1-16",
+      "paper": 1,
+      "year": 2017,
+      "unitCode": "P1-7",
+      "unitTitle": "Language & Sapir-Whorf Hypothesis",
+      "marks": 10,
+      "question": "Critically examine the Sapir–Whorf Hypothesis (linguistic relativity) with ethnographic examples.",
+      "thinkersOrCaseStudies": [
+        "Edward Sapir",
+        "Benjamin Lee Whorf (Hopi time concepts)",
+        "Berlin & Kay (colour terms)",
+        "Noam Chomsky (Universal Grammar)"
+      ],
+      "diagramHint": "Spectrum arrow: Linguistic Determinism (Strong: Language locks thought) ↔ Linguistic Relativity (Weak: Language nudges perception).",
+      "framework": {
+        "introduction": "Define linguistic relativity: the structure and vocabulary of a native language shape how speakers perceive time, space, colour, and reality.",
+        "dimensions": [
+          "Strong vs Weak Versions: Determinism (language strictly traps thought) vs Relativity (language habits influence attention/memory).",
+          "Whorf's Hopi Example & Modern Evidence: Hopi cyclical time vs English linear tense; Guugu Yimithirr absolute cardinal directions (N/S/E/W) sharpening spatial navigation.",
+          "Critique: **Berlin & Kay (1969)** proved universal colour-term sequencing; **Chomsky's Universal Grammar** affirms shared cognitive capacity; translation remains possible across languages."
+        ],
+        "conclusion": "Conclude the **weak version** stands robust—language focuses attention without imprisoning human thought."
+      },
+      "fullModelAnswer": "Formulated by **Edward Sapir** and **Benjamin Lee Whorf**, the **Sapir–Whorf Hypothesis** proposes that language is not a neutral pipe for thoughts—it actively shapes how humans categorize reality.\n\n**Strong vs. Weak Forms:**\n• *Linguistic Determinism (Strong):* Language rigidly restricts what speakers can think. Largely **discredited** today—people easily grasp ideas lacking a single native word (e.g., translating poetry or science).\n• *Linguistic Relativity (Weak):* Language subtly **channels attention, memory, and spatial framing**.\n\n**Ethnographic Evidence & Counter-Evidence:** Whorf cited the **Hopi** language's cyclical view of time versus English past–present–future linearity. Modern cognitive studies show Australia's **Guugu Yimithirr** speakers (using absolute N/S/E/W directions rather than left/right) display extraordinary spatial orientation. Conversely, **Berlin & Kay** showed universal focal-colour sequences across cultures, while **Noam Chomsky** emphasized innate *Universal Grammar*.\n\n**Conclusion:** Language does not build a prison around the mind—it acts as a finely tuned **cultural lens**, highlighting why preserving endangered tribal tongues preserves irreplaceable ecological wisdom."
+    },
+    {
+      "id": "anth-p1-17",
+      "paper": 1,
+      "year": 2020,
+      "unitCode": "P1-9",
+      "unitTitle": "Chromosomal Aberrations & Race",
+      "marks": 15,
+      "question": "Classify human chromosomal aberrations with clinical examples, and critically explain why modern biological anthropology rejects the concept of 'biological race'.",
+      "thinkersOrCaseStudies": [
+        "Trisomy 21 (Down), 45,X (Turner), 47,XXY (Klinefelter)",
+        "Richard Lewontin (1972 — 85% within-group variation)",
+        "AAA Statement on Race"
+      ],
+      "diagramHint": "Tree: Numerical (Aneuploidy: Monosomy/Trisomy | Polyploidy) & Structural (Deletion, Duplication, Inversion, Translocation).",
+      "framework": {
+        "introduction": "Explain karyotype stability (46 chromosomes) and how meiotic non-disjunction or breakage produces chromosomal disorders.",
+        "dimensions": [
+          "Numerical Aberrations: Down (Trisomy 21), Edwards (18), Patau (13), Turner (45,X), Klinefelter (47,XXY).",
+          "Structural Aberrations: Deletion (*Cri-du-chat*, 5p-), Duplication, Inversion & Translocation (*Philadelphia chromosome* t(9;22)).",
+          "Scientific Refutation of Race: **Lewontin (1972)** — ~85% of human genetic diversity exists *within* local populations, only ~6–15% *between*; traits vary **clinally & discordantly** (skin colour ≠ blood type ≠ height)."
+        ],
+        "conclusion": "Affirm that race is a **powerful social construct** with real health/inequity effects—not a biological taxonomy."
+      },
+      "fullModelAnswer": "Normal human somatic cells carry **46 chromosomes (22 autosome pairs + XX/XY)**. Errors during meiosis or DNA repair produce **chromosomal aberrations**:\n\n**1. Numerical (Aneuploidy — Non-disjunction):**\n• *Autosomal Trisomies:* **Down Syndrome (47,+21)**—intellectual disability, epicanthic folds, hypotonia; **Edwards (18)** and **Patau (13)**.\n• *Sex-Chromosome:* **Turner Syndrome (45,X)**—short stature, webbed neck, sterile females; **Klinefelter (47,XXY)**—tall males, hypogonadism.\n\n**2. Structural Alterations:** **Deletion** (*Cri-du-chat*, 5p−), **Duplication**, **Inversion**, and **Translocation** (e.g., *Philadelphia chromosome*, t(9;22), driving chronic myeloid leukaemia).\n\n**Why Biological 'Race' Is Rejected:**\n• **Within-Group Diversity (*Richard Lewontin, 1972*):** Roughly **85%** of human genetic variation occurs *within* any single local population—leaving minimal between-continent divergence.\n• **Clinal & Discordant Traits:** Skin pigmentation (adaptive UV cline), ABO blood groups, and lactose tolerance do not cluster into neat racial boundaries.\n• **No Subspecies:** All living humans share >99.9% DNA sequence identity.\n\n**Conclusion:** Biological anthropology classifies **race as a social—not genetic—category**, while tracking social health disparities produced by racism."
+    },
+    {
+      "id": "anth-p1-18",
+      "paper": 1,
+      "year": 2016,
+      "unitCode": "P1-11",
+      "unitTitle": "Demography & Fertility",
+      "marks": 10,
+      "question": "Discuss the biological, social, and cultural factors influencing human fertility differentials in India.",
+      "thinkersOrCaseStudies": [
+        "Kingsley Davis & Judith Blake (Intermediate Variables Framework, 1956)",
+        "NFHS-5 TFR trends"
+      ],
+      "diagramHint": "3-stage Davis–Blake flow: Exposure to Intercourse → Conception Probability → Gestation & Live Birth.",
+      "framework": {
+        "introduction": "Frame fertility as biologically bounded (menarche to menopause, fecundity) yet decisively governed by socio-cultural norms.",
+        "dimensions": [
+          "Biological Factors: Age at menarche/menopause, lactational amenorrhea, nutrition, STI/reproductive health.",
+          "Davis–Blake Intermediate Variables & Socio-Cultural: Age at marriage, female education & workforce participation, son preference, religious/caste norms & contraception access.",
+          "Indian Evidence (NFHS-5): Steep drop in TFR (2.0) tied directly to higher women's schooling, later marriage & unmet-need declines."
+        ],
+        "conclusion": "Conclude that empowering women's education and reproductive autonomy—not coercion—drives sustainable demographic balance."
+      },
+      "fullModelAnswer": "While biology sets the outer boundary of human reproduction (**fecundity**—menarche to menopause, ovulation, gestation), actual birth rates (**fertility**) are powerfully steered by social and cultural institutions.\n\n**Biological Determinants:** Maternal nutrition, lactational amenorrhea (extended breastfeeding spacing births), reproductive tract infections, and maternal age.\n\n**Socio-Cultural Factors (*Davis & Blake Framework, 1956*):**\n• **Intercourse Variables:** Mean age at marriage, widow-remarriage taboos, post-partum abstinence.\n• **Conception Variables:** Literacy, awareness, cultural attitudes toward contraception, and **male vs. female sterilization** skew.\n• **Gestation & Motivation:** High infant mortality prompting *insurance births*, **son preference**, and economic value of farm labour vs. rising urban child-rearing costs.\n\n**Indian Reality (NFHS-5):** National TFR reached **2.0**—dropping steeply wherever **female secondary schooling, age at marriage, and salaried jobs** expanded.\n\n**Conclusion:** Humane demographic stabilization rests firmly on **women's agency, healthcare quality, and informed choice**."
+    },
+    {
+      "id": "anth-p2-13",
+      "paper": 2,
+      "year": 2020,
+      "unitCode": "P2-1",
+      "unitTitle": "Mesolithic & Neolithic Cultures of India",
+      "marks": 15,
+      "question": "Highlight the distinguishing features of Indian Mesolithic and Neolithic cultures, citing key excavated sites and Bhimbetka rock art.",
+      "thinkersOrCaseStudies": [
+        "Bhimbetka (V.S. Wakankar), Bagor, Langhnaj",
+        "Mehrgarh, Burzahom (pit dwellings), Chirand, Daojali Hading, Ashmound sites (Piklihal)"
+      ],
+      "diagramHint": "Schematic map marking Burzahom (J&K), Mehrgarh (Balochistan), Bhimbetka (MP), Chirand (Bihar), Daojali Hading (Assam) & Piklihal (Karnataka).",
+      "framework": {
+        "introduction": "Frame the Holocene shift (~10,000 BCE): Mesolithic microlithic foraging transitioning into Neolithic food production (*Neolithic Revolution*, V. Gordon Childe).",
+        "dimensions": [
+          "Mesolithic (Microliths & Art): Tiny geometric tools (blades, lunates), bow-and-arrow hunting, incipient domestication (Bagor, Adamgarh), **Bhimbetka** rock art (hunting, dancing, community life).",
+          "Neolithic Regional Diversity: NW (**Mehrgarh** — earliest wheat/barley/cotton), North (**Burzahom** — pit dwellings & dog burials), East/NE (**Daojali Hading** — shouldered celts, cord-marked pottery), Mid-Ganga (**Chirand** — bone tools), South (**Ashmounds** — pastoral cattle camps)."
+        ],
+        "conclusion": "Highlight that India experienced **multiple independent regional transitions**, not one uniform import."
+      },
+      "fullModelAnswer": "Following the Pleistocene Ice Age (~10,000 BCE), Indian prehistory transitioned from foraging to settled food production through two rich phases.\n\n**Mesolithic Culture (Holocene Microliths):** Defined by tiny geometric **microlithic blades, crescents, and triangles** hafted onto wood/bone arrows. Sites like **Bagor** (Rajasthan) and **Adamgarh** (MP) reveal early animal domestication alongside hunting–gathering. UNESCO-listed **Bhimbetka** rock shelters preserve vibrant ochre paintings portraying group hunts, masked dances, childbirth, and harmony with fauna.\n\n**Neolithic Revolution — Regional Mosaic:**\n• **North-West (*Mehrgarh*):** Earliest South Asian farming (~7000 BCE)—wheat, barley, mud-brick granaries, and bead craft.\n• **Northern (*Burzahom, Gufkral*):** Subterranean **pit dwellings** against Kashmir frost and unique human–dog burials.\n• **Mid-Ganga (*Chirand, Koldihwa*):** Abundant **bone tools** and early rice cultivation evidence.\n• **North-East (*Daojali Hading*):** Jadeite shouldered celts and cord-impressed pottery reflecting Southeast Asian links.\n• **Southern (*Utnur, Piklihal, Brahmagiri*):** Signature **Ashmounds**—burnt cow-dung enclosures of mobile pastoralists.\n\n**Conclusion:** Rather than one monolithic package, India's Neolithic emerged as a **vibrant regional patchwork** grounding later Chalcolithic and Harappan civilizations."
+    },
+    {
+      "id": "anth-p2-14",
+      "paper": 2,
+      "year": 2019,
+      "unitCode": "P2-3",
+      "unitTitle": "Varnashrama, Purushartha & Rina",
+      "marks": 10,
+      "question": "Explain the interrelationship among Varnashrama, Purushartha, Karma, and Rina in traditional Indian social thought and note their contemporary shifts.",
+      "thinkersOrCaseStudies": [
+        "P.H. Prabhu (*Hindu Social Organization*)",
+        "Irawati Karve"
+      ],
+      "diagramHint": "4-pillar linked matrix: Purushartha (Dharma/Artha/Kama/Moksha) ↔ Ashrama (4 Life Stages) ↔ Rina (3 Debts) ↔ Varna (4 Orders).",
+      "framework": {
+        "introduction": "Frame these four concepts as the classical philosophical scaffolding uniting individual life goals with social obligation.",
+        "dimensions": [
+          "Purushartha & Ashrama: Balancing *Artha* (wealth) & *Kama* (desire) ethically under *Dharma* toward *Moksha* across Brahmacharya, Grihastha, Vanaprastha & Sannyasa.",
+          "Rina & Karma: Three debts (*Deva, Rishi, Pitra Rina*) integrating reciprocity; *Karma–Rebirth* legitimizing moral accountability (though also historically misused to justify caste).",
+          "Contemporary Shifts: Constitutional equality rejects ascribed *varna*; urban youth personalize career/retirement stages beyond rigid *ashrama* scripts."
+        ],
+        "conclusion": "Note enduring ethical appeal of *Dharma*-guided balance and intergenerational *Rina* gratitude."
+      },
+      "fullModelAnswer": "Classical Hindu social organization (**P.H. Prabhu**) wove four interconnected ideals linking personal fulfilment with civic duty:\n\n• **Purusharthas (Four Life Aims):** *Dharma* (righteous duty), *Artha* (prosperity), *Kama* (pleasure), and *Moksha* (liberation)—ensuring wealth and desire remain ethically bounded by *Dharma*.\n• **Ashramas (Four Stages):** *Brahmacharya* (learning), *Grihastha* (householder anchor), *Vanaprastha* (mentoring detachment), and *Sannyasa* (renunciation).\n• **Rina (Three Debts):** *Deva Rina* (to nature/gods via sacrifice), *Rishi Rina* (to teachers via learning), and *Pitra Rina* (to ancestors via raising next generations)—institutionalizing **intergenerational reciprocity**.\n• **Varna & Karma:** Intended theoretically as functional division; historically *Karma* and rebirth also functioned ideologically to normalize birth-based caste hierarchy.\n\n**Modern Transformation:** India's 1950 Constitution decisively repudiates hereditary *varna* inequality. Yet the spirit of **ethical balance (*Dharma–Artha*), lifelong learning, and ecological gratitude (*Deva Rina*)** remains widely resonant."
+    },
+    {
+      "id": "anth-p2-15",
+      "paper": 2,
+      "year": 2018,
+      "unitCode": "P2-4",
+      "unitTitle": "Growth of Indian Anthropology",
+      "marks": 15,
+      "question": "Trace the formative, constructive, and analytical phases in the growth of Anthropology in India, highlighting key pioneer scholars.",
+      "thinkersOrCaseStudies": [
+        "L.P. Vidyarthi's 3-phase scheme",
+        "Asiatic Society (1784)",
+        "S.C. Roy, D.N. Majumdar, M.N. Srinivas, Irawati Karve, N.K. Bose"
+      ],
+      "diagramHint": "Timeline: Formative (1774–1919: Encyclopedic colonial) → Constructive (1920–49: Dept. of Anthro, S.C. Roy) → Analytical (1950+: Village studies, theories).",
+      "framework": {
+        "introduction": "Cite L.P. Vidyarthi's classic periodization tracing Indian anthropology from colonial administrative surveys to mature indigenous theory-building.",
+        "dimensions": [
+          "Formative Phase (1774–1919): Sir William Jones (Asiatic Society 1784), colonial Gazeteers, *Tribes & Castes* volumes (Risley, Thurston, Russell); **S.C. Roy** (*The Mundas*, 1912) launches Indian fieldwork.",
+          "Constructive Phase (1920–49): First university department (**Calcutta University, 1920**), *Man in India* (1921); D.N. Majumdar, B.S. Guha, N.K. Bose, Verrier Elwin, K.P. Chattopadhyay.",
+          "Analytical Phase (1950–Present): Intensive village & caste studies, applied tribal policy, sacred complex (Vidyarthi), Sanskritization (Srinivas), kinship (Karve) & critical medical/urban/climate anthropology."
+        ],
+        "conclusion": "Highlight ongoing push toward **decolonized, reflexive, policy-engaged Indian anthropology**."
+      },
+      "fullModelAnswer": "Following **L.P. Vidyarthi's** landmark historiography, Indian Anthropology matured across three broad phases:\n\n**1. Formative Phase (1774–1919):** Triggered by Sir William Jones's **Asiatic Society (1784)** and colonial census needs (*Risley, Thurston, Crooke*). While largely descriptive and tied to administration, **S.C. Roy** (*'Father of Indian Ethnography'*) broke new ground with deeply empathetic monographs on *Mundas (1912)* and *Oraons (1915)*.\n\n**2. Constructive Phase (1920–1949):** Anchored by the **University of Calcutta's Anthropology Department (1920)** and S.C. Roy's journal ***Man in India (1921)***. Scholars like **D.N. Majumdar**, **N.K. Bose**, **B.S. Guha** (founder-director, ASI 1945), **Irawati Karve**, and **Verrier Elwin** professionalized physical, prehistoric, and tribal fieldwork.\n\n**3. Analytical Phase (1950–Present):** Moving beyond pure description into **theory building and policy**—village studies (**Srinivas**, **Dube**, **Béteille**), **Sacred Complex** (**Vidyarthi**), tribe-caste continuum (**Surajit Sinha**), and contemporary focus on displacement, gender, genomics, climate change, and **PVTG rights**.\n\n**Conclusion:** Today, Indian anthropology blends global methodological rigour with grounded indigenous insight serving inclusive nation-building."
+    },
+    {
+      "id": "anth-p2-16",
+      "paper": 2,
+      "year": 2020,
+      "unitCode": "P2-6",
+      "unitTitle": "Forest Policies & Tribal Rights",
+      "marks": 15,
+      "question": "Trace the evolution of India's forest policies from 1865 to the Forest Rights Act, 2006, and assess how historical alienation fuelled tribal unrest.",
+      "thinkersOrCaseStudies": [
+        "Indian Forest Acts (1865, 1878, 1927)",
+        "National Forest Policy (1952 & 1988)",
+        "Forest Rights Act (2006) — IFR & CFR"
+      ],
+      "diagramHint": "Timeline shift: Revenue Extraction (1865–1927) → Industrial Timber (1952) → Joint Participatory (1988) → Statutory Rights-Based (FRA 2006).",
+      "framework": {
+        "introduction": "Frame colonial forest law as a decisive rupture converting customary community commons (*nistar*) into state monopoly property.",
+        "dimensions": [
+          "Colonial Exclusion (1865, 1878, 1927): Reserved/Protected classifications banned *jhum*, grazing & MFP; triggered uprisings (Birsa Munda, Bastar 1910, Rampa).",
+          "Post-1947 Trajectory: 1952 Policy subordinated tribal needs to 'national industrial interest'; **1988 Policy** pivoted toward Joint Forest Management (JFM) & ecological balance.",
+          "FRA 2006 Milestone & Gaps: Recognizes IFR + **Community Forest Resource (CFR)** rights & Gram Sabha conservation; slowed by high rejection rates, bureaucratic reluctance & mining diversions."
+        ],
+        "conclusion": "Conclude that faithfully implementing **CFR rights** heals historic injustice while improving forest protection."
+      },
+      "fullModelAnswer": "Over 150 years, India's forest governance swung dramatically from **colonial exclusion** to **statutory rights recognition**.\n\n**Colonial Rupture (1865, 1878, 1927 Acts):** Driven by railway sleepers and timber revenue, British law turned ancestral forest commons into *Reserved, Protected, and Village Forests*. Labeling shifting cultivation destructive and criminalizing foraging triggered fierce uprisings—including **Birsa Munda's *Ulgulan***, the **Bastar Rebellion (1910)**, and **Alluri Sitarama Raju's Rampa revolt**.\n\n**Post-Independence Shift:** The **1952 Policy** retained state primacy for industrial timber and dams. Only the **National Forest Policy, 1988** recognized symbiotic tribal–forest ties, launching *Joint Forest Management*.\n\n**The Forest Rights Act (2006):** Explicitly acknowledging *'historical injustice,'* FRA grants **Individual Forest Rights (IFR)**, **Community Forest Resource (CFR)** management rights, and **habitat rights for PVTGs** via the Gram Sabha.\n\n**Implementation Gaps:** High claim rejections without written reasons, weak CFR title delivery in central India, overlapping conservation evictions, and pressure for linear/mining clearances perpetuate alienation and LWE grievances.\n\n**Conclusion:** Empowering Gram Sabhas under **FRA 2006** simultaneously restores constitutional justice and delivers stronger, community-guarded forests."
+    },
+    {
+      "id": "anth-p2-17",
+      "paper": 2,
+      "year": 2019,
+      "unitCode": "P2-7",
+      "unitTitle": "Tribal Unrest & Ethnicity",
+      "marks": 10,
+      "question": "Distinguish between 'ethnicity' and 'regionalism' in the context of Indian tribal movements across Northeast and Central India.",
+      "thinkersOrCaseStudies": [
+        "L.K. Mahapatra & K.S. Singh (tribal movement typologies)",
+        "Naga/Mizo/Bodo vs Jharkhand/Gondwana movements"
+      ],
+      "diagramHint": "Compare 2 columns: Central India (Agrarian/Forest/Statehood — Jharkhand, Chhattisgarh) vs Northeast (Autonomy/Identity/Border history — 6th Schedule).",
+      "framework": {
+        "introduction": "Define **ethnicity** (shared descent, language, culture & perceived boundary) vs **regionalism** (territorial assertion demanding autonomy or equitable development).",
+        "dimensions": [
+          "Central India Triggers: Land alienation, forest eviction, mining displacement, moneylender debt → statehood movements (**Jharkhand**) & agrarian resistance.",
+          "Northeast India Triggers: Distinct Tibeto-Burman histories, limited colonial integration, border sensitivities & migration fears → autonomy accords (Sixth Schedule, Bodo/Mizo/Karbi peace accords).",
+          "Constructive Responses: Asymmetric federalism, cultural recognition, fast-tracked connectivity & fair resource sharing."
+        ],
+        "conclusion": "Conclude that accommodating identity peacefully turns dissent into resilient democratic partnership."
+      },
+      "fullModelAnswer": "While **ethnicity** mobilizes solidarity around shared heritage, language, and ancestry, **regionalism** focuses on territorial autonomy, resource control, and administrative fairness.\n\n**Central India vs. Northeast India:**\n• **Central India (*Jharkhand, Bastar, Chotanagpur*):** Driven largely by **material deprivation**—industrial land loss, forest-rights denial, and outsider *diku* exploitation—culminating historically in democratic statehood demands (**Jharkhand, 2000**).\n• **Northeast India (*Naga, Mizo, Bodo, Kuki-Zo contexts*):** Shaped by distinct ethno-linguistic identities, minimal pre-1947 integration, international borders, and anxieties over demographic change—ranging from cultural preservation to **Sixth Schedule** autonomy and historic peace accords (e.g., *Mizo Accord 1986*, *Bodo Accord 2020*).\n\n**Way Forward:** India's democratic toolkit succeeds when pairing **asymmetric constitutional flexibility** (Article 371, Sixth Schedule), genuine **PESA/FRA** empowerment, equitable infrastructure, and respectful dialogue."
+    },
+    {
+      "id": "anth-p2-18",
+      "paper": 2,
+      "year": 2017,
+      "unitCode": "P2-9",
+      "unitTitle": "Action Anthropology & PRA",
+      "marks": 10,
+      "question": "Explain Sol Tax's 'Action Anthropology' and Participatory Rural Appraisal (PRA) and discuss their utility in tribal development programmes.",
+      "thinkersOrCaseStudies": [
+        "Sol Tax (Fox Indians project, 1951)",
+        "Robert Chambers (PRA)"
+      ],
+      "diagramHint": "Loop: Listen to Community → Co-Learn (Social Mapping, Transect Walk) → Facilitate Self-Defined Choice → Iterative Feedback.",
+      "framework": {
+        "introduction": "Distinguish detached 'pure' research and coercive top-down 'applied' engineering from **Sol Tax's Action Anthropology** and **Robert Chambers's PRA**.",
+        "dimensions": [
+          "Action Anthropology (Sol Tax): Scholar acts simultaneously as researcher and helper—*refusing* to impose outside values; community sets goals (*Fox Indians, Iowa*).",
+          "PRA Tools (Robert Chambers): Social/resource mapping, seasonal calendars, transect walks, wealth ranking & Venn chapati diagrams empowering non-literate participants.",
+          "Indian Tribal Utility: Prevents culturally tone-deaf schemes (wrong housing designs, non-local school language), strengthens Gram Sabha planning & FRA mapping."
+        ],
+        "conclusion": "Conclude that respectful co-design turns beneficiaries into proud architects of their own development."
+      },
+      "fullModelAnswer": "Traditional top-down tribal schemes often faltered because planners rarely listened to local needs. Two anthropological methodologies correct this flaw:\n\n**1. Action Anthropology (*Sol Tax*, 1951):** Working with the **Fox Indians** of Iowa, Tax broke with detached neutrality *and* paternalistic *applied anthropology*. Instead, the anthropologist **learns *and* assists simultaneously**—helping communities clarify their *own* goals and expand options without dictating choices.\n\n**2. Participatory Rural Appraisal (*Robert Chambers*):** Replaces rigid outside questionnaires with visual, egalitarian **field tools** accessible across literacy levels—**social/resource maps** drawn with chalk/stones, **transect walks**, **seasonal calendars** (capturing hunger/migration months), and **Venn diagrams** of trusted institutions.\n\n**Utility in India:** Both methods directly strengthen **Gram Sabha micro-planning**, **PESA/FRA** boundary mapping, culturally suitable *PVTG* housing/health delivery, and *Van Dhan* livelihood planning—operationalizing Nehru's **Tribal Panchsheel** in practice."
     }
   ]
 }

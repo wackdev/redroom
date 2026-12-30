@@ -1066,5 +1066,271 @@
       ],
       "fullModelAnswer": "Introduced in 1997, **Citizens' Charters** promised transparent, time-bound public services—yet in practice most remain symbolic noticeboards.\n\n**Why They Fell Short:**\n• **Top-Down Design:** Drafted inside headquarters without consulting citizens or frontline staff, leaving unrealistic standards.\n• **No Legal Teeth:** Unlike statutory *Right to Public Services Acts*, breach carries no automatic penalty or compensation.\n• **Low Awareness & Accessibility:** Rarely updated, often buried in dense official English without regional translations.\n• **Weak Grievance Loops:** Poorly resourced complaint desks and frequent staff transfers undermine follow-through.\n\n**Revival via Sevottam & Social Audits:**\n1. **Sevottam Framework (2nd ARC):** Unifies three pillars—(i) *co-created, measurable Citizens' Charters*, (ii) *responsive Public Grievance Redressal (CPGRAMS-linked)*, and (iii) *frontline delivery capability*.\n2. **Statutory Backing:** Enact uniform, enforceable *Right to Services* timelines with automatic escalation.\n3. **Participatory Social Audits:** Replicate **Meghalaya's Community Participation and Public Services Social Audit Act** alongside MGNREGA-style public hearings.\n\n**Conclusion:** Accountable charters turn passive beneficiaries into empowered citizens exercising enforceable rights."
     }
+  },
+  {
+    "id": "mains-gs2-pol-8",
+    "year": 2019,
+    "paper": "GS-2",
+    "subject": "Polity",
+    "topic": "Anti-Defection Law (10th Schedule)",
+    "question": "Critically evaluate the working of the Tenth Schedule (Anti-Defection Law) and suggest reforms to balance party stability with legislators' freedom of expression.",
+    "marks": 15,
+    "wordLimit": 250,
+    "directive": "Critically Evaluate",
+    "directiveGuidance": "Cover Kihoto Hollohan (1992), Speaker partisanship, wholesale defections ('merger' loophole), and restricting whips strictly to confidence/money votes.",
+    "syllabusTags": [
+      "GS-2",
+      "Polity",
+      "10th Schedule",
+      "Parliament"
+    ],
+    "framework": {
+      "introduction": "Recall the 52nd Amendment (1985) enacting the Tenth Schedule to curb opportunistic 'Aya Ram, Gaya Ram' floor-crossing.",
+      "dimensions": [
+        {
+          "heading": "Achievements",
+          "points": [
+            "Curbed blatant individual horse-trading & enhanced mid-term government stability",
+            "Strengthened party accountability to manifesto mandates"
+          ]
+        },
+        {
+          "heading": "Major Deficiencies",
+          "points": [
+            "Stifles honest MP/MLA conscience & constituency-specific dissent via blanket whips",
+            "Loophole in 91st Amendment 2/3rd merger clause enables bulk defections",
+            "Partisan delays by Speakers acting as tribunals (Kihoto Hollohan 1992 & Keisham Meghachandra 2020)"
+          ]
+        },
+        {
+          "heading": "Reforms",
+          "points": [
+            "Independent Tribunal headed by retired judges OR President/Governor on ECI advice",
+            "Limit whip strictly to no-confidence, adjournment & money bills (Dinesh Goswami Committee)"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "52nd & 91st Amendments",
+        "Kihoto Hollohan (1992)",
+        "Keisham Meghachandra (2020)",
+        "Dinesh Goswami Committee"
+      ],
+      "conclusion": "Conclude that democracy requires stable mandates and fearless deliberative representatives.",
+      "keywords": [
+        "Tenth Schedule",
+        "Kihoto Hollohan",
+        "Speaker bias",
+        "whip",
+        "merger loophole"
+      ],
+      "fullModelAnswer": "Added by the **52nd Amendment (1985)**, the **Tenth Schedule** sought to safeguard democratic mandates by curbing opportunistic *'Aya Ram, Gaya Ram'* defections.\n\n**Key Gains:** It sharply reduced casual individual floor-crossing, lending greater stability to elected cabinets and reinforcing manifesto loyalty.\n\n**Critical Fault Lines:**\n1. **Silencing Deliberation:** Blanket party whips force legislators to vote identically even on ordinary bills affecting local constituents—eroding parliamentary debate.\n2. **Wholesale Defection Loophole:** After the **91st Amendment (2003)** scrapped the 1/3rd split exemption, engineered **2/3rd 'mergers'** became the new route to topple elected state governments.\n3. **Partisan Adjudication:** Although ***Kihoto Hollohan (1992)*** opened Speakers' rulings to judicial review, prolonged partisan inaction persisted—prompting the Supreme Court in ***Keisham Meghachandra (2020)*** to urge a **3-month decision timeline** and an independent tribunal.\n\n**Reforms Needed:**\n• Adopt the **Dinesh Goswami Committee** recommendation confining anti-defection strictly to **confidence votes, no-confidence motions, and Money Bills**.\n• Shift disqualification decisions to an **independent tribunal** chaired by retired judges (or President/Governor acting on ECI advice).\n\n**Conclusion:** Refining the Tenth Schedule restores balance between government stability and genuine representative conscience."
+    }
+  },
+  {
+    "id": "mains-gs2-pol-9",
+    "year": 2018,
+    "paper": "GS-2",
+    "subject": "Polity",
+    "topic": "Separation of Powers & Judicial Activism",
+    "question": "Distinguish between 'judicial activism' and 'judicial overreach' in India. Illustrate with landmark cases how the judiciary should balance constitutionalism with restraint.",
+    "marks": 10,
+    "wordLimit": 150,
+    "directive": "Explain",
+    "directiveGuidance": "Separate rights-protecting PILs (Vishakha, Hussainara Khatoon) from executive/legislative micromanagement.",
+    "syllabusTags": [
+      "GS-2",
+      "Polity",
+      "Judiciary",
+      "Separation of Powers"
+    ],
+    "framework": {
+      "introduction": "Frame Article 50 and India's flexible checks-and-balances model where courts enforce Fundamental Rights without assuming executive governance.",
+      "dimensions": [
+        {
+          "heading": "Judicial Activism (Legitimate)",
+          "points": [
+            "Step in to rescue rights when executive/legislature fails: Hussainara Khatoon (speedy trial), Vishakha Guidelines (workplace safety), MC Mehta (clean environment)"
+          ]
+        },
+        {
+          "heading": "Judicial Overreach (Risky)",
+          "points": [
+            "Entering complex economic/policy design or micromanagement without electoral accountability or technical expertise"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "Articles 32, 50, 142",
+        "Vishakha (1997)",
+        "Aravali Golf Club (2007)"
+      ],
+      "conclusion": "Conclude that self-imposed judicial restraint keeps constitutional checks credible and mutually respectful.",
+      "keywords": [
+        "judicial activism",
+        "judicial overreach",
+        "Article 142",
+        "PIL",
+        "checks and balances"
+      ],
+      "fullModelAnswer": "Unlike strict separation in the US, India practises **functional separation with checks and balances** (Article 50). Yet defining where legitimate protection ends and intrusion begins remains vital.\n\n**Judicial Activism:** Constructive use of **PILs and Articles 32/226** to vindicate Fundamental Rights when other branches abdicate duty—e.g., ***Hussainara Khatoon (1979)*** (undertrials), ***Vishakha (1997)*** (workplace harassment rules before Parliament legislated), and ***M.C. Mehta*** environmental protections.\n\n**Judicial Overreach:** Occurs when courts substitute personal wisdom for elected policy judgments in technical, fiscal, or administrative domains—such as blanket regulatory bans or prolonged administrative receiverships—eroding democratic accountability and capacity.\n\n**Guiding Balance:** As the Court itself reminded in ***Aravali Golf Club (2007)***, *Article 142* extraordinary powers must remain rare, temporary backstops—paired with legislative responsiveness and **judicial restraint** so all three constitutional organs strengthen one another."
+    }
+  },
+  {
+    "id": "mains-gs2-gov-5",
+    "year": 2020,
+    "paper": "GS-2",
+    "subject": "Governance",
+    "topic": "Pressure Groups & Civil Society",
+    "question": "Discuss the constructive role and potential pitfalls of civil society organizations (CSOs) and pressure groups in shaping Indian public policy.",
+    "marks": 10,
+    "wordLimit": 150,
+    "directive": "Discuss",
+    "directiveGuidance": "Highlight grassroots advocacy (RTI, MGNREGA, environment, women's safety) alongside FCRA accountability and transparency checks.",
+    "syllabusTags": [
+      "GS-2",
+      "Governance",
+      "Civil Society",
+      "NGOs"
+    ],
+    "framework": {
+      "introduction": "Define CSOs/NGOs and pressure groups as the vital bridge between citizens and the state between election cycles.",
+      "dimensions": [
+        {
+          "heading": "Constructive Role",
+          "points": [
+            "Policy advocacy & rights laws: MKSS (RTI/MGNREGA), SEWA, environmental PILs & legal awareness",
+            "Last-mile service delivery in health, education & disaster relief (Pratham/ASER, Akshaya Patra)"
+          ]
+        },
+        {
+          "heading": "Pitfalls & Guardrails",
+          "points": [
+            "Opaque foreign/domestic funding, elite capture & lack of internal democracy",
+            "Balanced regulation: Darpan transparency & fair FCRA compliance without stifling legitimate dissent"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "MKSS (RTI/MGNREGA)",
+        "FCRA Rules",
+        "NITI Aayog NGO Darpan"
+      ],
+      "conclusion": "Frame vibrant, transparent civil society as the conscience-keeper—not adversary—of democratic governance.",
+      "keywords": [
+        "civil society",
+        "MKSS",
+        "FCRA",
+        "NGO Darpan",
+        "participatory democracy"
+      ],
+      "fullModelAnswer": "Between five-year elections, **civil society organizations (CSOs)** and **pressure groups** keep democracy responsive, empathetic, and accountable.\n\n**Constructive Contributions:**\n• **Rights & Policy Innovation:** Grassroots collectives like **MKSS** pioneered social audits inspiring the **RTI Act (2005)** and **MGNREGA**; women's groups catalysed domestic-violence and workplace-safety laws.\n• **Service Delivery & Evidence:** Organizations such as **Pratham** (*ASER* learning reports), **SEWA**, and local health NGOs extend reach into remote communities and feed vital empirical data into policy.\n\n**Pitfalls & Accountability:** Concerns include weak internal audits, elite urban agendas disconnected from local livelihoods, and opaque funding channels addressed under **FCRA** and **NGO Darpan**.\n\n**Conclusion:** Effective governance avoids both blind permissiveness and blanket suspicion—pairing transparent financial regulation with respectful space for constructive civic dissent and partnership."
+    }
+  },
+  {
+    "id": "mains-gs2-socj-3",
+    "year": 2025,
+    "paper": "GS-2",
+    "subject": "Social Justice",
+    "topic": "Nutrition & Hidden Hunger",
+    "question": "India produces ample food grains yet persists with high child stunting and anaemia ('hidden hunger'). Examine the gaps and reforms under POSHAN 2.0.",
+    "marks": 15,
+    "wordLimit": 250,
+    "directive": "Examine",
+    "directiveGuidance": "Cite NFHS-5 paradox (stunting ~35%, anaemia >50% among women/children), WASH/diet diversity links, and millet/maternal/Anganwadi fixes.",
+    "syllabusTags": [
+      "GS-2",
+      "Social Justice",
+      "Nutrition",
+      "POSHAN"
+    ],
+    "framework": {
+      "introduction": "Frame the paradox of record grain stocks coexisting with hidden hunger (micronutrient deficiencies, stunting, wasting, and anaemia per NFHS-5).",
+      "dimensions": [
+        {
+          "heading": "Root Causes Beyond Calories",
+          "points": [
+            "Cereal-heavy PDS lacking pulses, eggs, millets, fruits & iron/vitamin A diversity",
+            "Poor WASH/sanitation causing recurrent childhood gut infections & malabsorption",
+            "Early marriage, maternal undernutrition & intergenerational cycle of low birth weight"
+          ]
+        },
+        {
+          "heading": "Reforms under POSHAN 2.0",
+          "points": [
+            "Converge nutrition, ICDS, Jal Jeevan & Swachh Bharat at district level (first 1,000 days focus)",
+            "Diversify PDS/PM-POSHAN with Shree Anna (millets), pulses, fortified staples & Poshan Vatikas",
+            "Upgrade Saksham Anganwadis, POSHAN Tracker & adolescent girls' anaemia outreach"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "NFHS-5 Data",
+        "Article 47",
+        "POSHAN 2.0 / Anaemia Mukt Bharat"
+      ],
+      "conclusion": "Link nutrition directly to cognitive potential, demographic dividend capture, and SDG-2 (Zero Hunger).",
+      "keywords": [
+        "hidden hunger",
+        "stunting",
+        "first 1000 days",
+        "POSHAN 2.0",
+        "WASH",
+        "Shree Anna"
+      ],
+      "fullModelAnswer": "Despite achieving national food-grain self-sufficiency and universalizing subsidized cereals under NFSA, **NFHS-5** highlights persistent **child stunting (~35.5%), wasting (~19.3%), and widespread anaemia** among women and children—exposing India's acute **'hidden hunger'** crisis.\n\n**Why Calories Alone Fail:**\n1. **Low Dietary Diversity:** PDS subsidies remain skewed toward polished rice and wheat, under-supplying proteins, pulses, iron, folate, zinc, and fresh greens.\n2. **The WASH Link:** Unsafe water, poor sanitation, and open defecation trigger chronic childhood diarrhoea, blocking nutrient absorption even when diets are adequate.\n3. **Intergenerational Trap:** Adolescent anaemia and maternal undernutrition transmit low birth weight across generations.\n4. **Frontline Capacity:** Overstretched **Anganwadi workers** juggle multiple schemes with variable digital/training support.\n\n**Pathway under POSHAN 2.0:**\n• **First 1,000 Days Focus:** Intensive maternal–infant monitoring linking **Saksham Anganwadis**, **POSHAN Tracker**, and iron–folic supplementation (*Anaemia Mukt Bharat*).\n• **Nutrient-Dense Plates:** Integrate **millets (*Shree Anna*)**, pulses, local vegetables (*Poshan Vatikas*), and protein options into **PM-POSHAN** and Take-Home Rations.\n• **Behaviour & WASH Convergence:** Synchronize **Jal Jeevan Mission**, **Swachh Bharat**, and community counselling on breastfeeding and complementary feeding.\n\n**Conclusion:** Eliminating malnutrition during childhood is India's highest-return investment under **Article 47** and **SDG-2**—protecting brains, productivity, and future GDP."
+    }
+  },
+  {
+    "id": "mains-gs2-ir-5",
+    "year": 2020,
+    "paper": "GS-2",
+    "subject": "International Relations",
+    "topic": "Indian Diaspora as Strategic Asset",
+    "question": "Analyze the role of the Indian diaspora in strengthening India's soft power, economic resilience, and diplomatic outreach—and highlight key challenges.",
+    "marks": 10,
+    "wordLimit": 150,
+    "directive": "Analyze",
+    "directiveGuidance": "Cover 35M+ global diaspora (PIOs + NRIs), remittances (>$100B), Silicon Valley/political lobbies, evacuations, and consular protection gaps.",
+    "syllabusTags": [
+      "GS-2",
+      "IR",
+      "Diaspora",
+      "Soft Power"
+    ],
+    "framework": {
+      "introduction": "Cite India's unmatched 35 million+ overseas diaspora (NRIs + OCIs/PIOs) spanning Gulf workers, Western tech leaders, and historic indentured communities.",
+      "dimensions": [
+        {
+          "heading": "Strategic Value",
+          "points": [
+            "World's top inward remittance recipient (>$100B+/yr) stabilizing BoP & rural families",
+            "Global tech/corporate leadership boosting trade & bilateral lobbies",
+            "Cultural soft power: Yoga, Ayurveda, cinema, cuisine & global festivals"
+          ]
+        },
+        {
+          "heading": "Challenges & Protection",
+          "points": [
+            "Gulf labour abuse, wage theft & sudden geopolitical evacuations (Operation Ganga/Kaveri/Ajay)",
+            "Brain drain concerns & extremist/host-country friction"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "Pravasi Bharatiya Divas",
+        "MADAD / e-Migrate",
+        "VAIBHAV Fellowship"
+      ],
+      "conclusion": "Conclude that pairing diaspora welfare protection with two-way knowledge transfer converts global Indians into a lasting national multiplier.",
+      "keywords": [
+        "remittances",
+        "soft power",
+        "e-Migrate",
+        "OCI",
+        "brain gain"
+      ],
+      "fullModelAnswer": "Numbering over **35 million globally**, the Indian diaspora—ranging from blue-collar workers in the Gulf to tech CEOs, scientists, and lawmakers in the West—forms a vital strategic bridge.\n\n**Key Assets:**\n• **Economic Buffer:** India consistently leads the world in **inward remittances** (surpassing $100 billion annually), strengthening foreign-exchange reserves and household resilience.\n• **Diplomatic & Tech Leverage:** Influential diaspora caucuses bolster bilateral ties (exemplified during the India–US civil nuclear deal), while CEOs drive R&D, startups, and *brain circulation*.\n• **Soft Power:** Yoga, cuisine, cinema, and pluralism elevate India's global brand.\n\n**Challenges:** Exploitative recruitment and wage theft in parts of West Asia, emergency evacuations (*Operations Ganga, Kaveri, Ajay*), occasional host-country visa restrictions, and diaspora political polarization require agile consular diplomacy.\n\n**Conclusion:** Strengthening **e-Migrate/MADAD** protections while deepening R&D fellowships (*VAIBHAV*) turns goodwill into durable *Vishwamitra* partnership."
+    }
   }
 ]

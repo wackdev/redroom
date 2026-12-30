@@ -1035,6 +1035,298 @@
         "conclusion": "Conclude that healing distress demands restoring **community belonging, humane expectations, and empathetic institutions**."
       },
       "fullModelAnswer": "In ***Suicide (1897)***, **Émile Durkheim** proved that seemingly intimate personal tragedies exhibit stable patterns shaped by **social integration** (belonging) and **moral regulation** (realistic norms).\n\n**Applying Durkheim to Contemporary India:**\n• **Egoistic Distress (Low Integration):** Migrant students in exam-coaching hubs, lonely elderly residents, and isolated urban workers lack close peer/family anchors to cushion failure.\n• **Anomic Distress (Low/Volatile Regulation):** Hyper-competitive aspirations amplified by social media, sudden agrarian price shocks, and predatory loan-app debt fracture realistic expectations—triggering despair when hopes crash.\n• **Fatalistic Distress (Excess Regulation):** Rigid parental career coercion, caste-based campus discrimination, and patriarchal surveillance leave young women and marginalized students feeling trapped.\n\n**Structural Response:** Beyond clinical helplines like **Tele-MANAS**, sociology demands **reforming exam-factory coaching ecosystems**, expanding vocational prestige, enforcing anti-discrimination campus cells, stabilizing rural/informal incomes, and fostering compassionate community bonds.\n\n**Conclusion:** Tackling youth distress requires shifting from purely individual blaming toward building a **kinder, more integrated, and less unforgiving society**."
+    },
+    {
+      "id": "soc-p1-13",
+      "paper": 1,
+      "year": 2020,
+      "unitCode": "S1-1",
+      "unitTitle": "Emergence of Sociology & Common Sense",
+      "marks": 10,
+      "question": "How does sociology differ from common sense? Explain why sociological inquiry must treat 'common sense' as both a starting clue and an object of critique.",
+      "thinkersOrCaseStudies": [
+        "André Béteille (*Sociology and Common Sense*, 1996)",
+        "C. Wright Mills (*Sociological Imagination*)"
+      ],
+      "diagramHint": "2-column contrast: Common Sense (Unexamined, Localized, Particular) vs Sociology (Systematic, Empirical, Comparative, Reflexive).",
+      "framework": {
+        "introduction": "Frame **André Béteille's** classic distinction: sociology builds on everyday lived life yet systematically breaks free from taken-for-granted assumptions.",
+        "dimensions": [
+          "Key Differences: Unverified anecdotes vs systematic evidence; ahistorical generalizations ('women are emotional') vs structural/historical context (*Mills' private troubles vs public issues*).",
+          "Dual Relationship: Starting clue (shared human language/intuition) vs critical object (exposing disguised caste, gender, or class stereotypes)."
+        ],
+        "conclusion": "Conclude that sociology sharpens citizenship by turning instinctive prejudice into reflective empathy."
+      },
+      "fullModelAnswer": "Because everyone lives inside society, people often assume sociology merely repeats **common sense**. **André Béteille** (*1996*) clarifies why the two differ sharply.\n\n**Key Distinctions:**\n• **Basis:** Common sense relies on *unexamined tradition, personal anecdote, and emotion*; sociology demands **systematic empirical evidence, theory, and peer critique**.\n• **Scope:** Common sense is localized and contradictory (*'birds of a feather flock together'* vs. *'opposites attract'*); sociology compares across history, class, and cultures.\n• **Lens:** Using **C. Wright Mills' *Sociological Imagination***, sociology links *personal troubles* (unemployment, exam stress) to *public structural issues*—whereas common sense often blames the victim.\n\n**Why Both Clue and Critique:** Common sense provides sociologists initial clues and vocabulary—yet must always be interrogated critically to uncover hidden **caste, patriarchal, or class ideologies** masquerading as 'natural truth.'\n\n**Conclusion:** Sociology does not discard everyday life; it disciplines our gaze so empathy rests on evidence rather than habit."
+    },
+    {
+      "id": "soc-p1-14",
+      "paper": 1,
+      "year": 2019,
+      "unitCode": "S1-3",
+      "unitTitle": "Research Methods & Triangulation",
+      "marks": 15,
+      "question": "Distinguish between quantitative and qualitative methodologies in sociology and evaluate the value of 'triangulation' in modern social research.",
+      "thinkersOrCaseStudies": [
+        "Durkheim (*Suicide* — quantitative)",
+        "Malinowski/M.N. Srinivas (qualitative)",
+        "Norman Denzin (triangulation)"
+      ],
+      "diagramHint": "Triangle diagram linking Quantitative Surveys ↔ Qualitative Ethnography ↔ Secondary/Historical Data = Triangulation.",
+      "framework": {
+        "introduction": "Frame the methodological debate between *positivist objectivity/breadth* (quantitative) and *interpretive depth/Verstehen* (qualitative).",
+        "dimensions": [
+          "Quantitative: Surveys, censuses, statistical correlations, reliability & generalizability (e.g., Durkheim's *Suicide*, NFHS).",
+          "Qualitative: Participant observation, in-depth interviews, life histories, validity & insider nuance (e.g., William Foote Whyte's *Street Corner Society*).",
+          "Triangulation (Norman Denzin): Combining methods, data sources, investigators, and theories to overcome single-method blind spots."
+        ],
+        "conclusion": "Highlight mixed-methods policy research (e.g., combining NFHS stats with ethnographic village immersion)."
+      },
+      "fullModelAnswer": "Sociological inquiry bridges two complementary traditions:\n\n**1. Quantitative Methodology (Positivist):** Uses structured surveys, standardized questionnaires, sampling, and statistical inference to uncover broad macro-patterns, high **reliability**, and **generalizability**—exemplified by **Durkheim's *Suicide*** or India's **NFHS / Census**. *Limit:* Can flatten lived emotion and causal nuance.\n\n**2. Qualitative Methodology (Interpretive):** Relies on **participant observation**, open interviews, case studies, and discourse analysis to achieve **Verstehen** and rich **validity**—exemplified by **Srinivas's *Rampura***. *Limit:* Smaller samples, researcher subjectivity, harder replication.\n\n**Value of Triangulation (*Norman Denzin*):**\nBy cross-checking **data, methods, investigators, and theories**, **mixed-methods triangulation** captures *both* the scale (*how many*) and the meaning (*why*). For instance, mapping urban slum numbers quantitatively while interviewing women workers qualitatively prevents policy blind spots.\n\n**Conclusion:** Moving beyond false 'numbers vs. narratives' rivalries, triangulation yields the most credible, human-centred social science."
+    },
+    {
+      "id": "soc-p1-15",
+      "paper": 1,
+      "year": 2018,
+      "unitCode": "S1-4",
+      "unitTitle": "Max Weber — Bureaucracy",
+      "marks": 15,
+      "question": "Explain Max Weber's Ideal Type of Bureaucracy and critically evaluate its dysfunctions in developing democracies like India.",
+      "thinkersOrCaseStudies": [
+        "Max Weber (*Economy & Society*)",
+        "Robert K. Merton (goal displacement)",
+        "Michel Crozier (bureaucratic vicious circle)",
+        "Alvin Gouldner"
+      ],
+      "diagramHint": "Hub-and-spoke of 6 Weberian traits: Hierarchy | Written Rules | Impersonality | Merit | Fixed Salary | Office-Person Separation.",
+      "framework": {
+        "introduction": "Locate bureaucracy as the pinnacle of Weber's **legal-rational authority**, delivering predictable efficiency over traditional/charismatic whim.",
+        "dimensions": [
+          "Core Ideal-Type Traits: Fixed hierarchy, codified written rules, impersonality (*sine ira et studio*), specialized merit selection, full-time career & strict separation of official vs private assets.",
+          "Dysfunctions & Critiques: **Merton's goal displacement** (*trained incapacity* — rules eclipse service), **Weber's own 'Iron Cage'** of disenchantment, red tape, apathy & informal patron-client capture in developing states (Fred Riggs' *Sala Model*).",
+          "Modern Fixes: Agile Mission Karmayogi, e-Governance, citizen-centric Sevottam & outcome appraisals."
+        ],
+        "conclusion": "Conclude that pairing Weberian fairness with empathetic agility builds trustworthy modern public administration."
+      },
+      "fullModelAnswer": "In ***Economy and Society***, **Max Weber** constructed the **Ideal Type of Bureaucracy** as the purest expression of *legal-rational authority*—replacing arbitrary royal favour with predictable, rule-bound efficiency.\n\n**Core Characteristics:** Clear chain of hierarchy, written files and rules, impersonal fairness (*sine ira et studio*), specialized training and merit recruitment, salaried lifelong career, and strict separation of official resources from private property.\n\n**Dysfunctions & Critiques:**\n• **Goal Displacement (*R.K. Merton*):** Excessive devotion to procedural rules turns means into ends (*'trained incapacity'*), stifling urgent citizen help.\n• **The 'Iron Cage' (*Weber's Warning*):** Hyper-rationalization drains warmth, creativity, and moral spontaneity from public life.\n• **Developing-Country Distortion (*Fred Riggs' Sala Model*):** Formal rules coexist uneasily with *kinship favouritism, caste networks, and corruption*.\n• **Digital Disruption:** Rigid silos struggle against agile crises (pandemics, climate disasters, AI).\n\n**Indian Relevance:** Reforms like **Mission Karmayogi**, e-Office transparency, and participatory **social audits** seek to retain Weber's *anti-arbitrariness core* while curing his rigid dysfunctions."
+    },
+    {
+      "id": "soc-p1-16",
+      "paper": 1,
+      "year": 2020,
+      "unitCode": "S1-5",
+      "unitTitle": "Social Mobility — Sorokin & Goldthorpe",
+      "marks": 10,
+      "question": "Analyze the concept and types of social mobility, and evaluate how education both enables and reproduces inequality.",
+      "thinkersOrCaseStudies": [
+        "Pitirim Sorokin (1927)",
+        "John Goldthorpe (absolute vs relative mobility)",
+        "Pierre Bourdieu (*Cultural Capital*)"
+      ],
+      "diagramHint": "Cross-axis diagram: Horizontal vs Vertical (Upward/Downward) × Inter-generational vs Intra-generational.",
+      "framework": {
+        "introduction": "Define social mobility (movement of individuals/groups across social strata) distinguishing **open (class)** vs **closed (ideal caste)** systems.",
+        "dimensions": [
+          "Key Types: Horizontal vs Vertical, Inter-generational vs Intra-generational, Absolute vs Relative (*Goldthorpe*), Structural vs Circulation mobility.",
+          "Education Paradox: Acts as classic ladder (merit scholarships, IT boom, reservations) *yet* also reproduces privilege via elite private schools & **Pierre Bourdieu's Cultural Capital**."
+        ],
+        "conclusion": "Conclude that levelling early schooling and digital access turns education into genuine mobility rather than privilege laundering."
+      },
+      "fullModelAnswer": "Pioneered systematically by **Pitirim Sorokin (1927)**, **social mobility** tracks movement between positions in a stratification hierarchy—measuring how genuinely *open* or *meritocratic* a society is.\n\n**Key Typologies:**\n• **Vertical vs. Horizontal:** Moving up/down rank vs. switching equivalent roles (e.g., clerk to sales).\n• **Inter-generational vs. Intra-generational:** Child vs. parent status compared to shifts within one career.\n• **Absolute vs. Relative (*John Goldthorpe*):** Whole cohorts rising due to expanding economies (*structural mobility*) vs. equal *odds* of competing for top slots regardless of origin.\n\n**Education's Dual Role:**\nQuality schooling, IT jobs, and constitutional reservations have lifted millions upward in India. Yet **Pierre Bourdieu** warned elite private schooling, costly coaching, fluent English, and family networks pass on **cultural and social capital**—quietly reproducing inherited class advantages under the mask of merit.\n\n**Conclusion:** Genuine social mobility demands strong public schooling, early-childhood nutrition, and fair digital opportunity—preventing birth from scripting destiny."
+    },
+    {
+      "id": "soc-p1-17",
+      "paper": 1,
+      "year": 2017,
+      "unitCode": "S1-8",
+      "unitTitle": "Religion — Marx vs Durkheim vs Weber",
+      "marks": 15,
+      "question": "Compare and contrast the views of Karl Marx, Émile Durkheim, and Max Weber on the role of religion in society.",
+      "thinkersOrCaseStudies": [
+        "Marx (opium/alienation)",
+        "Durkheim (totemism/solidarity)",
+        "Weber (Protestant Ethic/social change)"
+      ],
+      "diagramHint": "3-column comparison: Marx (Status Quo / Ideology / Illusion) | Durkheim (Integration / Collective Conscience) | Weber (Ideas / Change Catalyst).",
+      "framework": {
+        "introduction": "Frame the classical sociological triad as uncovering three distinct faces of religion: **control, cohesion, and transformation**.",
+        "dimensions": [
+          "Karl Marx: 'Opium of the people'—soothes pain of exploitation while masking class oppression via false consciousness; predicted decline under socialism.",
+          "Émile Durkheim: Worship of society's collective conscience (Sacred vs Profane); essential glue generating moral solidarity & periodic *collective effervescence*.",
+          "Max Weber: Ideas carry autonomous historical force—Protestant asceticism sparked capitalism (*change*), whereas traditional dogma can also conserve order."
+        ],
+        "conclusion": "Synthesize that lived religion simultaneously consoles, unites, legitimizes power, and inspires liberation (e.g., Bhakti, Civil Rights, Gandhism)."
+      },
+      "fullModelAnswer": "Rather than debating theology, classical founders probed **religion's social consequences**—revealing three complementary dimensions:\n\n**1. Karl Marx (Conflict / Ideology):** Calling religion the *'sigh of the oppressed creature'* and *'opium of the people,'* Marx argued it offers illusory solace that dulls revolutionary consciousness and sanctifies feudal/capitalist hierarchy (*divine right, karma*).\n\n**2. Émile Durkheim (Functional / Integration):** Studying **Arunta totemism**, Durkheim split reality into **Sacred** and **Profane**. Collective rituals spark *collective effervescence*—renewing moral solidarity and effectively worshipping society's own enduring power.\n\n**3. Max Weber (Interpretive / Social Change):** Refuting pure economic determinism, Weber proved specific religious ethics actively *transform* history—Calvinist **this-worldly asceticism** catalysed modern rational capitalism.\n\n**Synthesis:** Each captures a partial truth. Historically, faith has justified oppression (**Marx**), knitted communities (**Durkheim**), and sparked radical reform (**Weber**—echoed in India's *Bhakti, Sikhism*, and *Ambedkarite Neo-Buddhism*)."
+    },
+    {
+      "id": "soc-p1-18",
+      "paper": 1,
+      "year": 2019,
+      "unitCode": "S1-10",
+      "unitTitle": "Science, Technology & Social Change",
+      "marks": 10,
+      "question": "Explain William Ogburn's concept of 'Cultural Lag' and illustrate it with contemporary AI, biotechnology, and digital privacy dilemmas.",
+      "thinkersOrCaseStudies": [
+        "William F. Ogburn (*Social Change*, 1922)",
+        "Neil Postman"
+      ],
+      "diagramHint": "Two staggered rising curves: Fast Curve (Material Tech — AI, CRISPR, Social Media) vs Slow Curve (Non-Material Law/Ethics/Norms) → Gap = Cultural Lag.",
+      "framework": {
+        "introduction": "Define **Cultural Lag** (Ogburn, 1922): the tension created when *material culture* (technology, inventions) races ahead of *non-material culture* (laws, ethics, institutions, habits).",
+        "dimensions": [
+          "Classic Examples: Fast factories vs slow worker-safety laws; cars vs seatbelts/traffic rules.",
+          "21st-Century Examples: Generative AI deepfakes vs defamation/IP laws; CRISPR gene editing vs germline bioethics; smartphones/data harvesting vs DPDP privacy norms & parenting etiquette."
+        ],
+        "conclusion": "Highlight agile participatory regulation and civic ethics education as vital to narrow the lag."
+      },
+      "fullModelAnswer": "Coined by **William F. Ogburn (1922)**, **Cultural Lag** denotes the period of maladjustment when rapid **material culture** (tools, technology) outpaces slower **non-material culture** (laws, norms, morality, institutions).\n\n**Contemporary Illustrations:**\n• **Artificial Intelligence & Deepfakes:** Synthetic voice/video cloning proliferates globally far faster than courtroom evidence standards, platform accountability, or electoral rules.\n• **Biotechnology & CRISPR:** Precise gene editing arrives before global consensus on *heritable germline ethics* or equitable therapy pricing.\n• **Hyper-Connectivity & Privacy:** Billions share intimate lives online ahead of mature **digital-privacy laws (DPDP)**, cyber-hygiene habits, and healthy screen norms for children.\n\n**Conclusion:** Technology never pauses for statutes. Narrowing *cultural lag* demands **adaptive, principle-based governance**, multidisciplinary bioethics boards, and continuous public digital literacy."
+    },
+    {
+      "id": "soc-p2-13",
+      "paper": 2,
+      "year": 2020,
+      "unitCode": "S2-A2",
+      "unitTitle": "Colonial Impact & Nationalism",
+      "marks": 15,
+      "question": "Critically examine A.R. Desai's Marxist analysis of the social background of Indian nationalism.",
+      "thinkersOrCaseStudies": [
+        "A.R. Desai (*Social Background of Indian Nationalism*, 1948)",
+        "Bipan Chandra, Ranajit Guha (Subaltern critique)"
+      ],
+      "diagramHint": "Flowchart: British Land Tenures + Railways + Press + Modern Education → New Classes (Bourgeoisie, Working Class, Intelligentsia) → Anti-Colonial Nationalism.",
+      "framework": {
+        "introduction": "Frame A.R. Desai's classic (1948) as the pioneering **historical-materialist** explanation linking India's freedom movement to colonial transformation of production.",
+        "dimensions": [
+          "Key Colonial Transformations: Destruction of self-sufficient village economy, Zamindari/Ryotwari commodification of land, deindustrialization & emergence of railways, press & modern middle/working classes.",
+          "Class Contradictions in Congress: Argued early nationalism advanced bourgeois interests while keeping radical peasant/worker demands restrained.",
+          "Critiques: Underplayed autonomous cultural/religious emotions, Gandhi's cross-class moral resonance & **Subaltern agency** (*Ranajit Guha*)."
+        ],
+        "conclusion": "Credit Desai with placing political economy decisively inside Indian sociological analysis."
+      },
+      "fullModelAnswer": "In ***Social Background of Indian Nationalism (1948)***, **A.R. Desai** applied Marxist historical materialism to show how British rule unintentionally forged the material conditions for its own overthrow.\n\n**Colonial Transformation of Class Structure:**\n1. **Agrarian Rupture:** *Permanent Settlement* and *Ryotwari* monetized land, dissolving traditional *jajmani* self-sufficiency and creating **absentee landlords, rural moneylenders, tenants, and landless labourers**.\n2. **Industrial & Infrastructural Unification:** Railways, telegraphs, modern courts, and print media knitted disparate regions into a single **national economic space**.\n3. **New Classes:** Birthed an indigenous **industrial bourgeoisie**, a concentrated **working class**, and a Western-educated **middle-class intelligentsia** who articulated nationalist critique.\n\n**Bourgeois Character Critique:** Desai highlighted tensions between the Congress leadership's **pro-business moderation** (restraining radical peasant/worker strikes) and revolutionary agrarian aspirations.\n\n**Limitations:** Critics note Desai occasionally **over-economizes** identity—understating Gandhi's moral charisma, religious/linguistic passions, and autonomous tribal/Dalit **Subaltern struggles** (*Ranajit Guha*).\n\n**Conclusion:** Despite deterministic edges, Desai remains indispensable for reading nationalism through land, class, and material power."
+    },
+    {
+      "id": "soc-p2-14",
+      "paper": 2,
+      "year": 2019,
+      "unitCode": "S2-B1",
+      "unitTitle": "Agrarian Structure & Land Reforms",
+      "marks": 10,
+      "question": "Analyze the sociological significance of Daniel Thorner's classification of India's post-Independence agrarian class structure.",
+      "thinkersOrCaseStudies": [
+        "Daniel Thorner (*The Agrarian Prospect in India*, 1956)",
+        "P.C. Joshi, Gail Omvedt"
+      ],
+      "diagramHint": "3-tier pyramid: Malik (Proprietors — rent/profit) → Kisan (Working Peasants) → Mazdoor (Landless Labour).",
+      "framework": {
+        "introduction": "Explain why Thorner rejected simple census 'owner/tenant' labels, grouping rural India by **real property rights, labour performed, and surplus share**.",
+        "dimensions": [
+          "Three Core Classes: **Maliks** (big landlords/rich landowners living off rent/hired labour), **Kisans** (smallholders working own land with family labour), **Mazdoors** (landless agricultural workers surviving on wages).",
+          "Enduring Insight: Showed how *Maliks* often overlap with upper/dominant castes, *Kisans* with middle castes, and *Mazdoors* with Dalits/Adivasis—explaining uneven land reforms."
+        ],
+        "conclusion": "Note modern diversification: remittance economies, SHGs & rural non-farm livelihoods softening pure agrarian poles."
+      },
+      "fullModelAnswer": "In ***The Agrarian Prospect in India (1956)***, **Daniel Thorner** argued census categories concealed actual rural exploitation. He classified Indian agrarian society along three objective axes—**income source, property rights, and labour performed**.\n\n**Thorner's Three Classes:**\n1. **Maliks (Proprietors):** Big absentee landlords and rich landowners deriving income primarily from **rent or hired labour**, rarely tilling soil directly.\n2. **Kisans (Working Peasants):** Small and medium owner-cultivators or secure tenants relying mainly on **family labour**—often squeezed by debt and input prices.\n3. **Mazdoors (Labourers):** Landless sharecroppers and wage-workers relying wholly on selling physical labour, historically vulnerable to debt-bondage.\n\n**Sociological Value:** Thorner exposed the **built-in depressor**—where caste and class heavily overlapped (dominant/upper castes as *Maliks*, marginalized Dalits/STs as *Mazdoors*), blocking effective land-ceiling and tenancy reforms.\n\n**Contemporary Nuance:** Today, rural India is increasingly *multi-occupational* (non-farm wages, MGNREGA, migration remittances, *Bullock Capitalists*), yet Thorner's framework still anchors diagnosis of landless precarity."
+    },
+    {
+      "id": "soc-p2-15",
+      "paper": 2,
+      "year": 2018,
+      "unitCode": "S2-B3",
+      "unitTitle": "Tribal Communities — Definitional Issues",
+      "marks": 10,
+      "question": "Discuss the sociological challenges in defining 'tribe' in India, contrasting colonial isolationist labels with contemporary constitutional reality.",
+      "thinkersOrCaseStudies": [
+        "André Béteille",
+        "F.G. Bailey",
+        "G.S. Ghurye",
+        "Article 342 & Lokur Committee criteria (1965)"
+      ],
+      "diagramHint": "5-point Lokur Criteria box: Primitive traits | Distinct culture | Geographic isolation | Shyness of contact | Backwardness.",
+      "framework": {
+        "introduction": "Explain why defining 'tribe' in India resists neat textbook isolation models given millennia of trade, caste interaction, and migration.",
+        "dimensions": [
+          "Colonial Ambiguity: Shifted census tags ('Animist', 'Hill & Forest', 'Primitive') hardening porous boundaries.",
+          "Lokur Committee (1965) 5 Criteria: Primitive traits, distinctive culture, geographic isolation, shyness of contact, backwardness — critiqued today as outdated & stigmatizing.",
+          "Sociological Reality: Enormous internal diversity (matrilineal Khasi vs pastoral Toda vs settled Gond/Meena vs foraging Jarawa) & **André Béteille's** emphasis on *historical coexistence*."
+        ],
+        "conclusion": "Urge replacing archaic stereotypes with objective socio-economic indicators respecting self-identification and dignity."
+      },
+      "fullModelAnswer": "Unlike North America or Australia where clear settler–indigenous ruptures exist, defining **'tribe'** in India remains deeply complex (**André Béteille**).\n\n**Historical & Administrative Ambiguity:** Colonial censuses rotated labels—*Animists, Backward Tribes, Primitive*—imposing rigid walls across fluid cultural frontiers. Post-Independence, **Article 342** empowered notification of Scheduled Tribes using the **Lokur Committee (1965)** criteria: *primitive traits, distinctive culture, geographic isolation, shyness of contact, and general backwardness*.\n\n**Sociological Critiques:**\n• **Extreme Diversity:** No single label easily spans literate, matrilineal **Khasis**, settled **Gonds/Bhils/Meenas**, pastoral **Todas**, and isolated island **Sentinelese**.\n• **Outdated Terminology:** Phrases like *'primitive'* and *'shyness'* carry paternalistic bias and fail to reflect rising education, urbanization, and political mobilization.\n\n**Conclusion:** Contemporary sociology advocates pairing **historical disadvantage and cultural autonomy** with objective development metrics—affirming *Adivasi* dignity without freezing communities inside colonial definitions."
+    },
+    {
+      "id": "soc-p2-16",
+      "paper": 2,
+      "year": 2020,
+      "unitCode": "S2-C1",
+      "unitTitle": "Constitution, Law & Social Change",
+      "marks": 10,
+      "question": "How far has the Indian Constitution functioned as an instrument of transformative social change? Critically examine with reference to law vs social norms.",
+      "thinkersOrCaseStudies": [
+        "Gunnar Myrdal (*Soft State*)",
+        "Marc Galanter",
+        "Granville Austin (*Social Revolution*)"
+      ],
+      "diagramHint": "Balance scale: Transformative Law (Arts. 14–17, 73rd/74th, Hindu Code, RTE) ↔ Cultural Lag / Enforcement Gaps (Dowry, Untouchability, Child Marriage).",
+      "framework": {
+        "introduction": "Invoke **Granville Austin's** characterization of the Indian Constitution as a *'seamless web'* balancing national unity, democracy, and **social revolution**.",
+        "dimensions": [
+          "Transformative Impact: Abolition of untouchability (Art. 17), universal adult franchise, affirmative action, gender property parity (*2005 Succession Amendment*), LGBTQ+ dignity (*Navtej Johar, 2018*).",
+          "Gaps & Social Inertia: Laws against dowry, child marriage, manual scavenging & caste atrocities collide with deep patriarchal/caste norms (**Gunnar Myrdal's** *'Soft State'* critique)."
+        ],
+        "conclusion": "Conclude that durable change requires coupling **bold statutory reform** with **grassroots education, media & civic mobilization**."
+      },
+      "fullModelAnswer": "Termed a blueprint for **social revolution** by **Granville Austin**, the Indian Constitution boldly chose **law as an engine of transformation** rather than merely reflecting existing hierarchy.\n\n**Major Successes:**\n• Immediate **universal adult franchise** (1950) democratized citizenship overnight.\n• **Article 17** outlawed untouchability; **Articles 15–16** enabled transformative affirmative representation.\n• Statutory waves—the **Hindu Code reforms**, **2005 equal coparcenary rights**, **Domestic Violence Act**, **RTE (2009)**, and **73rd/74th Amendments** (1/3rd+ women in local bodies)—vastly expanded formal agency.\n• Judicial readings (*Navtej Johar, 2018*; *Puttaswamy*) advanced modern dignity.\n\n**Limits of Law Alone:** Echoing **Gunnar Myrdal's *'Soft State'*** critique, persistent **dowry, manual scavenging, child marriage, and caste violence** reveal sharp gaps between *law on the books* and *social norms on the ground*—especially where enforcement lacks capacity or societal backing.\n\n**Conclusion:** Law sets the compass, yet only **education, economic independence, fearless policing, and everyday cultural courage** complete India's social revolution."
+    },
+    {
+      "id": "soc-p2-17",
+      "paper": 2,
+      "year": 2019,
+      "unitCode": "S2-C4",
+      "unitTitle": "Caste & Politics in India",
+      "marks": 15,
+      "question": "Analyze Rajni Kothari's thesis on the 'politicization of caste'. Has democratic politics deepened caste divisions or democratized Indian society?",
+      "thinkersOrCaseStudies": [
+        "Rajni Kothari (*Caste in Indian Politics*, 1970)",
+        "Christophe Jaffrelot (*Silent Revolution*)",
+        "Dipankar Gupta"
+      ],
+      "diagramHint": "Two-way feedback: Caste Shapes Politics (Mobilization, Coalitions) ↔ Politics Reshapes Caste (Secularization, Horizontal Unity, Empowerment).",
+      "framework": {
+        "introduction": "Challenge the simplistic charge that Indian elections 'casteized' politics; cite **Rajni Kothari (1970)**: politics equally **secularizes and democratizes caste**.",
+        "dimensions": [
+          "Kothari's 3-Step Mechanism: Secularization (caste enters non-ritual bargaining), Integration (horizontal federations across villages), Consciousness (political awareness empowering marginalized voters).",
+          "Democratizing Gains (*Christophe Jaffrelot's 'Silent Revolution'*): Lifted OBC and Dalit leadership into state cabinets & deepened participation.",
+          "Negative Fallout: Identity polarization, ticket clientelism, sub-caste fragmentation & occasional diversion from universal education/health accountability."
+        ],
+        "conclusion": "Conclude that deepening **inclusive welfare, economic mobility & intra-caste democratization** steers identity politics toward substantive equality."
+      },
+      "fullModelAnswer": "Early critics lamented that Indian democracy dragged society backward by turning elections into caste arithmetic. In his landmark ***Caste in Indian Politics (1970)***, **Rajni Kothari** inverted that claim: it is not *caste that pulls politics down*, but **politics that pulls caste out of ritual hierarchy into secular democracy**.\n\n**How Politics Democratizes Caste:**\n1. **Secularization:** Castes shed purity–pollution scripts to bargain materially for schools, irrigation, roads, and jobs.\n2. **Horizontal Integration:** Scattered local *jatis* unite into wide democratic associations spanning districts and states.\n3. **Silent Revolution (*Christophe Jaffrelot*):** Adult franchise propelled historically excluded **OBC and Dalit leadership** into legislatures and chief ministerships across northern and southern India.\n\n**Divisive Risks:** Yet hyper-competitive identity politics can entrench *vote-bank clientelism*, provoke backlash between competing sub-castes over reservations, elevate parochial populism, and deflect scrutiny away from universal healthcare, jobs, and schooling.\n\n**Conclusion:** In a deeply unequal society, caste mobilization initially served as an essential **scaffold of empowerment**—whose ultimate democratic maturity lies in transcending narrow patronage toward shared civic citizenship."
+    },
+    {
+      "id": "soc-p2-18",
+      "paper": 2,
+      "year": 2021,
+      "unitCode": "S2-C6",
+      "unitTitle": "Ageing & Demographic Dividend",
+      "marks": 10,
+      "question": "Analyze the sociological challenges of population ageing in India, including feminization of ageing, weakened joint-family care, and silver-economy opportunities.",
+      "thinkersOrCaseStudies": [
+        "UNFPA India Ageing Report",
+        "Maintenance & Welfare of Parents Act 2007",
+        "LASI Survey"
+      ],
+      "diagramHint": "3-circle vulnerability: Feminization (longer life, low pension) | Migration Split (empty nests) | Rising NCD/Long-term Care.",
+      "framework": {
+        "introduction": "Cite rapid projected expansion of India's **60+ population** (UNFPA: doubling share toward ~20%+ by 2050), led fastest by southern states.",
+        "dimensions": [
+          "Key Sociological Strains: **Feminization of ageing** (widowed older women lacking land/pensions), out-migration leaving *empty-nest* rural elders, loneliness & escalating NCD/dementia care costs.",
+          "Institutional Response: Expand universal old-age pensions, geriatric PHCs/Ayushman coverage, day-care senior hubs, intergenerational housing & formal **care-economy jobs**."
+        ],
+        "conclusion": "Conclude that reframing seniors as wise assets—not burdens—builds a compassionate **Silver Economy**."
+      },
+      "fullModelAnswer": "Celebrated globally for its youth bulge, India is simultaneously ageing rapidly—with **UNFPA** projecting the **60+ share** roughly doubling past **20% by 2050**, fastest in Kerala, Tamil Nadu, and other low-TFR states.\n\n**Key Sociological Challenges:**\n• **Feminization of Ageing:** Women live longer yet face higher widowhood, lower asset ownership, and scarce formal pensions—intensifying financial vulnerability.\n• **Eroding Co-Residential Care:** Youth migration to metros and abroad leaves growing numbers of rural and urban *'empty-nest'* seniors battling loneliness and elder abuse.\n• **Health & Financial Burden:** Chronic **Non-Communicable Diseases (NCDs)**, dementia, and limited geriatric wards drain family savings.\n\n**Policy & Silver-Economy Response:**\n1. Strengthen dignified **universal social pensions**, healthcare (*Ayushman Vaya Vandana*), and palliative home-care.\n2. Build community day-care centres, age-friendly transit, and trained **care-economy jobs** empowering women.\n3. Enforce the **Maintenance & Welfare of Parents Act, 2007** alongside flexible *second-career/mentorship* options.\n\n**Conclusion:** Humane ageing policies honour intergenerational *Rina* while unlocking seniors' wisdom and productivity."
     }
   ]
 }
