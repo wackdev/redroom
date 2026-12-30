@@ -9,13 +9,22 @@ import { sound } from "@/lib/audio/sound-engine";
 interface AuthGuardProps {
   children: ReactNode;
   requireAdmin?: boolean;
+  /** Allows unauthenticated guests & search engines to read public content while nudging sign-in for cloud sync. */
+  allowGuest?: boolean;
 }
 
-export default function AuthGuard({ children, requireAdmin = false }: AuthGuardProps) {
+export default function AuthGuard({
+  children,
+  requireAdmin = false,
+  allowGuest = false,
+}: AuthGuardProps) {
   const router = useRouter();
   const pathname = usePathname();
   const [user, setUser] = useState<CadetProfile | null>(() => UserSessionManager.getActiveUser());
-  const [isChecking, setIsChecking] = useState<boolean>(() => !UserSessionManager.getActiveUser());
+  const [isChecking, setIsChecking] = useState<boolean>(() =>
+    allowGuest ? false : !UserSessionManager.getActiveUser()
+  );
+  const [guestBannerDismissed, setGuestBannerDismissed] = useState(false);
 
   useEffect(() => {
     let isMounted = true;
@@ -50,7 +59,7 @@ export default function AuthGuard({ children, requireAdmin = false }: AuthGuardP
     };
   }, []);
 
-  if (isChecking) {
+  if (isChecking && !allowGuest) {
     return (
       <div className="flex min-h-screen w-full items-center justify-center bg-[#050505] text-[#8C8C8C] font-mono text-xs">
         <div className="flex flex-col items-center gap-3">
@@ -58,6 +67,41 @@ export default function AuthGuard({ children, requireAdmin = false }: AuthGuardP
           <span className="tracking-widest text-[#F4C95D]">INITIALIZING CADET MATRIX...</span>
         </div>
       </div>
+    );
+  }
+
+  // Public guest browsing mode (SEO-crawlable, non-blocking sign-in prompt)
+  if (!user && allowGuest && !requireAdmin) {
+    const redirectUrl = encodeURIComponent(pathname || "/dashboard");
+    return (
+      <>
+        {!guestBannerDismissed && (
+          <div className="border-b border-[#D8A63A]/25 bg-[#D8A63A]/10 px-4 py-2 text-center font-mono text-[11px] text-[#F4C95D]">
+            <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-center gap-2 sm:justify-between">
+              <span className="text-white/80">
+                Free preview mode — your practice stays in this browser until you sign in to sync across devices.
+              </span>
+              <div className="flex items-center gap-2">
+                <Link
+                  href={`/login?redirect=${redirectUrl}`}
+                  className="rounded-lg bg-[#D8A63A] px-3 py-1 text-[10px] font-black text-black hover:bg-[#F4C95D] transition"
+                >
+                  Sign In / Free Account
+                </Link>
+                <button
+                  type="button"
+                  onClick={() => setGuestBannerDismissed(true)}
+                  aria-label="Dismiss sign-in reminder"
+                  className="px-1.5 text-white/50 hover:text-white cursor-pointer"
+                >
+                  ✕
+                </button>
+              </div>
+            </div>
+          </div>
+        )}
+        {children}
+      </>
     );
   }
 

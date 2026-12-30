@@ -230,7 +230,7 @@ export default function SyllabusPage() {
   };
 
   return (
-    <AuthGuard>
+    <AuthGuard allowGuest>
       <main className="min-h-screen bg-[#050505] text-[#F5F5F5] font-sans selection:bg-[#D8A63A] selection:text-black">
         {/* UNIVERSAL HUD HEADER */}
         <AppUniversalHeader moduleName="Syllabus Master Matrix" moduleBadge="UPSC 2026-27 TAXONOMY" />

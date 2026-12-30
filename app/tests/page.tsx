@@ -447,7 +447,7 @@ export default function TestsPage() {
     const theme = getSubjectTheme(selectedTest.subject);
 
     return (
-      <AuthGuard>
+      <AuthGuard allowGuest>
         <main className="min-h-screen bg-[#07040e] text-white flex flex-col font-sans">
           {/* TEST HEADER */}
           <header className="sticky top-0 z-40 border-b border-white/10 bg-[#0d071a]/95 backdrop-blur-xl px-4 py-3 sm:px-6">
@@ -706,7 +706,7 @@ export default function TestsPage() {
     const theme = getSubjectTheme(selectedTest.subject);
 
     return (
-      <AuthGuard>
+      <AuthGuard allowGuest>
         <main className="min-h-screen bg-[#07040e] text-white p-4 sm:p-6 font-sans">
           <div className="mx-auto max-w-5xl space-y-6">
             {/* SCORECARD HERO BANNER */}
@@ -1038,7 +1038,7 @@ export default function TestsPage() {
   // VIEW 3: SUBJECT-WISE MODULES EXPLORER DASHBOARD
   // ============================================================================
   return (
-    <AuthGuard>
+    <AuthGuard allowGuest>
       <main className="min-h-screen bg-[#07040e] text-white">
         {/* UNIVERSAL LUXURY HUD HEADER */}
         <AppUniversalHeader moduleName="Mock Test Series" moduleBadge="PRELIMS SECTIONAL" />

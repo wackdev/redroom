@@ -136,3 +136,130 @@ button, a, input, select, textarea {
   border-bottom: 2px solid #d8a63a;
   border-right: 2px solid #d8a63a;
 }
+
+/* ============================================================================
+   PAPER / LIGHT READING MODE (long-session eye comfort)
+   Activated via document.documentElement.dataset.theme = "paper"
+   ============================================================================ */
+html[data-theme="paper"] {
+  --background: #f6f1e7;
+  --surface: #fffdf8;
+  --surface-hover: #efe8da;
+  --gold-signature: #9a6b0a;
+  --gold-amber: #7d5506;
+  --foreground: #1c1917;
+  --muted: #57534e;
+  --border-dark: rgba(28, 25, 23, 0.14);
+  --border-gold: rgba(154, 107, 10, 0.35);
+}
+
+html[data-theme="paper"],
+html[data-theme="paper"] body {
+  background-color: #f6f1e7 !important;
+  color: #1c1917 !important;
+}
+
+html[data-theme="paper"] ::-webkit-scrollbar-track {
+  background: #efe8da;
+}
+
+html[data-theme="paper"] ::-webkit-scrollbar-thumb {
+  background: #d2c4a8;
+  border-color: rgba(154, 107, 10, 0.35);
+}
+
+/* Dark page backgrounds -> warm paper canvas */
+html[data-theme="paper"] .bg-\[\#050505\],
+html[data-theme="paper"] .bg-\[\#040406\],
+html[data-theme="paper"] .bg-\[\#07040e\],
+html[data-theme="paper"] .bg-\[\#070707\]\/90,
+html[data-theme="paper"] .bg-\[\#0a0a0a\]\/95 {
+  background-color: rgba(246, 241, 231, 0.96) !important;
+}
+
+/* Card & modal surfaces -> crisp ivory */
+html[data-theme="paper"] .bg-\[\#0d0d0d\],
+html[data-theme="paper"] .bg-\[\#0c0c0c\],
+html[data-theme="paper"] .bg-\[\#0d071a\],
+html[data-theme="paper"] .bg-\[\#0d071a\]\/95,
+html[data-theme="paper"] .bg-white\/\[0\.02\],
+html[data-theme="paper"] .bg-white\/\[0\.03\],
+html[data-theme="paper"] .bg-white\/\[0\.04\],
+html[data-theme="paper"] .bg-white\/\[0\.05\],
+html[data-theme="paper"] .bg-white\/5 {
+  background-color: #fffdf8 !important;
+}
+
+html[data-theme="paper"] .bg-black\/20,
+html[data-theme="paper"] .bg-black\/30,
+html[data-theme="paper"] .bg-black\/40,
+html[data-theme="paper"] .bg-black\/50,
+html[data-theme="paper"] .bg-black\/60 {
+  background-color: #efe8da !important;
+}
+
+/* Borders */
+html[data-theme="paper"] .border-white\/5,
+html[data-theme="paper"] .border-white\/10,
+html[data-theme="paper"] .border-white\/15,
+html[data-theme="paper"] .border-white\/20 {
+  border-color: rgba(28, 25, 23, 0.14) !important;
+}
+
+/* Text ink (protect solid colored buttons via :not()) */
+html[data-theme="paper"] .text-white:not(.bg-purple-600):not(.bg-emerald-600):not(.bg-red-500):not(.bg-pink-600):not(.bg-blue-600):not(.bg-gradient-to-r),
+html[data-theme="paper"] .text-white\/95,
+html[data-theme="paper"] .text-white\/90,
+html[data-theme="paper"] .text-white\/85,
+html[data-theme="paper"] .text-white\/80,
+html[data-theme="paper"] .text-\[\#F5F5F5\],
+html[data-theme="paper"] .text-gray-200 {
+  color: #1c1917 !important;
+}
+
+html[data-theme="paper"] .text-white\/70,
+html[data-theme="paper"] .text-white\/60,
+html[data-theme="paper"] .text-white\/50,
+html[data-theme="paper"] .text-white\/40,
+html[data-theme="paper"] .text-\[\#8C8C8C\],
+html[data-theme="paper"] .text-gray-400 {
+  color: #57534e !important;
+}
+
+html[data-theme="paper"] .text-\[\#F4C95D\],
+html[data-theme="paper"] .text-\[\#D8A63A\] {
+  color: #8a5e04 !important;
+}
+
+html[data-theme="paper"] .text-emerald-300,
+html[data-theme="paper"] .text-emerald-400 {
+  color: #047857 !important;
+}
+
+html[data-theme="paper"] .text-red-300,
+html[data-theme="paper"] .text-red-400,
+html[data-theme="paper"] .text-red-200 {
+  color: #b91c1c !important;
+}
+
+html[data-theme="paper"] .text-purple-300,
+html[data-theme="paper"] .text-purple-200 {
+  color: #6d28d9 !important;
+}
+
+html[data-theme="paper"] .gold-hud-border {
+  background: #fffdf8 !important;
+  border-color: rgba(154, 107, 10, 0.32) !important;
+  box-shadow: 0 4px 18px rgba(28, 25, 23, 0.08) !important;
+}
+
+html[data-theme="paper"] input,
+html[data-theme="paper"] select,
+html[data-theme="paper"] textarea {
+  color: #1c1917 !important;
+}
+
+html[data-theme="paper"] .mobile-bottom-nav {
+  background-color: rgba(255, 253, 248, 0.96) !important;
+  border-top-color: rgba(28, 25, 23, 0.12) !important;
+}

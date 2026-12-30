@@ -1,28 +1,18 @@
 import type { MetadataRoute } from "next";
 
+/**
+ * Only publicly crawlable, guest-accessible routes belong in the sitemap.
+ * Authenticated workspace pages (/dashboard, /study-plan, /notes, /revision, /profile, etc.)
+ * are excluded to avoid thin login-gate indexing in Google Search.
+ */
 const PUBLIC_ROUTES = [
   "",
-  "/dashboard",
-  "/syllabus",
   "/pyqs",
-  "/mains-pyqs",
-  "/mains-writing",
-  "/csat",
-  "/essay",
-  "/ethics",
-  "/optional",
+  "/tests",
+  "/syllabus",
   "/current-affairs",
   "/knowledge",
-  "/revision",
-  "/notes",
-  "/tests",
-  "/performance",
-  "/3d-zone",
-  "/assistant",
-  "/interview",
-  "/study-plan",
-  "/study-room",
-  "/chill-zone",
+  "/optional",
   "/leaderboard",
 ];
 
@@ -34,6 +24,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     url: `${baseUrl}${route}`,
     lastModified: now,
     changeFrequency: route === "/current-affairs" || route === "" ? "daily" : "weekly",
-    priority: route === "" ? 1.0 : route === "/pyqs" || route === "/syllabus" || route === "/current-affairs" ? 0.9 : 0.7,
+    priority:
+      route === ""
+        ? 1.0
+        : route === "/pyqs" || route === "/tests" || route === "/syllabus" || route === "/current-affairs"
+        ? 0.9
+        : 0.7,
   }));
 }

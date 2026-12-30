@@ -651,7 +651,7 @@ export default function PYQCommandCenter() {
     const completedDailyCount = Object.keys(dailyAnswered).length;
 
     return (
-      <AuthGuard>
+      <AuthGuard allowGuest>
         <main className="min-h-screen bg-[#050505] text-white">
           <div className="mx-auto max-w-3xl px-4 py-8 sm:px-6">
             <div className="flex items-center justify-between border-b border-white/10 pb-4">
@@ -827,7 +827,7 @@ export default function PYQCommandCenter() {
     }
 
     return (
-      <AuthGuard>
+      <AuthGuard allowGuest>
         <main className="min-h-screen bg-[#050505] text-white">
           <div className="mx-auto max-w-5xl px-4 py-8 sm:px-6">
             <div className="mb-6 flex flex-wrap items-center justify-between gap-4 rounded-2xl border border-white/10 bg-white/[0.04] p-4 backdrop-blur-xl">
@@ -978,7 +978,7 @@ export default function PYQCommandCenter() {
   // VIEW: MAIN PYQ ARCHIVE COMMAND CENTRE
   // ==========================================================================
   return (
-    <AuthGuard>
+    <AuthGuard allowGuest>
       <main className="min-h-screen bg-[#050505] text-[#F5F5F5] font-sans selection:bg-[#D8A63A] selection:text-black">
         {/* UNIVERSAL LUXURY HUD HEADER */}
         <AppUniversalHeader moduleName="Prelims PYQs Archive" moduleBadge="2013-2025 VAULT" />

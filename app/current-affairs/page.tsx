@@ -288,7 +288,7 @@ export default function CurrentAffairsPage() {
   }, [articles, selectedSource, selectedGSPaper, searchQuery]);
 
   return (
-    <AuthGuard>
+    <AuthGuard allowGuest>
       <div className="min-h-screen" style={{ background: "linear-gradient(135deg, #070810 0%, #0d1222 50%, #06070d 100%)" }}>
         <AppUniversalHeader
           moduleName="Current Affairs & Newspaper Command"

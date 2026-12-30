@@ -8,6 +8,7 @@ import { sound } from "@/lib/audio/sound-engine";
 import { useCloudSync } from "@/lib/sync/sync-engine";
 import { APP_ROUTES } from "@/lib/core/constants";
 import { createClient } from "@/lib/db/supabase";
+import ReadingThemeToggle from "@/components/ReadingThemeToggle";
 
 interface AppUniversalHeaderProps {
   moduleName?: string;
@@ -234,6 +235,9 @@ export default function AppUniversalHeader({
           >
             <span>{isMuted ? "🔇" : "🔊"}</span>
           </button>
+
+          {/* Paper / Dark Reading Theme Toggle */}
+          <ReadingThemeToggle />
 
           {/* Omnibox / Command Palette Trigger */}
           <button

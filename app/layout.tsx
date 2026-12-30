@@ -5,6 +5,7 @@ import GlobalLazyOverlays from "@/components/GlobalLazyOverlays";
 import PWAClientInitializer from "@/components/PWAClientInitializer";
 import TacticalRateLimitToast from "@/components/TacticalRateLimitToast";
 import RealtimePresenceTracker from "@/components/RealtimePresenceTracker";
+import MobileBottomNav from "@/components/MobileBottomNav";
 import { Analytics } from "@vercel/analytics/react";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 
@@ -62,6 +63,14 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" className="h-full antialiased dark" suppressHydrationWarning>
+      <head>
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              "try{if(localStorage.getItem('whynotupsc_reading_theme')==='paper'){document.documentElement.dataset.theme='paper';}}catch(e){}",
+          }}
+        />
+      </head>
       <body className="min-h-full flex flex-col bg-[#050505] text-[#F5F5F5] font-sans selection:bg-[#D8A63A] selection:text-black">
         <PWAClientInitializer />
         <RealtimePresenceTracker />
@@ -69,6 +78,7 @@ export default function RootLayout({
         <GlobalLazyOverlays />
         <TacticalRateLimitToast />
         {children}
+        <MobileBottomNav />
         <Analytics />
         <SpeedInsights />
       </body>
