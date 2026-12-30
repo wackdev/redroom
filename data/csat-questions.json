@@ -1,1 +1,3022 @@
-[]
+[
+  {
+    "id": "CSAT-Q-01",
+    "year": 2026,
+    "category": "Quant",
+    "subtopic": "Number System",
+    "difficulty": "Moderate",
+    "question": "What is the unit digit of 7^2025?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1"
+      },
+      {
+        "id": "B",
+        "text": "3"
+      },
+      {
+        "id": "C",
+        "text": "7"
+      },
+      {
+        "id": "D",
+        "text": "9"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Unit digits of powers of 7 cycle every 4: 7, 9, 3, 1. Since 2025 = 4 × 506 + 1, remainder is 1, so the unit digit is 7^1 = 7.",
+    "trapInsight": "Always divide the exponent by the cyclicity (4 for 2,3,7,8).",
+    "formulaTrick": "Unit digit of 7^(4k+1) = 7."
+  },
+  {
+    "id": "CSAT-Q-02",
+    "year": 2026,
+    "category": "Quant",
+    "subtopic": "Number System",
+    "difficulty": "Hard",
+    "question": "How many trailing zeros are there at the end of 100! (100 factorial)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "20"
+      },
+      {
+        "id": "B",
+        "text": "22"
+      },
+      {
+        "id": "C",
+        "text": "24"
+      },
+      {
+        "id": "D",
+        "text": "25"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Count factors of 5: floor(100/5) + floor(100/25) = 20 + 4 = 24. Since factors of 2 far exceed factors of 5, there are 24 trailing zeros.",
+    "trapInsight": "Do not forget multiples of 25 contribute an extra factor of 5.",
+    "formulaTrick": "Zeros in n! = Σ floor(n / 5^k)."
+  },
+  {
+    "id": "CSAT-Q-03",
+    "year": 2025,
+    "category": "Quant",
+    "subtopic": "Number System",
+    "difficulty": "Moderate",
+    "question": "What is the total number of positive divisors (factors) of 360?",
+    "options": [
+      {
+        "id": "A",
+        "text": "18"
+      },
+      {
+        "id": "B",
+        "text": "20"
+      },
+      {
+        "id": "C",
+        "text": "24"
+      },
+      {
+        "id": "D",
+        "text": "30"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Prime factorization: 360 = 2^3 × 3^2 × 5^1. Total divisors = (3+1)(2+1)(1+1) = 4 × 3 × 2 = 24.",
+    "trapInsight": "Include both 1 and the number itself unless asked for proper divisors.",
+    "formulaTrick": "If N = p^a q^b r^c, divisors = (a+1)(b+1)(c+1)."
+  },
+  {
+    "id": "CSAT-Q-04",
+    "year": 2025,
+    "category": "Quant",
+    "subtopic": "Number System",
+    "difficulty": "Moderate",
+    "question": "What is the remainder when 2^100 is divided by 7?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1"
+      },
+      {
+        "id": "B",
+        "text": "2"
+      },
+      {
+        "id": "C",
+        "text": "4"
+      },
+      {
+        "id": "D",
+        "text": "6"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "2^3 = 8 ≡ 1 (mod 7). So 2^100 = (2^3)^33 × 2^1 ≡ 1^33 × 2 = 2 (mod 7).",
+    "trapInsight": "Group powers to hit a value congruent to ±1 mod divisor.",
+    "formulaTrick": "2^3 ≡ 1 (mod 7)."
+  },
+  {
+    "id": "CSAT-Q-05",
+    "year": 2025,
+    "category": "Quant",
+    "subtopic": "Number System",
+    "difficulty": "CSAT Benchmark",
+    "question": "A number leaves a remainder of 5 when divided by 8, and a remainder of 3 when divided by 6. What is the smallest such positive integer?",
+    "options": [
+      {
+        "id": "A",
+        "text": "13"
+      },
+      {
+        "id": "B",
+        "text": "21"
+      },
+      {
+        "id": "C",
+        "text": "29"
+      },
+      {
+        "id": "D",
+        "text": "37"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Test values ≡ 5 (mod 8): 5, 13, 21. Check mod 6: 5%6=5, 13%6=1, 21%6=3. Smallest is 21.",
+    "trapInsight": "Checking multiples of the larger divisor first saves time.",
+    "formulaTrick": "List N = 8k + 5 and test mod 6."
+  },
+  {
+    "id": "CSAT-Q-06",
+    "year": 2024,
+    "category": "Quant",
+    "subtopic": "Number System",
+    "difficulty": "Moderate",
+    "question": "If the 6-digit number 473x52 is divisible by 11, what is the value of digit x?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1"
+      },
+      {
+        "id": "B",
+        "text": "3"
+      },
+      {
+        "id": "C",
+        "text": "5"
+      },
+      {
+        "id": "D",
+        "text": "7"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "For divisibility by 11, (sum of digits at odd places) − (sum of digits at even places) must be 0 or a multiple of 11. Odd places: 4 + 3 + 5 = 12. Even places: 7 + x + 2 = 9 + x. Setting 12 − (9 + x) = 0 gives x = 3. Check: 473352 / 11 = 43032.",
+    "trapInsight": "Verify the final division briefly when options are single digits.",
+    "formulaTrick": "Diff of alternating digit sums ≡ 0 (mod 11)."
+  },
+  {
+    "id": "CSAT-Q-07",
+    "year": 2024,
+    "category": "Quant",
+    "subtopic": "Number System",
+    "difficulty": "Moderate",
+    "question": "What is the LCM of 12, 18, and 30?",
+    "options": [
+      {
+        "id": "A",
+        "text": "90"
+      },
+      {
+        "id": "B",
+        "text": "120"
+      },
+      {
+        "id": "C",
+        "text": "180"
+      },
+      {
+        "id": "D",
+        "text": "360"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "12 = 2^2 × 3; 18 = 2 × 3^2; 30 = 2 × 3 × 5. LCM takes highest powers: 2^2 × 3^2 × 5 = 4 × 9 × 5 = 180.",
+    "trapInsight": "LCM uses highest exponents; HCF uses lowest exponents.",
+    "formulaTrick": "LCM = product of max prime powers."
+  },
+  {
+    "id": "CSAT-Q-08",
+    "year": 2024,
+    "category": "Quant",
+    "subtopic": "Number System",
+    "difficulty": "Hard",
+    "question": "Two natural numbers have HCF = 12 and LCM = 144. If one number is 36, what is the other number?",
+    "options": [
+      {
+        "id": "A",
+        "text": "24"
+      },
+      {
+        "id": "B",
+        "text": "48"
+      },
+      {
+        "id": "C",
+        "text": "60"
+      },
+      {
+        "id": "D",
+        "text": "72"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Product of two numbers = HCF × LCM. So other number = (12 × 144) / 36 = 12 × 4 = 48.",
+    "trapInsight": "Always confirm the answer is a multiple of HCF and divides LCM.",
+    "formulaTrick": "a × b = HCF(a, b) × LCM(a, b)."
+  },
+  {
+    "id": "CSAT-Q-09",
+    "year": 2023,
+    "category": "Quant",
+    "subtopic": "Number System",
+    "difficulty": "Hard",
+    "question": "How many integers between 1 and 200 (inclusive) are divisible by neither 3 nor 5?",
+    "options": [
+      {
+        "id": "A",
+        "text": "96"
+      },
+      {
+        "id": "B",
+        "text": "106"
+      },
+      {
+        "id": "C",
+        "text": "107"
+      },
+      {
+        "id": "D",
+        "text": "112"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Divisible by 3: floor(200/3) = 66. By 5: 200/5 = 40. By 15: floor(200/15) = 13. By 3 or 5 = 66 + 40 − 13 = 93. Neither = 200 − 93 = 107.",
+    "trapInsight": "Subtract the overlap (LCM = 15) to avoid double counting.",
+    "formulaTrick": "|A ∪ B| = |A| + |B| − |A ∩ B|."
+  },
+  {
+    "id": "CSAT-Q-10",
+    "year": 2023,
+    "category": "Quant",
+    "subtopic": "Number System",
+    "difficulty": "CSAT Benchmark",
+    "question": "What is the sum of the first 40 positive odd integers?",
+    "options": [
+      {
+        "id": "A",
+        "text": "800"
+      },
+      {
+        "id": "B",
+        "text": "1200"
+      },
+      {
+        "id": "C",
+        "text": "1560"
+      },
+      {
+        "id": "D",
+        "text": "1600"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "The sum of the first n odd natural numbers is always n^2. Here n = 40, so sum = 40^2 = 1600.",
+    "trapInsight": "Don't use the generic AP sum if the shortcut applies directly.",
+    "formulaTrick": "1 + 3 + 5 + ... + (2n−1) = n^2."
+  },
+  {
+    "id": "CSAT-Q-11",
+    "year": 2026,
+    "category": "Quant",
+    "subtopic": "Percentages & Ratio",
+    "difficulty": "CSAT Benchmark",
+    "question": "If A's income is 25% more than B's income, by what percentage is B's income less than A's?",
+    "options": [
+      {
+        "id": "A",
+        "text": "15%"
+      },
+      {
+        "id": "B",
+        "text": "20%"
+      },
+      {
+        "id": "C",
+        "text": "25%"
+      },
+      {
+        "id": "D",
+        "text": "30%"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Let B = 100, then A = 125. B is less by 25 on base 125: (25/125) × 100 = 20%.",
+    "trapInsight": "Percentage change depends on the base value mentioned after 'than'.",
+    "formulaTrick": "Decrease % = [R / (100 + R)] × 100."
+  },
+  {
+    "id": "CSAT-Q-12",
+    "year": 2026,
+    "category": "Quant",
+    "subtopic": "Percentages & Ratio",
+    "difficulty": "Moderate",
+    "question": "A product's price is raised by 20% and then lowered by 20%. What is the net percentage change in price?",
+    "options": [
+      {
+        "id": "A",
+        "text": "0% (no change)"
+      },
+      {
+        "id": "B",
+        "text": "2% decrease"
+      },
+      {
+        "id": "C",
+        "text": "4% decrease"
+      },
+      {
+        "id": "D",
+        "text": "4% increase"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Net % = +20 − 20 + (20 × −20)/100 = −4%, i.e., a 4% decrease. Start at 100 → 120 → 96.",
+    "trapInsight": "Equal successive % increase and decrease ALWAYS result in a net decrease.",
+    "formulaTrick": "Net = −(x^2 / 100)%."
+  },
+  {
+    "id": "CSAT-Q-13",
+    "year": 2025,
+    "category": "Quant",
+    "subtopic": "Profit & Loss",
+    "difficulty": "Moderate",
+    "question": "A shopkeeper sells two articles at ₹990 each, gaining 10% on one and losing 10% on the other. What is his overall profit or loss percentage?",
+    "options": [
+      {
+        "id": "A",
+        "text": "No profit, no loss"
+      },
+      {
+        "id": "B",
+        "text": "1% profit"
+      },
+      {
+        "id": "C",
+        "text": "1% loss"
+      },
+      {
+        "id": "D",
+        "text": "2% loss"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "CP1 = 990/1.1 = ₹900; CP2 = 990/0.9 = ₹1100. Total CP = ₹2000; Total SP = ₹1980. Loss = ₹20 = (20/2000)×100 = 1% loss.",
+    "trapInsight": "When SP is equal and % gain equals % loss, there is always a net loss.",
+    "formulaTrick": "Overall loss % = (x^2 / 100)%."
+  },
+  {
+    "id": "CSAT-Q-14",
+    "year": 2025,
+    "category": "Quant",
+    "subtopic": "Profit & Loss",
+    "difficulty": "Moderate",
+    "question": "A merchant marks goods 40% above cost price and offers a 20% discount. What is his net profit percentage?",
+    "options": [
+      {
+        "id": "A",
+        "text": "10%"
+      },
+      {
+        "id": "B",
+        "text": "12%"
+      },
+      {
+        "id": "C",
+        "text": "16%"
+      },
+      {
+        "id": "D",
+        "text": "20%"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Let CP = 100. MP = 140. SP = 140 × 0.80 = 112. Profit = 12%.",
+    "trapInsight": "Discount is always calculated on Marked Price, never on Cost Price.",
+    "formulaTrick": "Net % = m − d − md/100."
+  },
+  {
+    "id": "CSAT-Q-15",
+    "year": 2024,
+    "category": "Quant",
+    "subtopic": "Percentages & Ratio",
+    "difficulty": "CSAT Benchmark",
+    "question": "If a : b = 3 : 4 and b : c = 5 : 6, what is a : b : c?",
+    "options": [
+      {
+        "id": "A",
+        "text": "15 : 20 : 24"
+      },
+      {
+        "id": "B",
+        "text": "15 : 18 : 24"
+      },
+      {
+        "id": "C",
+        "text": "12 : 20 : 24"
+      },
+      {
+        "id": "D",
+        "text": "9 : 12 : 16"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Make b common (LCM of 4 and 5 is 20): a:b = 15:20, b:c = 20:24. Combined ratio = 15 : 20 : 24.",
+    "trapInsight": "Scale both pairs to equalize the bridging term.",
+    "formulaTrick": "Cross-multiply to match the common term."
+  },
+  {
+    "id": "CSAT-Q-16",
+    "year": 2024,
+    "category": "Quant",
+    "subtopic": "Percentages & Ratio",
+    "difficulty": "Moderate",
+    "question": "In an election between two candidates, the winner gets 60% of valid votes and wins by 4,800 votes. If 100% votes were valid, how many total votes were cast?",
+    "options": [
+      {
+        "id": "A",
+        "text": "18,000"
+      },
+      {
+        "id": "B",
+        "text": "20,000"
+      },
+      {
+        "id": "C",
+        "text": "24,000"
+      },
+      {
+        "id": "D",
+        "text": "28,000"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Winner gets 60%, loser gets 40%. Margin = 20% of total = 4,800. Therefore total = 4,800 × 5 = 24,000.",
+    "trapInsight": "Victory margin is (winner% − loser%), not the winner's share alone.",
+    "formulaTrick": "Margin = (60% − 40%) = 20%."
+  },
+  {
+    "id": "CSAT-Q-17",
+    "year": 2023,
+    "category": "Quant",
+    "subtopic": "Percentages & Ratio",
+    "difficulty": "Hard",
+    "question": "A population grows by 10% in year 1 and 20% in year 2. If it was 50,000 initially, what is it after 2 years?",
+    "options": [
+      {
+        "id": "A",
+        "text": "62,000"
+      },
+      {
+        "id": "B",
+        "text": "65,000"
+      },
+      {
+        "id": "C",
+        "text": "66,000"
+      },
+      {
+        "id": "D",
+        "text": "68,000"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "50,000 × 1.10 × 1.20 = 50,000 × 1.32 = 66,000.",
+    "trapInsight": "Growth compounds on the updated base each year.",
+    "formulaTrick": "Final = P(1+r1)(1+r2)."
+  },
+  {
+    "id": "CSAT-Q-18",
+    "year": 2023,
+    "category": "Quant",
+    "subtopic": "Profit & Loss",
+    "difficulty": "Hard",
+    "question": "By selling 15 pens, a seller gains the selling price of 3 pens. What is his profit percentage?",
+    "options": [
+      {
+        "id": "A",
+        "text": "15%"
+      },
+      {
+        "id": "B",
+        "text": "20%"
+      },
+      {
+        "id": "C",
+        "text": "25%"
+      },
+      {
+        "id": "D",
+        "text": "30%"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Profit = 3 SP. Since CP = SP_total − Profit = 15 SP − 3 SP = 12 SP, Profit % = (3/12) × 100 = 25%.",
+    "trapInsight": "Express profit over Cost Price, not Selling Price.",
+    "formulaTrick": "Profit% = 3 / (15 − 3) × 100."
+  },
+  {
+    "id": "CSAT-Q-19",
+    "year": 2026,
+    "category": "Quant",
+    "subtopic": "Time & Work",
+    "difficulty": "CSAT Benchmark",
+    "question": "A can finish a job in 12 days and B in 18 days. Working together, in how many days will they finish the job?",
+    "options": [
+      {
+        "id": "A",
+        "text": "6.5 days"
+      },
+      {
+        "id": "B",
+        "text": "7.2 days"
+      },
+      {
+        "id": "C",
+        "text": "8 days"
+      },
+      {
+        "id": "D",
+        "text": "9 days"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "LCM(12, 18) = 36 units. A does 3 units/day, B does 2 units/day. Together = 5 units/day → 36/5 = 7.2 days.",
+    "trapInsight": "Never average the days directly.",
+    "formulaTrick": "Time = (a × b) / (a + b) = 216/30 = 7.2."
+  },
+  {
+    "id": "CSAT-Q-20",
+    "year": 2025,
+    "category": "Quant",
+    "subtopic": "Time & Work",
+    "difficulty": "Moderate",
+    "question": "A, B, and C can finish a task in 10, 15, and 30 days respectively. Working together, how many days do they take?",
+    "options": [
+      {
+        "id": "A",
+        "text": "4 days"
+      },
+      {
+        "id": "B",
+        "text": "5 days"
+      },
+      {
+        "id": "C",
+        "text": "6 days"
+      },
+      {
+        "id": "D",
+        "text": "7 days"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Total work = 30 units. Daily rates: A=3, B=2, C=1. Combined = 6 units/day → 30/6 = 5 days.",
+    "trapInsight": "LCM method eliminates fraction arithmetic errors.",
+    "formulaTrick": "Combined rate = 1/10 + 1/15 + 1/30 = 1/5."
+  },
+  {
+    "id": "CSAT-Q-21",
+    "year": 2025,
+    "category": "Quant",
+    "subtopic": "Time & Work",
+    "difficulty": "Moderate",
+    "question": "If 12 workers build a wall in 15 days, how many days will 18 workers take working at the same rate?",
+    "options": [
+      {
+        "id": "A",
+        "text": "8 days"
+      },
+      {
+        "id": "B",
+        "text": "10 days"
+      },
+      {
+        "id": "C",
+        "text": "12 days"
+      },
+      {
+        "id": "D",
+        "text": "22.5 days"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Work = M1 × D1 = M2 × D2 → 12 × 15 = 18 × D2 → D2 = 180/18 = 10 days.",
+    "trapInsight": "Workers and days are inversely proportional.",
+    "formulaTrick": "M1 × D1 = M2 × D2."
+  },
+  {
+    "id": "CSAT-Q-22",
+    "year": 2024,
+    "category": "Quant",
+    "subtopic": "Pipes & Cisterns",
+    "difficulty": "Moderate",
+    "question": "Pipe A fills a tank in 20 minutes and Pipe B empties it in 30 minutes. If both are opened together when empty, in how many minutes will the tank fill?",
+    "options": [
+      {
+        "id": "A",
+        "text": "40 min"
+      },
+      {
+        "id": "B",
+        "text": "50 min"
+      },
+      {
+        "id": "C",
+        "text": "60 min"
+      },
+      {
+        "id": "D",
+        "text": "75 min"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Tank = LCM(20, 30) = 60 units. A adds +3/min, B drains −2/min. Net = +1/min → 60 minutes.",
+    "trapInsight": "Assign a negative sign to emptying pipes.",
+    "formulaTrick": "Net rate = 1/20 − 1/30 = 1/60."
+  },
+  {
+    "id": "CSAT-Q-23",
+    "year": 2024,
+    "category": "Quant",
+    "subtopic": "Time & Work",
+    "difficulty": "Hard",
+    "question": "A can do a work in 10 days and B in 20 days. They work together for 4 days, then A leaves. How many more days will B take to finish the rest?",
+    "options": [
+      {
+        "id": "A",
+        "text": "6 days"
+      },
+      {
+        "id": "B",
+        "text": "8 days"
+      },
+      {
+        "id": "C",
+        "text": "10 days"
+      },
+      {
+        "id": "D",
+        "text": "12 days"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Work = 20 units (A=2/day, B=1/day). In 4 days together: 4 × 3 = 12 units done. Remaining = 8 units. B alone needs 8/1 = 8 more days.",
+    "trapInsight": "Watch whether the question asks 'more days' or 'total days'.",
+    "formulaTrick": "Remaining = Total − (RateA + RateB) × t."
+  },
+  {
+    "id": "CSAT-Q-24",
+    "year": 2023,
+    "category": "Quant",
+    "subtopic": "Time & Work",
+    "difficulty": "Hard",
+    "question": "A is twice as efficient as B. Together they finish a job in 14 days. How many days would A alone take?",
+    "options": [
+      {
+        "id": "A",
+        "text": "18 days"
+      },
+      {
+        "id": "B",
+        "text": "21 days"
+      },
+      {
+        "id": "C",
+        "text": "28 days"
+      },
+      {
+        "id": "D",
+        "text": "42 days"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Efficiency A:B = 2:1, total = 3 units/day. Total work = 14 × 3 = 42 units. A alone = 42/2 = 21 days.",
+    "trapInsight": "Higher efficiency means fewer days, not more.",
+    "formulaTrick": "Total work = Combined efficiency × Days."
+  },
+  {
+    "id": "CSAT-Q-25",
+    "year": 2026,
+    "category": "Quant",
+    "subtopic": "Speed, Time & Distance",
+    "difficulty": "CSAT Benchmark",
+    "question": "A car travels from A to B at 40 km/h and returns from B to A at 60 km/h. What is the average speed for the entire round trip?",
+    "options": [
+      {
+        "id": "A",
+        "text": "45 km/h"
+      },
+      {
+        "id": "B",
+        "text": "48 km/h"
+      },
+      {
+        "id": "C",
+        "text": "50 km/h"
+      },
+      {
+        "id": "D",
+        "text": "52 km/h"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Equal distance average speed = 2xy / (x + y) = (2 × 40 × 60) / (40 + 60) = 4800 / 100 = 48 km/h.",
+    "trapInsight": "Do NOT take the arithmetic mean (50 km/h) when distances are equal.",
+    "formulaTrick": "Avg speed = 2xy / (x + y)."
+  },
+  {
+    "id": "CSAT-Q-26",
+    "year": 2025,
+    "category": "Quant",
+    "subtopic": "Speed, Time & Distance",
+    "difficulty": "Moderate",
+    "question": "A 150-metre train moving at 54 km/h crosses a telegraph pole in how many seconds?",
+    "options": [
+      {
+        "id": "A",
+        "text": "8 sec"
+      },
+      {
+        "id": "B",
+        "text": "10 sec"
+      },
+      {
+        "id": "C",
+        "text": "12 sec"
+      },
+      {
+        "id": "D",
+        "text": "15 sec"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Speed = 54 × (5/18) = 15 m/s. Time to cross a pole = length / speed = 150 / 15 = 10 seconds.",
+    "trapInsight": "Always convert km/h to m/s via × 5/18.",
+    "formulaTrick": "t = L / (km/h × 5/18)."
+  },
+  {
+    "id": "CSAT-Q-27",
+    "year": 2025,
+    "category": "Quant",
+    "subtopic": "Speed, Time & Distance",
+    "difficulty": "Moderate",
+    "question": "Two trains of lengths 120 m and 180 m run in opposite directions at 42 km/h and 30 km/h respectively. In how many seconds do they completely cross each other?",
+    "options": [
+      {
+        "id": "A",
+        "text": "12 sec"
+      },
+      {
+        "id": "B",
+        "text": "15 sec"
+      },
+      {
+        "id": "C",
+        "text": "18 sec"
+      },
+      {
+        "id": "D",
+        "text": "20 sec"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Relative speed = 42 + 30 = 72 km/h = 72 × (5/18) = 20 m/s. Total distance = 120 + 180 = 300 m. Time = 300/20 = 15 seconds.",
+    "trapInsight": "Opposite direction → add speeds; always add lengths.",
+    "formulaTrick": "t = (L1 + L2) / (v1 + v2)."
+  },
+  {
+    "id": "CSAT-Q-28",
+    "year": 2024,
+    "category": "Quant",
+    "subtopic": "Boats & Streams",
+    "difficulty": "Moderate",
+    "question": "A boat's speed in still water is 15 km/h and the stream flows at 3 km/h. How long will it take to travel 36 km downstream and 24 km upstream?",
+    "options": [
+      {
+        "id": "A",
+        "text": "3 hours"
+      },
+      {
+        "id": "B",
+        "text": "4 hours"
+      },
+      {
+        "id": "C",
+        "text": "5 hours"
+      },
+      {
+        "id": "D",
+        "text": "6 hours"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Downstream speed = 15 + 3 = 18 km/h → 36/18 = 2 h. Upstream speed = 15 − 3 = 12 km/h → 24/12 = 2 h. Total = 4 hours.",
+    "trapInsight": "Keep downstream (b+s) and upstream (b−s) separate.",
+    "formulaTrick": "t = d_down/(b+s) + d_up/(b−s)."
+  },
+  {
+    "id": "CSAT-Q-29",
+    "year": 2024,
+    "category": "Quant",
+    "subtopic": "Speed, Time & Distance",
+    "difficulty": "Hard",
+    "question": "Walking at 3/4 of his usual speed, a person reaches his office 20 minutes late. What is his usual travel time?",
+    "options": [
+      {
+        "id": "A",
+        "text": "45 min"
+      },
+      {
+        "id": "B",
+        "text": "60 min"
+      },
+      {
+        "id": "C",
+        "text": "75 min"
+      },
+      {
+        "id": "D",
+        "text": "80 min"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Speed ratio = 3:4 ⇒ Time ratio = 4:3. Difference of 1 part = 20 min. Usual time (3 parts) = 3 × 20 = 60 minutes.",
+    "trapInsight": "Speed × Time is constant for fixed distance.",
+    "formulaTrick": "1 part delay = 20 min → 3 parts = 60 min."
+  },
+  {
+    "id": "CSAT-Q-30",
+    "year": 2023,
+    "category": "Quant",
+    "subtopic": "Speed, Time & Distance",
+    "difficulty": "Hard",
+    "question": "Two runners start simultaneously from the same point around a 400 m circular track at 6 m/s and 4 m/s in the same direction. After how many seconds do they meet again at the starting point?",
+    "options": [
+      {
+        "id": "A",
+        "text": "100 sec"
+      },
+      {
+        "id": "B",
+        "text": "150 sec"
+      },
+      {
+        "id": "C",
+        "text": "200 sec"
+      },
+      {
+        "id": "D",
+        "text": "400 sec"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Time for one lap: A = 400/6 = 200/3 s, B = 400/4 = 100 s. They meet at the start at LCM(200/3, 100) = LCM(200,100)/GCD(3,1) = 200 seconds. Check: A does 3 laps (1200 m), B does 2 laps (800 m).",
+    "trapInsight": "Meeting anywhere uses relative speed; meeting AT THE START uses LCM of lap times.",
+    "formulaTrick": "LCM of fractions = LCM(num)/HCF(den)."
+  },
+  {
+    "id": "CSAT-Q-31",
+    "year": 2026,
+    "category": "Quant",
+    "subtopic": "P&C & Probability",
+    "difficulty": "CSAT Benchmark",
+    "question": "In how many distinct ways can the letters of the word 'APPLE' be arranged?",
+    "options": [
+      {
+        "id": "A",
+        "text": "60"
+      },
+      {
+        "id": "B",
+        "text": "90"
+      },
+      {
+        "id": "C",
+        "text": "120"
+      },
+      {
+        "id": "D",
+        "text": "240"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "APPLE has 5 letters with P repeated twice: 5! / 2! = 120 / 2 = 60.",
+    "trapInsight": "Divide by factorial of repeated letter frequencies.",
+    "formulaTrick": "Permutations = n! / (p! q! ...)."
+  },
+  {
+    "id": "CSAT-Q-32",
+    "year": 2025,
+    "category": "Quant",
+    "subtopic": "P&C & Probability",
+    "difficulty": "Moderate",
+    "question": "A committee of 3 is to be chosen from 5 men and 4 women. How many ways include at least 2 women?",
+    "options": [
+      {
+        "id": "A",
+        "text": "30"
+      },
+      {
+        "id": "B",
+        "text": "34"
+      },
+      {
+        "id": "C",
+        "text": "36"
+      },
+      {
+        "id": "D",
+        "text": "40"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Case 1 (2W, 1M): C(4,2)×C(5,1) = 6×5 = 30. Case 2 (3W, 0M): C(4,3) = 4. Total = 30 + 4 = 34.",
+    "trapInsight": "'At least' means sum every valid higher case.",
+    "formulaTrick": "C(4,2)C(5,1) + C(4,3) = 34."
+  },
+  {
+    "id": "CSAT-Q-33",
+    "year": 2025,
+    "category": "Quant",
+    "subtopic": "P&C & Probability",
+    "difficulty": "Moderate",
+    "question": "Two fair six-sided dice are rolled simultaneously. What is the probability that the sum is 7?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1/12"
+      },
+      {
+        "id": "B",
+        "text": "1/9"
+      },
+      {
+        "id": "C",
+        "text": "1/6"
+      },
+      {
+        "id": "D",
+        "text": "5/36"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Total outcomes = 36. Pairs summing to 7: (1,6),(2,5),(3,4),(4,3),(5,2),(6,1) = 6. Probability = 6/36 = 1/6.",
+    "trapInsight": "Sum 7 is the most frequent outcome for two dice.",
+    "formulaTrick": "P = Favorable / 36."
+  },
+  {
+    "id": "CSAT-Q-34",
+    "year": 2024,
+    "category": "Quant",
+    "subtopic": "P&C & Probability",
+    "difficulty": "Moderate",
+    "question": "A bag contains 4 red and 6 blue balls. If 2 balls are drawn without replacement, what is the probability both are red?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2/15"
+      },
+      {
+        "id": "B",
+        "text": "4/25"
+      },
+      {
+        "id": "C",
+        "text": "1/5"
+      },
+      {
+        "id": "D",
+        "text": "3/10"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "P = (4/10) × (3/9) = 12/90 = 2/15.",
+    "trapInsight": "Without replacement reduces both numerator and denominator by 1 on the second draw.",
+    "formulaTrick": "C(4,2) / C(10,2) = 6/45 = 2/15."
+  },
+  {
+    "id": "CSAT-Q-35",
+    "year": 2024,
+    "category": "Quant",
+    "subtopic": "P&C & Probability",
+    "difficulty": "Hard",
+    "question": "How many 3-digit even numbers can be formed using digits {1, 2, 3, 4, 5} without repetition?",
+    "options": [
+      {
+        "id": "A",
+        "text": "18"
+      },
+      {
+        "id": "B",
+        "text": "24"
+      },
+      {
+        "id": "C",
+        "text": "30"
+      },
+      {
+        "id": "D",
+        "text": "36"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Last digit must be even ({2, 4}): 2 choices. Remaining 4 digits fill the first two positions: 4 × 3 = 12 ways. Total = 12 × 2 = 24.",
+    "trapInsight": "Always fill the constrained position (units place) first.",
+    "formulaTrick": "Ways = 2 × 4 × 3 = 24."
+  },
+  {
+    "id": "CSAT-Q-36",
+    "year": 2023,
+    "category": "Quant",
+    "subtopic": "P&C & Probability",
+    "difficulty": "CSAT Benchmark",
+    "question": "In a room of 10 people, each person shakes hands with every other person exactly once. How many total handshakes occur?",
+    "options": [
+      {
+        "id": "A",
+        "text": "45"
+      },
+      {
+        "id": "B",
+        "text": "50"
+      },
+      {
+        "id": "C",
+        "text": "90"
+      },
+      {
+        "id": "D",
+        "text": "100"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Handshakes = C(10, 2) = 10 × 9 / 2 = 45.",
+    "trapInsight": "Do not forget to divide by 2 since A shaking B equals B shaking A.",
+    "formulaTrick": "n(n − 1) / 2."
+  },
+  {
+    "id": "CSAT-Q-37",
+    "year": 2026,
+    "category": "Quant",
+    "subtopic": "Averages & Ages",
+    "difficulty": "CSAT Benchmark",
+    "question": "The average weight of 10 students is 50 kg. When a teacher joins, the average increases by 2 kg. What is the teacher's weight?",
+    "options": [
+      {
+        "id": "A",
+        "text": "62 kg"
+      },
+      {
+        "id": "B",
+        "text": "68 kg"
+      },
+      {
+        "id": "C",
+        "text": "70 kg"
+      },
+      {
+        "id": "D",
+        "text": "72 kg"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Old total = 500 kg. New total = 11 × 52 = 572 kg. Teacher = 572 − 500 = 72 kg.",
+    "trapInsight": "Include the teacher in the new group size (11, not 10).",
+    "formulaTrick": "New value = Old avg + n_new × rise."
+  },
+  {
+    "id": "CSAT-Q-38",
+    "year": 2025,
+    "category": "Quant",
+    "subtopic": "Averages & Ages",
+    "difficulty": "Moderate",
+    "question": "The present ratio of ages of A and B is 3 : 5. After 6 years, the ratio becomes 2 : 3. What is A's present age?",
+    "options": [
+      {
+        "id": "A",
+        "text": "12 years"
+      },
+      {
+        "id": "B",
+        "text": "18 years"
+      },
+      {
+        "id": "C",
+        "text": "24 years"
+      },
+      {
+        "id": "D",
+        "text": "30 years"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "(3x + 6) / (5x + 6) = 2/3 ⇒ 9x + 18 = 10x + 12 ⇒ x = 6. A's present age = 3 × 6 = 18 years.",
+    "trapInsight": "Verify after 6 years: 24 : 36 = 2 : 3.",
+    "formulaTrick": "Set up ratio after t years."
+  },
+  {
+    "id": "CSAT-Q-39",
+    "year": 2025,
+    "category": "Quant",
+    "subtopic": "Mixtures & Alligation",
+    "difficulty": "Moderate",
+    "question": "In what ratio must rice at ₹40/kg be mixed with rice at ₹60/kg to produce a mixture worth ₹48/kg?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2 : 3"
+      },
+      {
+        "id": "B",
+        "text": "3 : 2"
+      },
+      {
+        "id": "C",
+        "text": "1 : 2"
+      },
+      {
+        "id": "D",
+        "text": "4 : 5"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Alligation rule: (60 − 48) : (48 − 40) = 12 : 8 = 3 : 2.",
+    "trapInsight": "Put cheaper price first and cross-subtract from the mean.",
+    "formulaTrick": "(H − M) : (M − L)."
+  },
+  {
+    "id": "CSAT-Q-40",
+    "year": 2024,
+    "category": "Quant",
+    "subtopic": "Mixtures & Alligation",
+    "difficulty": "Hard",
+    "question": "A vessel contains 40 L of pure milk. 4 L is removed and replaced with water; this process is repeated once more. How much pure milk remains?",
+    "options": [
+      {
+        "id": "A",
+        "text": "32 L"
+      },
+      {
+        "id": "B",
+        "text": "32.4 L"
+      },
+      {
+        "id": "C",
+        "text": "33.6 L"
+      },
+      {
+        "id": "D",
+        "text": "34 L"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Remaining milk = 40 × (1 − 4/40)^2 = 40 × (0.9)^2 = 40 × 0.81 = 32.4 L.",
+    "trapInsight": "Replacement does not subtract linearly (not 32 L).",
+    "formulaTrick": "Final = V(1 − x/V)^n."
+  },
+  {
+    "id": "CSAT-Q-41",
+    "year": 2024,
+    "category": "Quant",
+    "subtopic": "Simple & Compound Interest",
+    "difficulty": "CSAT Benchmark",
+    "question": "At what annual rate of simple interest will a sum double itself in 8 years?",
+    "options": [
+      {
+        "id": "A",
+        "text": "10%"
+      },
+      {
+        "id": "B",
+        "text": "12%"
+      },
+      {
+        "id": "C",
+        "text": "12.5%"
+      },
+      {
+        "id": "D",
+        "text": "15%"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Interest = Principal (P). So P = P × R × 8 / 100 ⇒ R = 100/8 = 12.5%.",
+    "trapInsight": "Double means Interest = 100% of Principal, not 200%.",
+    "formulaTrick": "R = 100 / T."
+  },
+  {
+    "id": "CSAT-Q-42",
+    "year": 2023,
+    "category": "Quant",
+    "subtopic": "Simple & Compound Interest",
+    "difficulty": "Moderate",
+    "question": "What is the difference between compound interest and simple interest on ₹10,000 at 10% p.a. for 2 years?",
+    "options": [
+      {
+        "id": "A",
+        "text": "₹50"
+      },
+      {
+        "id": "B",
+        "text": "₹100"
+      },
+      {
+        "id": "C",
+        "text": "₹150"
+      },
+      {
+        "id": "D",
+        "text": "₹200"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "CI − SI for 2 years = P(R/100)^2 = 10,000 × (0.1)^2 = ₹100.",
+    "trapInsight": "This exact shortcut holds for 2 years compounded annually.",
+    "formulaTrick": "Diff = P × (r/100)^2."
+  },
+  {
+    "id": "CSAT-Q-43",
+    "year": 2023,
+    "category": "Quant",
+    "subtopic": "Mensuration & Geometry",
+    "difficulty": "Moderate",
+    "question": "If each side of a square is increased by 20%, by what percentage does its area increase?",
+    "options": [
+      {
+        "id": "A",
+        "text": "20%"
+      },
+      {
+        "id": "B",
+        "text": "40%"
+      },
+      {
+        "id": "C",
+        "text": "44%"
+      },
+      {
+        "id": "D",
+        "text": "48%"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "1.2 × 1.2 = 1.44 → Area increases by 44%.",
+    "trapInsight": "Area scales with the square of linear dimensions.",
+    "formulaTrick": "Net = 2x + x^2/100."
+  },
+  {
+    "id": "CSAT-Q-44",
+    "year": 2023,
+    "category": "Quant",
+    "subtopic": "Mensuration & Geometry",
+    "difficulty": "Moderate",
+    "question": "How many small cubes of side 2 cm can be cut from a solid cube of side 8 cm?",
+    "options": [
+      {
+        "id": "A",
+        "text": "16"
+      },
+      {
+        "id": "B",
+        "text": "32"
+      },
+      {
+        "id": "C",
+        "text": "48"
+      },
+      {
+        "id": "D",
+        "text": "64"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Volume ratio = (8/2)^3 = 4^3 = 64 cubes.",
+    "trapInsight": "Volume scales as the cube of side ratio.",
+    "formulaTrick": "Count = (R/r)^3."
+  },
+  {
+    "id": "CSAT-Q-45",
+    "year": 2026,
+    "category": "Quant",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Moderate",
+    "question": "A state's budget grew from ₹800 Cr in 2024 to ₹920 Cr in 2025. What is the percentage growth?",
+    "options": [
+      {
+        "id": "A",
+        "text": "12%"
+      },
+      {
+        "id": "B",
+        "text": "12.5%"
+      },
+      {
+        "id": "C",
+        "text": "15%"
+      },
+      {
+        "id": "D",
+        "text": "18%"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Growth = (920 − 800) / 800 × 100 = 120 / 800 × 100 = 15%.",
+    "trapInsight": "Divide change by the earlier base year (2024).",
+    "formulaTrick": "Growth% = (New − Old)/Old × 100."
+  },
+  {
+    "id": "CSAT-Q-46",
+    "year": 2025,
+    "category": "Quant",
+    "subtopic": "Data Interpretation",
+    "difficulty": "Moderate",
+    "question": "In a pie chart representing a household budget, 'Education' occupies a central angle of 72°. What percentage of the budget is spent on Education?",
+    "options": [
+      {
+        "id": "A",
+        "text": "15%"
+      },
+      {
+        "id": "B",
+        "text": "18%"
+      },
+      {
+        "id": "C",
+        "text": "20%"
+      },
+      {
+        "id": "D",
+        "text": "25%"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Fraction = 72° / 360° = 1/5 = 20%.",
+    "trapInsight": "Full circle is 360° representing 100%.",
+    "formulaTrick": "% = (θ / 360) × 100."
+  },
+  {
+    "id": "CSAT-Q-47",
+    "year": 2025,
+    "category": "Quant",
+    "subtopic": "Equations & Word Problems",
+    "difficulty": "Moderate",
+    "question": "The sum of three consecutive even integers is 90. What is the largest of the three integers?",
+    "options": [
+      {
+        "id": "A",
+        "text": "28"
+      },
+      {
+        "id": "B",
+        "text": "30"
+      },
+      {
+        "id": "C",
+        "text": "32"
+      },
+      {
+        "id": "D",
+        "text": "34"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Middle integer = 90/3 = 30. The three integers are 28, 30, 32. Largest is 32.",
+    "trapInsight": "Mean of consecutive terms equals the middle term.",
+    "formulaTrick": "Terms: m−2, m, m+2."
+  },
+  {
+    "id": "CSAT-Q-48",
+    "year": 2024,
+    "category": "Quant",
+    "subtopic": "Equations & Word Problems",
+    "difficulty": "Hard",
+    "question": "A farm has chickens and cows totaling 35 heads and 94 legs. How many cows are there?",
+    "options": [
+      {
+        "id": "A",
+        "text": "12"
+      },
+      {
+        "id": "B",
+        "text": "14"
+      },
+      {
+        "id": "C",
+        "text": "16"
+      },
+      {
+        "id": "D",
+        "text": "18"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "If all 35 were chickens: 70 legs. Extra legs = 94 − 70 = 24. Each cow adds 2 extra legs → 24/2 = 12 cows. Check: 12×4 + 23×2 = 48 + 46 = 94.",
+    "trapInsight": "Verify head count and leg count directly.",
+    "formulaTrick": "Cows = (Legs − 2×Heads) / 2."
+  },
+  {
+    "id": "CSAT-Q-49",
+    "year": 2024,
+    "category": "Quant",
+    "subtopic": "Averages & Ages",
+    "difficulty": "Hard",
+    "question": "A student scored 72, 78, 84, and 90 in four tests. What minimum score does she need in the 5th test to achieve an average of 82?",
+    "options": [
+      {
+        "id": "A",
+        "text": "84"
+      },
+      {
+        "id": "B",
+        "text": "86"
+      },
+      {
+        "id": "C",
+        "text": "88"
+      },
+      {
+        "id": "D",
+        "text": "90"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Target total = 5 × 82 = 410. Current total = 72+78+84+90 = 324. Needed = 410 − 324 = 86.",
+    "trapInsight": "Compute total sum first rather than tracking deviations.",
+    "formulaTrick": "x5 = 5×Target − Sum(x1..x4)."
+  },
+  {
+    "id": "CSAT-Q-50",
+    "year": 2023,
+    "category": "Quant",
+    "subtopic": "Number System",
+    "difficulty": "Hard",
+    "question": "If x + 1/x = 5, what is the value of x^2 + 1/x^2?",
+    "options": [
+      {
+        "id": "A",
+        "text": "21"
+      },
+      {
+        "id": "B",
+        "text": "23"
+      },
+      {
+        "id": "C",
+        "text": "25"
+      },
+      {
+        "id": "D",
+        "text": "27"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Square both sides: x^2 + 2 + 1/x^2 = 25 ⇒ x^2 + 1/x^2 = 23.",
+    "trapInsight": "Remember to subtract the cross term 2·x·(1/x) = 2.",
+    "formulaTrick": "x^2 + 1/x^2 = (x + 1/x)^2 − 2."
+  },
+  {
+    "id": "CSAT-R-01",
+    "year": 2026,
+    "category": "Reasoning",
+    "subtopic": "Syllogisms",
+    "difficulty": "Moderate",
+    "question": "Statements: (1) All poets are dreamers. (2) Some dreamers are realists.\nConclusions: I. Some poets are realists. II. Some realists are dreamers.\nWhich follows?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only I follows"
+      },
+      {
+        "id": "B",
+        "text": "Only II follows"
+      },
+      {
+        "id": "C",
+        "text": "Both I and II follow"
+      },
+      {
+        "id": "D",
+        "text": "Neither follows"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "II is the direct converse of Statement (2). I is NOT guaranteed because 'realists' may only overlap the non-poet part of 'dreamers'.",
+    "trapInsight": "Draw minimal Venn diagrams before accepting 'Some A are C'.",
+    "formulaTrick": "Converse of 'Some X are Y' is always valid."
+  },
+  {
+    "id": "CSAT-R-02",
+    "year": 2025,
+    "category": "Reasoning",
+    "subtopic": "Syllogisms",
+    "difficulty": "Moderate",
+    "question": "Statements: (1) No metal is a gas. (2) All gases are fluids.\nConclusions: I. No fluid is a metal. II. Some fluids are not metals.\nWhich follows?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only I follows"
+      },
+      {
+        "id": "B",
+        "text": "Only II follows"
+      },
+      {
+        "id": "C",
+        "text": "Both follow"
+      },
+      {
+        "id": "D",
+        "text": "Neither follows"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "All gases are fluids and no gas is metal ⇒ the gas portion of fluids is not metal (II follows). However, other fluids could still be metals (liquid mercury!), so I fails.",
+    "trapInsight": "Always test partial overlap inside the superset.",
+    "formulaTrick": "Some fluids (namely gases) cannot be metals."
+  },
+  {
+    "id": "CSAT-R-03",
+    "year": 2024,
+    "category": "Reasoning",
+    "subtopic": "Syllogisms",
+    "difficulty": "Hard",
+    "question": "Statements: (1) All books are pages. (2) All pages are words.\nConclusions: I. All books are words. II. All words are books.",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only I follows"
+      },
+      {
+        "id": "B",
+        "text": "Only II follows"
+      },
+      {
+        "id": "C",
+        "text": "Both follow"
+      },
+      {
+        "id": "D",
+        "text": "Neither follows"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Transitivity: Books ⊂ Pages ⊂ Words ⇒ All books are words (I). Reverse (II) is false in general.",
+    "trapInsight": "Avoid converse errors on universal statements.",
+    "formulaTrick": "All A→B, All B→C ⇒ All A→C."
+  },
+  {
+    "id": "CSAT-R-04",
+    "year": 2023,
+    "category": "Reasoning",
+    "subtopic": "Syllogisms",
+    "difficulty": "Hard",
+    "question": "Statements: (1) Some apples are red. (2) No red thing is sour.\nWhich conclusion definitely follows?",
+    "options": [
+      {
+        "id": "A",
+        "text": "All apples are sour"
+      },
+      {
+        "id": "B",
+        "text": "Some apples are not sour"
+      },
+      {
+        "id": "C",
+        "text": "No apple is sour"
+      },
+      {
+        "id": "D",
+        "text": "Some sour things are apples"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The subset of apples that are red cannot be sour (from statement 2). Therefore some apples are definitely not sour.",
+    "trapInsight": "'No apple is sour' goes too far; non-red apples could be sour.",
+    "formulaTrick": "Some A∩B + No B∩C ⇒ Some A are not C."
+  },
+  {
+    "id": "CSAT-R-05",
+    "year": 2026,
+    "category": "Reasoning",
+    "subtopic": "Blood Relations",
+    "difficulty": "CSAT Benchmark",
+    "question": "Pointing to a photograph, Rohan says, 'He is the only son of my father's sister.' How is the man related to Rohan?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Brother"
+      },
+      {
+        "id": "B",
+        "text": "Cousin"
+      },
+      {
+        "id": "C",
+        "text": "Uncle"
+      },
+      {
+        "id": "D",
+        "text": "Nephew"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Father's sister = paternal aunt. Her only son is Rohan's cousin.",
+    "trapInsight": "Resolve from 'my' outward step by step.",
+    "formulaTrick": "Father's sister's son = Cousin."
+  },
+  {
+    "id": "CSAT-R-06",
+    "year": 2025,
+    "category": "Reasoning",
+    "subtopic": "Blood Relations",
+    "difficulty": "Moderate",
+    "question": "A is the mother of B. B is the brother of C. D is the father of C. How is A related to D?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sister"
+      },
+      {
+        "id": "B",
+        "text": "Wife"
+      },
+      {
+        "id": "C",
+        "text": "Mother"
+      },
+      {
+        "id": "D",
+        "text": "Aunt"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "B and C are siblings; A is B's mother (so also C's mother) and D is C's father. Therefore A is D's wife.",
+    "trapInsight": "Map genders and generations as a mini tree.",
+    "formulaTrick": "Same children ⇒ spouses."
+  },
+  {
+    "id": "CSAT-R-07",
+    "year": 2024,
+    "category": "Reasoning",
+    "subtopic": "Blood Relations",
+    "difficulty": "Moderate",
+    "question": "If X is the sister of Y, Z is the mother of Y, W is the father of Z, and V is the mother of W, how is X related to W?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Daughter"
+      },
+      {
+        "id": "B",
+        "text": "Granddaughter"
+      },
+      {
+        "id": "C",
+        "text": "Niece"
+      },
+      {
+        "id": "D",
+        "text": "Great-granddaughter"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "X and Y are children of Z; W is Z's father ⇒ W is X's maternal grandfather ⇒ X is W's granddaughter.",
+    "trapInsight": "Confirm whether gender of X is given (sister = female).",
+    "formulaTrick": "Child's daughter = Granddaughter."
+  },
+  {
+    "id": "CSAT-R-08",
+    "year": 2023,
+    "category": "Reasoning",
+    "subtopic": "Blood Relations",
+    "difficulty": "Hard",
+    "question": "Meera says, 'The boy playing there is the younger of the two brothers of the daughter of my father's wife.' How is the boy related to Meera?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Son"
+      },
+      {
+        "id": "B",
+        "text": "Brother"
+      },
+      {
+        "id": "C",
+        "text": "Cousin"
+      },
+      {
+        "id": "D",
+        "text": "Nephew"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Father's wife = mother. Daughter of mother = Meera (or sister). Her brother is Meera's brother.",
+    "trapInsight": "Don't overcomplicate 'only' — brothers of sister are still brothers.",
+    "formulaTrick": "Reduce clause from the end."
+  },
+  {
+    "id": "CSAT-R-09",
+    "year": 2026,
+    "category": "Reasoning",
+    "subtopic": "Coding-Decoding",
+    "difficulty": "CSAT Benchmark",
+    "question": "In a certain code, 'DELHI' is written as 'EFMIJ'. How is 'INDIA' written in that code?",
+    "options": [
+      {
+        "id": "A",
+        "text": "JOEJB"
+      },
+      {
+        "id": "B",
+        "text": "JOEIB"
+      },
+      {
+        "id": "C",
+        "text": "HMCGZ"
+      },
+      {
+        "id": "D",
+        "text": "JOFJB"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Every letter is shifted +1 in the alphabet: I→J, N→O, D→E, I→J, A→B → 'JOEJB'.",
+    "trapInsight": "Check every letter position, not just first and last.",
+    "formulaTrick": "+1 Caesar shift."
+  },
+  {
+    "id": "CSAT-R-10",
+    "year": 2025,
+    "category": "Reasoning",
+    "subtopic": "Coding-Decoding",
+    "difficulty": "Moderate",
+    "question": "If A=1, B=2, ..., Z=26, and CAT = 24, DOG = 26, what is the code for UPSC?",
+    "options": [
+      {
+        "id": "A",
+        "text": "55"
+      },
+      {
+        "id": "B",
+        "text": "57"
+      },
+      {
+        "id": "C",
+        "text": "59"
+      },
+      {
+        "id": "D",
+        "text": "61"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "U=21, P=16, S=19, C=3. Sum = 21 + 16 + 19 + 3 = 59.",
+    "trapInsight": "Write EJOTY (5,10,15,20,25) to find letter positions fast.",
+    "formulaTrick": "U(21)+P(16)+S(19)+C(3) = 59."
+  },
+  {
+    "id": "CSAT-R-11",
+    "year": 2024,
+    "category": "Reasoning",
+    "subtopic": "Coding-Decoding",
+    "difficulty": "Moderate",
+    "question": "In a code, 'WATER' is written as 'RETAW'. How is 'POLITY' written?",
+    "options": [
+      {
+        "id": "A",
+        "text": "YTILOP"
+      },
+      {
+        "id": "B",
+        "text": "YTILPO"
+      },
+      {
+        "id": "C",
+        "text": "TYILOP"
+      },
+      {
+        "id": "D",
+        "text": "OTILPY"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The word is simply reversed: P-O-L-I-T-Y → Y-T-I-L-O-P.",
+    "trapInsight": "Check reversal before testing letter shifts.",
+    "formulaTrick": "Pure reverse mapping."
+  },
+  {
+    "id": "CSAT-R-12",
+    "year": 2023,
+    "category": "Reasoning",
+    "subtopic": "Coding-Decoding",
+    "difficulty": "Hard",
+    "question": "In a code language, '123' means 'hot filtered coffee', '356' means 'very hot day', and '589' means 'day and night'. Which digit means 'very'?",
+    "options": [
+      {
+        "id": "A",
+        "text": "3"
+      },
+      {
+        "id": "B",
+        "text": "5"
+      },
+      {
+        "id": "C",
+        "text": "6"
+      },
+      {
+        "id": "D",
+        "text": "9"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Common in '123' & '356' is '3' = 'hot'. Common in '356' & '589' is '5' = 'day'. Remaining in '356' is '6' = 'very'.",
+    "trapInsight": "Eliminate common words first across paired sentences.",
+    "formulaTrick": "Set intersection elimination."
+  },
+  {
+    "id": "CSAT-R-13",
+    "year": 2026,
+    "category": "Reasoning",
+    "subtopic": "Directions",
+    "difficulty": "CSAT Benchmark",
+    "question": "A man walks 3 km North, then turns right and walks 4 km East. What is the shortest distance from his starting point?",
+    "options": [
+      {
+        "id": "A",
+        "text": "5 km"
+      },
+      {
+        "id": "B",
+        "text": "6 km"
+      },
+      {
+        "id": "C",
+        "text": "7 km"
+      },
+      {
+        "id": "D",
+        "text": "8 km"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "By Pythagoras theorem: sqrt(3^2 + 4^2) = sqrt(9 + 16) = sqrt(25) = 5 km.",
+    "trapInsight": "Watch 'shortest distance' vs 'total distance walked' (7 km).",
+    "formulaTrick": "3-4-5 Pythagorean triple."
+  },
+  {
+    "id": "CSAT-R-14",
+    "year": 2025,
+    "category": "Reasoning",
+    "subtopic": "Directions",
+    "difficulty": "Moderate",
+    "question": "Facing East, Ravi turns 135° clockwise and then 45° anti-clockwise. Which direction is he facing now?",
+    "options": [
+      {
+        "id": "A",
+        "text": "North"
+      },
+      {
+        "id": "B",
+        "text": "South"
+      },
+      {
+        "id": "C",
+        "text": "South-West"
+      },
+      {
+        "id": "D",
+        "text": "West"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Net rotation = 135° − 45° = 90° clockwise. From East, 90° clockwise is South.",
+    "trapInsight": "Sum clockwise angles and subtract anti-clockwise before rotating.",
+    "formulaTrick": "Net turn = CW − ACW."
+  },
+  {
+    "id": "CSAT-R-15",
+    "year": 2024,
+    "category": "Reasoning",
+    "subtopic": "Directions",
+    "difficulty": "Moderate",
+    "question": "One morning after sunrise, Amit sees his shadow falling directly to his left. Which direction is Amit facing?",
+    "options": [
+      {
+        "id": "A",
+        "text": "East"
+      },
+      {
+        "id": "B",
+        "text": "West"
+      },
+      {
+        "id": "C",
+        "text": "North"
+      },
+      {
+        "id": "D",
+        "text": "South"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "In the morning, Sun is in the East so shadows fall West. If West is to Amit's left, Amit must be facing North.",
+    "trapInsight": "Morning shadow = West; Evening shadow = East.",
+    "formulaTrick": "West = left ⇒ facing North."
+  },
+  {
+    "id": "CSAT-R-16",
+    "year": 2023,
+    "category": "Reasoning",
+    "subtopic": "Directions",
+    "difficulty": "Hard",
+    "question": "Kiran walks 10 m South, turns left and walks 6 m, turns left and walks 10 m, then turns right and walks 4 m. How far and in which direction is she from the start?",
+    "options": [
+      {
+        "id": "A",
+        "text": "10 m East"
+      },
+      {
+        "id": "B",
+        "text": "10 m West"
+      },
+      {
+        "id": "C",
+        "text": "6 m East"
+      },
+      {
+        "id": "D",
+        "text": "4 m North"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Coordinates from origin: (0,−10) → left facing South is East → (6,−10) → left is North → (6,0) → right is East → (10,0). That is 10 m East.",
+    "trapInsight": "Use (x, y) coordinates to eliminate turning confusion.",
+    "formulaTrick": "North/South cancel: +10 − 10 = 0."
+  },
+  {
+    "id": "CSAT-R-17",
+    "year": 2026,
+    "category": "Reasoning",
+    "subtopic": "Number Series",
+    "difficulty": "CSAT Benchmark",
+    "question": "Find the next term in the series: 2, 6, 12, 20, 30, ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "38"
+      },
+      {
+        "id": "B",
+        "text": "40"
+      },
+      {
+        "id": "C",
+        "text": "42"
+      },
+      {
+        "id": "D",
+        "text": "44"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Differences are 4, 6, 8, 10 → next difference is 12 → 30 + 12 = 42. Also n(n+1): 6×7 = 42.",
+    "trapInsight": "Always compute first differences right away.",
+    "formulaTrick": "Term n = n(n + 1)."
+  },
+  {
+    "id": "CSAT-R-18",
+    "year": 2025,
+    "category": "Reasoning",
+    "subtopic": "Number Series",
+    "difficulty": "Moderate",
+    "question": "Find the missing number: 3, 9, 27, 81, ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "162"
+      },
+      {
+        "id": "B",
+        "text": "216"
+      },
+      {
+        "id": "C",
+        "text": "243"
+      },
+      {
+        "id": "D",
+        "text": "324"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Geometric progression with ratio 3: 81 × 3 = 243.",
+    "trapInsight": "Check multiplicative ratios before differences when numbers spike.",
+    "formulaTrick": "a_n = 3^n."
+  },
+  {
+    "id": "CSAT-R-19",
+    "year": 2024,
+    "category": "Reasoning",
+    "subtopic": "Number Series",
+    "difficulty": "Moderate",
+    "question": "Find the next term: 1, 1, 2, 3, 5, 8, 13, ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "18"
+      },
+      {
+        "id": "B",
+        "text": "20"
+      },
+      {
+        "id": "C",
+        "text": "21"
+      },
+      {
+        "id": "D",
+        "text": "23"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Fibonacci sequence: each term equals sum of previous two. 8 + 13 = 21.",
+    "trapInsight": "Recognize Fibonacci immediately when first two terms repeat.",
+    "formulaTrick": "F_n = F_(n−1) + F_(n−2)."
+  },
+  {
+    "id": "CSAT-R-20",
+    "year": 2023,
+    "category": "Reasoning",
+    "subtopic": "Number Series",
+    "difficulty": "Hard",
+    "question": "Which number does NOT fit the pattern: 4, 9, 16, 25, 35, 49?",
+    "options": [
+      {
+        "id": "A",
+        "text": "16"
+      },
+      {
+        "id": "B",
+        "text": "25"
+      },
+      {
+        "id": "C",
+        "text": "35"
+      },
+      {
+        "id": "D",
+        "text": "49"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "All terms are perfect squares (2^2, 3^2, 4^2, 5^2, 6^2, 7^2) except 35 (should be 36).",
+    "trapInsight": "Check squares, cubes, and primes for odd-one-out questions.",
+    "formulaTrick": "n^2 sequence."
+  },
+  {
+    "id": "CSAT-R-21",
+    "year": 2026,
+    "category": "Reasoning",
+    "subtopic": "Clocks & Calendars",
+    "difficulty": "Moderate",
+    "question": "What is the smaller angle between the hour hand and the minute hand of a clock at 3:30?",
+    "options": [
+      {
+        "id": "A",
+        "text": "60°"
+      },
+      {
+        "id": "B",
+        "text": "75°"
+      },
+      {
+        "id": "C",
+        "text": "80°"
+      },
+      {
+        "id": "D",
+        "text": "90°"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Angle = |30H − 5.5M| = |30×3 − 5.5×30| = |90 − 165| = 75°.",
+    "trapInsight": "The hour hand moves halfway between 3 and 4 at 3:30 (not stuck at 3!).",
+    "formulaTrick": "θ = |30H − (11/2)M|."
+  },
+  {
+    "id": "CSAT-R-22",
+    "year": 2025,
+    "category": "Reasoning",
+    "subtopic": "Clocks & Calendars",
+    "difficulty": "Moderate",
+    "question": "How many times do the hour and minute hands of a standard clock coincide (overlap) in 24 hours?",
+    "options": [
+      {
+        "id": "A",
+        "text": "11"
+      },
+      {
+        "id": "B",
+        "text": "22"
+      },
+      {
+        "id": "C",
+        "text": "24"
+      },
+      {
+        "id": "D",
+        "text": "44"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "They overlap 11 times in 12 hours (they miss overlapping separately between 11 and 1, overlapping once at 12:00). In 24 hours = 22 times.",
+    "trapInsight": "Never guess 24 — it is always 22.",
+    "formulaTrick": "0° & 180° each occur 22×/day; 90° occurs 44×/day."
+  },
+  {
+    "id": "CSAT-R-23",
+    "year": 2024,
+    "category": "Reasoning",
+    "subtopic": "Clocks & Calendars",
+    "difficulty": "Moderate",
+    "question": "If 1st January 2024 (a leap year) was a Monday, what day of the week was 1st January 2025?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tuesday"
+      },
+      {
+        "id": "B",
+        "text": "Wednesday"
+      },
+      {
+        "id": "C",
+        "text": "Thursday"
+      },
+      {
+        "id": "D",
+        "text": "Friday"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "2024 is a leap year (366 days = 52 weeks + 2 odd days). Monday + 2 days = Wednesday.",
+    "trapInsight": "Check Feb 29 inclusion before adding 1 vs 2 odd days.",
+    "formulaTrick": "Leap year = +2 odd days."
+  },
+  {
+    "id": "CSAT-R-24",
+    "year": 2023,
+    "category": "Reasoning",
+    "subtopic": "Clocks & Calendars",
+    "difficulty": "Hard",
+    "question": "Which of the following years is NOT a leap year?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1600"
+      },
+      {
+        "id": "B",
+        "text": "1900"
+      },
+      {
+        "id": "C",
+        "text": "2000"
+      },
+      {
+        "id": "D",
+        "text": "2024"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Century years must be divisible by 400 to be leap years. 1900 is divisible by 100 but NOT by 400, so it is an ordinary year.",
+    "trapInsight": "Never assume every multiple of 4 is a leap year.",
+    "formulaTrick": "Century rule: divisible by 400."
+  },
+  {
+    "id": "CSAT-R-25",
+    "year": 2026,
+    "category": "Reasoning",
+    "subtopic": "Order & Ranking",
+    "difficulty": "CSAT Benchmark",
+    "question": "In a row of students, Priya ranks 12th from the left and 18th from the right. How many students are in the row?",
+    "options": [
+      {
+        "id": "A",
+        "text": "28"
+      },
+      {
+        "id": "B",
+        "text": "29"
+      },
+      {
+        "id": "C",
+        "text": "30"
+      },
+      {
+        "id": "D",
+        "text": "31"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Total = Left + Right − 1 = 12 + 18 − 1 = 29.",
+    "trapInsight": "Subtract 1 so Priya is not counted twice.",
+    "formulaTrick": "Total = L + R − 1."
+  },
+  {
+    "id": "CSAT-R-26",
+    "year": 2025,
+    "category": "Reasoning",
+    "subtopic": "Order & Ranking",
+    "difficulty": "Moderate",
+    "question": "A is taller than B but shorter than C. D is taller than C. E is shorter than B. Who is the shortest?",
+    "options": [
+      {
+        "id": "A",
+        "text": "A"
+      },
+      {
+        "id": "B",
+        "text": "B"
+      },
+      {
+        "id": "C",
+        "text": "D"
+      },
+      {
+        "id": "D",
+        "text": "E"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Order from tallest to shortest: D > C > A > B > E. Shortest is E.",
+    "trapInsight": "Write inequalities left-to-right consistently.",
+    "formulaTrick": "Chain inequalities carefully."
+  },
+  {
+    "id": "CSAT-R-27",
+    "year": 2025,
+    "category": "Reasoning",
+    "subtopic": "Seating Arrangement",
+    "difficulty": "Moderate",
+    "question": "Five friends P, Q, R, S, T sit facing North. P sits at the extreme left. R sits in the middle. Q sits between P and R. T sits at the extreme right. Who sits between R and T?",
+    "options": [
+      {
+        "id": "A",
+        "text": "P"
+      },
+      {
+        "id": "B",
+        "text": "Q"
+      },
+      {
+        "id": "C",
+        "text": "S"
+      },
+      {
+        "id": "D",
+        "text": "Cannot be determined"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Positions 1..5: P(1), Q(2), R(3), S(4), T(5). Between R and T is S.",
+    "trapInsight": "Fill fixed extreme/middle slots first.",
+    "formulaTrick": "Draw numbered slots 1–5."
+  },
+  {
+    "id": "CSAT-R-28",
+    "year": 2024,
+    "category": "Reasoning",
+    "subtopic": "Logical Puzzles",
+    "difficulty": "Moderate",
+    "question": "In a group of 40 students, 25 play cricket, 20 play football, and 10 play both. How many play neither?",
+    "options": [
+      {
+        "id": "A",
+        "text": "0"
+      },
+      {
+        "id": "B",
+        "text": "5"
+      },
+      {
+        "id": "C",
+        "text": "10"
+      },
+      {
+        "id": "D",
+        "text": "15"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "At least one = 25 + 20 − 10 = 35. Neither = 40 − 35 = 5.",
+    "trapInsight": "Draw a 2-circle Venn diagram to avoid double counting.",
+    "formulaTrick": "Total − (A + B − A∩B)."
+  },
+  {
+    "id": "CSAT-R-29",
+    "year": 2024,
+    "category": "Reasoning",
+    "subtopic": "Logical Puzzles",
+    "difficulty": "Hard",
+    "question": "In a box there are 5 red, 5 blue, and 5 green socks. What is the minimum number of socks you must pick in the dark to guarantee a matching pair of the same colour?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2"
+      },
+      {
+        "id": "B",
+        "text": "3"
+      },
+      {
+        "id": "C",
+        "text": "4"
+      },
+      {
+        "id": "D",
+        "text": "6"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "By Pigeonhole Principle, in the worst case the first 3 picks are 1 red, 1 blue, 1 green. The 4th pick must match one of them.",
+    "trapInsight": "Assume worst-case diversity first, then add 1.",
+    "formulaTrick": "Pigeonhole: k colours ⇒ k + 1 picks."
+  },
+  {
+    "id": "CSAT-R-30",
+    "year": 2023,
+    "category": "Reasoning",
+    "subtopic": "Statement & Assumption",
+    "difficulty": "Hard",
+    "question": "Statement: 'To reduce urban air pollution, the city administration has doubled parking fees in the central business district.'\nWhich assumption underlies this decision?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Citizens will stop owning cars permanently."
+      },
+      {
+        "id": "B",
+        "text": "Higher parking costs may discourage private vehicle entry into the central district."
+      },
+      {
+        "id": "C",
+        "text": "Public transport fares will also double."
+      },
+      {
+        "id": "D",
+        "text": "Air pollution comes exclusively from parked cars."
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Only B logically supports the policy intent without extreme wording ('permanently', 'exclusively').",
+    "trapInsight": "Eliminate extreme qualifiers immediately.",
+    "formulaTrick": "Pick the minimum necessary assumption."
+  },
+  {
+    "id": "CSAT-RC-01",
+    "year": 2023,
+    "category": "Comprehension",
+    "subtopic": "Climate & Urban Water",
+    "difficulty": "Moderate",
+    "passage": "Indian cities frequently oscillate between acute summer water scarcity and destructive monsoon flooding within the same calendar year. This paradox is not primarily caused by erratic rainfall alone; rather, the destruction of peri-urban wetlands, concretization of natural drainage channels, and unchecked groundwater extraction have dismantled the sponge-like buffers that once regulated hydrological extremes. Restoring urban lakes and mandating permeable civic surfaces can simultaneously mitigate floods and recharge depleting aquifers.",
+    "question": "Which of the following is the most logical inference from the passage?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Erratic rainfall is the sole cause of urban flooding in India."
+      },
+      {
+        "id": "B",
+        "text": "Integrating ecological restoration into urban planning addresses both scarcity and flooding."
+      },
+      {
+        "id": "C",
+        "text": "Groundwater extraction completely prevents monsoon waterlogging."
+      },
+      {
+        "id": "D",
+        "text": "Peri-urban wetlands cannot survive in modern metropolitan areas."
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The passage directly argues that restoring wetlands/permeable surfaces mitigates both flooding and groundwater depletion.",
+    "trapInsight": "Avoid 'sole'/'completely' traps.",
+    "formulaTrick": "Identify the author's central claim and eliminate extreme qualifiers."
+  },
+  {
+    "id": "CSAT-RC-02",
+    "year": 2023,
+    "category": "Comprehension",
+    "subtopic": "Climate & Urban Water",
+    "difficulty": "Hard",
+    "passage": "Indian cities frequently oscillate between acute summer water scarcity and destructive monsoon flooding within the same calendar year. This paradox is not primarily caused by erratic rainfall alone; rather, the destruction of peri-urban wetlands, concretization of natural drainage channels, and unchecked groundwater extraction have dismantled the sponge-like buffers that once regulated hydrological extremes. Restoring urban lakes and mandating permeable civic surfaces can simultaneously mitigate floods and recharge depleting aquifers.",
+    "question": "What does the phrase 'sponge-like buffers' refer to in the passage?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Concrete storm-water tunnels"
+      },
+      {
+        "id": "B",
+        "text": "Natural wetlands and permeable terrain"
+      },
+      {
+        "id": "C",
+        "text": "Municipal water tankers"
+      },
+      {
+        "id": "D",
+        "text": "High-rise rooftop reservoirs"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Wetlands and natural drainage absorb excess monsoon water and slowly release/recharge it.",
+    "trapInsight": "Context clues immediately precede the phrase.",
+    "formulaTrick": "Cross-check each option strictly against the stated text."
+  },
+  {
+    "id": "CSAT-RC-03",
+    "year": 2024,
+    "category": "Comprehension",
+    "subtopic": "Digital Public Infrastructure",
+    "difficulty": "Moderate",
+    "passage": "Digital public infrastructure succeeds not merely when payment rails or identity layers scale rapidly, but when they remain interoperable, privacy-preserving, and accountable to excluded citizens. Technology lowers transaction friction, yet without robust offline fallback mechanisms and grievance redressal, digitizing welfare delivery risks converting technical glitches into denial of fundamental entitlements.",
+    "question": "The author's primary caution regarding digital welfare delivery is that:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Digital systems should be entirely abandoned."
+      },
+      {
+        "id": "B",
+        "text": "Technical failures without human safeguards can deprive vulnerable citizens of entitlements."
+      },
+      {
+        "id": "C",
+        "text": "Interoperability slows down financial inclusion."
+      },
+      {
+        "id": "D",
+        "text": "Only private corporations can maintain privacy standards."
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The passage warns that without offline fallbacks and grievance redressal, glitches deny entitlements.",
+    "trapInsight": "Balanced policy cautions reject 'entirely abandoned'.",
+    "formulaTrick": "Identify the author's central claim and eliminate extreme qualifiers."
+  },
+  {
+    "id": "CSAT-RC-04",
+    "year": 2024,
+    "category": "Comprehension",
+    "subtopic": "Digital Public Infrastructure",
+    "difficulty": "Hard",
+    "passage": "Digital public infrastructure succeeds not merely when payment rails or identity layers scale rapidly, but when they remain interoperable, privacy-preserving, and accountable to excluded citizens. Technology lowers transaction friction, yet without robust offline fallback mechanisms and grievance redressal, digitizing welfare delivery risks converting technical glitches into denial of fundamental entitlements.",
+    "question": "Which assumption is implicit in the passage?",
+    "options": [
+      {
+        "id": "A",
+        "text": "All citizens possess uninterrupted internet connectivity."
+      },
+      {
+        "id": "B",
+        "text": "Efficiency gains in welfare delivery must be balanced with procedural accountability."
+      },
+      {
+        "id": "C",
+        "text": "Digital identity eliminates poverty automatically."
+      },
+      {
+        "id": "D",
+        "text": "Grievance redressal makes digital rails obsolete."
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Accountability and fallback safeguards are framed as indispensable alongside scale.",
+    "trapInsight": "Match the author's normative balance.",
+    "formulaTrick": "Cross-check each option strictly against the stated text."
+  },
+  {
+    "id": "CSAT-RC-05",
+    "year": 2025,
+    "category": "Comprehension",
+    "subtopic": "Agricultural Diversification",
+    "difficulty": "Moderate",
+    "passage": "Open-ended procurement at assured prices historically anchored food security by incentivizing rice and wheat cultivation. Yet decades of monoculture in water-stressed regions have triggered severe aquifer decline, soil nutrient fatigue, and stubble burning. Shifting toward millets, pulses, and oilseeds requires aligning procurement incentives, crop insurance, and public distribution menus rather than relying solely on farmer awareness campaigns.",
+    "question": "What is the most crucial message conveyed by the passage?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Minimum support policies should remain completely unchanged forever."
+      },
+      {
+        "id": "B",
+        "text": "Crop diversification requires structural market and procurement reforms, not mere persuasion."
+      },
+      {
+        "id": "C",
+        "text": "Millets require more groundwater than paddy cultivation."
+      },
+      {
+        "id": "D",
+        "text": "Food security conflicts permanently with ecological health."
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The author emphasizes aligning procurement, insurance, and PDS menus—not merely awareness campaigns.",
+    "trapInsight": "Look for the 'rather than' contrast sentence.",
+    "formulaTrick": "Identify the author's central claim and eliminate extreme qualifiers."
+  },
+  {
+    "id": "CSAT-RC-06",
+    "year": 2025,
+    "category": "Comprehension",
+    "subtopic": "Agricultural Diversification",
+    "difficulty": "Hard",
+    "passage": "Open-ended procurement at assured prices historically anchored food security by incentivizing rice and wheat cultivation. Yet decades of monoculture in water-stressed regions have triggered severe aquifer decline, soil nutrient fatigue, and stubble burning. Shifting toward millets, pulses, and oilseeds requires aligning procurement incentives, crop insurance, and public distribution menus rather than relying solely on farmer awareness campaigns.",
+    "question": "Which consequence of prolonged monoculture is explicitly mentioned?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Excessive urban migration"
+      },
+      {
+        "id": "B",
+        "text": "Aquifer decline and soil nutrient fatigue"
+      },
+      {
+        "id": "C",
+        "text": "Declining export tariffs"
+      },
+      {
+        "id": "D",
+        "text": "Overproduction of oilseeds"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The second sentence directly cites aquifer decline, soil nutrient fatigue, and stubble burning.",
+    "trapInsight": "Stick strictly to stated facts.",
+    "formulaTrick": "Cross-check each option strictly against the stated text."
+  },
+  {
+    "id": "CSAT-RC-07",
+    "year": 2026,
+    "category": "Comprehension",
+    "subtopic": "Judicial Pendency & Reforms",
+    "difficulty": "Moderate",
+    "passage": "Expanding judicial strength alone rarely resolves chronic case backlogs when procedural adjournments remain routine and government agencies remain the single largest litigant. Tackling pendency demands a multipronged approach: predictable case-management timelines, expanded pre-litigation mediation, digital filing transparency, and strict accountability for frivolous public appeals.",
+    "question": "Which inference is best supported by the passage?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Adding more judges without procedural reform may yield limited relief on backlogs."
+      },
+      {
+        "id": "B",
+        "text": "Private citizens initiate the majority of frivolous appeals."
+      },
+      {
+        "id": "C",
+        "text": "Mediation cannot function alongside digital filing."
+      },
+      {
+        "id": "D",
+        "text": "Courts should dismiss all government cases automatically."
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The first sentence states expanding strength alone rarely resolves backlogs.",
+    "trapInsight": "Watch 'alone'/'only' cues in CSAT passages.",
+    "formulaTrick": "Identify the author's central claim and eliminate extreme qualifiers."
+  },
+  {
+    "id": "CSAT-RC-08",
+    "year": 2026,
+    "category": "Comprehension",
+    "subtopic": "Judicial Pendency & Reforms",
+    "difficulty": "Hard",
+    "passage": "Expanding judicial strength alone rarely resolves chronic case backlogs when procedural adjournments remain routine and government agencies remain the single largest litigant. Tackling pendency demands a multipronged approach: predictable case-management timelines, expanded pre-litigation mediation, digital filing transparency, and strict accountability for frivolous public appeals.",
+    "question": "Which of the following is NOT suggested as a remedy in the passage?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pre-litigation mediation"
+      },
+      {
+        "id": "B",
+        "text": "Case-management timelines"
+      },
+      {
+        "id": "C",
+        "text": "Abolishing appellate courts"
+      },
+      {
+        "id": "D",
+        "text": "Digital filing transparency"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Abolishing appellate courts is never mentioned.",
+    "trapInsight": "Always verify NEGATIVE questions ('NOT').",
+    "formulaTrick": "Cross-check each option strictly against the stated text."
+  },
+  {
+    "id": "CSAT-RC-09",
+    "year": 2023,
+    "category": "Comprehension",
+    "subtopic": "Foundational Education",
+    "difficulty": "Moderate",
+    "passage": "Near-universal primary school enrolment masks a deeper learning crisis where many upper-primary students struggle with basic reading comprehension and numeracy. Because curricula advance by age rather than mastery, early learning deficits compound each year until adolescents drop out entirely. Reversing this trajectory requires early-grade diagnostics, mother-tongue instruction, and dedicated remedial blocks.",
+    "question": "Why do early learning deficits worsen over time according to the passage?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Students refuse to attend school."
+      },
+      {
+        "id": "B",
+        "text": "Curricula progress automatically by age regardless of foundational mastery."
+      },
+      {
+        "id": "C",
+        "text": "Mother-tongue instruction impedes numeracy."
+      },
+      {
+        "id": "D",
+        "text": "Enrolment rates have fallen steeply."
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The passage explicitly attributes compounding deficits to age-based rather than mastery-based progression.",
+    "trapInsight": "Trace causal connectors ('Because...').",
+    "formulaTrick": "Identify the author's central claim and eliminate extreme qualifiers."
+  },
+  {
+    "id": "CSAT-RC-10",
+    "year": 2023,
+    "category": "Comprehension",
+    "subtopic": "Foundational Education",
+    "difficulty": "Hard",
+    "passage": "Near-universal primary school enrolment masks a deeper learning crisis where many upper-primary students struggle with basic reading comprehension and numeracy. Because curricula advance by age rather than mastery, early learning deficits compound each year until adolescents drop out entirely. Reversing this trajectory requires early-grade diagnostics, mother-tongue instruction, and dedicated remedial blocks.",
+    "question": "The passage implies that:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Access (enrolment) is a necessary but insufficient indicator of educational quality."
+      },
+      {
+        "id": "B",
+        "text": "Dropout rates are unrelated to classroom comprehension."
+      },
+      {
+        "id": "C",
+        "text": "Only university funding matters."
+      },
+      {
+        "id": "D",
+        "text": "Remedial classes harm advanced learners."
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "'Masks a deeper learning crisis' signals enrolment alone doesn't equal quality.",
+    "trapInsight": "Distinguish access vs outcome.",
+    "formulaTrick": "Cross-check each option strictly against the stated text."
+  },
+  {
+    "id": "CSAT-RC-11",
+    "year": 2024,
+    "category": "Comprehension",
+    "subtopic": "Demographic Transition",
+    "difficulty": "Moderate",
+    "passage": "India's demographic window is uneven across regions: southern states are approaching replacement-level or below-replacement fertility and must prepare for geriatric healthcare and pensions, whereas younger northern states must prioritize skilling, manufacturing jobs, and female labour force participation. Treating the country as a demographically uniform unit risks misallocating both fiscal transfers and welfare investments.",
+    "question": "What policy recommendation follows most logically from the passage?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Apply identical welfare budgets across every state."
+      },
+      {
+        "id": "B",
+        "text": "Tailor state-level health, skilling, and fiscal policies to regional age profiles."
+      },
+      {
+        "id": "C",
+        "text": "Halt inter-state migration permanently."
+      },
+      {
+        "id": "D",
+        "text": "Eliminate pension schemes nationwide."
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Uniform treatment causes misallocation; differentiated strategies match divergent state profiles.",
+    "trapInsight": "Compare uniform vs differentiated framing.",
+    "formulaTrick": "Identify the author's central claim and eliminate extreme qualifiers."
+  },
+  {
+    "id": "CSAT-RC-12",
+    "year": 2024,
+    "category": "Comprehension",
+    "subtopic": "Demographic Transition",
+    "difficulty": "Hard",
+    "passage": "India's demographic window is uneven across regions: southern states are approaching replacement-level or below-replacement fertility and must prepare for geriatric healthcare and pensions, whereas younger northern states must prioritize skilling, manufacturing jobs, and female labour force participation. Treating the country as a demographically uniform unit risks misallocating both fiscal transfers and welfare investments.",
+    "question": "Which challenge specifically confronts states nearing below-replacement fertility?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Acute youth unemployment"
+      },
+      {
+        "id": "B",
+        "text": "Geriatric healthcare and pension sustainability"
+      },
+      {
+        "id": "C",
+        "text": "Primary school classroom shortages only"
+      },
+      {
+        "id": "D",
+        "text": "Rapid population explosion"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Directly stated in the opening sentence.",
+    "trapInsight": "Match region-specific facts accurately.",
+    "formulaTrick": "Cross-check each option strictly against the stated text."
+  },
+  {
+    "id": "CSAT-RC-13",
+    "year": 2025,
+    "category": "Comprehension",
+    "subtopic": "Biodiversity & Conservation",
+    "difficulty": "Moderate",
+    "passage": "Isolated protected areas rarely sustain genetically viable wildlife populations over centuries. When infrastructure fragments forests into disconnected islands, species face inbreeding depression and heightened human-wildlife conflict at park edges. Ecologically sensitive development therefore prioritizes wildlife corridors, community co-management, and rigorous cumulative impact assessments before approving linear projects.",
+    "question": "What is the central thesis of the passage?",
+    "options": [
+      {
+        "id": "A",
+        "text": "All infrastructure development must cease forever."
+      },
+      {
+        "id": "B",
+        "text": "Habitat connectivity and participatory conservation are vital for long-term species survival."
+      },
+      {
+        "id": "C",
+        "text": "Human-wildlife conflict occurs only outside India."
+      },
+      {
+        "id": "D",
+        "text": "Isolated fenced parks eliminate inbreeding completely."
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The passage stresses corridors, community co-management, and cumulative assessments.",
+    "trapInsight": "Reject absolutist 'must cease forever'.",
+    "formulaTrick": "Identify the author's central claim and eliminate extreme qualifiers."
+  },
+  {
+    "id": "CSAT-RC-14",
+    "year": 2025,
+    "category": "Comprehension",
+    "subtopic": "Biodiversity & Conservation",
+    "difficulty": "Hard",
+    "passage": "Isolated protected areas rarely sustain genetically viable wildlife populations over centuries. When infrastructure fragments forests into disconnected islands, species face inbreeding depression and heightened human-wildlife conflict at park edges. Ecologically sensitive development therefore prioritizes wildlife corridors, community co-management, and rigorous cumulative impact assessments before approving linear projects.",
+    "question": "Inbreeding depression is mentioned as a risk arising from:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Wildlife corridors"
+      },
+      {
+        "id": "B",
+        "text": "Forest fragmentation into isolated pockets"
+      },
+      {
+        "id": "C",
+        "text": "Community co-management"
+      },
+      {
+        "id": "D",
+        "text": "Impact assessments"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Sentence two explicitly links fragmented islands to inbreeding depression.",
+    "trapInsight": "Direct causal lookup.",
+    "formulaTrick": "Cross-check each option strictly against the stated text."
+  },
+  {
+    "id": "CSAT-RC-15",
+    "year": 2026,
+    "category": "Comprehension",
+    "subtopic": "Fiscal Federalism",
+    "difficulty": "Moderate",
+    "passage": "Healthy federalism depends on aligning revenue capacity with expenditure responsibility. When local governments possess broad civic mandates for sanitation, roads, and drainage yet depend heavily on unpredictable higher-tier grants, long-term maintenance suffers and citizen accountability blurs. Transparent formula-based transfers coupled with buoyant own-source revenues fortify democratic responsiveness at the grassroots.",
+    "question": "What weakens grassroots accountability according to the passage?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Predictable formula-based transfers"
+      },
+      {
+        "id": "B",
+        "text": "Heavy reliance on unpredictable grants despite local service mandates"
+      },
+      {
+        "id": "C",
+        "text": "Transparent local budgeting"
+      },
+      {
+        "id": "D",
+        "text": "Own-source municipal taxes"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Unpredictable grants blur who is responsible for service outcomes.",
+    "trapInsight": "Look closely at cause-effect wording.",
+    "formulaTrick": "Identify the author's central claim and eliminate extreme qualifiers."
+  },
+  {
+    "id": "CSAT-RC-16",
+    "year": 2026,
+    "category": "Comprehension",
+    "subtopic": "Fiscal Federalism",
+    "difficulty": "Hard",
+    "passage": "Healthy federalism depends on aligning revenue capacity with expenditure responsibility. When local governments possess broad civic mandates for sanitation, roads, and drainage yet depend heavily on unpredictable higher-tier grants, long-term maintenance suffers and citizen accountability blurs. Transparent formula-based transfers coupled with buoyant own-source revenues fortify democratic responsiveness at the grassroots.",
+    "question": "Which assumption underlies the author's argument?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Local bodies perform better when funding is predictable and partially self-generated."
+      },
+      {
+        "id": "B",
+        "text": "Only central agencies can maintain civic drains."
+      },
+      {
+        "id": "C",
+        "text": "Citizens ignore local service quality entirely."
+      },
+      {
+        "id": "D",
+        "text": "Formula-based transfers violate federalism."
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Aligning revenue autonomy with responsibility strengthens local responsiveness.",
+    "trapInsight": "Positive assumption aligns with thesis.",
+    "formulaTrick": "Cross-check each option strictly against the stated text."
+  },
+  {
+    "id": "CSAT-RC-17",
+    "year": 2023,
+    "category": "Comprehension",
+    "subtopic": "Ethical AI & Governance",
+    "difficulty": "Moderate",
+    "passage": "Algorithmic decision systems promise speed and scale in policing, credit scoring, and healthcare triage, yet they inherit the historical biases embedded in their training data. Deploying opaque black-box models without independent audits, explainability standards, and human-in-the-loop review can scale discrimination faster than manual institutions ever could.",
+    "question": "The passage strongly implies that:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Algorithmic neutrality is automatic once enough data is collected."
+      },
+      {
+        "id": "B",
+        "text": "Unchecked opaque AI can amplify existing societal biases at scale."
+      },
+      {
+        "id": "C",
+        "text": "Manual institutions never make biased errors."
+      },
+      {
+        "id": "D",
+        "text": "Healthcare should avoid all software tools."
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The passage highlights training-data bias amplified by opaque deployment.",
+    "trapInsight": "Data reflects history; it isn't automatically neutral.",
+    "formulaTrick": "Identify the author's central claim and eliminate extreme qualifiers."
+  },
+  {
+    "id": "CSAT-RC-18",
+    "year": 2023,
+    "category": "Comprehension",
+    "subtopic": "Ethical AI & Governance",
+    "difficulty": "Hard",
+    "passage": "Algorithmic decision systems promise speed and scale in policing, credit scoring, and healthcare triage, yet they inherit the historical biases embedded in their training data. Deploying opaque black-box models without independent audits, explainability standards, and human-in-the-loop review can scale discrimination faster than manual institutions ever could.",
+    "question": "Which safeguard is NOT explicitly listed in the passage?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Independent audits"
+      },
+      {
+        "id": "B",
+        "text": "Explainability standards"
+      },
+      {
+        "id": "C",
+        "text": "Human-in-the-loop review"
+      },
+      {
+        "id": "D",
+        "text": "Mandatory open-source hardware"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "The passage lists audits, explainability, and human-in-the-loop review—not open-source hardware.",
+    "trapInsight": "Verify each option against the text.",
+    "formulaTrick": "Cross-check each option strictly against the stated text."
+  },
+  {
+    "id": "CSAT-RC-19",
+    "year": 2024,
+    "category": "Comprehension",
+    "subtopic": "Civic Ethics & Dialogue",
+    "difficulty": "Moderate",
+    "passage": "Vibrant democracies rely not only on periodic elections but also on the everyday habit of reasoned disagreement. When public discourse treats political opponents as existential enemies rather than fellow citizens with competing interpretations of the public good, compromise becomes synonymous with betrayal and institutional norms quietly erode.",
+    "question": "Which of the following best captures the corollary of the passage?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Elections alone guarantee democratic stability."
+      },
+      {
+        "id": "B",
+        "text": "Viewing disagreement as legitimate sustains compromise and protects institutional norms."
+      },
+      {
+        "id": "C",
+        "text": "All political parties must merge into a single ideology."
+      },
+      {
+        "id": "D",
+        "text": "Institutional norms never change over time."
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Reframing the inverse of the warning yields B directly.",
+    "trapInsight": "Test the logical corollary of the second sentence.",
+    "formulaTrick": "Identify the author's central claim and eliminate extreme qualifiers."
+  },
+  {
+    "id": "CSAT-RC-20",
+    "year": 2024,
+    "category": "Comprehension",
+    "subtopic": "Civic Ethics & Dialogue",
+    "difficulty": "Hard",
+    "passage": "Vibrant democracies rely not only on periodic elections but also on the everyday habit of reasoned disagreement. When public discourse treats political opponents as existential enemies rather than fellow citizens with competing interpretations of the public good, compromise becomes synonymous with betrayal and institutional norms quietly erode.",
+    "question": "The word 'existential' in the passage most closely conveys:",
+    "options": [
+      {
+        "id": "A",
+        "text": "Trivial and playful"
+      },
+      {
+        "id": "B",
+        "text": "Threatening basic survival or identity"
+      },
+      {
+        "id": "C",
+        "text": "Purely economic"
+      },
+      {
+        "id": "D",
+        "text": "Legally procedural"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Treating opponents as existential enemies casts disagreement as a survival threat rather than policy debate.",
+    "trapInsight": "Use tone/contrast with 'competing interpretations'.",
+    "formulaTrick": "Cross-check each option strictly against the stated text."
+  }
+]

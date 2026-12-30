@@ -1,0 +1,362 @@
+[
+  {
+    "id": "essay-1",
+    "topic": "Internal Resilience vs External Chaos",
+    "themeCategory": "Philosophical",
+    "quoteOrPrompt": "Ships do not sink because of water around them; ships sink because of water that gets into them.",
+    "anecdoteHook": { "title": "Marcus Aurelius & the Antonine Plague", "narrative": "In 165 CE, amid plague and frontier war, Marcus Aurelius wrote Meditations to safeguard inner composure rather than surrender to external panic.", "connectionToTheme": "Enduring strength begins with internal integrity and clarity, not calm external weather." },
+    "dimensions360": [
+      { "dimension": "Individual & EQ", "perspective": "Self-regulation prevents external setbacks from corroding self-worth.", "realWorldExamples": ["Nelson Mandela at Robben Island", "Viktor Frankl's logotherapy"] },
+      { "dimension": "Societal Cohesion", "perspective": "Nations weaken when internal polarization erodes civic trust.", "realWorldExamples": ["Divide-and-rule exploiting social fractures"] },
+      { "dimension": "Constitutional Institutions", "perspective": "Independent judiciary, ECI & CAG anchor democracy during crises.", "realWorldExamples": ["Basic Structure Doctrine (1973)"] },
+      { "dimension": "Macroeconomic Buffers", "perspective": "Forex reserves and domestic demand absorb global shocks.", "realWorldExamples": ["India navigating 2008 GFC & 2022 oil shocks"] }
+    ],
+    "counterNuance": { "critique": "Ignoring severe external shocks (climate crisis, war) risks complacency.", "reconciliation": "Pair internal moral resilience with proactive external diplomacy and adaptation." },
+    "forwardLookingConclusion": { "philosophicalSynthesis": "Guard the inner sanctuary of empathy and constitutional values amid turbulent times.", "constitutionalAndGlobalAnchors": "Preamble ideals of Justice, Liberty, Equality, and Fraternity." }
+  },
+  {
+    "id": "essay-2",
+    "topic": "Epistemic Humility & Democratic Dialogue",
+    "themeCategory": "Philosophical",
+    "quoteOrPrompt": "Wisdom finds truth in dialogue, not certainty.",
+    "anecdoteHook": { "title": "Socratic Elenchus & Indian Shastrarthas", "narrative": "From Socrates in Athens to Adi Shankara and Mandana Mishra debating publicly, truth advanced through disciplined inquiry.", "connectionToTheme": "Dogmatic certainty closes minds; reasoned dialogue refines understanding." },
+    "dimensions360": [
+      { "dimension": "Epistemology", "perspective": "Jain Anekantavada teaches truth is many-sided.", "realWorldExamples": ["Blind men and the elephant parable"] },
+      { "dimension": "Parliamentary Democracy", "perspective": "Debate legitimizes legislation better than hurried passage.", "realWorldExamples": ["Constituent Assembly Debates (1946–49)"] },
+      { "dimension": "Science", "perspective": "Peer review and falsifiability drive discovery.", "realWorldExamples": ["Relativity refining Newtonian mechanics"] },
+      { "dimension": "Diplomacy", "perspective": "Multilateral compromise prevents zero-sum conflict.", "realWorldExamples": ["G20 New Delhi Leaders' Declaration (2023)"] }
+    ],
+    "counterNuance": { "critique": "Endless debate can stall urgent crisis response.", "reconciliation": "Use dialogue to craft policy; execute decisively without dogma." },
+    "forwardLookingConclusion": { "philosophicalSynthesis": "Deep listening is a vital civic virtue in an era of polarized feeds.", "constitutionalAndGlobalAnchors": "Rigvedic maxim: 'Let noble thoughts come to us from all sides.'" }
+  },
+  {
+    "id": "essay-3",
+    "topic": "Simplicity & True Progress",
+    "themeCategory": "Philosophical",
+    "quoteOrPrompt": "Not everything that can be counted counts, and not everything that counts can be counted.",
+    "anecdoteHook": { "title": "Bhutan's Gross National Happiness", "narrative": "Choosing to measure psychological well-being, ecology, and community vitality alongside GDP reframed global development debates.", "connectionToTheme": "Metrics guide ambition, so narrow numbers produce narrow societies." },
+    "dimensions360": [
+      { "dimension": "Economics", "perspective": "GDP omits unpaid care work, inequality, and ecological depletion.", "realWorldExamples": ["Multidimensional Poverty Index (MPI)"] },
+      { "dimension": "Education", "perspective": "Exam scores miss curiosity, empathy, and ethical reasoning.", "realWorldExamples": ["NEP 2020 holistic assessment"] },
+      { "dimension": "Healthcare", "perspective": "Hospital beds count less than preventive wellness and dignity.", "realWorldExamples": ["Ayushman Arogya Mandirs"] },
+      { "dimension": "Personal Life", "perspective": "Relationships and integrity resist spreadsheet valuation.", "realWorldExamples": ["Gandhian Trusteeship & minimal living"] }
+    ],
+    "counterNuance": { "critique": "Without quantitative indicators, accountability and budget targeting collapse.", "reconciliation": "Use numbers as servants of human flourishing, never as masters." },
+    "forwardLookingConclusion": { "philosophicalSynthesis": "Build dashboards of dignity alongside balance sheets of growth.", "constitutionalAndGlobalAnchors": "UN SDGs & Amartya Sen's Capability Approach." }
+  },
+  {
+    "id": "essay-4",
+    "topic": "Silence, Dissent & Conscience",
+    "themeCategory": "Philosophical",
+    "quoteOrPrompt": "The loudest voice in the room is rarely the wisest.",
+    "anecdoteHook": { "title": "Silent Strength of Ashoka Post-Kalinga", "narrative": "After the noise of conquest subsided, quiet moral reflection transformed an empire toward Dhamma.", "connectionToTheme": "Wisdom requires stillness, evidence, and restraint." },
+    "dimensions360": [
+      { "dimension": "Digital Public Square", "perspective": "Algorithms amplify outrage over nuance.", "realWorldExamples": ["Deepfakes & viral misinformation"] },
+      { "dimension": "Leadership", "perspective": "Quiet institutional builders outlast loud demagogues.", "realWorldExamples": ["Dr. Verghese Kurien & Amul cooperative"] },
+      { "dimension": "Science & Policy", "perspective": "Data and patient consultation beat sloganeering.", "realWorldExamples": ["ISRO's low-cost precision missions"] },
+      { "dimension": "Individual Growth", "perspective": "Contemplation fuels self-awareness and ethical resolve.", "realWorldExamples": ["Vipassana & Stoic journaling"] }
+    ],
+    "counterNuance": { "critique": "Excessive silence in the face of injustice becomes complicity.", "reconciliation": "Speak calmly when principle demands, letting substance outweigh volume." },
+    "forwardLookingConclusion": { "philosophicalSynthesis": "Choose clarity over clamor in governance and civic life.", "constitutionalAndGlobalAnchors": "Article 19(1)(a) paired with responsible civic duties (Art. 51A)." }
+  },
+  {
+    "id": "essay-5",
+    "topic": "Freedom & Responsibility",
+    "themeCategory": "Philosophical",
+    "quoteOrPrompt": "Liberty without discipline dissolves into chaos; discipline without liberty hardens into tyranny.",
+    "anecdoteHook": { "title": "Conductor of a Symphony Orchestra", "narrative": "Musical freedom flourishes precisely because every musician respects tempo, score, and fellow players.", "connectionToTheme": "Order and freedom reinforce rather than oppose each other." },
+    "dimensions360": [
+      { "dimension": "Constitutional Law", "perspective": "Fundamental Rights come paired with reasonable restrictions.", "realWorldExamples": ["Articles 19(1) & 19(2)–(6)"] },
+      { "dimension": "Markets", "perspective": "Enterprise thrives under transparent, fair regulation.", "realWorldExamples": ["SEBI & RBI prudential norms"] },
+      { "dimension": "Family & Education", "perspective": "Autonomy grows best within nurturing ethical guardrails.", "realWorldExamples": ["RTE & holistic mentorship"] },
+      { "dimension": "Global Commons", "perspective": "National sovereignty must respect planetary boundaries.", "realWorldExamples": ["Paris Agreement NDCs"] }
+    ],
+    "counterNuance": { "critique": "States sometimes misuse 'discipline' to curtail legitimate dissent.", "reconciliation": "Apply the Doctrine of Proportionality and independent judicial review." },
+    "forwardLookingConclusion": { "philosophicalSynthesis": "True freedom is self-mastery anchored in respect for others.", "constitutionalAndGlobalAnchors": "Fundamental Rights harmonized with Fundamental Duties." }
+  },
+  {
+    "id": "essay-6",
+    "topic": "Means & Ends",
+    "themeCategory": "Philosophical",
+    "quoteOrPrompt": "The seed determines the tree; unethical means can never yield just ends.",
+    "anecdoteHook": { "title": "Chauri Chaura (1922)", "narrative": "Gandhi halted a massive movement after violence erupted, insisting swaraj required moral discipline.", "connectionToTheme": "Shortcuts corrode the very goal they claim to achieve." },
+    "dimensions360": [
+      { "dimension": "Public Administration", "perspective": "Procedural fairness sustains legitimacy.", "realWorldExamples": ["DK Basu custodial safeguards"] },
+      { "dimension": "Economic Growth", "perspective": "Extractive shortcuts trigger inequality and ecological debt.", "realWorldExamples": ["Unregulated groundwater & deforestation"] },
+      { "dimension": "Science & AI", "perspective": "Speed without safety ethics threatens public trust.", "realWorldExamples": ["Clinical trial informed consent norms"] },
+      { "dimension": "Personal Ambition", "perspective": "Integrity outlasts credentials earned dishonestly.", "realWorldExamples": ["Anti-cheating laws & meritocracy"] }
+    ],
+    "counterNuance": { "critique": "In extreme emergencies, consequentialist triage may be unavoidable.", "reconciliation": "Constrain emergency discretion with transparency and post-facto audit." },
+    "forwardLookingConclusion": { "philosophicalSynthesis": "Build institutions where process embodies the destination.", "constitutionalAndGlobalAnchors": "Procedure established by law + Maneka Gandhi 'just, fair, reasonable' test." }
+  },
+  {
+    "id": "essay-7",
+    "topic": "Change & Continuity",
+    "themeCategory": "Philosophical",
+    "quoteOrPrompt": "A society that forgets its roots loses its compass; one that clings only to them loses its future.",
+    "anecdoteHook": { "title": "Japan's Meiji Restoration", "narrative": "Modernizing industry and education while retaining cultural discipline demonstrated adaptive synthesis.", "connectionToTheme": "Tradition supplies wisdom; reform supplies relevance." },
+    "dimensions360": [
+      { "dimension": "Culture & Reform", "perspective": "19th-century reformers shed orthodoxy while preserving humanism.", "realWorldExamples": ["Raja Ram Mohan Roy, Phule, Vivekananda"] },
+      { "dimension": "Economy", "perspective": "Blend traditional crafts with global digital commerce.", "realWorldExamples": ["GI-tagged handlooms on ONDC/e-commerce"] },
+      { "dimension": "Ecology", "perspective": "Pair traditional water harvesting with GIS engineering.", "realWorldExamples": ["Johads & stepwells + satellite mapping"] },
+      { "dimension": "Law", "perspective": "Constitutional interpretation evolves with living realities.", "realWorldExamples": ["Living Tree doctrine (Puttaswamy, Navtej Johar)"] }
+    ],
+    "counterNuance": { "critique": "Selective nostalgia can mask social hierarchies.", "reconciliation": "Retain only traditions passing the test of constitutional morality." },
+    "forwardLookingConclusion": { "philosophicalSynthesis": "Be rooted like a banyan and adaptive like a river.", "constitutionalAndGlobalAnchors": "Art. 51A(f) heritage preservation + Art. 51A(h) scientific temper." }
+  },
+  {
+    "id": "essay-8",
+    "topic": "Failure as Teacher",
+    "themeCategory": "Philosophical",
+    "quoteOrPrompt": "Success is a poor teacher; resilience grows sharpest in the soil of failure.",
+    "anecdoteHook": { "title": "Chandrayaan-2 to Chandrayaan-3", "narrative": "Analyzing the 2019 hard landing led directly to India's historic 2023 lunar south-pole touchdown.", "connectionToTheme": "Failure becomes capital when met with honest post-mortem, not blame." },
+    "dimensions360": [
+      { "dimension": "Science & R&D", "perspective": "Iterative prototyping accelerates breakthroughs.", "realWorldExamples": ["ISRO mission learning loops"] },
+      { "dimension": "Entrepreneurship", "perspective": "Healthy insolvency frameworks reward calculated risk.", "realWorldExamples": ["Insolvency and Bankruptcy Code (IBC)"] },
+      { "dimension": "Public Policy", "perspective": "Piloting and auditing schemes refine outcomes.", "realWorldExamples": ["DBT evolving to curb leakages"] },
+      { "dimension": "Mental Health", "perspective": "Destigmatizing exam/career setbacks saves lives.", "realWorldExamples": ["Flexible multiple-entry NEP 2020"] }
+    ],
+    "counterNuance": { "critique": "Romanticizing negligence wastes public funds and harms citizens.", "reconciliation": "Distinguish honest experimentation from preventable apathy." },
+    "forwardLookingConclusion": { "philosophicalSynthesis": "Design systems that learn fast, forgive sincere errors, and iterate boldly.", "constitutionalAndGlobalAnchors": "Scientific temper & innovation ecosystems." }
+  },
+  {
+    "id": "essay-9",
+    "topic": "Compassion & Justice",
+    "themeCategory": "Philosophical",
+    "quoteOrPrompt": "Law without compassion turns brittle; compassion without law turns arbitrary.",
+    "anecdoteHook": { "title": "Olga Tellis Judgment (1985)", "narrative": "The Supreme Court balanced municipal order with the right to livelihood and fair notice.", "connectionToTheme": "Humane governance synthesizes head (law) and heart (empathy)." },
+    "dimensions360": [
+      { "dimension": "Judiciary", "perspective": "Restorative justice heals victims and reforms minors.", "realWorldExamples": ["Juvenile Justice Act 2015"] },
+      { "dimension": "Welfare State", "perspective": "Target leakages without starving genuine seniors.", "realWorldExamples": ["Social audits & offline fallbacks"] },
+      { "dimension": "Urban Planning", "perspective": "Pair anti-encroachment drives with vending zones and shelters.", "realWorldExamples": ["Street Vendors Act 2014"] },
+      { "dimension": "Global Refugees", "perspective": "Balance border security with humanitarian obligations.", "realWorldExamples": ["India's historical refuge traditions"] }
+    ],
+    "counterNuance": { "critique": "Excessive sentimentality can breed impunity and nepotism.", "reconciliation": "Ground compassion in uniform, transparent legal entitlements." },
+    "forwardLookingConclusion": { "philosophicalSynthesis": "Measure civilization by how gently its laws treat the weakest.", "constitutionalAndGlobalAnchors": "Preamble Justice + DPSP + Article 21 dignity." }
+  },
+  {
+    "id": "essay-10",
+    "topic": "Power & Humility",
+    "themeCategory": "Philosophical",
+    "quoteOrPrompt": "The true test of a person's character is what they do with power when no one is watching.",
+    "anecdoteHook": { "title": "Cincinnatus & Constitutional Restraint", "narrative": "Returning supreme command to the plow symbolized devotion to republic over ego.", "connectionToTheme": "Integrity is self-enforced restraint." },
+    "dimensions360": [
+      { "dimension": "Civil Services", "perspective": "Discretionary authority demands probity and recusal.", "realWorldExamples": ["Nolan Committee Principles"] },
+      { "dimension": "Corporate Governance", "perspective": "Board oversight curbs reckless concentration.", "realWorldExamples": ["Whistleblower protections"] },
+      { "dimension": "Digital Platforms", "perspective": "Big Tech holds unprecedented informational power.", "realWorldExamples": ["DPDP Act & algorithmic audits"] },
+      { "dimension": "Geopolitics", "perspective": "Responsible powers invest in public goods, not coercion.", "realWorldExamples": ["Vaccine Maitri & HADR missions"] }
+    ],
+    "counterNuance": { "critique": "Trusting private conscience alone is naive.", "reconciliation": "Combine inner ethics with RTI, CAG, and independent courts." },
+    "forwardLookingConclusion": { "philosophicalSynthesis": "Power ennobles only when wedded to service.", "constitutionalAndGlobalAnchors": "Rule of Law & Public Trust Doctrine." }
+  },
+  {
+    "id": "essay-11",
+    "topic": "Speed vs Direction",
+    "themeCategory": "Philosophical",
+    "quoteOrPrompt": "Faster travel matters little if we are moving in the wrong direction.",
+    "anecdoteHook": { "title": "Industrial Boom & Climate Reckoning", "narrative": "Two centuries of rapid carbon-driven output accelerated prosperity while destabilizing Earth's climate.", "connectionToTheme": "Velocity without ethics amplifies error." },
+    "dimensions360": [
+      { "dimension": "Economy", "perspective": "Shift from fast extractive GDP to green, inclusive growth.", "realWorldExamples": ["Mission LiFE & circular economy"] },
+      { "dimension": "AI & Tech", "perspective": "Safety governance must accompany exponential compute.", "realWorldExamples": ["AI safety audits & watermarking"] },
+      { "dimension": "Urbanization", "perspective": "Planned transit cities beat unplanned sprawl.", "realWorldExamples": ["Sponge cities & metro integration"] },
+      { "dimension": "Education", "perspective": "Depth of thought beats rote syllabus sprints.", "realWorldExamples": ["Critical inquiry & experiential learning"] }
+    ],
+    "counterNuance": { "critique": "Delay carries costs too—poverty demands rapid job creation.", "reconciliation": "Optimize for sustainable velocity: fast yet well-steered." },
+    "forwardLookingConclusion": { "philosophicalSynthesis": "Pause often enough to verify our compass.", "constitutionalAndGlobalAnchors": "SDG 2030 & inter-generational equity." }
+  },
+  {
+    "id": "essay-12",
+    "topic": "Unity in Diversity",
+    "themeCategory": "Philosophical",
+    "quoteOrPrompt": "A garden is beautiful not because every flower is alike, but because each blooms differently.",
+    "anecdoteHook": { "title": "India's Linguistic States Reorganization (1956)", "narrative": "Honouring regional languages strengthened rather than fractured the Indian Union.", "connectionToTheme": "Accommodation deepens unity; forced uniformity breeds resistance." },
+    "dimensions360": [
+      { "dimension": "Federalism", "perspective": "Cooperative and fiscal federalism respect regional priorities.", "realWorldExamples": ["GST Council & Finance Commissions"] },
+      { "dimension": "Culture & Languages", "perspective": "Multilingualism enriches literature and cognition.", "realWorldExamples": ["Eighth Schedule & Classical Languages"] },
+      { "dimension": "Ecology", "perspective": "Biodiversity drives ecosystem resilience.", "realWorldExamples": ["Western Ghats & Eastern Himalayas"] },
+      { "dimension": "Workplaces & Innovation", "perspective": "Diverse teams spot blind spots faster.", "realWorldExamples": ["Gender-inclusive STEM leadership"] }
+    ],
+    "counterNuance": { "critique": "Excessive fragmentation can stall shared national standards.", "reconciliation": "Balance shared constitutional values with local cultural autonomy." },
+    "forwardLookingConclusion": { "philosophicalSynthesis": "Treat pluralism as a strategic superpower, not a hurdle.", "constitutionalAndGlobalAnchors": "Fraternity & 'Vasudhaiva Kutumbakam'." }
+  },
+  {
+    "id": "essay-13",
+    "topic": "Women-Led Development",
+    "themeCategory": "Societal",
+    "quoteOrPrompt": "Women-led development: shifting from welfare recipients to architects of India's future.",
+    "anecdoteHook": { "title": "Women Scientists of Chandrayaan & Self-Help Groups", "narrative": "From space mission directors to rural SHG micro-enterprises, women power every tier of growth.", "connectionToTheme": "Unlocking half the nation's talent multiplies economic and social returns." },
+    "dimensions360": [
+      { "dimension": "Economic", "perspective": "Raising FLFP boosts GDP and household resilience.", "realWorldExamples": ["Namo Drone Didi, MUDRA & SHG bank linkage"] },
+      { "dimension": "Political", "perspective": "Panchayati Raj reservation created grassroots leadership.", "realWorldExamples": ["73rd/74th Amendments & Nari Shakti Vandan Adhiniyam"] },
+      { "dimension": "Health & Education", "perspective": "Educated mothers improve nutrition and school retention.", "realWorldExamples": ["Beti Bachao, POSHAN 2.0"] },
+      { "dimension": "Safety & Care Economy", "perspective": "Safe transit, crèches & shared domestic care unlock retention.", "realWorldExamples": ["Maternity Benefit Act & flexible work"] }
+    ],
+    "counterNuance": { "critique": "Token representation without cultural mindset shift stalls equity.", "reconciliation": "Pair legal quotas with caregiving infrastructure and male allyship." },
+    "forwardLookingConclusion": { "philosophicalSynthesis": "No nation can soar on one wing; gender equity is national destiny.", "constitutionalAndGlobalAnchors": "Articles 14, 15(3), 39(a)/(d) & SDG 5." }
+  },
+  {
+    "id": "essay-14",
+    "topic": "India's Demographic Dividend",
+    "themeCategory": "Societal",
+    "quoteOrPrompt": "Demographic dividend is not a destiny—it is a perishable opportunity.",
+    "anecdoteHook": { "title": "East Asia's Manufacturing Window", "narrative": "Countries that paired youth booms with mass schooling and factories transformed within one generation.", "connectionToTheme": "Without jobs and skills, a youth bulge becomes demographic stress." },
+    "dimensions360": [
+      { "dimension": "Education & Skilling", "perspective": "Close learning gaps and industry mismatch.", "realWorldExamples": ["NEP 2020, PMKVY & apprenticeships"] },
+      { "dimension": "Labour & Manufacturing", "perspective": "Absorb surplus farm labour in MSMEs and services.", "realWorldExamples": ["PLI schemes & electronics assembly"] },
+      { "dimension": "Regional Divergence", "perspective": "Prepare ageing southern states while skilling northern youth.", "realWorldExamples": ["15th/16th FC demographic performance"] },
+      { "dimension": "Health & Nutrition", "perspective": "Stunting and anaemia limit lifelong productivity.", "realWorldExamples": ["NFHS-5 insights & nutrition missions"] }
+    ],
+    "counterNuance": { "critique": "AI automation threatens traditional white-collar and routine jobs.", "reconciliation": "Shift focus to human-centric, green, care, and AI-augmented skills." },
+    "forwardLookingConclusion": { "philosophicalSynthesis": "Turn youth energy into enduring human capital before the window narrows.", "constitutionalAndGlobalAnchors": "Article 21A, Article 41 & SDG 8." }
+  },
+  {
+    "id": "essay-15",
+    "topic": "Artificial Intelligence & Society",
+    "themeCategory": "Governance & Tech",
+    "quoteOrPrompt": "Artificial Intelligence: augmenting human wisdom or eroding human agency?",
+    "anecdoteHook": { "title": "The Printing Press Parallel", "narrative": "Every transformative tool democratizes knowledge while forcing societies to build new verification norms.", "connectionToTheme": "Governance shapes whether AI widens or narrows inequality." },
+    "dimensions360": [
+      { "dimension": "Healthcare & Agriculture", "perspective": "Rural diagnostics and precision advisories scale access.", "realWorldExamples": ["IndiaAI Mission & Bhashini vernacular AI"] },
+      { "dimension": "Jobs & Economy", "perspective": "Reskilling must accompany automation waves.", "realWorldExamples": ["Transitioning IT services toward AI engineering"] },
+      { "dimension": "Ethics & Bias", "perspective": "Opaque training data embeds historic discrimination.", "realWorldExamples": ["Bias audits & human-in-the-loop mandates"] },
+      { "dimension": "Democracy & Truth", "perspective": "Deepfakes threaten electoral trust.", "realWorldExamples": ["Provenance watermarking & media literacy"] }
+    ],
+    "counterNuance": { "critique": "Over-regulation early could cede innovation leadership.", "reconciliation": "Adopt agile, risk-based guardrails paired with sovereign compute." },
+    "forwardLookingConclusion": { "philosophicalSynthesis": "Keep humanity firmly in the driver's seat of intelligent machines.", "constitutionalAndGlobalAnchors": "DPDP Act 2023, Puttaswamy privacy norms & Global AI Safety cooperation." }
+  },
+  {
+    "id": "essay-16",
+    "topic": "Climate Change & Justice",
+    "themeCategory": "Environmental & Global",
+    "quoteOrPrompt": "Climate justice is inseparable from development justice for the Global South.",
+    "anecdoteHook": { "title": "CBDR-RC at Rio & Paris", "narrative": "Historical cumulative emissions differ sharply from current per-capita needs of developing nations.", "connectionToTheme": "Green transition must lift lives, not freeze poverty." },
+    "dimensions360": [
+      { "dimension": "Energy Transition", "perspective": "Scale renewables alongside grid storage and clean cooking.", "realWorldExamples": ["ISA, National Green Hydrogen Mission"] },
+      { "dimension": "Adaptation & Resilience", "perspective": "Heatwaves, cyclones, and urban floods hit the poor first.", "realWorldExamples": ["CDRI & Heat Action Plans"] },
+      { "dimension": "Climate Finance", "perspective": "Technology transfer and affordable capital remain critical.", "realWorldExamples": ["Loss & Damage Fund debates"] },
+      { "dimension": "Lifestyle Change", "perspective": "Demand-side mindful consumption curbs waste.", "realWorldExamples": ["Mission LiFE"] }
+    ],
+    "counterNuance": { "critique": "Developing nations cannot delay domestic decarbonization purely on historical blame.", "reconciliation": "Lead domestically via clean tech while pressing fairly for global finance." },
+    "forwardLookingConclusion": { "philosophicalSynthesis": "We inherit Earth from ancestors and borrow it from our children.", "constitutionalAndGlobalAnchors": "Article 48A, Article 51A(g) & SDG 13." }
+  },
+  {
+    "id": "essay-17",
+    "topic": "Digital Public Infrastructure",
+    "themeCategory": "Governance & Tech",
+    "quoteOrPrompt": "From queues to clicks: how Digital Public Infrastructure is rewriting state-citizen relations.",
+    "anecdoteHook": { "title": "UPI in a Remote Village Tea Stall", "narrative": "Instant, interoperable, zero-fee digital payments brought formal finance to millions overnight.", "connectionToTheme": "Open public rails outperform closed private silos for inclusion." },
+    "dimensions360": [
+      { "dimension": "Financial Inclusion", "perspective": "JAM Trinity slashed DBT leakage and widened banking.", "realWorldExamples": ["Jan Dhan, Aadhaar, UPI"] },
+      { "dimension": "Health & Commerce", "perspective": "Interoperable protocols empower small vendors and patients.", "realWorldExamples": ["ABDM, ONDC, DigiLocker"] },
+      { "dimension": "Global Diplomacy", "perspective": "India exports open-source DPI to the Global South.", "realWorldExamples": ["G20 DPI framework"] },
+      { "dimension": "Exclusion Risks", "perspective": "Biometric/network failures must never deny entitlements.", "realWorldExamples": ["Offline alternatives & grievance redress"] }
+    ],
+    "counterNuance": { "critique": "Centralized identity stacks raise surveillance and cyber risks.", "reconciliation": "Enforce data minimization, encryption, and independent oversight." },
+    "forwardLookingConclusion": { "philosophicalSynthesis": "Design technology with empathy so every last citizen stays connected.", "constitutionalAndGlobalAnchors": "Right to Privacy (Art. 21) & DPDP Act 2023." }
+  },
+  {
+    "id": "essay-18",
+    "topic": "Future of Indian Agriculture",
+    "themeCategory": "Societal",
+    "quoteOrPrompt": "Making Indian agriculture climate-resilient, profitable, and ecologically sustainable.",
+    "anecdoteHook": { "title": "Green Revolution's Double Legacy", "narrative": "Solving famine in the 1960s saved millions yet left groundwater stress and monoculture debt.", "connectionToTheme": "The next revolution must be evergreen and income-centric." },
+    "dimensions360": [
+      { "dimension": "Diversification", "perspective": "Incentivize millets, pulses, oilseeds, and horticulture.", "realWorldExamples": ["Shree Anna / International Year of Millets"] },
+      { "dimension": "Water & Soil Health", "perspective": "Micro-irrigation and organic carbon restoration.", "realWorldExamples": ["Per Drop More Crop & Soil Health Cards"] },
+      { "dimension": "Markets & Value Chains", "perspective": "Cold storage, FPOs, and food processing capture higher value.", "realWorldExamples": ["e-NAM & 10,000 FPOs"] },
+      { "dimension": "Agri-Tech & Insurance", "perspective": "Remote sensing, drones, and timely payouts lower risk.", "realWorldExamples": ["PMFBY modernization"] }
+    ],
+    "counterNuance": { "critique": "Abrupt withdrawal of support prices harms vulnerable smallholders.", "reconciliation": "Transition gradually with income security and assured procurement of nutri-cereals." },
+    "forwardLookingConclusion": { "philosophicalSynthesis": "A prosperous farmer anchors both food security and rural dignity.", "constitutionalAndGlobalAnchors": "Article 48 & SDG 2 (Zero Hunger)." }
+  },
+  {
+    "id": "essay-19",
+    "topic": "Urbanization & Livability",
+    "themeCategory": "Societal",
+    "quoteOrPrompt": "Cities as engines of growth must also become sanctuaries of human dignity.",
+    "anecdoteHook": { "title": "Two Faces of an Indian Metro", "narrative": "Glass tech corridors sit kilometers away from flooded slums and heat-stressed informal workers.", "connectionToTheme": "True smartness is livability for the median resident." },
+    "dimensions360": [
+      { "dimension": "Ecological Planning", "perspective": "Protect lakes, floodplains, urban canopies, and transit.", "realWorldExamples": ["Sponge city design & wetlands rules"] },
+      { "dimension": "Housing & Informal Labour", "perspective": "Affordable rental housing and vending zones.", "realWorldExamples": ["PMAY-U & Street Vendors Act"] },
+      { "dimension": "Municipal Empowerment", "perspective": "Devolve funds, functions, and functionaries (3Fs).", "realWorldExamples": ["74th Amendment & municipal bonds"] },
+      { "dimension": "Clean Air & Mobility", "perspective": "Prioritize walking, cycling, EVs, and public buses.", "realWorldExamples": ["PM-eBus Sewa"] }
+    ],
+    "counterNuance": { "critique": "Rapid rural-to-urban migration outpaces infrastructure timelines.", "reconciliation": "Build Tier-2/3 growth poles and empower regional planning." },
+    "forwardLookingConclusion": { "philosophicalSynthesis": "Design cities for pedestrians, children, and elders—not only cars.", "constitutionalAndGlobalAnchors": "74th Amendment & SDG 11." }
+  },
+  {
+    "id": "essay-20",
+    "topic": "Cooperative Federalism",
+    "themeCategory": "Governance & Tech",
+    "quoteOrPrompt": "Strong states make a strong nation: renewing Indian federalism for the 21st century.",
+    "anecdoteHook": { "title": "The GST Council Consensus Model", "narrative": "Union and states pooled sovereignty to forge a single national market through dialogue.", "connectionToTheme": "Federal partnership solves complex problems better than centralization." },
+    "dimensions360": [
+      { "dimension": "Fiscal Balance", "perspective": "Predictable transfers alongside subnational tax buoyancy.", "realWorldExamples": ["Finance Commission awards"] },
+      { "dimension": "Institutional Disputes", "perspective": "Revitalize neutral forums for water, borders, and policing.", "realWorldExamples": ["Inter-State Council (Art. 263)"] },
+      { "dimension": "Emergency & Health", "perspective": "Disasters and pandemics demand Centre-state coordination.", "realWorldExamples": ["Integrated surveillance & NDRF/SDRF"] },
+      { "dimension": "Third Tier", "perspective": "Extend federalism downward to Panchayats and cities.", "realWorldExamples": ["73rd/74th Amendments"] }
+    ],
+    "counterNuance": { "critique": "Certain cross-border threats and macro-stability demand Union leadership.", "reconciliation": "Practice 'holding-together' federalism balancing unity with autonomy." },
+    "forwardLookingConclusion": { "philosophicalSynthesis": "Consensus over confrontation keeps India's federal engine resilient.", "constitutionalAndGlobalAnchors": "S.R. Bommai judgment & Article 1." }
+  },
+  {
+    "id": "essay-21",
+    "topic": "India in a Multipolar World",
+    "themeCategory": "Environmental & Global",
+    "quoteOrPrompt": "Strategic autonomy in a fractured world: navigating rivalries without losing principles.",
+    "anecdoteHook": { "title": "Bridging East, West & Global South", "narrative": "India's active participation in both QUAD and BRICS reflects issue-based pragmatism.", "connectionToTheme": "Flexible alignment protects national interest better than rigid blocs." },
+    "dimensions360": [
+      { "dimension": "Indo-Pacific Security", "perspective": "Freedom of navigation and resilient supply chains.", "realWorldExamples": ["SAGAR doctrine & QUAD"] },
+      { "dimension": "Global South Voice", "perspective": "Championing African Union, debt relief, and climate justice.", "realWorldExamples": ["G20 AU permanent membership"] },
+      { "dimension": "Economic Resilience", "perspective": "De-risk critical minerals, chips, and energy routes.", "realWorldExamples": ["IMEC corridor & FTAs"] },
+      { "dimension": "Soft Power", "perspective": "Diaspora, yoga, DPI, cinema, and humanitarian aid.", "realWorldExamples": ["HADR Operation Dost & Vaccine Maitri"] }
+    ],
+    "counterNuance": { "critique": "Multi-alignment risks mistrust from competing partners.", "reconciliation": "Anchor every partnership transparently in UN Charter norms and core interests." },
+    "forwardLookingConclusion": { "philosophicalSynthesis": "Act as a steady bridge-builder ('Vishwa-Bandhu') in turbulent geopolitics.", "constitutionalAndGlobalAnchors": "Article 51 (Promotion of international peace & security)." }
+  },
+  {
+    "id": "essay-22",
+    "topic": "Reimagining Education",
+    "themeCategory": "Societal",
+    "quoteOrPrompt": "Education is not filling a pail, but lighting a fire of lifelong inquiry.",
+    "anecdoteHook": { "title": "Nalanda & Takshashila Heritage", "narrative": "Ancient Indian universities drew scholars worldwide through interdisciplinary inquiry and debate.", "connectionToTheme": "True education cultivates character, questioning, and civic agency." },
+    "dimensions360": [
+      { "dimension": "Foundational Literacy", "perspective": "Fix early-grade reading and numeracy before adding advanced syllabi.", "realWorldExamples": ["NIPUN Bharat Mission"] },
+      { "dimension": "Multidisciplinary Flexibility", "perspective": "Break rigid arts-science silos and integrate vocational skills.", "realWorldExamples": ["NEP 2020 ABC credit bank"] },
+      { "dimension": "Teacher Empowerment", "perspective": "No reform outperforms the motivation and training of teachers.", "realWorldExamples": ["DIKSHA & continuous training"] },
+      { "dimension": "Values & Citizenship", "perspective": "Nurture empathy, digital literacy, and scientific temper.", "realWorldExamples": ["Art. 51A civic ethics"] }
+    ],
+    "counterNuance": { "critique": "Aspirations still gravitate toward narrow entrance exams due to scarce quality seats.", "reconciliation": "Expand high-quality public universities and diverse vocational prestige." },
+    "forwardLookingConclusion": { "philosophicalSynthesis": "Build classrooms that graduate thoughtful citizens, not exam machines.", "constitutionalAndGlobalAnchors": "Article 21A & SDG 4." }
+  },
+  {
+    "id": "essay-23",
+    "topic": "Water Security & River Conservation",
+    "themeCategory": "Environmental & Global",
+    "quoteOrPrompt": "Every civilization rises beside water—and risks decline when it takes water for granted.",
+    "anecdoteHook": { "title": "Tarun Bharat Sangh & Johads in Alwar", "narrative": "Community-built check dams revived dead rivers in semi-arid Rajasthan.", "connectionToTheme": "Water stewardship unites ecology, economics, and local governance." },
+    "dimensions360": [
+      { "dimension": "Agriculture Demand", "perspective": "Over 80% of freshwater goes to crops; align crop mix with rainfall.", "realWorldExamples": ["Drip irrigation & paddy diversification"] },
+      { "dimension": "Urban & Industrial Reuse", "perspective": "Treat and recycle greywater; protect lakes from encroachment.", "realWorldExamples": ["AMRUT 2.0 water bodies rejuvenation"] },
+      { "dimension": "River Ecology", "perspective": "Maintain e-flows, wetlands, and sewage treatment capacity.", "realWorldExamples": ["Namami Gange basin approach"] },
+      { "dimension": "Transboundary & Inter-State", "perspective": "Data-sharing treaties prevent zero-sum water wars.", "realWorldExamples": ["River boards & Indus Treaty lessons"] }
+    ],
+    "counterNuance": { "critique": "Supply-side mega-projects alone cannot offset unsustainable demand.", "reconciliation": "Prioritize conservation, pricing reform, and aquifer recharge first." },
+    "forwardLookingConclusion": { "philosophicalSynthesis": "Shift from extracting every drop to honoring the hydrological cycle.", "constitutionalAndGlobalAnchors": "Article 21 (clean water) & SDG 6." }
+  },
+  {
+    "id": "essay-24",
+    "topic": "Ethics in Public Life",
+    "themeCategory": "Governance & Tech",
+    "quoteOrPrompt": "Trust is the invisible currency that makes democracy and markets work.",
+    "anecdoteHook": { "title": "T.N. Seshan & Electoral Credibility", "narrative": "Strict, fearless enforcement of the Model Code restored citizen faith in democratic elections.", "connectionToTheme": "When trust rises, compliance costs fall and social cooperation flourishes." },
+    "dimensions360": [
+      { "dimension": "Political & Electoral Probity", "perspective": "Transparent funding and decriminalization build legitimacy.", "realWorldExamples": ["Electoral Reforms & disclosure norms"] },
+      { "dimension": "Bureaucratic Integrity", "perspective": "Citizen-centric service delivery curbs petty corruption.", "realWorldExamples": ["Sevottam, RTI, e-governance"] },
+      { "dimension": "Media & Information", "perspective": "Verified journalism sustains an informed electorate.", "realWorldExamples": ["Independent fact-checking norms"] },
+      { "dimension": "Citizen Responsibility", "perspective": "Public ethics mirrors private honesty in taxes, queues, and roads.", "realWorldExamples": ["Civic duties under Article 51A"] }
+    ],
+    "counterNuance": { "critique": "Over-policing officials breeds risk-aversion and policy paralysis.", "reconciliation": "Protect honest bona fide errors while punishing mala fide corruption swiftly." },
+    "forwardLookingConclusion": { "philosophicalSynthesis": "Renew the social contract daily through visible fairness and candor.", "constitutionalAndGlobalAnchors": "Nolan Principles, 2nd ARC 4th Report & Preamble Fraternity." }
+  }
+]

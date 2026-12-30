@@ -1,0 +1,34 @@
+{
+  "nolanPrinciples": [
+    { "name": "Selflessness", "summary": "Act solely in terms of the public interest; never for personal or family financial gain." },
+    { "name": "Integrity", "summary": "Avoid obligations to outside individuals or organizations that could improperly influence official duty." },
+    { "name": "Objectivity", "summary": "Make appointments, awards, and policy choices strictly on merit and evidence." },
+    { "name": "Accountability", "summary": "Remain answerable to the public and submit to lawful scrutiny." },
+    { "name": "Openness", "summary": "Be transparent about reasons for decisions; restrict information only when clear public interest demands." },
+    { "name": "Honesty", "summary": "Be truthful and proactively declare and resolve conflicts of interest." },
+    { "name": "Leadership", "summary": "Champion these principles actively by personal example and challenge poor behaviour." }
+  ],
+  "gandhiSevenSins": [
+    "Wealth without work",
+    "Pleasure without conscience",
+    "Knowledge without character",
+    "Commerce without morality",
+    "Science without humanity",
+    "Religion without sacrifice",
+    "Politics without principle"
+  ],
+  "glossary": [
+    { "term": "Constitutional Morality", "definition": "Fidelity to core constitutional values (equality, dignity, fraternity, rule of law) even against majoritarian sentiment — emphasized by Dr. B.R. Ambedkar." },
+    { "term": "Conflict of Interest", "definition": "A situation where private/familial interests could reasonably impair or appear to impair impartial official duty." },
+    { "term": "Emotional Intelligence (EQ)", "definition": "Capacity for self-awareness, self-regulation, intrinsic motivation, empathy, and social skills in high-pressure administration (Daniel Goleman)." },
+    { "term": "Probity in Governance", "definition": "Strict adherence to moral and procedural uprightness — absence of corruption plus transparent, fair, accountable conduct." },
+    { "term": "Fortitude (Moral Courage)", "definition": "Strength to stand up for right principles despite political pressure, transfer threats, or social backlash." },
+    { "term": "Empathy vs Compassion", "definition": "Empathy is understanding another's perspective/suffering; compassion adds the active drive to alleviate that suffering." },
+    { "term": "Doctrine of Proportionality", "definition": "State restrictions on rights must be the least intrusive effective means necessary to achieve a legitimate aim." },
+    { "term": "Antyodaya / Sarvodaya", "definition": "Uplift of the very last, poorest person as the measure of universal welfare (Mahatma Gandhi)." },
+    { "term": "Phronesis (Practical Wisdom)", "definition": "Aristotelian ability to choose the contextually right Golden Mean between extremes in real-world dilemmas." },
+    { "term": "Veil of Ignorance", "definition": "John Rawls' thought experiment: design fair rules without knowing what caste, class, gender, or ability you will be born with." },
+    { "term": "Citizen's Charter", "definition": "Public commitment by government agencies specifying service standards, timelines, and grievance redressal mechanisms." },
+    { "term": "Social Capital", "definition": "Networks of mutual trust, reciprocity, and civic cooperation that enable communities and institutions to function smoothly." }
+  ]
+}

@@ -2,9 +2,11 @@
 
 import { useState } from "react";
 import { sound } from "@/lib/audio/sound-engine";
+import caseStudiesData from "@/data/ethics-case-studies.json";
 
 interface CaseStudyPreset {
   id: string;
+  theme?: string;
   title: string;
   scenario: string;
   stakeholders: {
@@ -23,99 +25,7 @@ interface CaseStudyPreset {
   recommendedResolution: string;
 }
 
-const PRESET_CASE_STUDIES: CaseStudyPreset[] = [
-  {
-    id: "cs-1",
-    title: "Communal Polarization vs Law Enforcement in a Border District",
-    scenario:
-      "You are the District Magistrate (DM) of a sensitive border district. A local cultural procession is scheduled which intersects a minority locality. Intelligence reports suggest a fringe group intends to use provocative slogans to incite unrest. A senior local Minister instructs you to permit the procession along the controversial route to avoid public backlash against the ruling party, hinting that denial of permission would lead to your immediate transfer.",
-    stakeholders: {
-      primary: ["District Magistrate (DM)", "Procession Organizers", "Minority Residents along the route"],
-      secondary: ["Senior Minister / Executive Government", "District Police Administration", "Media"],
-      vulnerable: ["Local traders whose livelihoods are at risk", "Children and elderly in sensitive areas"],
-    },
-    ethicalDilemmas: [
-      "Rule of Law vs Political Pressure / Threat of Transfer",
-      "Right to Assembly (Article 19) vs Maintenance of Public Order (Article 19(2))",
-      "Personal Career Security vs Constitutional Morality & Secular Duty",
-    ],
-    options: [
-      {
-        title: "Option 1: Yield to the Minister and Allow the Controversial Route",
-        description: "Permit the procession on the requested route with heavy police bandobast.",
-        merits: ["Avoids political confrontation", "Preserves personal posting tenure"],
-        demerits: [
-          "High risk of communal riots and loss of life/property",
-          "Breach of constitutional morality and impartial governance",
-        ],
-        ethicalFramework: "Ethical Egoism (Flawed) — Prioritizes self-interest over public welfare.",
-      },
-      {
-        title: "Option 2: Blank Prohibition of the Procession",
-        description: "Impose Section 144 and completely ban the procession across the district.",
-        merits: ["Pre-empts immediate violence along that specific route"],
-        demerits: [
-          "Curbs legitimate fundamental rights of peaceful participants",
-          "May provoke spontaneous agitated gatherings elsewhere in the city",
-        ],
-        ethicalFramework: "Deontological Overreach — Rigid adherence without exploring peaceful alternatives.",
-      },
-      {
-        title: "Option 3: Constructive Mediation & Alternative Sanitized Route (Recommended)",
-        description:
-          "Convene an immediate Peace Committee meeting with community elders, negotiate an alternative non-provocative route with written undertakings, deploy drone surveillance, and firmly brief the Minister with an objective intelligence threat dossier.",
-        merits: [
-          "Upholds Right to Faith while safeguarding Public Peace",
-          "Demonstrates emotional intelligence, crisis leadership, and constitutional fortitude",
-          "Creates permanent community bridgeheads for future festivals",
-        ],
-        demerits: ["Demands intensive administrative coordination and continuous monitoring"],
-        ethicalFramework:
-          "Virtue Ethics & 2nd ARC Governance: Balances compassion, courage, and integrity.",
-      },
-    ],
-    recommendedResolution:
-      "Uphold Article 21 (Right to Life) and public safety above all. Form a multi-community Peace Committee, divert to a mutually agreed safe corridor, record all proceedings on body cameras, and firmly communicate the intelligence rationale to the higher executive with full bureaucratic neutrality.",
-  },
-  {
-    id: "cs-2",
-    title: "Whistleblowing vs Institutional Loyalty in Public Health Procurement",
-    scenario:
-      "You are the Director of Health Services in a state facing an epidemic. A massive tender for life-saving medical equipment was awarded to an influential firm with substandard testing certifications. The Department Secretary advises you that canceling the contract now will cause immediate equipment shortage and national media scrutiny during an ongoing public health crisis.",
-    stakeholders: {
-      primary: ["Director of Health Services", "Critical Patients", "Tender Vendor"],
-      secondary: ["Department Secretary", "State Healthcare Workers", "Taxpayers"],
-      vulnerable: ["Impoverished patients reliant on public hospitals"],
-    },
-    ethicalDilemmas: [
-      "Immediate Quantity vs Quality of Medical Supplies",
-      "Institutional Subordination vs Duty of Care & Public Trust",
-      "Utilitarian Expediency vs Deontological Non-Maleficence",
-    ],
-    options: [
-      {
-        title: "Option 1: Overlook the Flawed Certifications",
-        description: "Accept delivery to prevent supply gap.",
-        merits: ["Ensures immediate equipment availability in wards"],
-        demerits: ["Substandard equipment can cause fatal patient accidents; criminal liability"],
-        ethicalFramework: "Flawed Utilitarianism — Sacrifices safety for numbers.",
-      },
-      {
-        title: "Option 2: Emergency Independent Re-testing & Parallel Spot Procurement (Recommended)",
-        description:
-          "Mandate immediate third-party batch testing (e.g. NABL / IIT laboratories) while invoking emergency procurement clauses to source verified backup units from PSUs like HLL Lifecare.",
-        merits: [
-          "Zero compromise on patient safety",
-          "Ensures continuous equipment pipeline while fixing accountability",
-        ],
-        demerits: ["Requires emergency budget reallocation"],
-        ethicalFramework: "Gandhian Talisman: The end does not justify unethical means.",
-      },
-    ],
-    recommendedResolution:
-      "Patient life and the Hippocratic principle of 'Do No Harm' take absolute precedence. Conduct expedited independent laboratory validation, blacklist defective batches, invoke emergency spot procurement from certified public sector enterprises, and submit a transparent audit trail to the Chief Secretary.",
-  },
-];
+const PRESET_CASE_STUDIES: CaseStudyPreset[] = caseStudiesData as CaseStudyPreset[];
 
 export default function EthicsDilemmaSimulator() {
   const [selectedCase, setSelectedCase] = useState<CaseStudyPreset>(PRESET_CASE_STUDIES[0]);
@@ -123,45 +33,77 @@ export default function EthicsDilemmaSimulator() {
     "stakeholders"
   );
   const [userSelectedOption, setUserSelectedOption] = useState<number | null>(null);
+  const currentIndex = PRESET_CASE_STUDIES.findIndex((c) => c.id === selectedCase.id);
+
+  const selectByIndex = (idx: number) => {
+    const next = PRESET_CASE_STUDIES[(idx + PRESET_CASE_STUDIES.length) % PRESET_CASE_STUDIES.length];
+    if (next) {
+      setSelectedCase(next);
+      setUserSelectedOption(null);
+      sound.playHover();
+    }
+  };
 
   return (
     <div className="flex flex-col rounded-3xl border border-white/10 bg-[#0d0d0d] p-6 shadow-2xl backdrop-blur-xl">
       {/* Header */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between border-b border-white/10 pb-5 gap-4">
         <div>
-          <div className="flex items-center gap-2">
+          <div className="flex flex-wrap items-center gap-2">
             <span className="flex h-2 w-2 rounded-full bg-pink-400 animate-pulse" />
             <span className="font-mono text-[10px] font-black uppercase tracking-widest text-pink-400">
-              GS-4 ETHICS IN ACTION // CASE STUDY MATRIX
+              GS-4 ETHICS IN ACTION // {PRESET_CASE_STUDIES.length} CASE STUDIES
             </span>
+            {selectedCase.theme && (
+              <span className="rounded-full border border-[#D8A63A]/30 bg-[#D8A63A]/10 px-2 py-0.5 font-mono text-[10px] font-bold text-[#F4C95D]">
+                {selectedCase.theme}
+              </span>
+            )}
           </div>
           <h2 className="mt-1 font-mono text-lg font-bold text-white">
             Administrative Dilemma Simulator
           </h2>
-          <p className="text-xs text-[#8C8C8C]">
-            Deconstruct complex ethical scenarios using stakeholder mapping, conflicting values, and administrative jurisprudence.
+          <p className="text-xs text-[#A1A1AA]">
+            Case {currentIndex + 1} of {PRESET_CASE_STUDIES.length} · Stakeholder mapping, conflicting values, and constitutional resolution.
           </p>
         </div>
 
-        {/* Case Study Selector */}
-        <select
-          value={selectedCase.id}
-          onChange={(e) => {
-            const found = PRESET_CASE_STUDIES.find((c) => c.id === e.target.value);
-            if (found) {
-              setSelectedCase(found);
-              setUserSelectedOption(null);
-              sound.playHover();
-            }
-          }}
-          className="rounded-xl border border-white/10 bg-black/60 px-3.5 py-2 font-mono text-xs text-white focus:border-[#D8A63A] focus:outline-none"
-        >
-          {PRESET_CASE_STUDIES.map((c) => (
-            <option key={c.id} value={c.id}>
-              {c.title}
-            </option>
-          ))}
-        </select>
+        {/* Case Study Selector + Prev/Next */}
+        <div className="flex flex-wrap items-center gap-2">
+          <button
+            type="button"
+            onClick={() => selectByIndex(currentIndex - 1)}
+            className="rounded-xl border border-white/10 bg-white/5 px-3 py-2 font-mono text-xs text-[#E4E4E7] hover:border-[#D8A63A]/50 cursor-pointer"
+          >
+            ← Prev
+          </button>
+          <select
+            aria-label="Select ethics case study"
+            value={selectedCase.id}
+            onChange={(e) => {
+              const found = PRESET_CASE_STUDIES.find((c) => c.id === e.target.value);
+              if (found) {
+                setSelectedCase(found);
+                setUserSelectedOption(null);
+                sound.playHover();
+              }
+            }}
+            className="max-w-[260px] sm:max-w-[320px] rounded-xl border border-white/10 bg-black/60 px-3.5 py-2 font-mono text-xs text-white focus:border-[#D8A63A] focus:outline-none"
+          >
+            {PRESET_CASE_STUDIES.map((c, idx) => (
+              <option key={c.id} value={c.id}>
+                {idx + 1}. {c.title}
+              </option>
+            ))}
+          </select>
+          <button
+            type="button"
+            onClick={() => selectByIndex(currentIndex + 1)}
+            className="rounded-xl border border-white/10 bg-white/5 px-3 py-2 font-mono text-xs text-[#E4E4E7] hover:border-[#D8A63A]/50 cursor-pointer"
+          >
+            Next →
+          </button>
+        </div>
       </div>
 
       {/* Case Scenario Narrative */}

@@ -106,7 +106,7 @@ export default function EssayPage() {
   };
 
   return (
-    <AuthGuard>
+    <AuthGuard allowGuest>
       <main className="min-h-screen bg-[#040406] text-[#F5F5F5] font-sans selection:bg-[#D8A63A] selection:text-black">
         <AppUniversalHeader moduleName="Essay Studio & Blueprint Lab" moduleBadge="250 MARKS UPSC ESSAY" />
 

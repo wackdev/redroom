@@ -14,6 +14,8 @@ const PUBLIC_ROUTES = [
   "/current-affairs",
   "/mains-pyqs",
   "/csat",
+  "/ethics",
+  "/essay",
   "/knowledge",
   "/optional",
   "/leaderboard",

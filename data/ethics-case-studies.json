@@ -1,0 +1,491 @@
+[
+  {
+    "id": "cs-1",
+    "theme": "Law & Order",
+    "title": "Communal Polarization vs Rule of Law in a Border District",
+    "scenario": "You are the District Magistrate (DM) of a sensitive district. A cultural procession route passes through a minority locality, and intelligence reports warn that fringe elements plan provocative slogans to trigger unrest. A senior Minister urges you to allow the original route to avoid backlash, hinting at an immediate transfer.",
+    "stakeholders": {
+      "primary": ["District Magistrate", "Procession Organizers", "Local Residents along the route"],
+      "secondary": ["Senior Minister", "District Police", "Local Media"],
+      "vulnerable": ["Small traders dependent on daily earnings", "Children and elderly in sensitive pockets"]
+    },
+    "ethicalDilemmas": [
+      "Rule of Law vs Political Pressure / Transfer Threat",
+      "Freedom of Assembly (Art. 19) vs Public Order (Art. 19(2))",
+      "Career Security vs Constitutional Morality & Impartiality"
+    ],
+    "options": [
+      {
+        "title": "Option 1: Permit the controversial route as instructed",
+        "description": "Allow the requested route with heavy police deployment.",
+        "merits": ["Avoids confrontation with political leadership"],
+        "demerits": ["Severe risk of riots and loss of life", "Violates impartial constitutional duty"],
+        "ethicalFramework": "Ethical Egoism (Flawed) — places personal comfort above public safety."
+      },
+      {
+        "title": "Option 2: Impose a blanket prohibition",
+        "description": "Invoke prohibitory orders and ban the procession entirely.",
+        "merits": ["Prevents immediate flashpoint on that route"],
+        "demerits": ["Curbs peaceful citizens' rights", "May trigger spontaneous anger elsewhere"],
+        "ethicalFramework": "Rigid Deontology — fails to seek proportional peaceful alternatives."
+      },
+      {
+        "title": "Option 3: Peace Committee Mediation & Alternative Route (Recommended)",
+        "description": "Convene multi-community elders, negotiate a mutually agreed safe corridor with written undertakings, record proceedings on body cameras, and submit a written intelligence risk brief to the executive.",
+        "merits": ["Balances right to expression with Article 21 safety", "Demonstrates emotional intelligence and administrative courage"],
+        "demerits": ["Requires intensive overnight coordination"],
+        "ethicalFramework": "Virtue Ethics & 2nd ARC: blends compassion, fortitude, and transparency."
+      }
+    ],
+    "recommendedResolution": "Prioritize Article 21 (life and safety). Build consensus through a Peace Committee, reroute peacefully with CCTV/drone monitoring, maintain written threat documentation, and preserve strict neutrality."
+  },
+  {
+    "id": "cs-2",
+    "theme": "Public Health & Procurement",
+    "title": "Whistleblowing vs Institutional Loyalty in Epidemic Procurement",
+    "scenario": "As Director of Health Services during a disease outbreak, you discover that an emergency contract for diagnostic kits was awarded to a politically connected supplier whose quality certifications are forged. Your superior warns that cancelling now will cause shortages and national embarrassment.",
+    "stakeholders": {
+      "primary": ["Director of Health Services", "Patients awaiting diagnosis", "Contracted Vendor"],
+      "secondary": ["Department Secretary", "Frontline Health Workers", "Taxpayers"],
+      "vulnerable": ["Low-income patients relying solely on public hospitals"]
+    },
+    "ethicalDilemmas": [
+      "Immediate Supply Quantity vs Patient Safety & Accuracy",
+      "Administrative Subordination vs Duty of Care",
+      "Expediency vs Non-Maleficence ('Do No Harm')"
+    ],
+    "options": [
+      {
+        "title": "Option 1: Accept the kits quietly",
+        "description": "Ignore forged certs to prevent headlines.",
+        "merits": ["Maintains temporary inventory numbers"],
+        "demerits": ["False negatives spread disease; criminal negligence"],
+        "ethicalFramework": "Flawed Utilitarianism — sacrifices truth and patient lives."
+      },
+      {
+        "title": "Option 2: Independent Re-testing & Parallel PSU Sourcing (Recommended)",
+        "description": "Quarantine suspect batches for expedited NABL/ICMR lab verification while invoking emergency clauses to procure verified kits from certified PSUs, placing full written rationale on file.",
+        "merits": ["Protects patient safety and preserves supply", "Establishes clean audit accountability"],
+        "demerits": ["Requires emergency financial re-approval"],
+        "ethicalFramework": "Kant's Duty Ethics & Gandhian Talisman: ethical means matter."
+      }
+    ],
+    "recommendedResolution": "Suspend suspect lots immediately, conduct independent batch validation, source safe emergency stock from verified public suppliers, and escalate the fraud file transparently for investigation."
+  },
+  {
+    "id": "cs-3",
+    "theme": "Disaster Triage",
+    "title": "Flood Rescue Prioritization Under Scarce Resources",
+    "scenario": "Severe flash floods isolate two areas: a low-income riverside colony with 120 stranded residents including elderly and infants, and a resort hosting 18 influential guests including a visiting dignitary's relatives. You have only one rescue boat available for the next two hours.",
+    "stakeholders": {
+      "primary": ["120 Stranded Colony Residents", "18 Resort Guests", "Disaster Response Officer"],
+      "secondary": ["State Control Room", "Media", "Dignitary's Office"],
+      "vulnerable": ["Infants, pregnant women, and bedridden elderly in the colony"]
+    },
+    "ethicalDilemmas": [
+      "Equality of Human Life vs Pressure from Influential Citizens",
+      "Objective Triage Criterion vs Emotional/Political Coercion"
+    ],
+    "options": [
+      {
+        "title": "Option 1: Rescue the resort guests first",
+        "description": "Evacuate the smaller group to placate VIP calls.",
+        "merits": ["Silences political phone calls temporarily"],
+        "demerits": ["Violates Article 14 equality and humanitarian triage; higher fatality risk"],
+        "ethicalFramework": "Unethical Favoritism — breaches impartiality and selflessness."
+      },
+      {
+        "title": "Option 2: Vulnerability & Risk-Based Triage (Recommended)",
+        "description": "Dispatch the boat to the location with highest imminent threat and vulnerable population (colony first), log objective risk criteria, reassure the resort with satellite comms, and request air-support/second boat simultaneously.",
+        "merits": ["Saves the maximum vulnerable lives", "Defensible under Disaster Management Act & Rawlsian justice"],
+        "demerits": ["Temporary criticism from powerful callers"],
+        "ethicalFramework": "Rawls' Difference Principle & Utilitarian Triage."
+      }
+    ],
+    "recommendedResolution": "Apply transparent vulnerability-and-urgency triage, document every decision in the emergency log, prioritize immediate mortal danger in the densely populated colony, and mobilize multi-agency backup for the resort."
+  },
+  {
+    "id": "cs-4",
+    "theme": "Technology & Privacy",
+    "title": "Predictive Facial Recognition Policing vs Civil Liberties",
+    "scenario": "As Municipal Commissioner, you are pitched an AI facial-recognition surveillance network to curb street crime. Internal tests show a much higher false-positive error rate on darker-skinned and low-income commuters, and no independent data-protection audit has been conducted yet.",
+    "stakeholders": {
+      "primary": ["Commuters & Citizens", "City Police", "Municipal Commissioner"],
+      "secondary": ["AI Vendor", "Civil Rights Organizations", "Judiciary"],
+      "vulnerable": ["Marginalized commuters disproportionately misidentified"]
+    },
+    "ethicalDilemmas": [
+      "Public Security Efficiency vs Fundamental Right to Privacy (Art. 21)",
+      "Algorithmic Speed vs Fairness & Non-Discrimination (Art. 14/15)"
+    ],
+    "options": [
+      {
+        "title": "Option 1: Deploy city-wide immediately",
+        "description": "Roll out the system as pitched to show quick results.",
+        "merits": ["Fast visible tech adoption"],
+        "demerits": ["Wrongful detentions, chilling effect on speech, Puttaswamy proportionality breach"],
+        "ethicalFramework": "Techno-solutionism — ignores rights and algorithmic bias."
+      },
+      {
+        "title": "Option 2: Defer Deployment Pending Independent Audit & Safeguards (Recommended)",
+        "description": "Mandate third-party bias audits, strict retention limits, human-in-the-loop verification (never auto-arrest), public transparency notices, and invest simultaneously in street lighting and community policing.",
+        "merits": ["Upholds Puttaswamy proportionality test", "Reduces real crime equitably without stigmatization"],
+        "demerits": ["Delays vendor launch by a few months"],
+        "ethicalFramework": "Constitutional Morality & Ethical AI Governance."
+      }
+    ],
+    "recommendedResolution": "Halt un-audited rollout, require bias testing and DPDP-compliant privacy safeguards, mandate human review before any law-enforcement action, and prioritize non-intrusive urban safety basics."
+  },
+  {
+    "id": "cs-5",
+    "theme": "Workplace Ethics",
+    "title": "Sexual Harassment Complaint Against a Star Performer",
+    "scenario": "You head a public research institute. A junior female researcher submits a formal complaint alleging repeated inappropriate remarks by a celebrated senior scientist who brings major international grants. Colleagues urge her to 'settle informally' to protect the institute's prestige.",
+    "stakeholders": {
+      "primary": ["Complainant Researcher", "Accused Senior Scientist", "Institute Director"],
+      "secondary": ["Internal Complaints Committee (ICC)", "Funding Agencies", "Institute Staff"],
+      "vulnerable": ["Junior researchers and interns facing power asymmetry"]
+    },
+    "ethicalDilemmas": [
+      "Institutional Reputation & Grants vs Gender Justice & Dignity",
+      "Due Process Fairness vs Protection from Retaliation"
+    ],
+    "options": [
+      {
+        "title": "Option 1: Persuade informal withdrawal",
+        "description": "Quietly apologize and move the complainant to another lab.",
+        "merits": ["Protects short-term grant publicity"],
+        "demerits": ["Illegal under POSH Act 2013; punishes the victim and normalizes abuse"],
+        "ethicalFramework": "Consequentialist Cover-up — destroys institutional integrity."
+      },
+      {
+        "title": "Option 2: Statutory ICC Inquiry & Zero-Retaliation Safeguards (Recommended)",
+        "description": "Immediately refer to the Internal Complaints Committee within statutory timelines, ensure confidentiality, provide interim reporting-line protection so the complainant isn't penalized, and guarantee a fair hearing for both parties.",
+        "merits": ["Upholds law, dignity (Art. 21), and genuine long-term reputation"],
+        "demerits": ["Possible temporary friction with senior peers"],
+        "ethicalFramework": "Deontological Rule of Law & Feminist Ethics of Care."
+      }
+    ],
+    "recommendedResolution": "Strictly enforce the POSH Act 2013 through an independent ICC inquiry, shield the complainant from career retaliation without relocating her punitively, uphold natural justice, and reinforce zero-tolerance workplace culture."
+  },
+  {
+    "id": "cs-6",
+    "theme": "Development vs Environment",
+    "title": "Mineral Extraction vs Tribal Forest Rights (PESA/FRA)",
+    "scenario": "A proposed critical-mineral mine promises 4,000 jobs and clean-energy supply chains, yet sits inside a biodiverse forest inhabited by a Particularly Vulnerable Tribal Group (PVTG) opposing displacement. Some local contractors allege that Gram Sabha signatures were fabricated.",
+    "stakeholders": {
+      "primary": ["PVTG Community & Gram Sabha", "Mining Corporation", "District Collector"],
+      "secondary": ["State Industry Department", "MoEFCC", "Environmental Scientists"],
+      "vulnerable": ["Indigenous families losing ancestral livelihood and culture"]
+    },
+    "ethicalDilemmas": [
+      "Energy Transition & GDP Growth vs Indigenous Rights & Ecological Integrity",
+      "Procedural Consent Integrity vs Project Deadlines"
+    ],
+    "options": [
+      {
+        "title": "Option 1: Fast-track mining clearance",
+        "description": "Ignore forged signature allegations to hit national output targets.",
+        "merits": ["Rapid mineral supply"],
+        "demerits": ["Violates FRA 2006 / PESA / Samatha ruling; fuels alienation and insurgency risk"],
+        "ethicalFramework": "Crude Utilitarianism — sacrifices a vulnerable minority."
+      },
+      {
+        "title": "Option 2: Verify Gram Sabha Consent & Sustainable Alternatives (Recommended)",
+        "description": "Freeze clearance, verify signatures independently via fresh free-prior-informed consent (FPIC) Gram Sabha hearings, commission cumulative EIA, punish forgery if proved, and explore lower-impact ore sites or mineral recycling.",
+        "merits": ["Respects constitutional Schedule V safeguards & ecological balance"],
+        "demerits": ["Slows project schedule"],
+        "ethicalFramework": "Inter-generational Justice & Gandhian Trusteeship."
+      }
+    ],
+    "recommendedResolution": "Ensure genuine, uncoerced Gram Sabha consent and independent EIA verification; prosecute forged documentation; treat tribal communities as co-decision partners rather than obstacles to growth."
+  },
+  {
+    "id": "cs-7",
+    "theme": "Integrity & Conflict of Interest",
+    "title": "Family Firm Bidding in Your Department's Digital Tender",
+    "scenario": "You chair a ₹120 Cr e-governance tender committee. On opening technical bids, you discover the lowest-cost compliant bidder lists your brother-in-law as a silent director with a 30% equity stake. You played no role in preparing their bid.",
+    "stakeholders": {
+      "primary": ["Committee Chair", "Competing Bidders", "Public Exchequer"],
+      "secondary": ["Family Member", "Vigilance Commission", "Citizens using the portal"],
+      "vulnerable": ["Small honest vendors competing on merit"]
+    },
+    "ethicalDilemmas": [
+      "Actual Fairness vs Appearance of Impropriety",
+      "Family Expectations vs Nolan Principle of Selflessness & Openness"
+    ],
+    "options": [
+      {
+        "title": "Option 1: Stay on the panel silently",
+        "description": "Score objectively without declaring the relationship.",
+        "merits": ["No immediate disruption to tender timeline"],
+        "demerits": ["Severe conflict of interest perception; destroys trust and invites vigilance action"],
+        "ethicalFramework": "Unacceptable Opacity — 'justice must also be seen to be done'."
+      },
+      {
+        "title": "Option 2: Written Disclosure & Immediate Recusal (Recommended)",
+        "description": "File an immediate written declaration of interest to the approving authority, recuse yourself completely from the evaluation committee, and ensure independent audit verification of all bids.",
+        "merits": ["Eliminates conflict of interest suspicion", "Protects both public funds and personal integrity"],
+        "demerits": ["Minor scheduling adjustment for a replacement chair"],
+        "ethicalFramework": "Nolan Principles (Selflessness, Integrity, Openness) & Conduct Rules."
+      }
+    ],
+    "recommendedResolution": "Declare the relationship in writing on Day 1, formally recuse yourself from all deliberations, and transfer evaluation to an independent officer so merit remains completely unclouded."
+  },
+  {
+    "id": "cs-8",
+    "theme": "Misinformation & Social Media",
+    "title": "Viral Rumour Sparking Mob Violence Threat",
+    "scenario": "A doctored video accusing migrant workers of crime is spreading rapidly on messaging apps in your town. Crowds are gathering near a factory hostel, and activists demand an immediate total internet shutdown across the entire district for seven days.",
+    "stakeholders": {
+      "primary": ["Migrant Workers", "Local Youth", "District Administration"],
+      "secondary": ["Online Students & Small Businesses", "Telecom Providers", "Media"],
+      "vulnerable": ["Unarmed migrant labourers far from home"]
+    },
+    "ethicalDilemmas": [
+      "Immediate Physical Safety vs Proportionality of Speech/Internet Restrictions",
+      "Speedy Counter-Information vs Coercive Shutdowns"
+    ],
+    "options": [
+      {
+        "title": "Option 1: 7-day blanket internet shutdown",
+        "description": "Cut connectivity district-wide immediately.",
+        "merits": ["Slows online forwarding"],
+        "demerits": ["Fails Anuradha Bhasin proportionality test; cripples hospitals, UPI, exams, and breeds rumors offline"],
+        "ethicalFramework": "Overbroad Restriction — disproportionate collateral harm."
+      },
+      {
+        "title": "Option 2: Rapid Fact-Check, Visible Policing & Targeted Suspension Only if Essential (Recommended)",
+        "description": "Deploy immediate protective policing at hostels, issue rapid multilingual fact-checks via loudspeakers/local influencers/SMS, arrest video originators, and restrict data only in narrowly targeted hotspots for the shortest reviewed duration if violence persists.",
+        "merits": ["Protects migrants directly while respecting constitutional proportionality"],
+        "demerits": ["Demands high real-time communications agility"],
+        "ethicalFramework": "Doctrine of Proportionality & Constructive Public Trust."
+      }
+    ],
+    "recommendedResolution": "Combine physical protection with swift factual counter-messaging; use internet curbs strictly as a last-resort, geographically narrow, time-bound measure subject to review."
+  },
+  {
+    "id": "cs-9",
+    "theme": "Examination Integrity",
+    "title": "Suspected Recruitment Exam Paper Leak Hours Before Test",
+    "scenario": "You head a State Recruitment Board. At 6:00 AM, credible screenshots matching 40% of the 9:30 AM exam paper surface online. Five lakh sincere aspirants have travelled across districts to reach centres.",
+    "stakeholders": {
+      "primary": ["5 Lakh Sincere Aspirants", "Recruitment Board Chair", "State Youth"],
+      "secondary": ["Exam Centre Invigilators", "State Government", "Coaching Mafias"],
+      "vulnerable": ["Rural aspirants who borrowed money for travel and lodging"]
+    },
+    "ethicalDilemmas": [
+      "Meritocracy & Institutional Credibility vs Hardship of Honest Candidates",
+      "Decisive Transparency vs Delayed Damage Control"
+    ],
+    "options": [
+      {
+        "title": "Option 1: Conduct exam now and decide later",
+        "description": "Avoid chaos at centres by holding the compromised test.",
+        "merits": ["Prevents immediate protests outside centres"],
+        "demerits": ["Rewards cheaters, prolongs legal stays, ruins meritocracy and public faith"],
+        "ethicalFramework": "Short-term Expediency — undermines core justice."
+      },
+      {
+        "title": "Option 2: Immediate Transparent Postponement & Free Retest Support (Recommended)",
+        "description": "Verify authenticity rapidly, postpone the exam cleanly before start if leak is confirmed, order cybercrime prosecution under anti-cheating law, announce a firm re-exam date with zero extra fee and free bus/travel passes, and audit printing/logistics.",
+        "merits": ["Preserves fairness and meritocracy", "Mitigates financial pain for honest students"],
+        "demerits": ["Immediate public disappointment and operational cost"],
+        "ethicalFramework": "Justice as Fairness (Rawls) & Institutional Accountability."
+      }
+    ],
+    "recommendedResolution": "Never let a tainted exam stand. Postpone transparently, prosecute the syndicate harshly, reimburse/waive retest travel burden for sincere students, and institute encrypted digital question delivery."
+  },
+  {
+    "id": "cs-10",
+    "theme": "Custodial & Police Ethics",
+    "title": "Covering Up Custodial Mistreatment of a Repeat Offender",
+    "scenario": "As newly posted SP, you learn that a popular Inspector severely assaulted a theft suspect in custody, causing fractures. Fellow officers argue the suspect is a 'habitual criminal' and filing a case against the Inspector will destroy police morale.",
+    "stakeholders": {
+      "primary": ["Injured Detainee", "Accused Inspector", "Superintendent of Police"],
+      "secondary": ["Police Force", "Judiciary / NHRC", "Citizens"],
+      "vulnerable": ["Poor detainees lacking legal representation"]
+    },
+    "ethicalDilemmas": [
+      "Rule of Law & Human Rights (Art. 21) vs Team Loyalty / Esprit de Corps",
+      "Deterrence of Crime vs Means-End Morality"
+    ],
+    "options": [
+      {
+        "title": "Option 1: Falsify medical/station diary records",
+        "description": "Attribute injuries to 'falling during chase' to protect morale.",
+        "merits": ["Avoids immediate embarrassment"],
+        "demerits": ["Severe constitutional crime; erodes trust in policing; invites judicial censure"],
+        "ethicalFramework": "Corrupt Loyalty — subverts the oath of office."
+      },
+      {
+        "title": "Option 2: Immediate Medical Care, Independent Inquiry & Accountability (Recommended)",
+        "description": "Shift detainee to hospital, secure CCTV/bodycam footage, suspend the Inspector pending independent probe/magisterial inquiry per DK Basu guidelines, notify NHRC, and counsel personnel that real morale rests on lawful professionalism.",
+        "merits": ["Upholds Constitution, DK Basu norms, and public confidence"],
+        "demerits": ["Temporary internal resentment among some peers"],
+        "ethicalFramework": "Gandhian Means-End Purity & Kantian Human Dignity."
+      }
+    ],
+    "recommendedResolution": "Custodial violence is never justifiable regardless of the accused's record. Preserve evidence, provide immediate medical and legal aid, initiate independent prosecution, and reinforce ethical policing standards."
+  },
+  {
+    "id": "cs-11",
+    "theme": "Urban Governance & Empathy",
+    "title": "Evicting Informal Vendors During Peak Winter",
+    "scenario": "A High Court order directs clearing encroachments along a congested arterial road used by ambulances. Over 300 street vendors and 40 makeshift shelters occupy the edge during peak winter cold wave. The contractor asks to run bulldozers at dawn with no prior relocation notice.",
+    "stakeholders": {
+      "primary": ["Street Vendors & Shelter Residents", "Ambulance Users & Commuters", "Municipal Officer"],
+      "secondary": ["High Court", "NGOs", "Shopkeepers"],
+      "vulnerable": ["Homeless elderly and children in freezing temperatures"]
+    },
+    "ethicalDilemmas": [
+      "Compliance with Court Orders vs Humanitarian Compassion",
+      "Emergency Traffic Access vs Right to Livelihood & Shelter (Art. 21)"
+    ],
+    "options": [
+      {
+        "title": "Option 1: Dawn demolition without notice",
+        "description": "Clear the strip abruptly to finish fast.",
+        "merits": ["Instant road clearing"],
+        "demerits": ["Severe human suffering, loss of tools/shelter, violates Olga Tellis natural justice norms"],
+        "ethicalFramework": "Mechanical Bureaucracy — zero empathy."
+      },
+      {
+        "title": "Option 2: Humane Notice, Night Shelters & Vending Zone Relocation (Recommended)",
+        "description": "Issue clear written notice, move families first into heated night shelters, relocate licensed vendors into demarcated vending zones under Street Vendors Act 2014, seek short court-approved phased compliance if needed, and clear emergency lanes cleanly.",
+        "merits": ["Honours judicial mandate and human dignity simultaneously"],
+        "demerits": ["Takes extra coordination over 5–7 days"],
+        "ethicalFramework": "Compassion + Rule of Law (Gandhian Talisman & Olga Tellis)."
+      }
+    ],
+    "recommendedResolution": "Never treat poverty as a nuisance. Coordinate heated shelters and designated vending zones before clearing ambulance corridors, upholding both judicial compliance and Art. 21 dignity."
+  },
+  {
+    "id": "cs-12",
+    "theme": "Bioethics & Clinical Trials",
+    "title": "Informed Consent Shortcuts in Rural Vaccine Trials",
+    "scenario": "You inspect a privately funded rural vaccine trial promising fast results for a neglected disease. Villagers received ₹2,000 stipends and signed English consent forms they cannot read, thinking they were receiving free routine government healthcare.",
+    "stakeholders": {
+      "primary": ["Rural Trial Participants", "Research Sponsor", "Ethics Oversight Officer"],
+      "secondary": ["ICMR / CDSCO", "Future Patients", "Local Doctors"],
+      "vulnerable": ["Illiterate and low-income villagers vulnerable to undue inducement"]
+    },
+    "ethicalDilemmas": [
+      "Speed of Medical Innovation vs Autonomous Informed Consent",
+      "Financial Inducement vs Free Voluntary Participation"
+    ],
+    "options": [
+      {
+        "title": "Option 1: Allow the trial to continue",
+        "description": "Rationalize shortcuts because the disease needs a cure.",
+        "merits": ["Earlier scientific readout"],
+        "demerits": ["Gross violation of Helsinki Declaration & ICMR ethics; invalidates global acceptance of data"],
+        "ethicalFramework": "Ends-Justify-Means Fallacy."
+      },
+      {
+        "title": "Option 2: Pause Enrollment & Mandate Vernacular Audio-Visual Consent (Recommended)",
+        "description": "Pause new recruitment, ensure independent medical monitoring of existing volunteers, replace forms with verified local-language AV consent explaining risks/placebo clearly, and audit sponsor compliance.",
+        "merits": ["Protects participant autonomy and preserves credible scientific integrity"],
+        "demerits": ["Delays study timeline and adds oversight cost"],
+        "ethicalFramework": "Belmont Report Principles (Autonomy, Beneficence, Justice)."
+      }
+    ],
+    "recommendedResolution": "Suspend flawed enrollment immediately, protect enrolled villagers medically, enforce vernacular audio-visual informed consent, and report breaches to the Ethics Committee and regulator."
+  },
+  {
+    "id": "cs-13",
+    "theme": "Corporate Ethics & Environment",
+    "title": "Greenwashing & Effluent Dumping by a Major Employer",
+    "scenario": "As State Pollution Control Board member-secretary, you uncover night-time untreated chemical discharge into a river by a factory employing 1,800 locals and advertising 'Zero Liquid Discharge' in national CSR campaigns. Local leaders warn shutdown will trigger unemployment protests.",
+    "stakeholders": {
+      "primary": ["Downstream Farmers & River Ecosystems", "1,800 Factory Workers", "Pollution Regulator"],
+      "secondary": ["Company Board & Consumers", "Municipal Water Utility"],
+      "vulnerable": ["Rural families drinking contaminated groundwater"]
+    },
+    "ethicalDilemmas": [
+      "Livelihood Anxiety vs Public Health & Environmental Law",
+      "Corporate Image vs Truthful Disclosure"
+    ],
+    "options": [
+      {
+        "title": "Option 1: Issue a quiet private warning",
+        "description": "Let the firm self-correct without public penalties.",
+        "merits": ["Avoids immediate worker agitation"],
+        "demerits": ["Continued toxic exposure; rewards deceptive greenwashing"],
+        "ethicalFramework": "Regulatory Capture — abdicates statutory duty."
+      },
+      {
+        "title": "Option 2: Polluter Pays Fine, Compliance Escrow & Worker Transition Plan (Recommended)",
+        "description": "Halt the polluting line immediately while permitting non-polluting operations if safe, impose exemplary Polluter Pays fines, publish lab data publicly, mandate third-party CEMS sensors, and hold management legally responsible for worker wages during remediation.",
+        "merits": ["Stops poisoning instantly while protecting innocent workers"],
+        "demerits": ["Strong corporate pushback and litigation"],
+        "ethicalFramework": "Sustainable Development & Polluter Pays Principle."
+      }
+    ],
+    "recommendedResolution": "Enforce Environmental Protection Act transparently, shut only toxic discharge pathways pending remediation, impose real penalties, publish monitoring data, and shield blameless workers from bearing corporate negligence."
+  },
+  {
+    "id": "cs-14",
+    "theme": "Probity & Social Welfare",
+    "title": "Ghost Beneficiaries vs Exclusion Errors in Welfare Audits",
+    "scenario": "A digital deduplication audit of old-age pensions flags 12,000 mismatched entries in a tribal block. Higher authorities demand cancelling all 12,000 payments immediately to show '₹5 Cr fiscal savings', though field officers warn half may be genuine elderly lacking updated biometrics.",
+    "stakeholders": {
+      "primary": ["Elderly Pensioners", "Block Development Officer", "State Finance Department"],
+      "secondary": ["Audit Agency", "Local Gram Panchayats"],
+      "vulnerable": ["Frail senior citizens whose pensions buy food and medicine"]
+    },
+    "ethicalDilemmas": [
+      "Stopping Leakage (Inclusion Error) vs Starving Genuine Beneficiaries (Exclusion Error)",
+      "Target-Chasing Metrics vs Compassionate Last-Mile Governance"
+    ],
+    "options": [
+      {
+        "title": "Option 1: Stop all 12,000 pensions overnight",
+        "description": "Celebrate savings immediately and ask victims to reapply.",
+        "merits": ["Instant clean audit headline"],
+        "demerits": ["Inflicts severe hardship on vulnerable elderly unable to travel to offices"],
+        "ethicalFramework": "Metric-Obsessed Cruelty — confuses efficiency with justice."
+      },
+      {
+        "title": "Option 2: Doorstep Social Audit Before Suspension (Recommended)",
+        "description": "Keep payments active briefly during a 30-day Panchayat-led doorstep verification drive, immediately halt only confirmed duplicates/deceased cases, and update offline credentials for genuine seniors.",
+        "merits": ["Eliminates real fraud with zero starvation/exclusion harm"],
+        "demerits": ["Takes one extra month of field verification"],
+        "ethicalFramework": "Antyodaya & Compassionate Accountability."
+      }
+    ],
+    "recommendedResolution": "Never equate an unverified algorithmic flag with fraud. Conduct Panchayat-based doorstep verification first, safeguard genuine elderly entitlements, and recover confirmed leakages lawfully."
+  },
+  {
+    "id": "cs-15",
+    "theme": "Emotional Intelligence & Youth Justice",
+    "title": "Juvenile Cyber-Extortion Case & Restorative Justice",
+    "scenario": "A brilliant 16-year-old from a struggling single-parent household is caught leaking classmates' private chats anonymously under peer pressure and financial stress. Parents demand harsh adult-like punishment to 'set an example'; the child's teacher pleads for compassion.",
+    "stakeholders": {
+      "primary": ["Affected Victim Classmates", "16-Year-Old Offender", "District Child Welfare/Juvenile Board"],
+      "secondary": ["School Administration", "Parents", "Cyber Cell"],
+      "vulnerable": ["Traumatized victims needing dignity & minor needing rehabilitation"]
+    },
+    "ethicalDilemmas": [
+      "Retributive Deterrence vs Rehabilitative Juvenile Justice",
+      "Empathy for Victims vs Second Chance for a Minor"
+    ],
+    "options": [
+      {
+        "title": "Option 1: Ignore the offence completely",
+        "description": "Delete records quietly to avoid spoiling the student's future.",
+        "merits": ["Prevents criminal stigma"],
+        "demerits": ["Denies justice to harmed victims; teaches impunity"],
+        "ethicalFramework": "Misplaced Pity — neglects accountability."
+      },
+      {
+        "title": "Option 2: Balanced Restorative Justice Under JJ Act (Recommended)",
+        "description": "Ensure immediate takedown and counselling for victims, apply Juvenile Justice Act principles (reform over retribution), mandate structured counselling, cyber-ethics restitution, digital literacy service, and parental support without sensationalizing identities.",
+        "merits": ["Heals victims, enforces accountability, and reforms a salvageable youth"],
+        "demerits": ["May initially dissatisfy voices seeking harsh spectacle"],
+        "ethicalFramework": "Restorative Justice & Emotional Intelligence."
+      }
+    ],
+    "recommendedResolution": "Protect victims' privacy and healing first, uphold non-stigmatizing accountability under the Juvenile Justice Act 2015, and prioritize reformative mentorship over punitive destruction."
+  }
+]
