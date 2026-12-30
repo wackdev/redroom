@@ -1,0 +1,1040 @@
+{
+  "id": "opt-sociology",
+  "code": "SOC",
+  "name": "Sociology",
+  "tagline": "Concise syllabus + Thinker rigor + Maximum GS-1, GS-4 & Essay synergy",
+  "totalMarks": 500,
+  "is_popular": true,
+  "strategy_notes": "Sociology offers one of UPSC's most concise, high-ROI syllabi with massive overlap across GS-1 Society, GS-2 Social Justice, GS-4 Ethics, and Essays. The difference between 230 and 300+ lies in seamlessly weaving Western thinkers (Paper 1) into Indian social realities and empirical studies (Paper 2), avoiding pure generalist GS prose.",
+  "gsOverlap": [
+    {
+      "paper": "GS-1",
+      "area": "Caste, Class, Kinship, Secularism, Communalism, Women's Issues, Urbanization & Globalization"
+    },
+    {
+      "paper": "GS-2",
+      "area": "Affirmative Action, Welfare Schemes, Civil Society, Grassroots Democracy & Social Movements"
+    },
+    {
+      "paper": "GS-4",
+      "area": "Social influence, alienation, ethics of power, work culture & empathy for vulnerable strata"
+    },
+    {
+      "paper": "Essay",
+      "area": "Patriarchy, modernity vs tradition, democracy, social trust, media & inequality"
+    }
+  ],
+  "booklist": [
+    {
+      "paper": "Paper 1",
+      "title": "Sociology: Themes and Perspectives",
+      "author": "Haralambos & Holborn (Selective)",
+      "purpose": "Core concepts, stratification, family, religion, work & politics"
+    },
+    {
+      "paper": "Paper 1",
+      "title": "Sociological Theory",
+      "author": "George Ritzer (Chapters on Marx, Durkheim, Weber, Parsons, Merton, Mead)",
+      "purpose": "High-clarity thinker mastery & critical evaluation"
+    },
+    {
+      "paper": "Paper 1 & 2",
+      "title": "NCERT Class XI & XII Sociology + IGNOU BA/MA",
+      "author": "NCERT / IGNOU (Free PDFs)",
+      "purpose": "Crisp foundational definitions, methods & Indian case studies"
+    },
+    {
+      "paper": "Paper 2",
+      "title": "Indian Society: Themes & Social Issues",
+      "author": "Nadeem Hasnain",
+      "purpose": "Caste, tribe, agrarian change, secularism & social movements"
+    },
+    {
+      "paper": "Paper 2",
+      "title": "Modernization of Indian Tradition",
+      "author": "Yogendra Singh",
+      "purpose": "Great/Little tradition, Sanskritization, Westernization & orthogenetic change"
+    },
+    {
+      "paper": "Paper 2",
+      "title": "Social Background of Indian Nationalism",
+      "author": "A.R. Desai",
+      "purpose": "Marxist critique of colonial rule, agrarian classes & nationalism"
+    }
+  ],
+  "topperTips": [
+    "Never write a pure GS answer in Sociology—anchor every argument in named thinkers, concepts, and empirical studies (e.g., *Merton's reference group*, *Béteille's Sripuram*, *Srinivas's Rampura*).",
+    "Interlink Paper 1 & Paper 2 aggressively (e.g., apply *Weber's Protestant Ethic* to Indian Jain/Marwari commerce or *Durkheim's anomie* to farmer/student suicides).",
+    "Include crisp contemporary data (NFHS-5, PLFS, NCRB, Census 2011, Oxfam/World Inequality Lab) to substantiate structural arguments.",
+    "Use neat 3-step diagrams (flowcharts, concentric spheres, comparative matrices) to break dense theoretical blocks.",
+    "Always balance **Structure** (Marx/Durkheim/Parsons) with **Agency/Critique** (Weber/Mead/Feminist/Subaltern) before concluding."
+  ],
+  "highYieldAreas": [
+    "Unit 4: Sociological Thinkers — Marx, Durkheim, Weber, Parsons, Merton, Mead (Paper 1)",
+    "Unit 5: Stratification & Mobility — Caste, Class, Gender, Functionalist vs Marxist (Paper 1)",
+    "Unit 10: Social Change — Modernization, Dependency, Education & Tech (Paper 1)",
+    "Section A: Perspectives (Ghurye, Srinivas, Desai) & Caste System Debates (Paper 2)",
+    "Section B: Agrarian Structure, Peasant Movements & Industrial/Urban Issues (Paper 2)",
+    "Section C: Women's/Dalit/Environmental Movements, Secularism & Caste/Patriarchy Challenges (Paper 2)"
+  ],
+  "syllabus": {
+    "paper1": [
+      {
+        "unitCode": "S1-1",
+        "title": "1. Sociology — The Discipline",
+        "weightage": "Medium",
+        "gsOverlap": "Essay / GS-1",
+        "subtopics": [
+          "Modernity & social changes in Europe (Enlightenment, French & Industrial Revolutions) and emergence of Sociology",
+          "Scope of the subject & comparison with other social sciences (Anthropology, History, Economics, Political Science, Psychology)",
+          "Sociology and common sense"
+        ]
+      },
+      {
+        "unitCode": "S1-2",
+        "title": "2. Sociology as Science",
+        "weightage": "Medium",
+        "gsOverlap": "GS-4 / Methodology",
+        "subtopics": [
+          "Science, scientific method & critique; Major theoretical strands of research methodology",
+          "Positivism & its critique (Comte, Durkheim vs Dilthey, Weber, Phenomenology, Ethnomethodology)",
+          "Fact, Value & Objectivity (Weber's value-neutrality); Non-positivist methodologies"
+        ]
+      },
+      {
+        "unitCode": "S1-3",
+        "title": "3. Research Methods & Analysis",
+        "weightage": "Medium",
+        "gsOverlap": "GS-3 / Governance",
+        "subtopics": [
+          "Qualitative & Quantitative methods; Triangulation",
+          "Techniques of data collection: Survey, Observation, Interview, Questionnaire, Case Study, Content Analysis",
+          "Variables, Sampling (Probability & Non-probability), Hypothesis, Reliability & Validity"
+        ]
+      },
+      {
+        "unitCode": "S1-4",
+        "title": "4. Sociological Thinkers",
+        "weightage": "High",
+        "gsOverlap": "GS-1 / GS-4 / Essay",
+        "subtopics": [
+          "Karl Marx: Historical materialism, Mode of production, Alienation, Class struggle",
+          "Émile Durkheim: Division of labour, Social fact, Suicide, Religion & society",
+          "Max Weber: Social action, Ideal types, Authority, Bureaucracy, Protestant ethic & spirit of capitalism",
+          "Talcott Parsons: Social system, Pattern variables, AGIL scheme",
+          "Robert K. Merton: Latent & manifest functions, Conformity & deviance (Strain Theory), Reference groups",
+          "G.H. Mead: Self and identity ('I', 'Me', Significant Others, Generalized Other)"
+        ]
+      },
+      {
+        "unitCode": "S1-5",
+        "title": "5. Stratification & Mobility",
+        "weightage": "High",
+        "gsOverlap": "GS-1 Society",
+        "subtopics": [
+          "Concepts: Equality, Inequality, Hierarchy, Exclusion, Poverty & Deprivation",
+          "Theories: Structural-Functionalist (Davis-Moore, Parsons), Marxist, Weberian (Class, Status, Party)",
+          "Dimensions: Class, Status groups, Gender, Ethnicity & Race",
+          "Social mobility: Open vs closed systems, Types, Sources & causes of mobility (Sorokin, Goldthorpe)"
+        ]
+      },
+      {
+        "unitCode": "S1-6",
+        "title": "6. Works & Economic Life",
+        "weightage": "Medium",
+        "gsOverlap": "GS-3 Economy",
+        "subtopics": [
+          "Social organization of work in different societies: Slave, Feudal, Industrial/Capitalist",
+          "Formal & Informal organization of work (Taylorism, Fordism, Post-Fordism, Gig economy)",
+          "Labour and society; Alienation & trade unions"
+        ]
+      },
+      {
+        "unitCode": "S1-7",
+        "title": "7. Politics & Society",
+        "weightage": "High",
+        "gsOverlap": "GS-2 Polity",
+        "subtopics": [
+          "Sociological theories of power: Pluralist (Dahl), Elite (Pareto, Mosca, C. Wright Mills), Marxist",
+          "Power elite, Bureaucracy, Pressure groups & Political parties",
+          "Nation, State, Citizenship, Democracy, Civil society, Ideology; Protest, Agitation, Social movements & Revolution"
+        ]
+      },
+      {
+        "unitCode": "S1-8",
+        "title": "8. Religion & Society",
+        "weightage": "High",
+        "gsOverlap": "GS-1 Secularism",
+        "subtopics": [
+          "Sociological theories of religion (Durkheim, Marx, Weber, Malinowski, Parsons)",
+          "Types of religious practices: Animism, Monism, Pluralism, Sects, Cults",
+          "Religion in modern society: Secularization, Religious revivalism, Fundamentalism"
+        ]
+      },
+      {
+        "unitCode": "S1-9",
+        "title": "9. Systems of Kinship",
+        "weightage": "Medium",
+        "gsOverlap": "GS-1 Society",
+        "subtopics": [
+          "Family, Household, Marriage; Types & forms of family; Lineage & Descent",
+          "Patriarchy and sexual division of labour; Contemporary trends (Live-in, single-parent, LGBTQ+, DINK)"
+        ]
+      },
+      {
+        "unitCode": "S1-10",
+        "title": "10. Social Change in Modern Society",
+        "weightage": "High",
+        "gsOverlap": "Essay / GS-1",
+        "subtopics": [
+          "Sociological theories of social change: Evolutionary, Functional, Conflict, Cyclical",
+          "Development & Dependency theories (Rostow vs Wallerstein/Frank)",
+          "Agents of social change; Education & social change; Science, Technology & social change"
+        ]
+      }
+    ],
+    "paper2": [
+      {
+        "unitCode": "S2-A1",
+        "title": "A.1 Perspectives on the Study of Indian Society",
+        "weightage": "High",
+        "gsOverlap": "GS-1 Society",
+        "subtopics": [
+          "Indology / Textual perspective: G.S. Ghurye",
+          "Structural-Functionalism: M.N. Srinivas",
+          "Marxist Sociology: A.R. Desai"
+        ]
+      },
+      {
+        "unitCode": "S2-A2",
+        "title": "A.2 Impact of Colonial Rule on Indian Society",
+        "weightage": "High",
+        "gsOverlap": "GS-1 Modern History",
+        "subtopics": [
+          "Social background of Indian nationalism",
+          "Modernization of Indian tradition (Yogendra Singh)",
+          "Protests & movements during colonial period; Social reforms"
+        ]
+      },
+      {
+        "unitCode": "S2-B1",
+        "title": "B.1 Rural & Agrarian Social Structure",
+        "weightage": "High",
+        "gsOverlap": "GS-1 / GS-3",
+        "subtopics": [
+          "Idea of Indian village & village studies (Metcalfe, Srinivas, Dube, Béteille)",
+          "Agrarian social structure & evolution of land tenure systems, Land reforms"
+        ]
+      },
+      {
+        "unitCode": "S2-B2",
+        "title": "B.2 Caste System",
+        "weightage": "High",
+        "gsOverlap": "GS-1 Society",
+        "subtopics": [
+          "Perspectives: G.S. Ghurye, M.N. Srinivas, Louis Dumont, André Béteille",
+          "Features of caste system; Untouchability — forms & perspectives (Ambedkar, Gandhi, Lohia)"
+        ]
+      },
+      {
+        "unitCode": "S2-B3",
+        "title": "B.3 Tribal Communities in India",
+        "weightage": "Medium",
+        "gsOverlap": "GS-2 Vulnerable",
+        "subtopics": [
+          "Definitional problems; Geographical spread; Colonial policies & tribes",
+          "Issues of integration & autonomy (Elwin vs Ghurye vs Nehru); Xaxa Committee"
+        ]
+      },
+      {
+        "unitCode": "S2-B4",
+        "title": "B.4 Social Classes in India",
+        "weightage": "Medium",
+        "gsOverlap": "GS-1 Society",
+        "subtopics": [
+          "Agrarian class structure in India (Daniel Thorner, Utsa Patnaik, Andre Béteille)",
+          "Industrial class structure & working-class formation",
+          "Middle classes in India (B.B. Misra, Leela Fernandes)"
+        ]
+      },
+      {
+        "unitCode": "S2-B5",
+        "title": "B.5–B.6 Kinship, Religion & Society in India",
+        "weightage": "High",
+        "gsOverlap": "GS-1 Society",
+        "subtopics": [
+          "Lineage & descent; Types of kinship systems (Irawati Karve: North/South/Central/East); Family & marriage; Household dimensions (A.M. Shah); Patriarchy & entitlements",
+          "Religious communities in India; Problems of religious minorities; Communalism & Secularism"
+        ]
+      },
+      {
+        "unitCode": "S2-C1",
+        "title": "C.1 Visions of Social Change in India",
+        "weightage": "Medium",
+        "gsOverlap": "GS-1 / GS-3",
+        "subtopics": [
+          "Idea of development planning & mixed economy",
+          "Constitution, law & social change",
+          "Education & social change in independent India"
+        ]
+      },
+      {
+        "unitCode": "S2-C2",
+        "title": "C.2 Rural & Agrarian Transformation",
+        "weightage": "High",
+        "gsOverlap": "GS-3 Agriculture",
+        "subtopics": [
+          "Programmes of rural development (CDP, Cooperatives, Poverty alleviation, MGNREGA)",
+          "Green Revolution & social change; Changing modes of production (Rudra, Patnaik); Problems of rural labour, bondage, migration & suicides"
+        ]
+      },
+      {
+        "unitCode": "S2-C3",
+        "title": "C.3 Industrialization & Urbanization in India",
+        "weightage": "Medium",
+        "gsOverlap": "GS-1 Urbanization",
+        "subtopics": [
+          "Evolution of modern industry; Growth of urban settlements; Working class structure, growth & mobilization",
+          "Informal sector, Child labour; Slums & deprivation in urban areas"
+        ]
+      },
+      {
+        "unitCode": "S2-C4",
+        "title": "C.4 Politics & Society in India",
+        "weightage": "High",
+        "gsOverlap": "GS-2 Polity",
+        "subtopics": [
+          "Nation, democracy & citizenship; Political parties, pressure groups, social & political elite",
+          "Regionalism & decentralization of power; Secularization & communal politics"
+        ]
+      },
+      {
+        "unitCode": "S2-C5",
+        "title": "C.5 Social Movements in Modern India",
+        "weightage": "High",
+        "gsOverlap": "GS-1 / GS-2",
+        "subtopics": [
+          "Peasants & farmers movements; Women's movement; Backward classes & Dalit movement",
+          "Environmental movements (Chipko, NBA, Silent Valley); Ethnicity & identity movements"
+        ]
+      },
+      {
+        "unitCode": "S2-C6",
+        "title": "C.6–C.7 Population Dynamics & Challenges of Social Transformation",
+        "weightage": "High",
+        "gsOverlap": "GS-1 / GS-2 / GS-3",
+        "subtopics": [
+          "Population size, growth, composition & distribution; Age-sex ratio, rural-urban migration; Population policy & family welfare",
+          "Crisis of development: Displacement, Environmental problems & sustainability; Poverty, deprivation & inequalities",
+          "Violence against women; Caste conflicts; Ethnic conflicts, communalism & religious revivalism; Illiteracy & disparities in education"
+        ]
+      }
+    ]
+  },
+  "thinkers": [
+    {
+      "name": "Karl Marx",
+      "school": "Conflict / Historical Materialism",
+      "keyConcept": "Base–Superstructure, 4-fold Alienation, Class-in-itself vs Class-for-itself",
+      "classicWork": "Das Kapital (1867); Communist Manifesto"
+    },
+    {
+      "name": "Émile Durkheim",
+      "school": "Positivism / Functionalism",
+      "keyConcept": "Social Facts, Mechanical vs Organic Solidarity, 4 Suicides, Anomie, Sacred–Profane",
+      "classicWork": "The Division of Labour (1893); Suicide (1897)"
+    },
+    {
+      "name": "Max Weber",
+      "school": "Interpretive / Verstehen",
+      "keyConcept": "Social Action (4 types), Ideal Type, Bureaucracy, 3 Authorities, Protestant Ethic",
+      "classicWork": "The Protestant Ethic (1905); Economy & Society"
+    },
+    {
+      "name": "Talcott Parsons",
+      "school": "Structural-Functionalism",
+      "keyConcept": "AGIL Functional Prerequisites, Pattern Variables, Social System",
+      "classicWork": "The Social System (1951)"
+    },
+    {
+      "name": "Robert K. Merton",
+      "school": "Neo-Functionalism",
+      "keyConcept": "Manifest vs Latent Functions, Strain Theory (5 adaptations), Reference Groups, Middle-Range Theory",
+      "classicWork": "Social Theory & Social Structure (1949)"
+    },
+    {
+      "name": "G.H. Mead",
+      "school": "Symbolic Interactionism",
+      "keyConcept": "'I' and 'Me', Play/Game Stages, Generalized Other, Looking-glass Dialogue",
+      "classicWork": "Mind, Self and Society (1934)"
+    },
+    {
+      "name": "C. Wright Mills",
+      "school": "Conflict / Elite Theory",
+      "keyConcept": "Sociological Imagination, Power Elite (Military–Corporate–Political)",
+      "classicWork": "The Power Elite (1956)"
+    },
+    {
+      "name": "Ralf Dahrendorf",
+      "school": "Conflict Theory",
+      "keyConcept": "Imperatively Coordinated Associations & Authority Conflict",
+      "classicWork": "Class & Class Conflict in Industrial Society (1959)"
+    },
+    {
+      "name": "G.S. Ghurye",
+      "school": "Indological Perspective",
+      "keyConcept": "6 Features of Caste, Tribes as 'Backward Hindus', Race & Caste",
+      "classicWork": "Caste and Race in India (1932)"
+    },
+    {
+      "name": "M.N. Srinivas",
+      "school": "Structural-Functionalism (India)",
+      "keyConcept": "Sanskritization, Westernization, Dominant Caste, Book-view vs Field-view",
+      "classicWork": "The Remembered Village (1976)"
+    },
+    {
+      "name": "A.R. Desai",
+      "school": "Marxist Perspective (India)",
+      "keyConcept": "Colonial Transformation, Agrarian Classes, Peasant Struggles",
+      "classicWork": "Social Background of Indian Nationalism (1948)"
+    },
+    {
+      "name": "Yogendra Singh",
+      "school": "Integrated / Modernization",
+      "keyConcept": "Orthogenetic vs Heterogenetic Change in Indian Tradition",
+      "classicWork": "Modernization of Indian Tradition (1973)"
+    },
+    {
+      "name": "André Béteille",
+      "school": "Weberian / Empirical (India)",
+      "keyConcept": "Disjuncture of Caste, Class & Power (Sripuram); Inequality",
+      "classicWork": "Caste, Class, and Power (1965)"
+    },
+    {
+      "name": "Irawati Karve",
+      "school": "Indian Kinship Studies",
+      "keyConcept": "4 Kinship Zones (North, South, Central, East) & Lineage Mapping",
+      "classicWork": "Kinship Organization in India (1953)"
+    },
+    {
+      "name": "Dipankar Gupta",
+      "school": "Contemporary Indian Sociology",
+      "keyConcept": "Discrete Castes, Multiple Hierarchies, Mistaken Modernity, Rurban India",
+      "classicWork": "Interrogating Caste (2000)"
+    },
+    {
+      "name": "A.M. Shah",
+      "school": "Household & Family Studies",
+      "keyConcept": "Joint-family myth vs Cyclical household developmental process",
+      "classicWork": "The Household Dimension of the Family in India (1973)"
+    },
+    {
+      "name": "T.K. Oommen",
+      "school": "Social Movements & Nation",
+      "keyConcept": "Charisma, Stability & Change; Typology of Protest Movements",
+      "classicWork": "Protest and Change (1990)"
+    },
+    {
+      "name": "Veena Das",
+      "school": "Violence, Gender & Suffering",
+      "keyConcept": "Everyday violence, Partition trauma, Social suffering & State margins",
+      "classicWork": "Life and Words (2007)"
+    }
+  ],
+  "pyqs": [
+    {
+      "id": "soc-p1-1",
+      "paper": 1,
+      "year": 2024,
+      "unitCode": "S1-4",
+      "unitTitle": "Sociological Thinkers",
+      "marks": 20,
+      "question": "Compare Karl Marx's theory of alienation with Émile Durkheim's concept of anomie. How do both illuminate modern gig-economy and urban work?",
+      "thinkersOrCaseStudies": [
+        "Karl Marx (*1844 Manuscripts*)",
+        "Émile Durkheim (*Division of Labour*, *Suicide*)",
+        "George Ritzer (McDonaldization)"
+      ],
+      "diagramHint": "Draw a 2-column contrast matrix: Marx (Powerlessness/Capitalism/4-fold separation) vs Durkheim (Normlessness/Rapid change/Weak regulation).",
+      "framework": {
+        "introduction": "Locate both concepts as classic diagnoses of modern industrial malaise arising alongside capitalism and rapid division of labour.",
+        "dimensions": [
+          "Marx's Alienation: Structural separation under private ownership—from (1) product, (2) labour process, (3) species-being, (4) fellow workers.",
+          "Durkheim's Anomie: Moral normlessness when rapid economic expansion outpaces social regulation (abnormal division of labour).",
+          "Contemporary Gig/Urban Application: Algorithmic app workers face *alienation* (zero control over pay/code) + *anomie* (isolated, deregulated work, fragile solidarity)."
+        ],
+        "conclusion": "Conclude that resolving modern work malaise needs both *equitable ownership/voice* (Marx) and *protective norms/solidarity* (Durkheim)."
+      },
+      "fullModelAnswer": "Both **Karl Marx's alienation** and **Émile Durkheim's anomie** diagnose the human cost of modern industrial transition—yet locate its root causes differently.\n\n**Karl Marx — Alienation (*1844 Manuscripts*):**\nUnder capitalist private property, labour becomes a commodity stripped of creative control. Workers suffer **four-fold alienation**: from the **product** (appropriated by capital), the **process** (repetitive, externally dictated tasks), **species-being** (human creative essence), and **fellow workers** (pitted into competition).\n\n**Émile Durkheim — Anomie (*Division of Labour*, 1893; *Suicide*, 1897):**\nRather than capitalism itself, Durkheim blames **normlessness** when rapid industrial or economic shifts outpace shared moral regulation—creating infinite unguided desires, isolation, and abnormal *anomic division of labour*.\n\n**Key Contrast:**\n• *Root:* Economic exploitation (Marx) vs. weak moral/normative integration (Durkheim).\n• *Remedy:* Abolishing private ownership of production via proletarian revolution (Marx) vs. building moral **occupational guilds**, education, and civic solidarity (Durkheim).\n\n**Relevance to Gig Economy & Urban Work:** Delivery riders and IT freelancers experience **Marxian alienation**—governed by opaque algorithms with zero say over rates or deactivation—alongside **Durkheimian anomie**, working atomized without unions, stable routines, or safety nets.\n\n**Conclusion:** Humane 21st-century labour policy requires merging fair worker agency (Marx) with robust portable security and solidarity (Durkheim)."
+    },
+    {
+      "id": "soc-p1-2",
+      "paper": 1,
+      "year": 2023,
+      "unitCode": "S1-4",
+      "unitTitle": "Sociological Thinkers",
+      "marks": 15,
+      "question": "Critically evaluate Max Weber's thesis in 'The Protestant Ethic and the Spirit of Capitalism'. Does it apply to Indian entrepreneurial communities?",
+      "thinkersOrCaseStudies": [
+        "Max Weber (1905)",
+        "R.H. Tawney, Kurt Samuelsson (critics)",
+        "Milton Singer (Madras industrialists), Robert Bellah (Tokugawa Japan)"
+      ],
+      "diagramHint": "Flowchart: Calvinist Predestination → Salvation Anxiety → This-Worldly Asceticism & Calling → Reinvestment → Spirit of Capitalism.",
+      "framework": {
+        "introduction": "Frame Weber's thesis as an anti-economic-determinist dialogue with Marx's 'ghost'—showing ideas/religious ethics can catalyze economic systems.",
+        "dimensions": [
+          "Core Mechanism: Calvinist doctrine of *predestination* created salvation anxiety; hard work in a *'calling'* plus frugal *this-worldly asceticism* fueled capital accumulation.",
+          "Key Critiques: R.H. Tawney (capitalism preceded Calvinism — Catholic Venice/Florence), Kurt Samuelsson (correlation overstated), ignored colonialism/trade.",
+          "Indian Context: Weber claimed Hindu *karma/other-worldliness* hindered capitalism; refuted by **Milton Singer** (Madras industrialists), **Morris D. Morris**, **Jains/Parsis/Marwaris/Chettiars** displaying thrift, trust & business ethics."
+        ],
+        "conclusion": "Conclude that cultural values shape *how* enterprise organizes, but institutional/material conditions jointly drive capitalist growth."
+      },
+      "fullModelAnswer": "In ***The Protestant Ethic and the Spirit of Capitalism (1905)***, **Max Weber** challenged pure Marxist materialism by demonstrating how religious *ideas* fostered modern rational capitalism.\n\n**Core Thesis:** Calvinist **predestination** generated deep psychological *salvation anxiety*. Believers looked for worldly signs of grace by treating honest labour as a sacred **'calling'** while rejecting luxury (**this-worldly asceticism**). Earning rationally without wasteful consumption inevitably yielded reinvested capital—birthing modern capitalism.\n\n**Major Critiques:**\n• **Historical Timing (*R.H. Tawney*):** Mercantile capitalism flourished earlier in *Catholic* Venice and Florence—suggesting religion adapted to capitalism, not solely vice versa.\n• **Missing Material Factors:** Underplayed overseas colonialism, enclosure movements, science, and trade institutions (*Kurt Samuelsson*).\n\n**Application to India:** Weber argued Hindu *dharma, karma, and caste* promoted *other-worldly* fatalism hindering indigenous capitalism. However, empirical scholars proved him wrong: **Milton Singer** (Madras industrialists) showed entrepreneurs compartmentalize traditional ritual and modern factory rationality; historically **Parsis, Marwaris, Jains, Sindhis, and Nattukottai Chettiars** practised frugal *asceticism*, credit trust (*hundi*), and vigorous capital reinvestment.\n\n**Conclusion:** Weber brilliantly illuminated elective affinities between culture and economics, yet Indian and East Asian (*Robert Bellah*) trajectories confirm no single religion monopolizes enterprise."
+    },
+    {
+      "id": "soc-p1-3",
+      "paper": 1,
+      "year": 2024,
+      "unitCode": "S1-4",
+      "unitTitle": "Sociological Thinkers",
+      "marks": 15,
+      "question": "Explain Robert K. Merton's Strain Theory of deviance and evaluate its usefulness in understanding modern youth aspiration, corruption, and digital scams.",
+      "thinkersOrCaseStudies": [
+        "Robert K. Merton (*Social Structure and Anomie*, 1938)",
+        "Cloward & Ohlin (differential opportunity)",
+        "Albert Cohen"
+      ],
+      "diagramHint": "Draw Merton's classic 5-row typology table: Mode (Conformity, Innovation, Ritualism, Retreatism, Rebellion) × Cultural Goals (+/–) × Institutional Means (+/–).",
+      "framework": {
+        "introduction": "Define Merton's reworking of Durkheimian *anomie* as structural strain between culturally glorified success goals and unequal institutionalized means.",
+        "dimensions": [
+          "5 Modes of Adaptation: Conformity (+/+), Innovation (+/–), Ritualism (–/+), Retreatism (–/–), Rebellion (±/±).",
+          "Contemporary Fit: *Innovation* explains white-collar fraud, exam leaks & cyber scams; *Ritualism* explains red-tape bureaucrats; *Retreatism* explains substance abuse; *Rebellion* explains radical movements.",
+          "Critique: Assumes uniform goals; misses subcultural norms (Cloward & Ohlin) & elite crimes of greed."
+        ],
+        "conclusion": "Conclude that reducing structural inequality—not mere policing—shrinks deviance."
+      },
+      "fullModelAnswer": "Refining Durkheim's concept of anomie, **Robert K. Merton** argued deviance is not merely biological failure—it is a **structural response** when society strongly glorifies universal success goals (*wealth, prestige*) while blocking legitimate means (*quality schooling, capital, networks*) for many.\n\n**Merton's 5 Modes of Adaptation:**\n1. **Conformity (+Goals / +Means):** Pursuing success via lawful education and jobs.\n2. **Innovation (+Goals / –Means):** Embracing success via illegitimate shortcuts—theft, bribery, insider trading.\n3. **Ritualism (–Goals / +Means):** Abandoning high ambition yet mechanically obeying rules (defensive clerk).\n4. **Retreatism (–Goals / –Means):** Dropping out entirely (substance addiction, vagrancy).\n5. **Rebellion (±Goals / ±Means):** Rejecting existing order to forge a new society (revolutionaries).\n\n**Contemporary Illustrations:** Hyper-visible consumerism on social media magnifies *relative deprivation*. This drives **innovative deviance** such as online cyber-phishing gangs, paper-leak mafias, and Ponzi apps—while intense exam burnout pushes some youth toward *retreatism*.\n\n**Critique:** Merton assumes everyone chases one single goal and struggles to explain *crimes of the powerful* (billionaire corporate fraud where means aren't blocked) or *subcultural peer gangs* (*Cloward & Ohlin*).\n\n**Conclusion:** Broadening equitable educational and employment pathways addresses deviance at its structural root."
+    },
+    {
+      "id": "soc-p1-4",
+      "paper": 1,
+      "year": 2022,
+      "unitCode": "S1-5",
+      "unitTitle": "Stratification & Mobility",
+      "marks": 15,
+      "question": "Critically examine the Davis–Moore Functionalist Theory of social stratification and contrast it with Melvin Tumin's critique.",
+      "thinkersOrCaseStudies": [
+        "Kingsley Davis & Wilbert E. Moore (1945)",
+        "Melvin Tumin (1953)",
+        "Karl Marx & Max Weber"
+      ],
+      "diagramHint": "Contrast arrow: Davis–Moore (Functional Necessity → Unequal Rewards → Merit Motivation) vs Tumin (Power Inheritance → Artificial Scarcity → Wasted Talent).",
+      "framework": {
+        "introduction": "State Davis & Moore's (1945) claim that universal stratification is functionally necessary to fill society's most important roles with the most capable individuals.",
+        "dimensions": [
+          "Davis–Moore Logic: Functional importance + Scarcity of trained talent require unequal prestige/income rewards.",
+          "Melvin Tumin's (1953) 8-point Critique: Hard to objectively measure 'functional importance' (sanitation worker vs celebrity), ignores power/inheritance distorting equal opportunity, stratification breeds hostility & wastes untapped talent.",
+          "Indian Angle: Caste-based ascribed inequality directly refutes pure meritocratic reward claims."
+        ],
+        "conclusion": "Synthesize that modest incentive differentials motivate effort—yet entrenched structural inequality harms collective efficiency."
+      },
+      "fullModelAnswer": "In *Some Principles of Stratification (1945)*, **Kingsley Davis and Wilbert E. Moore** presented the landmark functionalist defence of inequality.\n\n**Core Thesis:** Every society must place capable people into vital positions and motivate them to perform diligently. Roles combining high **functional importance** with **scarcity of talent/training** (e.g., surgeons, engineers) require higher prestige, income, and leisure—making stratification *universal and functionally indispensable*.\n\n**Melvin Tumin's (1953) Critique:**\n1. **Subjective 'Importance':** Who decides a speculative banker is functionally more vital than a nurse, teacher, or sanitation worker?\n2. **Myth of Equal Opportunity:** Existing privilege restricts training access—creating *artificial scarcity* rather than true merit discovery.\n3. **Dysfunctions Ignored:** Extreme inequality breeds resentment, alienation, and **wasted human potential** among marginalized groups.\n4. **Power & Ideology:** Rewards often reflect inherited property, lobbying power, and caste/gender privilege—not utility.\n\n**Indian Context:** Ascribed inequalities of caste and patriarchy historically blocked millions from training altogether—flatly contradicting functionalist meritocracy.\n\n**Conclusion:** While fair, transparent incentives reward effort, societies thrive best when **strong public education and social mobility** prevent advantage from hardening into hereditary privilege."
+    },
+    {
+      "id": "soc-p1-5",
+      "paper": 1,
+      "year": 2023,
+      "unitCode": "S1-7",
+      "unitTitle": "Politics & Society",
+      "marks": 10,
+      "question": "Compare the Elite and Pluralist theories of power in modern democracies, referring to C. Wright Mills and Robert Dahl.",
+      "thinkersOrCaseStudies": [
+        "Pareto, Mosca, C. Wright Mills (*The Power Elite*, 1956)",
+        "Robert Dahl (*Who Governs?*, 1961)"
+      ],
+      "diagramHint": "Draw Mills' interlocking triad (Corporate ↔ Military ↔ Political Executive) beside Dahl's overlapping interest-group circles (Polyarchy).",
+      "framework": {
+        "introduction": "Frame the core question: Who truly rules representative democracies—a cohesive ruling minority or competing interest coalitions?",
+        "dimensions": [
+          "Elite Theory (Mills): Concentrated command across **interlocking corporate, military & political elites** via shared schooling, revolving doors & media influence.",
+          "Pluralist Theory (Dahl): *Polyarchy*—dispersed power shared across shifting coalitions of unions, business lobbies, NGOs & voters; no single group wins on every issue.",
+          "Synthesis / Indian Reality: Formal electoral pluralism coexists with rising corporate-media lobbying & dynastic politics."
+        ],
+        "conclusion": "Conclude that vigilant civil society, independent institutions, and campaign transparency keep democracy pluralist."
+      },
+      "fullModelAnswer": "Does universal suffrage guarantee genuinely diffused power? **Elite** and **Pluralist** theorists offer sharply contrasting answers.\n\n**Elite Theory (*C. Wright Mills*, *The Power Elite*, 1956):** Building on Pareto and Mosca, Mills argued key American decisions concentrate inside an interlocking triad of **corporate executives, top military commanders, and political leaders**. Shared elite schools, social clubs, and *revolving-door* careers forge cohesive class consciousness—reducing citizens largely to manipulated consumers of mass media.\n\n**Pluralist Theory (*Robert Dahl*, *Who Governs?*, 1961):** Studying New Haven, Dahl countered that modern democracies function as **polyarchies**—no single elite dominates *all* issues. Power is fragmented across competing interest groups (unions, business, environmental NGOs, courts, voters), and electoral competition compels governments to bargain across shifting coalitions.\n\n**Contemporary Assessment:** Critics note Pluralists ignore *agenda-setting* (**Steven Lukes' 3rd dimension of power**)—where corporate media prevents radical issues from even reaching debate. In India, vibrant competitive elections and farmer/civil-society mobilizations illustrate *pluralism*, while opaque corporate funding and dynastic networks reflect *elite concentration*.\n\n**Conclusion:** Robust free press, RTI, and transparent campaign finance are vital to tilt democracies decisively toward pluralism."
+    },
+    {
+      "id": "soc-p1-6",
+      "paper": 1,
+      "year": 2024,
+      "unitCode": "S1-8",
+      "unitTitle": "Religion & Society",
+      "marks": 15,
+      "question": "Has modernity led inevitably to secularization, or are we witnessing global religious revivalism? Discuss using sociological theories.",
+      "thinkersOrCaseStudies": [
+        "Bryan Wilson, Steve Bruce (Secularization)",
+        "Peter Berger (Desecularization)",
+        "José Casanova (Public Religions)"
+      ],
+      "diagramHint": "Draw a pendulum showing: Classical Secularization (Decline) ↔ Revivalism / Desecularization (Identity, Security, Digital Faith).",
+      "framework": {
+        "introduction": "Define *secularization* (Bryan Wilson: declining social significance of religious institutions, beliefs, and practices) as a classic assumption of Enlightenment modernization.",
+        "dimensions": [
+          "Evidence of Secularization: Western Europe falling church attendance, differentiation of state/law/science/education.",
+          "Revivalism & 'Desecularization' (Peter Berger): Global resurgence of political Islam, evangelical movements, neo-spiritual cults & identity politics in US, Asia, West Asia.",
+          "Why Revival Occurs: Existential insecurity & anomie under rapid globalization, community belonging, digital televangelism & welfare delivery by faith groups."
+        ],
+        "conclusion": "Invoke **José Casanova's** distinction: religion may lose *state monopoly* yet persist powerfully inside *civil society*."
+      },
+      "fullModelAnswer": "Classical theorists from Comte and Weber to **Bryan Wilson** predicted that science, urbanization, and rational bureaucracy would inevitably shrink religion into private irrelevance (**the Secularization Thesis**).\n\n**Partial Validation:** Across much of Western Europe, formal church attendance has fallen sharply, while law, education, and medicine operate largely independently of priestly authority.\n\n**The Resurgence (*Desecularization* — Peter Berger):** By the late 20th century, Berger recanted his earlier prediction, describing the world as *'as furiously religious as it ever was.'* Evidence spans the rise of Pentecostalism in Latin America, evangelical politics in the US, Islamist movements, Buddhist nationalism, and burgeoning urban **neo-spiritual cults** and wellness movements across India.\n\n**Sociological Drivers of Revival:**\n• **Anomie & Existential Anxiety:** Rapid globalization, migration, and market volatility drive seekers toward stable moral anchors and tight community (*Durkheim*).\n• **Identity & Mobilization:** Faith offers potent symbolic solidarity against perceived Westernization or marginalization.\n• **Digital Amplification:** Televangelism, YouTube gurus, and social media extend charisma globally.\n\n**Conclusion:** As **José Casanova** clarified, secularization means *institutional differentiation*—not religion's disappearance. Modernity transforms faith's **form**, shifting it from coercive monopoly toward vibrant, voluntary civil-society identity."
+    },
+    {
+      "id": "soc-p2-1",
+      "paper": 2,
+      "year": 2024,
+      "unitCode": "S2-A1",
+      "unitTitle": "Perspectives on Indian Society",
+      "marks": 20,
+      "question": "Compare the Indological (G.S. Ghurye), Structural-Functionalist (M.N. Srinivas), and Marxist (A.R. Desai) perspectives on understanding Indian society.",
+      "thinkersOrCaseStudies": [
+        "G.S. Ghurye (*Caste & Race in India*)",
+        "M.N. Srinivas (*Rampura*, *Coorgs*)",
+        "A.R. Desai (*Social Background of Indian Nationalism*)"
+      ],
+      "diagramHint": "3-column comparison grid: Source/Method (Texts vs Field vs Historical Materialism) | Core Unit (Culture vs Caste/Village vs Class/State) | Strengths & Gaps.",
+      "framework": {
+        "introduction": "Frame the three perspectives as complementary lenses capturing India's civilizational texts, lived village dynamics, and material class struggles.",
+        "dimensions": [
+          "Indological (Ghurye): 'Book-view' drawing on Sanskrit texts & classical continuity; identified 6 features of caste & saw tribes as 'Backward Hindus'; criticized for elite textual bias.",
+          "Structural-Functional (Srinivas): 'Field-view' empirical immersion; *Sanskritization, Westernization, Dominant Caste*; praised for nuance, critiqued for underplaying class conflict & revolution.",
+          "Marxist (A.R. Desai): Historical materialism; colonial revenue/land changes reshaped caste into classes, exposed bourgeois limits of nationalism & agrarian unrest; critiqued for economic reductionism."
+        ],
+        "conclusion": "Recommend a **pluralistic methodological synthesis** (as modeled by Yogendra Singh & André Béteille)."
+      },
+      "fullModelAnswer": "Understanding India's layered civilization requires distinct theoretical lenses—most famously pioneered by **G.S. Ghurye**, **M.N. Srinivas**, and **A.R. Desai**.\n\n**1. Indological Perspective (G.S. Ghurye):** Relying on classical Sanskrit texts, art, and historical documents (*'book-view'*), Ghurye traced civilizational continuity—codifying **six core features of caste** (segmental division, hierarchy, commensality, civil/religious disabilities, occupational restriction, endogamy) and characterizing tribes as **'Backward Hindus'**. *Limit:* Over-represents Brahminical ideal norms over subaltern lived realities.\n\n**2. Structural-Functionalist Perspective (M.N. Srinivas):** Championing the empirical **'field-view'**, Srinivas studied everyday village dynamics (*Rampura*, *Coorgs*), gifting concepts like **Sanskritization**, **Westernization**, and **Dominant Caste**. *Limit:* Tends to spotlight consensus and upward emulation while softening sharper class violence and revolutionary protest.\n\n**3. Marxist Perspective (A.R. Desai):** Using historical materialism in ***Social Background of Indian Nationalism (1948)***, Desai analyzed how British land tenures, railways, and taxation dismantled self-sufficient villages, creating **new agrarian classes** and capitalist-bourgeois contradictions that shaped both nationalism and post-1947 state planning. *Limit:* Sometimes flattens autonomous cultural, religious, and caste emotions into pure economics.\n\n**Conclusion:** No single lens exhausts India's complexity; as **Yogendra Singh** demonstrated, blending *textual depth, field ethnography, and political-economy critique* yields the truest sociology of India."
+    },
+    {
+      "id": "soc-p2-2",
+      "paper": 2,
+      "year": 2023,
+      "unitCode": "S2-A2",
+      "unitTitle": "Modernization of Indian Tradition",
+      "marks": 15,
+      "question": "Evaluate Yogendra Singh's framework for the 'Modernization of Indian Tradition' with reference to orthogenetic and heterogenetic changes.",
+      "thinkersOrCaseStudies": [
+        "Yogendra Singh (*Modernization of Indian Tradition*, 1973)",
+        "McKim Marriott, Milton Singer"
+      ],
+      "diagramHint": "Draw Singh's 2×2 table: Cultural Structure / Social Structure × Orthogenetic (Primary) vs Heterogenetic (Secondary) sources.",
+      "framework": {
+        "introduction": "Locate Yogendra Singh's classic (1973) as overcoming binary myths that tradition and modernity are mutually exclusive.",
+        "dimensions": [
+          "Integrated Paradigm: Separates *Cultural Structure* (Little & Great Traditions) from *Social Structure* (Micro: caste/family vs Macro: bureaucracy/state).",
+          "Orthogenetic (Internal) vs Heterogenetic (External): Internal reforms (Buddhism, Bhakti, Sanskritization) vs external shocks (Islam, British colonialism, Westernization, Industrialization).",
+          "Key Outcome: Selective synthesis—*modernization of tradition* (e.g., caste associations in democratic politics, digital rituals), not blind Western copying."
+        ],
+        "conclusion": "Affirm Singh's continuing explanatory power amid digital globalization and rising cultural assertion."
+      },
+      "fullModelAnswer": "Challenging linear Western modernization theories that predicted tradition must vanish, **Yogendra Singh** (*Modernization of Indian Tradition*, 1973) proposed an **integrated historical paradigm** distinguishing *cultural* from *social* structures across internal (*orthogenetic*) and external (*heterogenetic*) forces.\n\n**Analytical Matrix:**\n1. **Orthogenetic (Internal) Changes:**\n   • *Cultural:* Buddhism, Jainism, Bhakti movements, and **Sanskritization** emerging inside indigenous Great/Little traditions.\n   • *Social:* Gradual shifts in local dominant castes or guild patterns.\n2. **Heterogenetic (External) Changes:**\n   • *Cultural:* Arrival of Islamic syncretism and later Western **rationalism, humanism & legal equality**.\n   • *Social:* British railways, bureaucracy, modern universities, and capitalist industry spawning **new urban middle classes** and constitutional institutions.\n\n**Why Indian Modernity Is Unique:** Rather than wiping out tradition, India exhibits **adaptive continuity**—matrimonial apps modernizing endogamy, WhatsApp uniting caste associations, and democratic parties mobilizing traditional communities. Traditional structures modernise even as modern institutions absorb cultural colour.\n\n**Conclusion:** Singh's framework remains indispensable to read contemporary India—not as a battle between 'backward tradition' and 'Western modernity,' but as a dynamic, resilient **indianization of modernity**."
+    },
+    {
+      "id": "soc-p2-3",
+      "paper": 2,
+      "year": 2024,
+      "unitCode": "S2-B2",
+      "unitTitle": "Caste System & Untouchability",
+      "marks": 15,
+      "question": "Compare the perspectives of Mahatma Gandhi and Dr. B.R. Ambedkar on caste and untouchability, and assess their relevance to contemporary India.",
+      "thinkersOrCaseStudies": [
+        "B.R. Ambedkar (*Annihilation of Caste*, 1936)",
+        "M.K. Gandhi (*Harijan*, Poona Pact 1932)",
+        "Dipankar Gupta, Gopal Guru"
+      ],
+      "diagramHint": "Contrast matrix: Approach (Reform from within vs Annihilation of Shastras) | Political Strategy (Moral persuasion vs Constitutional rights & reservations).",
+      "framework": {
+        "introduction": "Note both leaders fought fiercely against untouchability yet disagreed fundamentally over whether *varna/caste* could be redeemed.",
+        "dimensions": [
+          "Gandhi: Distinguished *varna* (functional harmony without superiority) from *caste/untouchability* (sin/distortion); advocated moral heart-change (*Harijan Sevak Sangh*, temple entry, constructive work).",
+          "Ambedkar: Argued untouchability is *intrinsic* to graded inequality in *varna/caste*; called for **Annihilation of Caste**, inter-dining/inter-marriage, rejection of hierarchical scriptures, constitutional rights (Arts. 15–17), separate political voice & state socialism.",
+          "Contemporary Relevance: Persisting endogamy, manual scavenging & atrocities demand Ambedkar's structural/legal vigilance paired with Gandhian grassroots social harmony."
+        ],
+        "conclusion": "Conclude that India's Constitution synthesizes legal emancipation with ethical fraternity."
+      },
+      "fullModelAnswer": "Both **Mahatma Gandhi** and **Dr. B.R. Ambedkar** viewed untouchability as a grave moral stain—yet championed fundamentally divergent remedies.\n\n**Mahatma Gandhi (Moral Reform from Within):** Gandhi separated the *varna* ideal (hereditary occupational cooperation without hierarchy) from corrupt *caste* practices and untouchability, which he denounced as a *'sin against Hinduism.'* He relied on **moral persuasion**, upper-caste repentance, temple-entry satyagrahas, and dignified labour via the *Harijan Sevak Sangh*—fearing radical rupture would fracture anti-colonial unity.\n\n**Dr. B.R. Ambedkar (Structural Annihilation):** In ***Annihilation of Caste (1936)***, Ambedkar argued caste is not a division of labour, but a **division of labourers** anchored in *graded inequality*. Untouchability could never vanish while *varna* survived. He demanded smashing endogamy (**inter-caste marriage**), questioning sacred authority, securing **legal rights, political safeguards, education, and economic independence** (*'Educate, Agitate, Organize'*).\n\n**Contemporary Relevance:** While constitutional protections (**Arts. 14, 15, 16, 17**), SC/ST PoA Act, and reservations express Ambedkarite institutionalism, persisting endogamy, caste violence, and hazardous manual scavenging show formal law alone is insufficient—requiring deep moral introspection and grassroots fraternity.\n\n**Conclusion:** Moving India from *political democracy* to Ambedkar's **social democracy** needs both fearless rights enforcement and genuine everyday empathy."
+    },
+    {
+      "id": "soc-p2-4",
+      "paper": 2,
+      "year": 2023,
+      "unitCode": "S2-B5",
+      "unitTitle": "Kinship & Family in India",
+      "marks": 10,
+      "question": "Has industrialization led to the breakdown of the Indian joint family, or merely transformed its form and functions? Discuss citing A.M. Shah and I.P. Desai.",
+      "thinkersOrCaseStudies": [
+        "A.M. Shah (*Household Dimension*, 1973)",
+        "I.P. Desai (*Some Aspects of Family in Mahuva*)",
+        "Milton Singer, Pauline Kolenda"
+      ],
+      "diagramHint": "Cycle diagram: Joint Household → Partition (Migration/Jobs) → Nuclear Household → Marriage of Sons → Re-formed Joint/Extended Network.",
+      "framework": {
+        "introduction": "Challenge the classical structural-functional myth (Talcott Parsons/William Goode) that industrialization universally destroys joint families into isolated nuclear units.",
+        "dimensions": [
+          "Empirical Evidence: **A.M. Shah** distinguished *household* (residential unit) from *family* (kinship obligations); showed nuclear/joint exist in a **developmental cycle** across generations.",
+          "**I.P. Desai (Mahuva):** Functional jointness persists via remittances, shared property, crisis aid, ritual unity & festivals even across separate kitchens/cities.",
+          "Contemporary Shifts: Rise of dual-earner nuclear homes, DINK/single-person households, elder-care deficits, *yet* digital video calls & multigenerational childcare maintain emotional jointness."
+        ],
+        "conclusion": "Conclude that the Indian family exhibits **structural fission paired with functional resilience**."
+      },
+      "fullModelAnswer": "Classical modernization theorists (e.g., *William Goode*) predicted industrial capitalism would replace joint families with isolated nuclear units. Indian empirical sociology proves the reality is far more nuanced.\n\n**Core Insights from Indian Scholars:**\n• **A.M. Shah (1973):** Distinguished the residential *household* from the wider *family*. Even pre-modern India had many nuclear households as part of a natural **developmental cycle**—splitting when brothers grew, re-forming as sons married.\n• **I.P. Desai (*Mahuva study*):** Demonstrated that separate kitchens or distant migration do not end jointness; **functional jointness** persists strongly through financial remittances, shared land, business partnerships, childcare support, marriages, and crisis solidarity.\n• **Milton Singer & Pauline Kolenda:** Documented strong joint/supplemented-nuclear family survival even among industrial entrepreneurs and urban middle classes.\n\n**Contemporary Trends:** Higher mobility, female career aspirations, and housing costs boost nuclear, single-parent, and elderly-only homes—creating new *care deficits*. Yet smartphones, shared investments, and grandparent-assisted childcare sustain **modified extended families**.\n\n**Conclusion:** Industrialization has not *killed* the Indian joint family; it has **flexibly adapted its form** from co-residential hearth to networked emotional and economic solidarity."
+    },
+    {
+      "id": "soc-p2-5",
+      "paper": 2,
+      "year": 2024,
+      "unitCode": "S2-C2",
+      "unitTitle": "Rural & Agrarian Transformation",
+      "marks": 15,
+      "question": "Analyze the sociological consequences of the Green Revolution in India, including class polarization, regional disparities, and gendered impacts.",
+      "thinkersOrCaseStudies": [
+        "Andre Béteille",
+        "Francine Frankel",
+        "Utsa Patnaik, Ashok Rudra (Mode of Production debate)",
+        "Vandana Shiva"
+      ],
+      "diagramHint": "Draw a 2-sided impact web: Gains (Food security, Bullish middle peasantry) vs Costs (Class gap, Regional skew, Ecological & Gender fallout).",
+      "framework": {
+        "introduction": "Locate the 1960s HYV-seed, irrigation, and fertilizer package as transforming India from PL-480 import dependence to grain surplus—yet reshaping rural power relations.",
+        "dimensions": [
+          "Agrarian Class Polarization: Rich farmers/kulaks reinvested surplus into tractors & politics; small/marginal peasants faced input-cost debt & 'de-peasantization' (Frankel; Mode of Production debate).",
+          "Regional & Ecological Cleavage: Northwest (Punjab, Haryana, West UP) surged vs Eastern/Rainfed neglect; groundwater depletion, soil salinity & stubble crises.",
+          "Gender & Labour Shifts: Mechanization displaced female agricultural wage work while trapping women in unpaid family/livestock tasks; inter-state Bihari/UP seasonal labour migration."
+        ],
+        "conclusion": "Conclude that an **Evergreen, inclusive Second Green Revolution** must centre dryland farmers, agro-ecology, and women's land rights."
+      },
+      "fullModelAnswer": "While the **Green Revolution** saved India from chronic famine and lifted aggregate wheat–rice output, sociologists note its **HYV seed–water–fertilizer package** profoundly restructured rural class, regional, and gender relations.\n\n**1. Class Polarization & New Politics:** Because the technology demanded heavy capital (tubewells, tractors, pesticides), large landowners captured disproportionate early gains—*'betting on the strong.'* Small peasants struggled with rising input debt, spurring the landmark **Mode of Production debate** (*Utsa Patnaik, Ashok Rudra*) over rising agrarian capitalism, wage-labour commodification, and politically assertive middle/rich peasant lobbies (*Bullock Capitalists* — Lloyd & Susanne Rudolph).\n\n**2. Regional & Labour Disparities:** Concentration in irrigated Punjab, Haryana, and Western UP widened East–West rural gaps, pulling massive **circular labour migration** from Bihar and eastern UP.\n\n**3. Ecological & Gender Impacts:** Monoculture depleted aquifers, degraded soils, and eroded crop biodiversity (*Vandana Shiva*). Mechanization reduced casual wage opportunities for Dalit and rural women while shrinking kitchen-garden nutrition.\n\n**Conclusion:** Learning from these asymmetric social costs demands an **Evergreen Revolution** focused on rainfed eastern/central India, pulses/millets diversification, sustainable soil health, and secure land/credit titles for women farmers."
+    },
+    {
+      "id": "soc-p2-6",
+      "paper": 2,
+      "year": 2023,
+      "unitCode": "S2-C5",
+      "unitTitle": "Social Movements in Modern India",
+      "marks": 15,
+      "question": "Examine how Indian environmental movements like Chipko and Narmada Bachao Andolan intertwine ecological preservation with livelihood, gender, and subaltern justice.",
+      "thinkersOrCaseStudies": [
+        "Ramachandra Guha (*Environmentalism of the Poor*)",
+        "Madhav Gadgil",
+        "Bina Agarwal (Feminist Environmentalism)",
+        "T.K. Oommen"
+      ],
+      "diagramHint": "Venn overlap: Ecology (Forests/Rivers) ∩ Livelihood (Fuel/Fodder/Land) ∩ Gender/Tribal Justice (Women, Adivasis).",
+      "framework": {
+        "introduction": "Contrast Western *post-materialist wilderness conservation* with **Ramachandra Guha's** thesis of India's **'environmentalism of the poor'**.",
+        "dimensions": [
+          "Chipko Movement (1973, Garhwal): Village women (Gaura Devi) hugged trees not merely as abstract ecology, but defending fuel, fodder, spring water & hillside stability against commercial logging.",
+          "Narmada Bachao Andolan (1985+): Questioned destructive big-dam displacement, asymmetric cost-benefit distribution & tribal loss of cultural/land rights.",
+          "Gender & Sociological Lens: **Bina Agarwal's** *Feminist Environmentalism*—women hold material survival stakes in CPRs; T.K. Oommen frames these as non-party participatory democracy expanding citizenship."
+        ],
+        "conclusion": "Conclude that equitable sustainability requires democratizing environmental decision-making via Gram Sabhas and FPIC."
+      },
+      "fullModelAnswer": "Whereas Western environmentalism largely grew out of affluent urban concern for untouched wilderness, **Ramachandra Guha and Madhav Gadgil** describe Indian ecological protests as the **'environmentalism of the poor'**—fighting simultaneously for **nature, livelihood, and democratic justice**.\n\n**Case Illustrations:**\n• **Chipko Movement (1973, Garhwal Himalayas):** Led decisively by village women (*Gaura Devi*) alongside *Chandi Prasad Bhatt* and *Sunderlal Bahuguna*, communities hugged ash trees to stop commercial contractors—defending daily access to fuelwood, fodder, fertile soil, and mountain springs.\n• **Narmada Bachao Andolan (1985):** Spearheaded by *Medha Patkar* and displaced Adivasi/farmer communities, NBA challenged opaque mega-dam cost–benefit claims, demanding transparent **displacement rehabilitation** and accountable water equity.\n• **Silent Valley (Kerala):** Citizen–scientist synergy rescued pristine tropical rainforests from hydro-submergence.\n\n**Sociological Significance:**\n• **Bina Agarwal's *Feminist Environmentalism*:** Women resist deforestation directly because ecological collapse multiplies their unpaid gathering burdens—not from mystic essentialism.\n• **Deepening Democracy:** As **T.K. Oommen** notes, such grassroots movements inject ethical scrutiny into top-down development, helping shape modern laws like the **FRA (2006)** and **RFCTLARR (2013)**.\n\n**Conclusion:** True climate resilience unites ecological science with subaltern livelihoods, gender equity, and empowered local **Gram Sabhas**."
+    },
+    {
+      "id": "soc-p1-7",
+      "paper": 1,
+      "year": 2023,
+      "unitCode": "S1-2",
+      "unitTitle": "Sociology as Science",
+      "marks": 10,
+      "question": "Critically examine Max Weber's distinction between 'value-relevance' and 'value-neutrality' in sociological research.",
+      "thinkersOrCaseStudies": [
+        "Max Weber (*Methodology of Social Sciences*)",
+        "Alvin Gouldner (*Anti-Minotaur: The Myth of a Value-Free Sociology*)"
+      ],
+      "diagramHint": "Flowchart: Topic Selection (Value-Relevant) → Data Collection & Analysis (Value-Neutral / Objectivity) → Policy Debate (Value-Engaged Citizen).",
+      "framework": {
+        "introduction": "Explain why sociology struggles with objectivity: researchers are themselves value-bearing humans studying meaningful human action.",
+        "dimensions": [
+          "Value-Relevance (*Wertbeziehung*): Values legitimately guide **what topic** a scholar chooses (e.g., caste inequality, climate justice).",
+          "Value-Neutrality (*Wertfreiheit*): Once chosen, **data collection, analysis & reporting** must remain strictly impartial, transparent & free from wishful bias.",
+          "Critiques: Alvin Gouldner warned rigid neutrality fosters cowardly disengagement serving the status quo; feminists (Dorothy Smith) favour explicit *reflexive standpoint*."
+        ],
+        "conclusion": "Conclude that **transparent reflexivity**—stating biases openly while enforcing rigorous evidence—best balances integrity and social relevance."
+      },
+      "fullModelAnswer": "Because sociologists study value-laden human beings while holding values themselves, **Max Weber** crafted a nuanced methodological boundary separating **value-relevance** from **value-neutrality**.\n\n**1. Value-Relevance (*Wertbeziehung*):** Weber accepted that pure detachment is impossible when *choosing research problems*. A scholar's cultural lens legitimately guides whether to study patriarchy, poverty, or bureaucracy.\n\n**2. Value-Neutrality (*Wertfreiheit*):** During **investigation, evidence weighing, and teaching**, however, the sociologist must strictly suspend personal ideological approval—refusing to bend facts toward preferred political conclusions or preach values from the podium as scientific truths.\n\n**Key Critiques:**\n• **Alvin Gouldner (*Anti-Minotaur*, 1962):** Warned 'value-free sociology' risks masking hidden establishment bias and detaching scholarship from human suffering.\n• **Marxist & Feminist Epistemology:** Argued neutrality towards oppression silently defends the status quo; rigorous **reflexive standpoint** disclosure is more honest.\n\n**Conclusion:** Contemporary sociology blends Weberian **evidentiary discipline** with transparent **reflexivity**—making assumptions visible while defending empirical truth."
+    },
+    {
+      "id": "soc-p1-8",
+      "paper": 1,
+      "year": 2022,
+      "unitCode": "S1-4",
+      "unitTitle": "Sociological Thinkers — G.H. Mead",
+      "marks": 10,
+      "question": "Explain G.H. Mead's theory of the development of 'Self' through the 'I', 'Me', and the 'Generalized Other'.",
+      "thinkersOrCaseStudies": [
+        "G.H. Mead (*Mind, Self and Society*, 1934)",
+        "C.H. Cooley (Looking-Glass Self)"
+      ],
+      "diagramHint": "3-stage progression: Preparatory/Imitation → Play Stage (Significant Others) → Game Stage (Generalized Other) → Integrated Self ('I' + 'Me').",
+      "framework": {
+        "introduction": "Anchor Mead inside **Symbolic Interactionism**: the human *self* is not born ready-made; it emerges through social interaction and shared symbols (language).",
+        "dimensions": [
+          "Three Developmental Stages: (1) Imitation, (2) *Play Stage* (role-taking one 'Significant Other' at a time — parent/teacher), (3) *Game Stage* (grasping simultaneous rules & 'Generalized Other' — entire community expectations).",
+          "'I' vs 'Me': **'Me'** = internalized social expectations (conformity); **'I'** = spontaneous, creative, unpredictable response (agency & change).",
+          "Critique: Underplays unconscious drives (Freud) and macro power/class constraints (Marx)."
+        ],
+        "conclusion": "Highlight Mead's relevance to digital social media where algorithms reshape our virtual 'Generalized Other'."
+      },
+      "fullModelAnswer": "A founder of **Symbolic Interactionism**, **George Herbert Mead** (*Mind, Self and Society*, 1934) explained that the **self** is a dynamic social product forged through language and reflexive role-taking.\n\n**Stages of Self-Development:**\n1. **Imitation (Preparatory):** Infants mimic gestures without understanding meaning.\n2. **Play Stage:** Children role-play one **Significant Other** (mother, doctor, teacher) at a time—learning simple perspectives.\n3. **Game Stage:** Like playing cricket or football, children grasp multiple interconnected roles simultaneously—internalizing the **Generalized Other**, i.e., society's collective norms and expectations.\n\n**The 'I' and the 'Me':**\n• **'Me':** The organized, socialized side representing society's expectations inside us.\n• **'I':** The spontaneous, creative, active impulse reacting to the 'Me'—preserving human agency and social innovation.\n\n**Critique:** Mead minimizes biological/unconscious emotions (Freud) and structural power imbalances shaping *whose* norms become the Generalized Other.\n\n**Conclusion:** Today, social media likes and algorithmic feeds effectively operate as a **hyper-visible digital 'Generalized Other'**, continuously negotiating identity among youth."
+    },
+    {
+      "id": "soc-p1-9",
+      "paper": 1,
+      "year": 2024,
+      "unitCode": "S1-4",
+      "unitTitle": "Sociological Thinkers — Talcott Parsons",
+      "marks": 15,
+      "question": "Explain Talcott Parsons's AGIL scheme and Pattern Variables, and evaluate their utility in analyzing social stability and modernization.",
+      "thinkersOrCaseStudies": [
+        "Talcott Parsons (*The Social System*, 1951)",
+        "C. Wright Mills & Ralf Dahrendorf (critics)"
+      ],
+      "diagramHint": "2×2 AGIL Box: A (Adaptation — Economy) | G (Goal Attainment — Polity) | I (Integration — Law/Community) | L (Latency — Family/Religion/Education).",
+      "framework": {
+        "introduction": "Frame Parsons as the architect of **Grand Structural-Functionalism**, asking how societies sustain equilibrium across generations.",
+        "dimensions": [
+          "AGIL Functional Prerequisites: **Adaptation** (Economy), **Goal Attainment** (Polity), **Integration** (Law/Norms), **Latency/Pattern Maintenance** (Family, School, Faith).",
+          "Pattern Variables (Traditional → Modern dilemmas): Affectivity vs Affective Neutrality, Particularism vs Universalism, Ascription vs Achievement, Diffuseness vs Specificity, Collective vs Self-orientation.",
+          "Critique: Overly abstract 'Grand Theory' (C. Wright Mills), conservative equilibrium bias blind to conflict, revolution & power (Dahrendorf)."
+        ],
+        "conclusion": "Credit Parsons for influencing systems thinking and Indian modernization studies (despite overly neat Western binaries)."
+      },
+      "fullModelAnswer": "**Talcott Parsons** constructed Grand Structural-Functionalism to explain how complex social systems maintain order and adapt over time.\n\n**1. The AGIL Scheme:** Every viable social system must solve four functional imperatives:\n• **A — Adaptation** (*Economy*): Extracting and distributing resources from the environment.\n• **G — Goal Attainment** (*Polity*): Setting priorities and mobilizing power.\n• **I — Integration** (*Law, Courts, Civil Society*): Harmonizing subsystems and resolving conflicts.\n• **L — Latency / Pattern Maintenance** (*Family, Education, Religion*): Transmitting cultural values and renewing motivation.\n\n**2. Pattern Variables:** Five dichotomous choices distinguishing **traditional (Pattern A)** from **modern (Pattern B)** role expectations—*Ascription vs. Achievement*, *Particularism vs. Universalism*, *Diffuseness vs. Specificity*, *Affectivity vs. Neutrality*, and *Collective vs. Self-orientation*.\n\n**Critiques:** **C. Wright Mills** mocked its dense abstraction; **Ralf Dahrendorf** charged it with **equilibrium bias**—treating conflict, exploitation, and revolution as abnormal glitches rather than core engines of history. In India, modern offices routinely blend *universalistic* rules with *particularistic* kinship networks.\n\n**Conclusion:** Though superseded as a totalizing theory, AGIL remains a clear institutional checklist for diagnosing governance failures."
+    },
+    {
+      "id": "soc-p1-10",
+      "paper": 1,
+      "year": 2023,
+      "unitCode": "S1-6",
+      "unitTitle": "Work & Economic Life",
+      "marks": 10,
+      "question": "Analyze the sociological transition from Fordism to Post-Fordism and the informalization of labour in the contemporary global economy.",
+      "thinkersOrCaseStudies": [
+        "Harry Braverman (*Labour & Monopoly Capital*)",
+        "David Harvey (flexible accumulation)",
+        "Jan Breman (footloose labour)"
+      ],
+      "diagramHint": "Contrast table: Fordism (Assembly line, lifetime unions, mass goods) vs Post-Fordism (Just-in-time, gig/contract, globalized outsourcing).",
+      "framework": {
+        "introduction": "Contrast 20th-century industrial mass production (**Fordism**) with agile, digitized, decentralized **Post-Fordism**.",
+        "dimensions": [
+          "Fordist Era: Rigid assembly-line jobs, standardized goods, strong trade unions & welfare-state bargains.",
+          "Post-Fordist Shift: *Flexible accumulation* (David Harvey), just-in-time supply chains, subcontracting, remote/platform gigs & niche consumer customization.",
+          "Social Impact: Greater flexibility for high-skill professionals vs eroded job security, weak unionization & *footloose informalization* (Jan Breman) for workers."
+        ],
+        "conclusion": "Conclude with universal social protection decoupling security from single-employer contracts."
+      },
+      "fullModelAnswer": "Over the past five decades, global work has shifted dramatically from rigid **Fordist** assembly lines to agile, networked **Post-Fordism** (*David Harvey's 'flexible accumulation'*).\n\n**Key Contrasts:**\n• **Fordism:** Standardized mass production, single-roof factories, predictable shifts, strong collective bargaining, and lifetime career ladders.\n• **Post-Fordism:** Customized niche outputs, *just-in-time* global supply chains, automated outsourcing, and project-based **gig/platform contracts**.\n\n**Sociological Consequences:** While elite knowledge workers enjoy autonomy and remote mobility, the majority—particularly across the Global South (**Jan Breman's** *footloose labour*)—face shrinking permanent jobs, fragmented collective unions, algorithmic surveillance, and income volatility.\n\n**Conclusion:** Rebuilding worker dignity requires **decoupling social security from permanent factory jobs**—anchoring portable health, pension, and skill rights directly to the worker."
+    },
+    {
+      "id": "soc-p1-11",
+      "paper": 1,
+      "year": 2022,
+      "unitCode": "S1-9",
+      "unitTitle": "Systems of Kinship & Patriarchy",
+      "marks": 15,
+      "question": "Explain how Sylvia Walby's 'Six Structures of Patriarchy' illuminates the persistence of gender inequality despite legal equality.",
+      "thinkersOrCaseStudies": [
+        "Sylvia Walby (*Theorizing Patriarchy*, 1990)",
+        "Sherry Ortner (*Nature vs Culture*)",
+        "Arlie Hochschild (*The Second Shift*)"
+      ],
+      "diagramHint": "6-spoke wheel: Paid Work | Household Production | Culture | Sexuality | Male Violence | State.",
+      "framework": {
+        "introduction": "Define *patriarchy* sociologically as a systemic network of institutional structures—not merely individual male prejudice—subordinating women.",
+        "dimensions": [
+          "Walby's 6 Interlocking Structures: (1) Paid Work (wage gap/glass ceiling), (2) Household Mode of Production (unpaid care/'Second Shift'), (3) Culture/Media, (4) Sexuality (double standards), (5) Male Violence, (6) State bias.",
+          "Private vs Public Patriarchy: Shift from *private* home-bound exclusion to *public* workplace segregation & cultural objectification.",
+          "Indian Illustration: Rising female literacy coexisting with low FLFP, dowry violence & heavy unpaid time-poverty."
+        ],
+        "conclusion": "Conclude that dismantling patriarchy requires simultaneous reform across homes, markets, culture, and laws."
+      },
+      "fullModelAnswer": "In ***Theorizing Patriarchy (1990)***, **Sylvia Walby** moved beyond simplistic explanations to model patriarchy as **six interlocking social structures** sustaining male dominance even where constitutions promise equality.\n\n**Walby's Six Structures:**\n1. **Paid Employment:** Occupational segregation, glass ceilings, and gender pay gaps.\n2. **Household Production:** Unpaid domestic cooking and care work (**Arlie Hochschild's** *'Second Shift'*).\n3. **Culture:** Media, cinema, religion, and schooling stereotyping ideal femininity.\n4. **Sexuality:** Policing women's autonomy via moral double standards.\n5. **Male Violence:** Structural intimidation—domestic abuse, street harassment, online trolling—constraining mobility.\n6. **The State:** Under-representation in legislatures and uneven enforcement of protective laws.\n\n**Private to Public Patriarchy:** Walby highlighted that modern economies shift women from *private patriarchy* (controlled by fathers/husbands inside homes) to **public patriarchy**—entering workplaces and universities, yet encountering segregated lower-paid roles and public safety threats.\n\n**Indian Fit:** India's paradox—high female education paired with stubbornly low formal FLFP and heavy unpaid care time—vividly reflects all six structures interacting.\n\n**Conclusion:** Legal bans alone cannot undo systemic inequality; lasting emancipation requires transforming household labour norms, care infrastructure, cultural scripts, and safe public spaces simultaneously."
+    },
+    {
+      "id": "soc-p1-12",
+      "paper": 1,
+      "year": 2023,
+      "unitCode": "S1-10",
+      "unitTitle": "Social Change — Modernization vs Dependency",
+      "marks": 15,
+      "question": "Contrast W.W. Rostow's Modernization Theory with Immanuel Wallerstein's World-Systems Theory in explaining global inequality.",
+      "thinkersOrCaseStudies": [
+        "W.W. Rostow (*Stages of Economic Growth*, 1960)",
+        "Andre Gunder Frank (Dependency)",
+        "Immanuel Wallerstein (Core–Semi-Periphery–Periphery)"
+      ],
+      "diagramHint": "Draw concentric Core ← Semi-Periphery ← Periphery unequal-exchange arrows beside Rostow's 5-step linear ladder.",
+      "framework": {
+        "introduction": "Frame the core post-WWII debate: Is global poverty caused by *internal backwardness* (Modernization) or *external structural exploitation* (Dependency/World-Systems)?",
+        "dimensions": [
+          "Rostow (1960): 5 linear stages (Traditional → Preconditions → Take-off → Drive to Maturity → High Mass Consumption); blames internal culture/low savings.",
+          "Wallerstein (World-Systems): Global capitalism operates as one unequal system — **Core** (high-tech/capital), **Semi-Periphery** (emerging industrializers like India/Brazil), **Periphery** (raw exports); surplus flows upward.",
+          "Balanced Synthesis: Colonial history shaped uneven starting lines—yet domestic governance, education & tech innovation (East Asia, India's DPI) still enable upward mobility."
+        ],
+        "conclusion": "Highlight South–South solidarity and value-chain upgrading to overcome structural dependency."
+      },
+      "fullModelAnswer": "Why do rich nations stay wealthy while much of the Global South struggles? **Modernization** and **World-Systems** theories locate the cause in opposite places.\n\n**W.W. Rostow — Modernization Theory (1960):** Framed every nation along a uniform five-stage ladder: *Traditional Society → Preconditions for Take-off → Take-off → Drive to Maturity → High Mass Consumption*. Underdevelopment is blamed on **internal deficits** (traditionalism, low savings), cured by Western aid, capital, and education.\n\n**Immanuel Wallerstein — World-Systems Theory:** Drawing on **Andre Gunder Frank's** Dependency critique, Wallerstein argued poor nations aren't 'behind' on a neutral ladder—they are trapped inside an unequal **global division of labour**:\n• **Core** (US, Western Europe, Japan): High-tech, finance, patent rents.\n• **Semi-Periphery** (India, China, Brazil): Emerging manufacturing, buffer zone.\n• **Periphery** (resource-dependent states): Cheap labour/raw materials exporting surplus upward.\n\n**Synthesis:** World-Systems rightly corrects Modernization's colonial amnesia, yet deterministic fatalism misses how strategic domestic institutions, education, and industrial policy lifted East Asian economies (South Korea, Taiwan) into the Core.\n\n**Conclusion:** Escaping unequal exchange demands *both* fairer global trade/climate rules and deep domestic investment in R&D, manufacturing, and human capital."
+    },
+    {
+      "id": "soc-p2-7",
+      "paper": 2,
+      "year": 2022,
+      "unitCode": "S2-B5",
+      "unitTitle": "Irawati Karve — Indian Kinship",
+      "marks": 15,
+      "question": "Analyze Irawati Karve's regional classification of Indian kinship systems and highlight how North and South Indian kinship impact women's autonomy.",
+      "thinkersOrCaseStudies": [
+        "Irawati Karve (*Kinship Organization in India*, 1953)",
+        "Dyson & Moore (1983 — demographic/autonomy link)"
+      ],
+      "diagramHint": "Draw a schematic India map marking 4 Karve Zones: North (Exogamous), Central (Transitional), South (Preferential Cross-Cousin), East (Tribal/Matrilineal).",
+      "framework": {
+        "introduction": "Credit Irawati Karve (1953) with mapping India's kinship diversity across linguistic, geographic, and ecological zones.",
+        "dimensions": [
+          "Four Kinship Zones: **Northern** (Sanskritic, gotra/village exogamy, hypergamy, rigid patrilocal), **Central** (mixed transitional — Maharashtra/MP/Gujarat), **Southern** (Dravidian, preferential cross-cousin & uncle-niece marriage, village endogamy), **Eastern** (Austro-Asiatic/Tibeto-Burman — Khasi/Garo matriliny).",
+          "Impact on Women's Autonomy (*Dyson & Moore*): Distant marital isolation in North reduces natal support, worsening son preference & seclusion vs closer natal ties in South supporting higher female literacy, agency & lower TFR."
+        ],
+        "conclusion": "Note modern convergence driven by urbanization, education, and legal equality (Hindu Succession Amendment 2005)."
+      },
+      "fullModelAnswer": "In her classic ***Kinship Organization in India (1953)***, **Irawati Karve** mapped India into **four distinct kinship zones** shaped by language, ecology, and cultural history.\n\n**Karve's Four Zones:**\n1. **Northern (Indo-Aryan):** Strict *gotra*, *sapinda*, and **village exogamy**; hypergamy and sharp distinction between bride-givers and bride-takers; women married off far from natal homes.\n2. **Central (Transitional):** Blends North and South norms (e.g., cross-cousin marriage accepted among several Maharashtrian/Maratha groups alongside northern terminology).\n3. **Southern (Dravidian):** Strong preference for **cross-cousin** and uncle–niece marriages, frequent *village endogamy*, and closer egalitarian affinity between conjugal and natal kin.\n4. **Eastern:** Rich Austro-Asiatic and Tibeto-Burman diversity featuring unique **matrilineal** traditions (e.g., **Khasi, Garo**).\n\n**Kinship & Women's Autonomy (*Dyson & Moore, 1983*):** Distant marriage in the North weakens a bride's natal support network, reinforcing seclusion, lower education, and skewed sex ratios—whereas southern proximity to natal kin historically fostered greater mobility, higher literacy, lower fertility (TFR), and better child survival.\n\n**Conclusion:** While urbanization and statutory reforms (*2005 Succession Amendment*) soften regional boundaries, Karve's mapping remains vital to decode India's demographic and gender geography."
+    },
+    {
+      "id": "soc-p2-8",
+      "paper": 2,
+      "year": 2023,
+      "unitCode": "S2-B4",
+      "unitTitle": "Social Classes & Middle Class",
+      "marks": 10,
+      "question": "Analyze the role of the Indian middle class in driving economic growth, consumer culture, and democratic politics since the 1991 LPG reforms.",
+      "thinkersOrCaseStudies": [
+        "B.B. Misra (*The Indian Middle Classes*)",
+        "Leela Fernandes (*India's New Middle Class*)",
+        "Dipankar Gupta (*Mistaken Modernity*)"
+      ],
+      "diagramHint": "Flowchart: Pre-1991 State/Salaried Class → Post-1991 Private IT/Corporate New Middle Class → Consumerism + Civic Activism + Contradictions.",
+      "framework": {
+        "introduction": "Contrast the pre-1991 frugal Nehruvian salaried middle class (*B.B. Misra*) with the aspirational post-liberalization *New Middle Class* (*Leela Fernandes*).",
+        "dimensions": [
+          "Engines of Growth: Private-sector services/IT boom, rising digital consumption, housing & mutual-fund savings.",
+          "Civic & Political Role: Vocal in anti-corruption/environmental urban campaigns yet sometimes withdrawn from mass welfare politics ('gated citizenship').",
+          "Sociological Contradictions: Consumer modernity paired with persistent caste/matrimonial conservatism (*Dipankar Gupta's 'Mistaken Modernity'*)."
+        ],
+        "conclusion": "Conclude that inclusive middle-class expansion stabilizes democracy only when tied to public goods and social empathy."
+      },
+      "fullModelAnswer": "Whereas India's pre-1991 middle class was largely state-employed, frugal, and Nehruvian (**B.B. Misra**), liberalization birthed an aspirational, globally connected **New Middle Class** (**Leela Fernandes**).\n\n**Key Roles Post-1991:**\n• **Economic Engine:** Drives domestic consumption, IT/startup entrepreneurship, real estate, and financialized savings.\n• **Political Voice:** Pivotal in media discourse, urban governance, and anti-corruption mobilizations (yet prone to retreating into private *gated enclaves*, weakening pressure for universal public schools and hospitals).\n• **Cultural Contradiction:** **Dipankar Gupta (*Mistaken Modernity*)** notes rapid adoption of *gadgets, malls, and global brands* often coexists with entrenched **endogamy, dowry, and caste privilege**—modernity in consumption without full modernity in values.\n\n**Conclusion:** Broadening the middle class through formal employment while nurturing civic solidarity is essential for an equitable, cohesive Indian democracy."
+    },
+    {
+      "id": "soc-p2-9",
+      "paper": 2,
+      "year": 2024,
+      "unitCode": "S2-B5",
+      "unitTitle": "Secularism & Communalism",
+      "marks": 15,
+      "question": "Analyze the sociological roots of communalism in India and distinguish between 'secularism' as a constitutional principle and 'secularization' as a social process.",
+      "thinkersOrCaseStudies": [
+        "T.N. Madan (*Secularism in Its Place*)",
+        "Ashis Nandy",
+        "Rajeev Bhargava (Principled Distance)",
+        "Bipan Chandra"
+      ],
+      "diagramHint": "3-box distinction: Secularism (Political Doctrine) | Secularization (Social Decline of Ritual Control) | Communalism (Politicized Zero-Sum Identity).",
+      "framework": {
+        "introduction": "Distinguish **secularism** (normative state ideology), **secularization** (empirical sociological shift), and **communalism** (politicizing religious identity as antagonistic blocs).",
+        "dimensions": [
+          "Roots of Communalism: Colonial divide-and-rule legacy (Bipan Chandra), competitive electoral polarization, economic insecurity/relative deprivation, segregated ghettoization & algorithmic social-media rumour loops.",
+          "Madan/Nandy vs Bhargava Debate: Madan warned Western secularism alienates intensely religious South Asia; Bhargava defended Indian **'principled distance'** as context-sensitive & indispensable.",
+          "Remedies: Mixed neighbourhoods, unbiased policing/media accountability, value education & inter-community civic associations (*Ashutosh Varshney*: everyday civic ties stop riots)."
+        ],
+        "conclusion": "Cite **Ashutosh Varshney's** insight: strong inter-faith civic associations remain democracy's strongest riot shield."
+      },
+      "fullModelAnswer": "Sociology draws a vital distinction between three often-confused terms:\n• **Secularism:** A constitutional/political doctrine ensuring state neutrality and equal respect across faiths (**Rajeev Bhargava's** *'principled distance'*).\n• **Secularization:** A gradual empirical social process whereby religious orthodoxy loosens control over everyday life, law, and education.\n• **Communalism:** As **Bipan Chandra** defines it, the belief that religious communities hold *incompatible, opposing secular interests*—turning identity into zero-sum politics.\n\n**Sociological Roots of Communalism:**\n1. **Historical & Electoral Factors:** Colonial separate-electorate legacies compounded by competitive vote-bank polarization.\n2. **Socio-Economic Anxiety:** Urban unemployment, competition over informal livelihoods, and **residential ghettoization** erode daily empathy.\n3. **Digital Echo Chambers:** Algorithmic misinformation accelerates outrage and stereotyping faster than fact-checking.\n\n**Academic Debate:** **T.N. Madan** and **Ashis Nandy** argued Western top-down secularism misreads deeply religious Indian culture—advocating indigenous tolerance rooted in lived faith. **Bhargava** countered that India's own *principled-distance* constitutionalism already harmonizes state neutrality with plural traditions.\n\n**Sociological Remedy:** As **Ashutosh Varshney** proved comparing Indian cities, **inter-faith civic associations** (mixed trade unions, sports clubs, neighbourhood committees) inoculate communities far more effectively than emergency policing alone."
+    },
+    {
+      "id": "soc-p2-10",
+      "paper": 2,
+      "year": 2022,
+      "unitCode": "S2-C3",
+      "unitTitle": "Urbanization & Slums",
+      "marks": 10,
+      "question": "Analyze the sociological factors driving the growth of urban slums in India and evaluate whether in-situ upgradation outperforms eviction.",
+      "thinkersOrCaseStudies": [
+        "Oscar Lewis (*Culture of Poverty* — critiqued)",
+        "Janice Perlman (*Myth of Marginality*)",
+        "Jaga Mission (Odisha)"
+      ],
+      "diagramHint": "Contrast: Eviction (Breaks livelihoods/commute/schools) vs In-Situ Upgradation (Tenure security + Piped water + Self-investment).",
+      "framework": {
+        "introduction": "Frame Indian slums not as mere eyesores or moral failure, but as **affordable informal housing solving a formal-market failure** amid rapid rural-urban migration.",
+        "dimensions": [
+          "Drivers: Agrarian distress, informal job clustering inside city cores, sky-high urban land costs & exclusionary master plans.",
+          "Critique of 'Culture of Poverty': Oscar Lewis blamed fatalistic attitudes; **Janice Perlman** refuted this—slum dwellers are hardworking, entrepreneurial & structurally excluded.",
+          "In-Situ vs Eviction: Relocating families to distant peripheries destroys livelihoods, school continuity & social capital; Odisha's **Jaga Mission** shows tenure security + upgrading catalyzes self-built dignity."
+        ],
+        "conclusion": "Conclude with inclusive urban planning embedding affordable rental housing directly near job hubs."
+      },
+      "fullModelAnswer": "In rapidly urbanizing India, **slums** are not signs of urban failure alone—they are the **informal market's survival response** to unaffordable formal housing near essential jobs.\n\n**Sociological Drivers:** Distress rural-to-urban migration, concentration of construction/domestic/gig jobs inside metros, speculative land prices, and master plans ignoring low-income housing.\n\n**Beyond the 'Culture of Poverty':** While **Oscar Lewis** linked slum poverty to fatalistic values, **Janice Perlman (*Myth of Marginality*)** demonstrated that slum residents are overwhelmingly industrious, aspirational, and deeply integrated into the city's economic backbone—held back by *structural exclusion*, not laziness.\n\n**Eviction vs. In-Situ Upgradation:** Peripheral resettlement destroys daily commute viability, women's informal earnings, children's schooling, and neighbourly childcare networks. By contrast, **in-situ upgradation** paired with legal land/tenure rights—exemplified globally by **Odisha's Jaga Mission**—spurs household investment, cleaner sanitation, and civic dignity.\n\n**Conclusion:** Sustainable cities treat slum dwellers as **city-builders** deserving inclusive infrastructure, tenure security, and proximate affordable rental housing."
+    },
+    {
+      "id": "soc-p2-11",
+      "paper": 2,
+      "year": 2023,
+      "unitCode": "S2-C5",
+      "unitTitle": "Dalit & Women's Movements",
+      "marks": 15,
+      "question": "Trace the evolving phases of the Indian Women's Movement from the 19th-century reform era to contemporary intersectional and digital feminism.",
+      "thinkersOrCaseStudies": [
+        "Savitribai Phule, Pandita Ramabai, Tarabai Shinde",
+        "SEWA, Anti-Arrack, Shah Bano, Vishakha (1997)",
+        "Sharmila Rege (Dalit Feminism)"
+      ],
+      "diagramHint": "4-wave timeline: Reform (1800s) → Nationalist/Constitutional (1920s–50s) → Autonomous Rights/Violence (1970s–90s) → Intersectional & Digital (2000s–Present).",
+      "framework": {
+        "introduction": "Frame the Indian Women's Movement as non-linear, deeply plural, and distinct from Western single-issue feminism due to caste, class, and colonial intersections.",
+        "dimensions": [
+          "19th Century & Nationalist Phase: Sati/widow reform (often male-led), pioneering female voices (Savitribai Phule, Tarabai Shinde's *Stri-Purush Tulana*), constitutional equality (1950).",
+          "Autonomous 1970s–90s Phase: *Towards Equality (1974)* report, Mathura/dowry protests, Anti-Arrack (AP), Chipko, SEWA & **Vishakha Guidelines (1997)**.",
+          "Intersectional & Digital Phase: **Sharmila Rege** spotlighting Dalit-Bahujan feminist standpoints; digital campaigns (#MeTooIndia, Pinjra Tod), LGBTQ+ solidarity & care-economy advocacy."
+        ],
+        "conclusion": "Conclude that uniting urban legal rights with rural/marginalized livelihoods defines India's resilient feminist future."
+      },
+      "fullModelAnswer": "Unlike the West's neat three-wave timeline, the **Indian Women's Movement** evolved organically across colonial, caste, class, and ecological struggles.\n\n**1. Social Reform & Pioneering Voices (19th Century):** Alongside male reformers challenging Sati and child marriage, trailblazers like **Savitribai Phule** (girls' education), **Pandita Ramabai**, and **Tarabai Shinde** (*Stri-Purush Tulana*, 1882) mounted sharp indigenous critiques of *Brahmanical patriarchy*.\n\n**2. Nationalist & Constitutional Era (1920s–50s):** Mass participation in Gandhian satyagrahas secured universal adult suffrage immediately in **1950**—embedding Articles 14–16 without a separate suffragette war.\n\n**3. Autonomous Rights Phase (1970s–90s):** Sparked by the ***Towards Equality (1974)*** report revealing stark gender gaps, movements targeted custodial rape (*Mathura*), dowry deaths, liquor-fuelled abuse (**Anti-Arrack** in AP), ecological loss (**Chipko**), and informal work (**SEWA**)—culminating in the **Vishakha Guidelines (1997)** and Domestic Violence Act (2005).\n\n**4. Intersectional & Digital Era (2000s–Present):** Scholars like **Sharmila Rege** challenged upper-caste urban bias through **Dalit Feminism**, amplifying tribal, Muslim, queer, and disabled women's voices alongside digital accountability campaigns (**#MeTooIndia**, *Pinjra Tod*).\n\n**Conclusion:** Today's vitality lies in weaving legal rights with economic agency, care-work recognition, and caste-class intersectionality."
+    },
+    {
+      "id": "soc-p2-12",
+      "paper": 2,
+      "year": 2024,
+      "unitCode": "S2-C6",
+      "unitTitle": "Challenges of Social Transformation",
+      "marks": 10,
+      "question": "Explain how socio-economic marginalization, academic pressure, and weakened social integration contribute to rising youth distress and suicide in India, drawing on Durkheim.",
+      "thinkersOrCaseStudies": [
+        "Émile Durkheim (*Suicide*, 1897 — Egoistic/Anomic/Fatalistic)",
+        "NCRB Accidental Deaths & Suicides insights"
+      ],
+      "diagramHint": "2×2 Durkheim Grid: Integration (Low: Egoistic / High: Altruistic) × Regulation (Low: Anomic / High: Fatalistic).",
+      "framework": {
+        "introduction": "Anchor with Durkheim's foundational insight (1897): suicide rates are **social facts** reflecting levels of integration and moral regulation—not solely private clinical tragedies.",
+        "dimensions": [
+          "Durkheim's Typology Applied to India: **Egoistic** (weak integration — lonely migrant/coaching students), **Anomic** (unregulated aspirational pressure, debt, gig precarity, instant online shame), **Fatalistic** (over-regulation — rigid family honour, caste bullying, patriarchal control).",
+          "Structural Remedies: Reform hyper-competitive coaching culture, strengthen campus mental-health counsellors, social safety nets for indebted farmers/gig workers & destigmatize help-seeking (Tele-MANAS)."
+        ],
+        "conclusion": "Conclude that healing distress demands restoring **community belonging, humane expectations, and empathetic institutions**."
+      },
+      "fullModelAnswer": "In ***Suicide (1897)***, **Émile Durkheim** proved that seemingly intimate personal tragedies exhibit stable patterns shaped by **social integration** (belonging) and **moral regulation** (realistic norms).\n\n**Applying Durkheim to Contemporary India:**\n• **Egoistic Distress (Low Integration):** Migrant students in exam-coaching hubs, lonely elderly residents, and isolated urban workers lack close peer/family anchors to cushion failure.\n• **Anomic Distress (Low/Volatile Regulation):** Hyper-competitive aspirations amplified by social media, sudden agrarian price shocks, and predatory loan-app debt fracture realistic expectations—triggering despair when hopes crash.\n• **Fatalistic Distress (Excess Regulation):** Rigid parental career coercion, caste-based campus discrimination, and patriarchal surveillance leave young women and marginalized students feeling trapped.\n\n**Structural Response:** Beyond clinical helplines like **Tele-MANAS**, sociology demands **reforming exam-factory coaching ecosystems**, expanding vocational prestige, enforcing anti-discrimination campus cells, stabilizing rural/informal incomes, and fostering compassionate community bonds.\n\n**Conclusion:** Tackling youth distress requires shifting from purely individual blaming toward building a **kinder, more integrated, and less unforgiving society**."
+    }
+  ]
+}

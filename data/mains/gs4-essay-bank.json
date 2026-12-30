@@ -1,0 +1,867 @@
+[
+  {
+    "id": "mains-prac-gs4-1",
+    "year": 2026,
+    "paper": "GS-4",
+    "subject": "Ethics & Integrity",
+    "topic": "Emotional Intelligence in Civil Services",
+    "question": "Emotional Intelligence is not merely a soft skill but a constitutional instrument for impartial and compassionate administration. Elucidate with examples.",
+    "marks": 10,
+    "wordLimit": 150,
+    "directive": "Elucidate",
+    "directiveGuidance": "Link Goleman's EI pillars directly to crisis handling, empathy for vulnerable citizens, and stress resilience.",
+    "important": true,
+    "syllabusTags": [
+      "GS-4",
+      "Ethics",
+      "Emotional Intelligence"
+    ],
+    "framework": {
+      "introduction": "Define Emotional Intelligence (Salovey–Mayer / Goleman) as recognizing, regulating, and constructively channeling emotions in oneself and others.",
+      "dimensions": [
+        {
+          "heading": "Constitutional & Administrative Link",
+          "points": [
+            "Empathy operationalizes Article 21 dignity & Antyodaya",
+            "Self-regulation prevents anger, bias & vindictive use of authority"
+          ]
+        },
+        {
+          "heading": "Practical Illustrations",
+          "points": [
+            "De-escalating communal or protest tensions through calm dialogue",
+            "Sensitive policing & disaster-relief coordination"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "Daniel Goleman's 5 EI Pillars",
+        "2nd ARC Ethics in Governance"
+      ],
+      "conclusion": "Conclude that EI turns legal authority into trusted public service.",
+      "keywords": [
+        "empathy",
+        "self-regulation",
+        "Antyodaya",
+        "impartiality",
+        "public trust"
+      ],
+      "fullModelAnswer": "**Emotional Intelligence (EI)**—comprising self-awareness, self-regulation, motivation, empathy, and social skills (Goleman)—is vital for civil servants translating impersonal law into humane governance.\n\n**EI as a Constitutional Instrument:**\n• **Upholding Impartiality (Art. 14):** Self-regulation helps administrators resist anger, ideological prejudice, or political provocation during heated situations.\n• **Operationalizing Dignity (Art. 21):** Empathy aligns bureaucratic decisions with the lived realities of marginalized citizens—embodying Gandhi's *Antyodaya*.\n\n**Administrative Examples:**\n• **Law & Order:** A calm District Magistrate listening patiently to agitated protesters defuses riots without disproportionate force.\n• **Disaster Relief:** Compassionate, organized communication during floods or pandemics calms panic and speeds cooperation.\n• **Inclusive Policing:** Sensitive handling of domestic-violence or juvenile complainants restores trust in state institutions.\n\n**Conclusion:** Rules tell an officer *what* to do; Emotional Intelligence guides *how* to do it fairly, calmly, and humanely—converting authority into genuine public trust."
+    }
+  },
+  {
+    "id": "mains-prac-gs4-2",
+    "year": 2026,
+    "paper": "GS-4",
+    "subject": "Ethics & Integrity",
+    "topic": "Probity & Conflict of Interest",
+    "question": "Distinguish between 'actual', 'potential', and 'perceived' conflict of interest in public office. Suggest practical institutional safeguards.",
+    "marks": 10,
+    "wordLimit": 150,
+    "directive": "Explain",
+    "directiveGuidance": "Define all three forms sharply and recommend recusal, asset disclosure, cooling-off, and citizen oversight.",
+    "syllabusTags": [
+      "GS-4",
+      "Ethics",
+      "Probity"
+    ],
+    "framework": {
+      "introduction": "Define conflict of interest as a clash between public duty and private/personal interest that risks compromising impartiality.",
+      "dimensions": [
+        {
+          "heading": "Three Forms",
+          "points": [
+            "Actual: direct ongoing private gain affecting official duty",
+            "Potential: personal interest could arise in future decisions",
+            "Perceived: appearance of bias eroding public trust even without wrongdoing"
+          ]
+        },
+        {
+          "heading": "Institutional Safeguards",
+          "points": [
+            "Mandatory proactive disclosure & automatic recusal",
+            "Transparent asset declarations, cooling-off periods & independent ethics registries"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "Nolan Committee Seven Principles",
+        "AIS Conduct Rules",
+        "2nd ARC Report 4"
+      ],
+      "conclusion": "Conclude that justice and integrity must not only be done, but clearly seen to be done.",
+      "keywords": [
+        "recusal",
+        "cooling-off",
+        "Nolan Principles",
+        "integrity",
+        "public trust"
+      ],
+      "fullModelAnswer": "A **conflict of interest** arises when a public official's private interests—financial, familial, or reputational—compete with impartial execution of official duty.\n\n**Three Distinctions:**\n1. **Actual:** A real, present clash (e.g., a procurement officer awarding a contract to a spouse's firm).\n2. **Potential:** A dormant private interest likely to collide with future duties (e.g., holding shares in a sector coming under upcoming regulation).\n3. **Perceived:** Even absent real bias, circumstances appear suspicious to a reasonable observer (e.g., dining privately with bidders before tender evaluation), eroding institutional legitimacy.\n\n**Practical Safeguards:**\n• **Mandatory Disclosure & Recusal:** Written declarations of holdings/kinship links and automatic recusal from affected files.\n• **Cooling-Off Periods:** Clear post-retirement restrictions against joining regulated firms.\n• **Public Transparency:** Online asset registers, blind trusts, whistleblowing protection, and alignment with the **Nolan Principles** (selflessness, integrity, objectivity).\n\n**Conclusion:** As *2nd ARC* underscores, safeguarding against even *perceived* bias preserves the moral foundation of public office."
+    }
+  },
+  {
+    "id": "mains-prac-gs4-3",
+    "year": 2026,
+    "paper": "GS-4",
+    "subject": "Ethics & Integrity",
+    "topic": "Case Study: Disaster Relief & Equity",
+    "question": "As District Collector during severe floods, relief supplies are limited while politically influential zones demand priority. How will you uphold ethical governance and equitable rescue?",
+    "marks": 20,
+    "wordLimit": 250,
+    "directive": "Case Study",
+    "directiveGuidance": "Identify stakeholders, ethical dilemmas (equity vs pressure), immediate triage criteria, and transparent communication.",
+    "important": true,
+    "syllabusTags": [
+      "GS-4",
+      "Case Study",
+      "Equity",
+      "Disaster"
+    ],
+    "framework": {
+      "introduction": "Identify the core duty: maximizing lives saved and ensuring impartial, need-based relief under statutory disaster powers (DM Act, 2005).",
+      "dimensions": [
+        {
+          "heading": "Stakeholders & Ethical Dilemmas",
+          "points": [
+            "Primary: stranded low-income/elderly/children; Secondary: influential leaders, relief teams, media",
+            "Dilemma: political expediency vs Rawlsian justice / utilitarian triage"
+          ]
+        },
+        {
+          "heading": "Handling Political & Social Pressure",
+          "points": [
+            "Publish objective GIS vulnerability maps & triage matrices publicly",
+            "Politely decline preferential diversion citing statutory DM Act mandate & duty of neutrality",
+            "Coordinate cross-party volunteers to build consensus instead of confrontation"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "Disaster Management Act 2005",
+        "Nolan Principles (Objectivity, Accountability)",
+        "Rawls' Difference Principle"
+      ],
+      "conclusion": "Reiterate how transparent, data-backed compassion protects both lives and institutional trust.",
+      "keywords": [
+        "triage",
+        "objectivity",
+        "Rawls",
+        "DM Act 2005",
+        "transparency"
+      ],
+      "fullModelAnswer": "**Core Situation:** As District Collector under the **Disaster Management Act, 2005**, I face scarce life-saving resources amidst pressure to favour politically influential localities.\n\n**Key Stakeholders:** Stranded vulnerable citizens (elderly, infants, persons with disabilities, informal settlers), frontline NDRF/SDRF rescuers, local elected representatives, media, and district staff.\n\n**Ethical Dilemmas:**\n• **Equity vs. Expediency:** Yielding to political pressure violates impartiality and abandons the worst-off.\n• **Triage Dilemma:** Allocating finite boats, food, and medicines fairly across competing distressed zones.\n\n**Action Plan:**\n1. **Objective Triage Protocol:** Deploy teams using verifiable GIS flood-depth maps, population density, and vulnerability tags (*Rawls' Difference Principle*—prioritize the most helpless first).\n2. **Firm, Courteous Political Handling:** Brief leaders respectfully with live rescue data, explaining that diverting boats from life-critical zones breaches statutory neutrality and risks preventable deaths; invite them to mobilize community kitchens and shelters instead.\n3. **Radical Transparency:** Publish live dispatch dashboards, helpline numbers, and relief stock tallies hourly to neutralize rumours and panic.\n4. **Rapid Resource Surge:** Requisition mutual aid from neighbouring districts, Armed Forces, NGOs, and air-drop sorties to shrink the scarcity gap.\n\n**Conclusion:** Anchoring urgent decisions in transparent data, legal mandate, and compassionate *Antyodaya* saves the maximum lives while upholding public integrity."
+    }
+  },
+  {
+    "id": "mains-gs4-th-1",
+    "year": 2024,
+    "paper": "GS-4",
+    "subject": "Ethics & Integrity",
+    "topic": "Ethics & Laws",
+    "question": "Laws alone cannot ensure ethical conduct in public life; conscience and moral values must fill the gap. Discuss with reference to Indian governance.",
+    "marks": 10,
+    "wordLimit": 150,
+    "directive": "Discuss",
+    "directiveGuidance": "Explain why laws are minimum floor standards while ethics inspire excellence; cite 'voice of conscience' and practical Indian examples.",
+    "syllabusTags": [
+      "GS-4",
+      "Ethics",
+      "Law & Conscience"
+    ],
+    "framework": {
+      "introduction": "Contrast law (external, coercive minimum floor) with ethics/conscience (internal moral compass operating even when no one is watching).",
+      "dimensions": [
+        {
+          "heading": "Limits of Law Alone",
+          "points": [
+            "Laws lag behind technology (AI, deepfakes) & contain loopholes enabling 'legal corruption'",
+            "Over-policing cannot replace voluntary integrity in discretionary zones"
+          ]
+        },
+        {
+          "heading": "Role of Conscience in India",
+          "points": [
+            "Empathetic service beyond strict rules (Armstrong Pame's People's Road, whistleblowers)",
+            "Constitutional morality bridging legality with substantive justice"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "Mahatma Gandhi ('Higher court of conscience')",
+        "Nolan Principles"
+      ],
+      "conclusion": "Conclude that robust institutions require both strong statutory guardrails and cultivated moral character.",
+      "keywords": [
+        "conscience",
+        "constitutional morality",
+        "discretion",
+        "floor vs ceiling"
+      ],
+      "fullModelAnswer": "As commonly observed, **law sets the minimum floor of acceptable behaviour**, whereas **ethics and conscience illuminate the ceiling of moral excellence**. Law enforces external compliance through punishment; ethics guides internal choices—especially when discretion is wide and surveillance is absent.\n\n**Why Laws Alone Fall Short:**\n• Statutes inevitably lag emerging realities (e.g., deepfakes, algorithmic bias, lobbying).\n• Exploiting technical loopholes creates *'lawful but unethical'* practices—such as predatory marketing or selective discretionary favours.\n• In resource-scarce administration, mechanical rule-following without empathy can deny deserving citizens timely help.\n\n**Role of Conscience in Indian Governance:** Officers guided by **constitutional morality** and Gandhi's *'inner voice'* go beyond the letter of rules—exemplified by honest whistleblowers exposing systemic fraud and administrators mobilizing voluntary community roads, literacy drives, and compassionate relief.\n\n**Conclusion:** Clean governance rests on twin pillars: crisp, enforceable laws to deter misconduct, and nurtured ethical character to inspire selfless public service."
+    }
+  },
+  {
+    "id": "mains-gs4-th-2",
+    "year": 2023,
+    "paper": "GS-4",
+    "subject": "Ethics & Integrity",
+    "topic": "Nishkama Karma & Public Service",
+    "question": "What does 'Nishkama Karma' in the Bhagavad Gita signify? Discuss its relevance for civil servants facing stress, politicization, and slow systemic results.",
+    "marks": 10,
+    "wordLimit": 150,
+    "directive": "Discuss",
+    "directiveGuidance": "Explain detached dedication to righteous duty without clinging to personal reward/ego, connecting directly to burnout and transfers.",
+    "syllabusTags": [
+      "GS-4",
+      "Ethics",
+      "Moral Thinkers",
+      "Gita"
+    ],
+    "framework": {
+      "introduction": "Define *Nishkama Karma* as selfless, dedicated performance of righteous duty (*Swadharma*) without anxious attachment to personal reward, praise, or fear of failure.",
+      "dimensions": [
+        {
+          "heading": "Core Philosophical Meaning",
+          "points": [
+            "Focus on excellence in action rather than ego-driven outcomes",
+            "Equanimity (*Sthitaprajna*) amid praise/blame or transfer/promotion"
+          ]
+        },
+        {
+          "heading": "Relevance to Civil Services",
+          "points": [
+            "Buffers against frequent transfers, political friction & slow policy impact",
+            "Reduces burnout, corruption greed & publicity-chasing; sustains steady integrity"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "Bhagavad Gita (2.47)",
+        "Sthitaprajna ideal",
+        "Civil Services Foundational Values"
+      ],
+      "conclusion": "Link Nishkama Karma to resilient, humble, and mission-driven *Karmayogis*.",
+      "keywords": [
+        "Nishkama Karma",
+        "Sthitaprajna",
+        "Swadharma",
+        "equanimity",
+        "Karmayogi"
+      ],
+      "fullModelAnswer": "In the Bhagavad Gita, **Nishkama Karma** signifies wholehearted performance of righteous duty (*Swadharma*) with complete **detachment from selfish fruits**—neither paralyzed by fear of failure nor intoxicated by praise or personal gain.\n\n**Relevance for Modern Civil Servants:**\n1. **Resilience Against Setbacks:** Administrative reforms in education, sanitation, or policing take years to mature; detached commitment shields officers from cynicism and burnout.\n2. **Insulating Against Greed & Flattery:** When posting prestige, media applause, or material perks stop driving action, vulnerability to corruption and partisan sycophancy declines sharply.\n3. **Equanimity (*Sthitaprajna*):** Cultivates calm poise during sudden transfers, public criticism, or crisis pressure—allowing objective decision-making.\n4. **Avoiding 'Hero Syndrome':** Keeps focus on institutional strengthening rather than personal publicity.\n\n**Conclusion:** *Nishkama Karma* is not apathy toward results; it is **maximum effort with minimum ego**—making every civil servant a steady, incorruptible *Karmayogi*."
+    }
+  },
+  {
+    "id": "mains-gs4-th-3",
+    "year": 2022,
+    "paper": "GS-4",
+    "subject": "Ethics & Integrity",
+    "topic": "Social Influence & Persuasion",
+    "question": "How can behavioural nudges and ethical persuasion outperform coercive regulation in tackling social evils like open defecation and plastic waste?",
+    "marks": 10,
+    "wordLimit": 150,
+    "directive": "Explain",
+    "directiveGuidance": "Explain Thaler's Nudge theory, social norms, Swachh Bharat / Beti Bachao examples, and ethical guardrails against manipulation.",
+    "syllabusTags": [
+      "GS-4",
+      "Ethics",
+      "Attitude",
+      "Nudge"
+    ],
+    "framework": {
+      "introduction": "Define ethical persuasion and *Nudge theory* (Thaler & Sunstein) as redesigning choice architecture to guide voluntary positive behaviour without banning options.",
+      "dimensions": [
+        {
+          "heading": "Why Nudges Outperform Coercion",
+          "points": [
+            "Fines trigger evasion and resentment when deep habits/norms conflict",
+            "Social proof, dignity messaging & convenience create durable intrinsic change (Swachh Bharat, GiveItUp, Selfie With Daughter)"
+          ]
+        },
+        {
+          "heading": "Ethical Guardrails",
+          "points": [
+            "Must remain transparent, reversible, non-deceptive & clearly in citizens' best interest"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "Economic Survey 2019 ('Nudge' chapter)",
+        "Swachh Bharat Mission"
+      ],
+      "conclusion": "Conclude that combining supportive infrastructure with respectful persuasion drives lasting civic transformation.",
+      "keywords": [
+        "Nudge theory",
+        "choice architecture",
+        "social proof",
+        "Swachh Bharat",
+        "GiveItUp"
+      ],
+      "fullModelAnswer": "Coercive bans and fines often provoke evasion and administrative friction when confronting deeply entrenched social habits. **Ethical persuasion and behavioural nudges** (*Thaler & Sunstein*) reshape *choice architecture* so positive decisions become easy, dignified, and socially normative.\n\n**Why They Succeed:**\n• **Intrinsic Ownership:** Campaigns linking toilets with family dignity and pride (**Swachh Bharat Mission**), LPG subsidy surrender with solidarity (**GiveItUp**), and **Selfie With Daughter** shifted cultural norms far deeper than punitive notices could.\n• **Convenience & Defaults:** Placing segregated twin bins at eye level, offering paper bags by default, and displaying peer-energy comparisons reduce friction effortlessly.\n• **Lower Enforcement Cost:** Voluntary social norms sustain compliance long after inspectors leave.\n\n**Ethical Boundary:** To remain *persuasion* rather than *manipulation*, state nudges must be **transparent, evidence-based, non-coercive**, and genuinely serve public welfare.\n\n**Conclusion:** Pairing reliable infrastructure with empathetic behavioural design builds lasting civic responsibility."
+    }
+  },
+  {
+    "id": "mains-gs4-th-4",
+    "year": 2021,
+    "paper": "GS-4",
+    "subject": "Ethics & Integrity",
+    "topic": "Corporate Governance & Social Responsibility",
+    "question": "Ethical corporate governance goes beyond statutory compliance and profit maximization. Discuss with reference to India's CSR mandate and stakeholder capitalism.",
+    "marks": 10,
+    "wordLimit": 150,
+    "directive": "Discuss",
+    "directiveGuidance": "Contrast Friedman's shareholder view with stakeholder capitalism, citing Companies Act 2013 Sec. 135, ESG, and greenwashing risks.",
+    "syllabusTags": [
+      "GS-4",
+      "Ethics",
+      "Corporate Governance",
+      "CSR"
+    ],
+    "framework": {
+      "introduction": "Contrast narrow *shareholder primacy* with *stakeholder capitalism*—balancing returns with workers, communities, consumers, and ecology.",
+      "dimensions": [
+        {
+          "heading": "India's CSR Framework",
+          "points": [
+            "Section 135, Companies Act 2013 (2% net profit): pioneering statutory social investment",
+            "Drives funds into health, skilling, sanitation, heritage & rural resilience"
+          ]
+        },
+        {
+          "heading": "Beyond Tick-Box Compliance",
+          "points": [
+            "Core ethics inside operations (fair wages, safety, truth-in-advertising, anti-bribery)",
+            "Curbing greenwashing via SEBI BRSR ESG disclosures & independent board oversight"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "Companies Act 2013 (Sec. 135)",
+        "SEBI BRSR",
+        "Gandhian Trusteeship"
+      ],
+      "conclusion": "Invoke Gandhi's *Trusteeship*: sustainable wealth exists to serve the broader moral community.",
+      "keywords": [
+        "stakeholder capitalism",
+        "Trusteeship",
+        "Section 135",
+        "BRSR",
+        "greenwashing"
+      ],
+      "fullModelAnswer": "True corporate governance transcends mechanical law-compliance and short-term quarterly profit. It rests on **stakeholder capitalism**—echoing Mahatma Gandhi's principle of **Trusteeship**, where enterprises hold wealth as moral trustees for society.\n\n**India's CSR Milestone & Limits:** Under **Section 135 of the Companies Act, 2013**, eligible firms allocate 2% of average net profits to CSR—channeling billions into education, healthcare, rural drinking water, and skilling. However, **CSR cannot excuse unethical core practices** such as unsafe labour, tax evasion, predatory pricing, or ecological *greenwashing*.\n\n**Pillars of Ethical Governance:**\n• Independent, diverse boards with whistleblower protection and zero-tolerance anti-bribery norms.\n• Fair wages, consumer data privacy, and honest product disclosures.\n• Transparent **ESG accountability** under SEBI's **BRSR** framework linking profits directly to planetary and social impact.\n\n**Conclusion:** Long-term corporate value survives only on the foundation of public trust, environmental stewardship, and genuine human respect."
+    }
+  },
+  {
+    "id": "mains-gs4-case-2",
+    "year": 2024,
+    "paper": "GS-4",
+    "subject": "Ethics & Integrity",
+    "topic": "Case Study: Whistleblowing & Corruption",
+    "question": "You discover inflated billing in a crucial rural health project approved by your senior mentor who is retiring soon. Confronting him could harm your career. What course of action will you adopt?",
+    "marks": 20,
+    "wordLimit": 250,
+    "directive": "Case Study",
+    "directiveGuidance": "Balance personal loyalty vs public duty, evidence gathering, graded institutional escalation, and protecting patient healthcare continuity.",
+    "important": true,
+    "syllabusTags": [
+      "GS-4",
+      "Case Study",
+      "Probity",
+      "Whistleblowing"
+    ],
+    "framework": {
+      "introduction": "State the core ethical conflict: personal loyalty and career comfort versus fiduciary duty toward public funds and poor rural patients.",
+      "dimensions": [
+        {
+          "heading": "Options Evaluated",
+          "points": [
+            "Silence/complicity: betrays oath, enables future leakage & legal liability",
+            "Public leak to media before verification: violates conduct rules & risks defamation/panic",
+            "Evidence-backed internal escalation + parallel safeguards (Recommended)"
+          ]
+        },
+        {
+          "heading": "Structured Action Plan",
+          "points": [
+            "Discreetly verify bills, stock registers & field measurements using paper trail",
+            "Politely confront/flag discrepancy in writing; if ignored, escalate to Vigilance/Secretary/CAG",
+            "Ensure essential medicines & clinic operations stay uninterrupted during audit"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "Prevention of Corruption Act",
+        "Whistle Blowers Protection framework",
+        "Nolan Principles (Integrity, Selflessness)"
+      ],
+      "conclusion": "Affirm that institutional integrity must always outrank personal comfort or misplaced loyalty.",
+      "keywords": [
+        "fiduciary duty",
+        "misplaced loyalty",
+        "paper trail",
+        "Vigilance",
+        "Nolan Principles"
+      ],
+      "fullModelAnswer": "**Core Dilemma:** Balancing gratitude toward a retiring senior mentor and personal career anxiety against my constitutional and fiduciary duty to safeguard taxpayer money meant for rural healthcare.\n\n**Stakeholders:** Poor rural patients relying on clinics, taxpayers, department integrity, the senior officer, and myself.\n\n**Evaluating Options:**\n• *Option A (Stay silent/sign quietly):* Unethical, abets corruption, violates service oath, and exposes me to future audit culpability.\n• *Option B (Leak to media immediately):* Premature, bypasses due process, risks sensationalizing unverified facts, and breaches conduct rules.\n• *Option C (Verify, document & escalate through lawful channels — Recommended):* Protects due process, public funds, and service continuity.\n\n**Step-by-Step Resolution:**\n1. **Fact Verification:** Quietly cross-check invoices, tender specs, physical stocks, and third-party inspection logs so conclusions rest purely on hard evidence—not suspicion.\n2. **Formal Note & Fair Opportunity:** Record an objective file noting flagging discrepancies and politely seek clarification from my senior, avoiding hostility while maintaining clear written record.\n3. **Escalation if Unresolved:** If pressured to suppress the file, escalate confidentially with evidence to the **Chief Vigilance Officer / Principal Secretary / Internal Audit** under applicable whistleblower safeguards.\n4. **Protect Patient Care:** Separate audit proceedings from day-to-day clinic operations so villagers never suffer medicine shortages.\n\n**Conclusion:** True loyalty to a mentor means upholding the institution's honour—never helping conceal wrongdoing. Integrity must outweigh expediency."
+    }
+  },
+  {
+    "id": "mains-prac-essay-1",
+    "year": 2026,
+    "paper": "Essay",
+    "subject": "Essay",
+    "topic": "Technology & Human Values",
+    "question": "Wisdom lies in steering technological power with ethical compass rather than letting efficiency dictate human destiny.",
+    "marks": 125,
+    "wordLimit": 1000,
+    "directive": "Essay",
+    "directiveGuidance": "Open with a vivid anecdote/metaphor, balance historical and modern tech shifts (AI, biotech, social media), and close with humanist synthesis.",
+    "important": true,
+    "syllabusTags": [
+      "Essay",
+      "Philosophy",
+      "Technology",
+      "Ethics"
+    ],
+    "framework": {
+      "introduction": "Use the contrast between speed (tools) and direction (values) to anchor the essay's central thesis.",
+      "dimensions": [
+        {
+          "heading": "Historical Arc",
+          "points": [
+            "Fire, printing press, nuclear fission — dual-use breakthroughs across eras",
+            "Industrialization wealth vs ecological & labour costs"
+          ]
+        },
+        {
+          "heading": "Contemporary Arenas",
+          "points": [
+            "Generative AI, deepfakes, social-media polarization & attention economy",
+            "Biotech, CRISPR & unequal access to health breakthroughs"
+          ]
+        },
+        {
+          "heading": "Ethical Steering Framework",
+          "points": [
+            "Constitutional rights, human-in-the-loop governance & Gandhi's Talisman",
+            "Equitable global standards ensuring technology empowers the last person"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "Gandhi's Talisman",
+        "Vasudhaiva Kutumbakam",
+        "DPDP & AI Safety principles"
+      ],
+      "conclusion": "Circle back to the opening metaphor: technology is the engine, ethics must remain the steering wheel.",
+      "keywords": [
+        "human-centric",
+        "dual-use",
+        "equity",
+        "ethical compass",
+        "sustainability"
+      ],
+      "fullModelAnswer": "*Intro Anecdote:* When Johannes Gutenberg printed the Bible, he could scarcely imagine both the scientific Enlightenment and the sectarian wars his press would accelerate. Every transformative tool arrives neutral in promise yet potent in consequence—raising the timeless civilizational test: **will values steer technology, or will raw efficiency redefine humanity?**\n\n*Thesis:* While technological innovation expands *what humanity can do*, only moral wisdom answers *what humanity ought to do*. Unbridled efficiency without an ethical compass risks turning progress into alienation, inequality, and ecological ruin.\n\n*Historical Progression:* From bronze ploughs and steam engines to nuclear energy—which simultaneously illuminated cities and flattened Hiroshima—humanity has repeatedly seen dual-use breakthroughs outpace moral maturity.\n\n*Contemporary Frontiers:* Today, **artificial intelligence** accelerates medicine and tutoring yet threatens truth via deepfakes and amplifies surveillance; **social algorithms** connect continents yet monetize outrage; **gene editing** promises cures yet tempts inequity; fossil-fuel efficiency propelled modern GDP yet destabilized Earth's climate.\n\n*Steering Framework:* Anchoring innovation demands four guardrails: (1) **Human-in-the-loop accountability** over automated harm; (2) **Inclusive equity** applying **Gandhi's Talisman**—asking whether a breakthrough lifts the poorest citizen; (3) **Ecological restraint** aligning progress with planetary boundaries; and (4) **Global cooperation** preventing destructive tech arms races.\n\n*Conclusion:* Efficiency is an admirable servant, but a dangerous master. Technology may build the engine of tomorrow, yet only human empathy, justice, and wisdom deserve to hold the steering wheel."
+    }
+  },
+  {
+    "id": "mains-prac-essay-2",
+    "year": 2026,
+    "paper": "Essay",
+    "subject": "Essay",
+    "topic": "Democracy & Institutional Trust",
+    "question": "Institutions endure not merely through written rules, but through the quiet integrity of citizens and leaders who inhabit them.",
+    "marks": 125,
+    "wordLimit": 1000,
+    "directive": "Essay",
+    "directiveGuidance": "Connect constitutional architecture, lived conventions, Dr. Ambedkar's warning, and grassroots civic culture.",
+    "syllabusTags": [
+      "Essay",
+      "Polity",
+      "Democracy",
+      "Ethics"
+    ],
+    "framework": {
+      "introduction": "Anchor with Dr. B.R. Ambedkar's observation that even the best Constitution falters if those implementing it lack integrity.",
+      "dimensions": [
+        {
+          "heading": "Why Rules Alone Fail",
+          "points": [
+            "Legal loopholes, erosion of unspoken conventions & institutional capture",
+            "Historical examples of constitutions surviving on paper while eroding in spirit"
+          ]
+        },
+        {
+          "heading": "Pillars of Living Institutions",
+          "points": [
+            "Impartial civil services, independent judiciary, free press & active citizenry",
+            "Education cultivating critical thinking, empathy & civic responsibility"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "Dr. B.R. Ambedkar's Constituent Assembly Speech (1949)",
+        "Constitutional Morality"
+      ],
+      "conclusion": "Affirm that institutional trust is renewed daily through small acts of fairness, transparency, and courage.",
+      "keywords": [
+        "constitutional morality",
+        "institutional trust",
+        "conventions",
+        "civic virtue"
+      ],
+      "fullModelAnswer": "*Opening Quote:* On 25 November 1949, **Dr. B.R. Ambedkar** cautioned the Constituent Assembly that *'however good a Constitution may be, it is sure to turn out bad because those who are called to work it happen to be a bad lot.'* Written rules furnish a blueprint; **quiet daily integrity breathes life into it**.\n\n*Core Argument:* Formal statutes, audits, and courts create vital scaffolding—yet no legal manual can anticipate every grey zone. Democracies prosper on **unwritten constitutional morality**: restraint when power allows excess, grace in accepting electoral defeat, honesty in small offices, and fairness when nobody watches.\n\n*Global & Historical Contrast:* Constitutions rich in soaring promises have collapsed wherever leaders hollowed out courts, media, and civil services from within. Conversely, stable democracies preserve trust not merely through litigation, but through conventions of neutrality, collegial debate, and transparent accountability.\n\n*India's Democratic Pillars:* The credibility of Parliament, Election Commission, independent judiciary, audit agencies, and grassroots Panchayats depends on both **upright leadership** and **vigilant citizens**—who reject bribery, demand factual transparency, respect minority dignity, and vote beyond narrow identities.\n\n*Conclusion:* Great nations are not sustained solely by granite monuments or thick statute books. They endure through a quiet daily covenant: leaders exercising power with humility, and citizens guarding institutions with courage and conscience."
+    }
+  },
+  {
+    "id": "mains-prac-essay-3",
+    "year": 2026,
+    "paper": "Essay",
+    "subject": "Essay",
+    "topic": "Growth, Ecology & Equity",
+    "question": "True prosperity cannot be measured while borrowing recklessly from future generations.",
+    "marks": 125,
+    "wordLimit": 1000,
+    "directive": "Essay",
+    "directiveGuidance": "Weave together climate justice, fiscal sustainability, demographic stewardship, and circular-economy alternatives to pure GDP growth.",
+    "syllabusTags": [
+      "Essay",
+      "Environment",
+      "Economy",
+      "Sustainability"
+    ],
+    "framework": {
+      "introduction": "Use the proverb 'We do not inherit the Earth from our ancestors; we borrow it from our children' to frame intergenerational justice.",
+      "dimensions": [
+        {
+          "heading": "Hidden Debts of Short-Term Growth",
+          "points": [
+            "Ecological debt: warming oceans, groundwater depletion, biodiversity collapse",
+            "Fiscal & social debt: unsustainable deficits, underinvested schools & healthcare"
+          ]
+        },
+        {
+          "heading": "Redefining Prosperity",
+          "points": [
+            "Beyond GDP toward Green GDP, HDI, circular economy & climate-resilient livelihoods",
+            "Mission LiFE (mindful consumption) & equitable global climate finance"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "Brundtland Report (1987)",
+        "Mission LiFE",
+        "Paris Agreement & SDGs"
+      ],
+      "conclusion": "Conclude that lasting prosperity harmonizes human aspiration with planetary and fiscal balance.",
+      "keywords": [
+        "intergenerational justice",
+        "Green GDP",
+        "Mission LiFE",
+        "circular economy",
+        "SDGs"
+      ],
+      "fullModelAnswer": "*Opening Lens:* The ancient wisdom—*'we do not inherit the Earth from our ancestors; we borrow it from our children'*—captures the quiet ethical flaw of short-termism. If a household celebrates lavish spending financed by crippling debt passed to its heirs, we rightly call it folly. Yet global economies routinely measure prosperity the very same way.\n\n*The Hidden Debts of Conventional Growth:* Gross Domestic Product (GDP) counts extraction, congestion, and disaster reconstruction as economic expansion, while ignoring depletion. Rapid industrial growth has accumulated three invisible liabilities: (1) **Ecological Debt**—rising temperatures, vanishing wetlands, collapsing aquifers, and species extinction; (2) **Fiscal Debt**—populist giveaways mortgaging tomorrow's infrastructure and research; and (3) **Human Capital Debt**—neglecting early nutrition, clean air, and quality schooling.\n\n*Reimagining True Prosperity:* Moving toward durable well-being requires replacing *extractive linear models* with **circular economies**, tracking **Green GDP** and Human Development alongside output, investing early in public health and clean energy, and nurturing India's **Mission LiFE** ethos—shifting from wasteful consumerism to mindful stewardship.\n\n*Global Equity:* Intergenerational justice cannot demand developing nations stay poor; it calls for wealthy historical emitters to deliver affordable technology and climate finance so poverty eradication and decarbonization advance together.\n\n*Conclusion:* True prosperity leaves tomorrow's generation richer—not only in income, but in breathable air, living rivers, stable institutions, and expanding freedom."
+    }
+  },
+  {
+    "id": "mains-essay-phil-1",
+    "year": 2024,
+    "paper": "Essay",
+    "subject": "Essay",
+    "topic": "Philosophical — Courage & Conviction",
+    "question": "A ship in harbour is safe, but that is not what ships are built for.",
+    "marks": 125,
+    "wordLimit": 1000,
+    "directive": "Essay",
+    "directiveGuidance": "Unpack the metaphor across personal growth, scientific discovery, social reform, entrepreneurship, and nation-building—distinguishing courage from recklessness.",
+    "syllabusTags": [
+      "Essay",
+      "Philosophical",
+      "Courage"
+    ],
+    "framework": {
+      "introduction": "Anchor on the paradox of safety vs purpose using historical voyages of discovery and personal risk.",
+      "dimensions": [
+        {
+          "heading": "Individual & Intellectual Horizons",
+          "points": [
+            "Stepping outside comfort zones unlocks latent potential (Marie Curie, Ramanujan, social reformers)",
+            "Innovation & startups demand tolerating intelligent failure"
+          ]
+        },
+        {
+          "heading": "Nation-Building & Balanced Caution",
+          "points": [
+            "India's 1991 reforms, green/digital revolutions & space exploration",
+            "Distinguish brave, prepared navigation (compass, training) from blind recklessness"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "John A. Shedd quote",
+        "ISRO Chandrayaan-2 to 3 resilience"
+      ],
+      "conclusion": "Conclude that meaningful safety lies not in hiding from storms, but in learning how to sail through them with wisdom.",
+      "keywords": [
+        "courage",
+        "purpose",
+        "resilience",
+        "calculated risk",
+        "innovation"
+      ],
+      "fullModelAnswer": "Anchored safely inside a calm harbour, a ship's hull stays spotless—yet its purpose slowly rusts away. So too with human beings, ideas, and nations: **comfort protects today's certainty at the cost of tomorrow's meaning**.\n\n*Personal & Intellectual Exploration:* History's breakthroughs rarely emerged from risk-free paths. Scientists probing the unknown (Marie Curie, C.V. Raman), reformers challenging dogma (Raja Ram Mohan Roy, Savitribai Phule), and artists stretching imagination all accepted storms of doubt and ridicule.\n\n*Governance & National Destiny:* Nations stagnate when trapped in defensive caution. India's bold 1991 liberalization, **Aadhaar/UPI** public rails, and **ISRO's** journey from Chandrayaan-2 heartbreak to Chandrayaan-3 triumph proved that purposeful risk—paired with learning—transforms destiny.\n\n*Courage vs. Recklessness:* Crucially, ships sail *prepared*—equipped with compass, crew, ballast, and charts. True courage is never blind bravado; it is **calculated, ethical resilience** balancing ambition with prudence, safety nets, and accountability.\n\n*Conclusion:* We are not built merely to survive quietly inside safe boundaries. Purpose awakens the moment we hoist sail—not ignoring the storm, but trusting our compass, learning from setbacks, and reaching waters no harbour could ever offer."
+    }
+  },
+  {
+    "id": "mains-essay-gs-1",
+    "year": 2023,
+    "paper": "Essay",
+    "subject": "Essay",
+    "topic": "Unity in Diversity",
+    "question": "India's strength lies not in erasing differences, but in weaving them into a shared constitutional symphony.",
+    "marks": 125,
+    "wordLimit": 1000,
+    "directive": "Essay",
+    "directiveGuidance": "Use the musical orchestra/mosaic metaphor, contrast assimilation with pluralism, cover linguistic/religious/tribal harmony, and address modern polarization.",
+    "syllabusTags": [
+      "Essay",
+      "Society",
+      "Pluralism",
+      "Federalism"
+    ],
+    "framework": {
+      "introduction": "Contrast a monotonous solo drumbeat with a rich symphony where distinct instruments create harmony precisely because they differ.",
+      "dimensions": [
+        {
+          "heading": "Historical & Constitutional Weave",
+          "points": [
+            "Ashoka, Bhakti–Sufi syncretism, Tagore's universalism & composite culture",
+            "Linguistic federalism, Articles 25–30, 5th/6th Schedules protecting tribal cultures"
+          ]
+        },
+        {
+          "heading": "Modern Tests & Renewal",
+          "points": [
+            "Digital echo chambers, regional stereotyping & majoritarian friction",
+            "Counter via multilingual education, inter-state exchange, impartial law & everyday empathy"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "Articles 14, 15, 25–30",
+        "Ek Bharat Shreshtha Bharat"
+      ],
+      "conclusion": "Conclude that diversity is India's greatest democratic resilience—provided fraternity stays its conductor.",
+      "keywords": [
+        "mosaic",
+        "fraternity",
+        "pluralism",
+        "federalism",
+        "composite culture"
+      ],
+      "fullModelAnswer": "In a symphony, a violin does not become a flute to create beauty; harmony arises *precisely* because distinct voices follow a shared score. **India's civilization and Constitution embody that very symphony**.\n\n*Civilizational Roots:* From Ashoka's tolerant edicts and the syncretic poetry of Kabir, Amir Khusrau, and Rabindranath Tagore to India's living tapestry of languages, cuisines, and faiths, diversity has never been an obstacle to be smoothed out—it has been the nation's enduring creative engine.\n\n*Constitutional Craft:* Unlike rigid assimilation models elsewhere, India's founders chose **unity through accommodation**: linguistic state reorganization, asymmetric federal safeguards for Northeast and tribal regions (**5th & 6th Schedules**), fundamental rights balancing equality with cultural autonomy (**Articles 25–30**), and independent secular law.\n\n*Contemporary Challenges:* Digital polarization, algorithmic echo chambers, migration anxieties, and politicized stereotypes periodically push instruments out of tune. Remembering **fraternity**—the quiet sibling of liberty and equality—becomes vital.\n\n*Conclusion:* Uniformity produces brittle silence; pluralism builds resilient strength. As long as constitutional morality conducts the orchestra, India's extraordinary diversity will remain its noblest gift to the democratic world."
+    }
+  },
+  {
+    "id": "mains-gs4-th-5",
+    "year": 2023,
+    "paper": "GS-4",
+    "subject": "Ethics & Integrity",
+    "topic": "Virtue Ethics vs Deontology",
+    "question": "Contrast Kantian deontology with Utilitarianism in administrative decision-making. How can a civil servant synthesize both?",
+    "marks": 10,
+    "wordLimit": 150,
+    "directive": "Compare and Contrast",
+    "directiveGuidance": "Use concrete administrative examples (e.g., land acquisition, pandemic triage) comparing duty/rights vs maximum aggregate welfare.",
+    "syllabusTags": [
+      "GS-4",
+      "Ethics",
+      "Moral Philosophy"
+    ],
+    "framework": {
+      "introduction": "Define Kantian deontology (duty/universal rules/human dignity) versus Utilitarianism (greatest happiness for the greatest number).",
+      "dimensions": [
+        {
+          "heading": "Key Contrast in Governance",
+          "points": [
+            "Deontology: protects individual rights & rule of law; refuses using citizens as mere means (e.g., banning torture)",
+            "Utilitarianism: evaluates policy outcomes & cost-benefit welfare (e.g., vaccination drives, highway alignment)"
+          ]
+        },
+        {
+          "heading": "Practical Synthesis",
+          "points": [
+            "Use deontology as non-negotiable ethical red lines (Art. 14/21 rights); apply utilitarian optimization inside those bounds"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "Immanuel Kant (Categorical Imperative)",
+        "Bentham & J.S. Mill",
+        "Constitutional Morality"
+      ],
+      "conclusion": "Conclude that rights guard the floor while welfare guides policy priority.",
+      "keywords": [
+        "deontology",
+        "utilitarianism",
+        "Categorical Imperative",
+        "constitutional rights"
+      ],
+      "fullModelAnswer": "Public administrators routinely balance two classic ethical frameworks:\n\n**Kantian Deontology (Duty-Based):** Judges an act purely by adherence to universal moral duties—*never treating a human merely as a means to an end*. In governance, it anchors constitutional **rights, due process, anti-corruption, and natural justice** even if shortcuts appear efficient.\n\n**Utilitarianism (Outcome-Based):** Associated with Bentham and J.S. Mill, it judges policy by **consequences**—seeking the *greatest good for the greatest number*. Administrators apply it in public budgeting, mass vaccination campaigns, and urban zoning.\n\n**Risks of Extremes:** Pure deontology can become rigid rule-worship blind to severe suffering; pure utilitarianism risks sacrificing vulnerable minorities for majority convenience (e.g., forced displacement without rehabilitation).\n\n**Synthesis:** A mature civil servant uses **deontology as non-negotiable constitutional boundaries** (Articles 14, 21) and applies **utilitarian welfare maximization**—tempered by *Rawlsian fairness* toward the weakest—inside those boundaries."
+    }
+  },
+  {
+    "id": "mains-gs4-th-6",
+    "year": 2022,
+    "paper": "GS-4",
+    "subject": "Ethics & Integrity",
+    "topic": "Foundational Values & Work Culture",
+    "question": "A toxic, risk-averse work culture breeds both delay and corruption in public offices. Discuss key elements of an ethical, high-trust organizational culture.",
+    "marks": 10,
+    "wordLimit": 150,
+    "directive": "Discuss",
+    "directiveGuidance": "Highlight psychological safety, meritocratic recognition, digital transparency, mentorship, and zero tolerance for harassment.",
+    "syllabusTags": [
+      "GS-4",
+      "Ethics",
+      "Work Culture",
+      "Public Admin"
+    ],
+    "framework": {
+      "introduction": "Frame work culture as the invisible operating system shaping whether staff act with pride, speed, and honesty—or defensive apathy.",
+      "dimensions": [
+        {
+          "heading": "Pathologies of Risk-Averse Culture",
+          "points": [
+            "Fear of retrospective audit scrutiny causing 'policy paralysis' & endless file-pushing",
+            "Blame shifting, sycophancy & low morale driving rent-seeking"
+          ]
+        },
+        {
+          "heading": "Building High-Trust Ethical Culture",
+          "points": [
+            "Tone at the top (leading by example), psychological safety for honest errors vs strict penalty for mala fide intent",
+            "Transparent SOPs, digitized file tracking, empathetic recognition & PoSH-safe workplace"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "2nd ARC Report 4",
+        "Mission Karmayogi",
+        "Prevention of Corruption Act Sec. 17A"
+      ],
+      "conclusion": "Conclude that empowering honest officers unlocks both innovation and integrity.",
+      "keywords": [
+        "psychological safety",
+        "policy paralysis",
+        "bona fide",
+        "tone at the top",
+        "e-Office"
+      ],
+      "fullModelAnswer": "Organizational **work culture** powerfully governs whether rules deliver citizen service or paralyze initiative. When offices punish honest mistakes as harshly as corruption, officers retreat into defensive file-pushing (*policy paralysis*).\n\n**Elements of an Ethical, High-Trust Culture:**\n1. **Tone at the Top:** Leaders who model punctuality, modesty, and impartiality inspire far stronger compliance than memos.\n2. **Distinguishing Error from Malice:** Granting psychological safety for transparent, *bona fide* risk-taking (while imposing swift, firm penalties for *mala fide* corruption) restores decisiveness.\n3. **Process Clarity & Digitization:** Clear SOPs, **e-Office** timestamping, and automated queues eliminate arbitrary gatekeeping.\n4. **Fair Recognition & Dignity:** Merit-based appraisals, respectful dialogue across ranks, and strict gender-safe (**PoSH**) environments cultivate collective pride.\n\n**Conclusion:** An ethical work culture turns weary bureaucratic routine into motivated, trustworthy public service."
+    }
+  },
+  {
+    "id": "mains-essay-edu-1",
+    "year": 2024,
+    "paper": "Essay",
+    "subject": "Essay",
+    "topic": "Education & Character",
+    "question": "Education without character builds sharper instruments, not wiser citizens.",
+    "marks": 125,
+    "wordLimit": 1000,
+    "directive": "Essay",
+    "directiveGuidance": "Open with Gandhi/MLK warning, trace global/Indian disconnects between technical brilliance and ethics, and propose value-integrated pedagogy.",
+    "syllabusTags": [
+      "Essay",
+      "Education",
+      "Ethics"
+    ],
+    "framework": {
+      "introduction": "Cite Martin Luther King Jr.'s line—intelligence plus character is the goal of true education—and Gandhi's 3H model (Head, Heart, Hand).",
+      "dimensions": [
+        {
+          "heading": "When Knowledge Detaches from Ethics",
+          "points": [
+            "Cyber fraud, climate vandalism, unethical corporate greed & extremist propaganda led by degree-holders",
+            "Exam-factory coaching prioritizing ranks over empathy, curiosity & civic duty"
+          ]
+        },
+        {
+          "heading": "Rebuilding Whole-Person Education",
+          "points": [
+            "Dialogue, constitutional values, community service, arts/sports & environmental stewardship (NEP 2020)",
+            "Teachers as moral mentors & households modeling everyday integrity"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "Gandhi's 3H / Nai Talim",
+        "NEP 2020",
+        "Article 51A Fundamental Duties"
+      ],
+      "conclusion": "Conclude that nations endure on the compassion and integrity of their educated minds.",
+      "keywords": [
+        "character",
+        "3H education",
+        "NEP 2020",
+        "civic virtue",
+        "empathy"
+      ],
+      "fullModelAnswer": "*Opening Quote:* Dr. Martin Luther King Jr. observed that **'intelligence plus character—that is the goal of true education.'** A brilliantly trained mind stripped of conscience merely crafts sharper tools for selfishness; a characterful education turns learning into light for society.\n\n*The Modern Disconnect:* Literacy and degrees have surged globally, yet sophisticated white-collar fraud, algorithmic manipulation, ecological recklessness, and cybercrime are frequently engineered by elite graduates. When schooling reduces human worth to test scores and salary packages, empathy atrophies.\n\n*India's Civilizational Lens:* From ancient *Gurukuls* pairing logic with humility (*vidya dadati vinayam*) to Mahatma Gandhi's **3H model (Head, Heart, and Hand)**, authentic education always integrated intellect, moral feeling, and dignified labour.\n\n*Rebuilding Character-Centred Pedagogy:* Realizing **NEP 2020** means nurturing classrooms rich in critical dialogue, team sports, community service, environmental fieldwork, and **Fundamental Duties**—not rote sermons. Crucially, children internalize honesty from lived role-models: teachers, parents, and public leaders.\n\n*Conclusion:* Degrees decorate resumes, but character shapes civilizations. True success in education arrives when knowledge bends naturally toward justice, humility, and compassionate service."
+    }
+  },
+  {
+    "id": "mains-essay-gender-1",
+    "year": 2023,
+    "paper": "Essay",
+    "subject": "Essay",
+    "topic": "Gender Justice & Development",
+    "question": "A bird cannot soar on a single wing: true national development demands equal dignity and agency for women.",
+    "marks": 125,
+    "wordLimit": 1000,
+    "directive": "Essay",
+    "directiveGuidance": "Span economic (FLFP/care economy), political (Nari Shakti Vandan), social (health/safety), and everyday household mindsets.",
+    "syllabusTags": [
+      "Essay",
+      "Women",
+      "Society",
+      "Economy"
+    ],
+    "framework": {
+      "introduction": "Use Swami Vivekananda's timeless bird-wing metaphor to frame gender equality as civilizational necessity, not charity.",
+      "dimensions": [
+        {
+          "heading": "Barriers Clipping the Wing",
+          "points": [
+            "Unpaid care burden, pay gaps, safety anxieties & under-representation in legislatures/boards",
+            "Deeply internalized patriarchal norms affecting nutrition, autonomy & digital access"
+          ]
+        },
+        {
+          "heading": "Pathways to Full Agency",
+          "points": [
+            "Economic independence, shared household care, safe cities & STEM/digital parity",
+            "Women-led governance (PRIs, Nari Shakti Vandan Adhiniyam) shifting priorities toward health & water"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "Swami Vivekananda",
+        "Nari Shakti Vandan Adhiniyam (106th Amendment)",
+        "SDG-5"
+      ],
+      "conclusion": "Conclude that nations rise highest when every citizen flies with equal freedom, safety, and respect.",
+      "keywords": [
+        "women-led development",
+        "care economy",
+        "Nari Shakti",
+        "agency",
+        "SDG-5"
+      ],
+      "fullModelAnswer": "*Opening Metaphor:* Swami Vivekananda famously reminded India that **a bird cannot fly on one wing**. Half of humanity cannot be held behind invisible ceilings while a nation aspires to greatness.\n\n*From 'Welfare' to 'Women-Led Development':* Real equality moves beyond paternalistic protection to genuine **agency**—the freedom to study, work, travel safely, hold property, lead communities, and define one's own destiny.\n\n*Persistent Barriers:* While school parity and SHG movements inspire hope, unequal unpaid care labour, safety constraints, rural digital divides, persistent gender wage gaps, and deep-rooted social stereotypes still silence talent across homes, boardrooms, and legislatures.\n\n*Multi-Sphere Progress:* Unlocking the second wing requires simultaneous action across four arenas: (1) **Economic**—care infrastructure, crèches, credit, and safe mobility lifting FLFP; (2) **Political**—moving from tokenism to real power through Panchayati Raj and the **106th Constitutional Amendment (Nari Shakti Vandan)**; (3) **Social**—equal nutrition, reproductive autonomy, and zero tolerance for violence; and (4) **Cultural**—raising boys to share domestic dignity equally.\n\n*Conclusion:* Gender justice is not a favour granted to women—it is the moral compass and economic rocket-fuel allowing all of society to soar."
+    }
+  }
+]

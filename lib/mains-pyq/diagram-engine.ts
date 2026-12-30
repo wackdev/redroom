@@ -56,6 +56,55 @@ export const DIRECTIVE_GUIDELINES: Record<string, DirectiveGuide> = {
     introStyle: "Directly address the quote or statement provided.",
     conclusionStyle: "Reiterate your stand grounded in constitutional morality.",
   },
+  Analyze: {
+    directive: "Analyze",
+    meaning: "Break the issue into component parts, examine cause-effect linkages, and weigh how each factor interacts.",
+    structureRecommendation: "Intro → Component Breakdown (3-4 drivers) → Inter-linkages & Trade-offs → Forward-looking Synthesis.",
+    introStyle: "Frame the core phenomenon and key forces shaping it.",
+    conclusionStyle: "Synthesize the dominant lever(s) for resolution.",
+  },
+  "Critically Analyze": {
+    directive: "Critically Analyze",
+    meaning: "Dissect both the merits and structural weaknesses of the topic with evidence, ending in a reasoned judgment.",
+    structureRecommendation: "Intro → Strengths/Rationale (40%) → Gaps/Critiques (45%) → Balanced Reforms & Verdict (15%).",
+    introStyle: "Define the concept or policy and why it is debated.",
+    conclusionStyle: "Crisp balanced verdict with 2 actionable remedies.",
+  },
+  Examine: {
+    directive: "Examine",
+    meaning: "Probe the subject closely using data, constitutional provisions, examples, and ground-level outcomes.",
+    structureRecommendation: "Intro → Factual Inspection (3 dimensions) → Bottlenecks/Nuances → Conclusion.",
+    introStyle: "Anchor with a relevant Article, report, or empirical snapshot.",
+    conclusionStyle: "State the core takeaway and next institutional step.",
+  },
+  Explain: {
+    directive: "Explain",
+    meaning: "Clarify how and why something happens in clear, logical, easy-to-follow steps with examples.",
+    structureRecommendation: "Intro (Definition) → Mechanism / Step-by-Step Factors → Concrete Examples/Diagrams → Relevance.",
+    introStyle: "Provide a crisp, textbook-accurate definition.",
+    conclusionStyle: "Highlight contemporary significance or application.",
+  },
+  Substantiate: {
+    directive: "Substantiate",
+    meaning: "Prove or validate the statement using authoritative examples, case studies, data, committees, and judgments.",
+    structureRecommendation: "Intro (Accept premise) → 4-5 Evidence-Backed Arguments (1 example per point) → Conclusion.",
+    introStyle: "Echo the statement clearly and signal the proof pillars.",
+    conclusionStyle: "Reconfirm the thesis concisely.",
+  },
+  "Compare and Contrast": {
+    directive: "Compare and Contrast",
+    meaning: "Systematically lay out both similarities and key differences across shared parameters.",
+    structureRecommendation: "Intro → Brief Similarities → Parameter-wise Differences (Table preferred) → Synthesis/Hybrid.",
+    introStyle: "Define both entities and their common historical/conceptual root.",
+    conclusionStyle: "Note convergence, synthesis, or distinct contemporary roles.",
+  },
+  Compare: {
+    directive: "Compare",
+    meaning: "Place two or more subjects side by side across consistent dimensions to highlight parallels and contrasts.",
+    structureRecommendation: "Intro → Dimension 1..3 Comparison (Strategy/Base/Outcome or Table) → Takeaway.",
+    introStyle: "Frame the overarching continuum linking the subjects.",
+    conclusionStyle: "Summarize the overarching evolutionary shift.",
+  },
 };
 
 export const STANDARD_DIAGRAM_STENCILS: DiagramStencil[] = [

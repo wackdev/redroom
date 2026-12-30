@@ -1,0 +1,1049 @@
+[
+  {
+    "id": "mains-prac-gs3-1",
+    "year": 2026,
+    "paper": "GS-3",
+    "subject": "Indian Economy",
+    "topic": "Manufacturing & Employment",
+    "question": "Despite strong GDP growth, India's manufacturing share remains modest. Evaluate the role of PLI schemes and structural reforms in generating quality jobs.",
+    "marks": 15,
+    "wordLimit": 250,
+    "directive": "Evaluate",
+    "directiveGuidance": "Balance PLI success in capital/tech sectors with labour-intensive manufacturing gaps (textiles, footwear, electronics assembly).",
+    "important": true,
+    "syllabusTags": [
+      "GS-3",
+      "Economy",
+      "Manufacturing",
+      "PLI"
+    ],
+    "framework": {
+      "introduction": "Note India's goal of raising manufacturing share in GDP toward 25% while absorbing surplus agricultural labour.",
+      "dimensions": [
+        {
+          "heading": "PLI Achievements",
+          "points": [
+            "Export jump in mobile electronics & pharmaceuticals",
+            "Crowding in global supply chains (China+1)"
+          ]
+        },
+        {
+          "heading": "Structural Constraints",
+          "points": [
+            "Capital-intensive tilt vs mass employment needs",
+            "Logistics, power tariffs, land/labour compliance & MSME credit friction"
+          ]
+        },
+        {
+          "heading": "Way Forward",
+          "points": [
+            "Cluster-based labour-intensive hubs (textiles, leather, toys)",
+            "Skilling alignment, PM Gati Shakti logistics reduction & R&D deepening"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "PM Gati Shakti",
+        "National Logistics Policy",
+        "Economic Survey observations"
+      ],
+      "conclusion": "Stress pairing export competitiveness with MSME scale-up and human-capital investment.",
+      "keywords": [
+        "PLI",
+        "China+1",
+        "MSME",
+        "logistics cost",
+        "labour-intensive"
+      ],
+      "fullModelAnswer": "To sustain high inclusive growth and absorb workers exiting agriculture, India aims to raise manufacturing from roughly 15–17% toward **25% of GDP**. Production-Linked Incentive (**PLI**) schemes across 14 sectors represent the flagship push.\n\n**PLI Achievements:**\n• **Global Supply-Chain Integration:** Mobile handset exports surged sharply as India leveraged *China+1* diversification.\n• **Import Substitution & Scale:** Tangible capacity additions occurred in pharmaceuticals (APIs), medical devices, white goods, and solar PV modules.\n\n**Structural Limitations:**\n1. **Low Employment Elasticity:** Most PLIs reward output/turnover in capital-intensive industries rather than mass job creators like apparel, footwear, furniture, and toys.\n2. **Assembly vs. Deep Value Addition:** Heavy reliance on imported components limits domestic value capture and design autonomy.\n3. **Factor-Market Frictions:** High industrial power tariffs, land acquisition delays, legacy compliance burdens, and MSME working-capital gaps deter mid-sized firms from scaling (*'missing middle'*).\n\n**Policy Way Forward:**\n• Prioritize **labour-intensive plug-and-play export clusters** (PM MITRA parks, coastal manufacturing zones) with simplified, predictable labour codes.\n• Cut logistics costs below 8–9% of GDP via **PM Gati Shakti** and the **National Logistics Policy**.\n• Integrate industry-led vocational skilling, affordable MSME credit, and deep-tech R&D incentives.\n\n**Conclusion:** PLI is a valuable catalyst, not a substitute for factor-market reforms and vibrant MSME ecosystems capable of generating dignified, large-scale industrial employment."
+    }
+  },
+  {
+    "id": "mains-prac-gs3-2",
+    "year": 2026,
+    "paper": "GS-3",
+    "subject": "Environment",
+    "topic": "Energy Transition & Just Transition",
+    "question": "Balancing India's Net-Zero 2070 commitment with coal-dependent regional livelihoods requires a 'Just Transition' strategy. Discuss.",
+    "marks": 15,
+    "wordLimit": 250,
+    "directive": "Discuss",
+    "directiveGuidance": "Integrate renewable expansion targets, grid storage, and socio-economic diversification in coal-belt districts.",
+    "important": true,
+    "syllabusTags": [
+      "GS-3",
+      "Environment",
+      "Climate",
+      "Energy"
+    ],
+    "framework": {
+      "introduction": "State India's Panchamrit pledges (500 GW non-fossil by 2030; Net Zero by 2070) alongside ~70% current coal electricity share.",
+      "dimensions": [
+        {
+          "heading": "Why Coal Belts Are Vulnerable",
+          "points": [
+            "Direct/indirect employment in Jharkhand, Odisha, Chhattisgarh & WB",
+            "State fiscal revenues (royalties, DMF) & railway freight cross-subsidies"
+          ]
+        },
+        {
+          "heading": "Just Transition Pillars",
+          "points": [
+            "Reskilling into solar, green hydrogen, battery storage & mine reclamation",
+            "Repurposing District Mineral Foundation (DMF) funds & concessional global climate finance",
+            "Diversifying local MSMEs, agro-forestry & eco-tourism"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "Panchamrit (COP26)",
+        "District Mineral Foundation (DMF)",
+        "National Green Hydrogen Mission"
+      ],
+      "conclusion": "Conclude that equitable decarbonization protects both climate stability and social cohesion.",
+      "keywords": [
+        "Just Transition",
+        "Panchamrit",
+        "DMF",
+        "green hydrogen",
+        "grid storage"
+      ],
+      "fullModelAnswer": "Under its *Panchamrit* pledges, India targets **500 GW non-fossil electricity capacity by 2030** and **Net Zero by 2070**. Yet coal still supplies roughly 70% of electricity generation and anchors the economies of eastern states like Jharkhand, Odisha, Chhattisgarh, and West Bengal.\n\n**Risks of an Unmanaged Phase-Down:**\n• **Livelihood Shock:** Millions of formal miners, informal coal transporters, and local service workers depend directly on coal ecosystems.\n• **Fiscal Vulnerability:** Coal royalties, GST cess, and railway freight cross-subsidies represent major revenue pillars for coal-producing states.\n• **Grid Reliability:** Rapid renewable addition without storage risks evening peak shortfalls.\n\n**Pillars of a 'Just Transition':**\n1. **Economic Diversification:** Develop industrial parks, food processing, solar manufacturing, and eco-tourism on reclaimed mining land.\n2. **Workforce Reskilling:** Train mine workers and youth for renewable O&M, **green hydrogen**, battery assembly, and mine ecological restoration.\n3. **Targeted Finance:** Repurpose **District Mineral Foundation (DMF)** funds, establish dedicated transition grants, and mobilize affordable multilateral climate finance.\n4. **Energy Security Bridge:** Scale pumped-hydro storage, grid-scale BESS, green transmission corridors, and nuclear capacity alongside gradual retirement of inefficient coal plants.\n\n**Conclusion:** Embedding social justice inside climate action ensures India's green transition builds resilient regional economies rather than leaving coal communities behind."
+    }
+  },
+  {
+    "id": "mains-prac-gs3-3",
+    "year": 2026,
+    "paper": "GS-3",
+    "subject": "Internal Security",
+    "topic": "Cybersecurity & Critical Infrastructure",
+    "question": "What makes India's Critical Information Infrastructure vulnerable to hybrid cyber threats? Suggest institutional and technical safeguards.",
+    "marks": 10,
+    "wordLimit": 150,
+    "directive": "Discuss",
+    "directiveGuidance": "Cover power grids, banking, health & telecom attack surfaces along with CERT-In, NCIIPC, and zero-trust architecture.",
+    "syllabusTags": [
+      "GS-3",
+      "Internal Security",
+      "Cybersecurity"
+    ],
+    "framework": {
+      "introduction": "Define Critical Information Infrastructure (CII) under Section 70 of the IT Act, 2000 (power, finance, telecom, transport, defence).",
+      "dimensions": [
+        {
+          "heading": "Key Vulnerabilities",
+          "points": [
+            "Rapid digitization & legacy OT/SCADA systems",
+            "Ransomware, supply-chain compromises & state-sponsored APTs",
+            "Shortage of skilled cyber defenders & delayed breach reporting"
+          ]
+        },
+        {
+          "heading": "Safeguards",
+          "points": [
+            "Zero-trust architecture, air-gapping, SBOM audits & regular red-team drills",
+            "Empower NCIIPC, CERT-In & sectoral CERTs with unified threat-sharing",
+            "Global norms (Budapest/UN cyber conventions) & talent pipelines"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "IT Act 2000 Sec. 70",
+        "NCIIPC & CERT-In",
+        "National Cyber Security Policy"
+      ],
+      "conclusion": "Stress proactive cyber resilience as essential to economic sovereignty and national security.",
+      "keywords": [
+        "CII",
+        "NCIIPC",
+        "CERT-In",
+        "zero-trust",
+        "APT",
+        "ransomware"
+      ],
+      "fullModelAnswer": "Under **Section 70 of the IT Act, 2000**, **Critical Information Infrastructure (CII)** comprises computer systems whose incapacitation gravely affects national security, economy, or public safety—such as power grids, banking/UPI networks, telecom, railways, and healthcare.\n\n**Key Vulnerabilities:**\n• Rapid IT–OT convergence exposes legacy industrial **SCADA systems** to remote intrusion.\n• Imported hardware/software introduces hidden supply-chain vulnerabilities.\n• Rising **state-sponsored APTs**, ransomware gangs, and AI-enabled phishing exploit patchy patching cycles and cybersecurity talent shortages.\n\n**Safeguards Required:**\n1. **Technical Resilience:** Mandate *zero-trust* segmentation, air-gapped backups, Software Bill of Materials (SBOM) vetting, and regular red-team penetration audits.\n2. **Institutional Synergy:** Tighten coordination and real-time threat sharing among **NCIIPC**, **CERT-In**, Indian Cyber Crime Coordination Centre (**I4C**), and sectoral CERTs.\n3. **Human & Diplomatic Capital:** Expand indigenous R&D, cyber-hygiene training, and international cooperation against cross-border cybercrime.\n\n**Conclusion:** Moving from reactive incident response to *resilience-by-design* is indispensable for protecting India's digital sovereignty."
+    }
+  },
+  {
+    "id": "mains-gs3-eco-1",
+    "year": 2024,
+    "paper": "GS-3",
+    "subject": "Indian Economy",
+    "topic": "Agriculture, MSP & Crop Diversification",
+    "question": "Examine how the current MSP and procurement regime contributes to cereal monoculture, groundwater depletion, and regional inequities in Indian agriculture.",
+    "marks": 15,
+    "wordLimit": 250,
+    "directive": "Examine",
+    "directiveGuidance": "Link open-ended rice-wheat procurement to aquifer stress (Punjab/Haryana), storage/fiscal losses, and diversification toward pulses, oilseeds, and millets.",
+    "important": true,
+    "syllabusTags": [
+      "GS-3",
+      "Economy",
+      "Agriculture",
+      "MSP"
+    ],
+    "framework": {
+      "introduction": "Contextualize MSP (launched in the 1960s Green Revolution era) as vital for food security yet structurally skewed toward paddy and wheat.",
+      "dimensions": [
+        {
+          "heading": "Unintended Distortionary Effects",
+          "points": [
+            "Cereal monoculture (paddy–wheat) displacing pulses, oilseeds & millets",
+            "Severe groundwater depletion in Punjab/Haryana & stubble burning pollution",
+            "Regional concentration: bulk of FCI procurement limited to a handful of states",
+            "High food subsidy bill, post-harvest wastage & soil-health degradation"
+          ]
+        },
+        {
+          "heading": "Balanced Reform Pathway",
+          "points": [
+            "Price-deficiency payments (Bhavantar model) & decentralized local procurement",
+            "Incentivize crop diversification toward pulses, oilseeds & Shree Anna (millets)",
+            "Strengthen e-NAM, FPOs, cold-chain storage & direct per-hectare income support"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "Shanta Kumar Committee (2015)",
+        "CACP Formula (A2+FL vs C2)",
+        "NFSA 2013"
+      ],
+      "conclusion": "Conclude that pairing farmer income protection with ecological sustainability secures long-term food and water security.",
+      "keywords": [
+        "MSP",
+        "monoculture",
+        "aquifer depletion",
+        "Shanta Kumar",
+        "crop diversification",
+        "FPO"
+      ],
+      "fullModelAnswer": "Introduced during the Green Revolution, the **Minimum Support Price (MSP)** and public procurement regime successfully converted India from food-deficit to food-surplus. Over time, however, open-ended procurement skewed toward **rice and wheat** has generated serious ecological, fiscal, and equity distortions.\n\n**Major Distortions:**\n1. **Cereal Monoculture:** Guaranteed procurement of paddy and wheat crowds out pulses, oilseeds, and coarse cereals (*Shree Anna*), forcing heavy edible-oil imports.\n2. **Groundwater & Air Crisis:** Water-intensive paddy in semi-arid Punjab and Haryana drives rapid aquifer depletion, free-power fiscal strain, and short harvest windows contributing to seasonal **stubble burning**.\n3. **Regional Inequity:** As the **Shanta Kumar Committee (2015)** flagged, formal procurement remains heavily concentrated in a few states, leaving small farmers in eastern/central India largely dependent on lower open-market prices.\n4. **Subsidy & Storage Burden:** Excess grain stocks inflate carrying costs, interest burdens, and storage losses.\n\n**Balanced Reforms:**\n• **Diversified Procurement & PDS:** Expand decentralized procurement of **millets, pulses, and oilseeds** integrated into PDS and mid-day meals.\n• **Smart Support Tools:** Deploy **price-deficiency payments**, crop-diversification bonuses, and direct income transfers alongside functioning MSP.\n• **Market Infrastructure:** Scale **e-NAM**, FPO aggregation, warehousing receipts, and cold-chain agro-processing.\n\n**Conclusion:** Reforming MSP means shifting from *cereal-heavy price distortion* to *climate-resilient, income-secure, nutrition-sensitive agriculture*."
+    }
+  },
+  {
+    "id": "mains-gs3-eco-2",
+    "year": 2023,
+    "paper": "GS-3",
+    "subject": "Indian Economy",
+    "topic": "Fiscal Consolidation & FRBM",
+    "question": "Balancing high public capital expenditure with fiscal consolidation under the FRBM framework is critical for macro stability. Discuss.",
+    "marks": 10,
+    "wordLimit": 150,
+    "directive": "Discuss",
+    "directiveGuidance": "Explain capex multiplier vs debt-to-GDP sustainability, revenue expenditure quality, and N.K. Singh Committee glide path.",
+    "syllabusTags": [
+      "GS-3",
+      "Economy",
+      "Fiscal Policy",
+      "FRBM"
+    ],
+    "framework": {
+      "introduction": "Frame India's post-pandemic fiscal strategy: sustaining infrastructure *capex* while gradually lowering fiscal deficit and public debt-to-GDP.",
+      "dimensions": [
+        {
+          "heading": "Why Capex Matters",
+          "points": [
+            "High fiscal multiplier (~2.5x+) crowding in private investment",
+            "Upgrades roads, rail, ports, digital & clean-energy assets lowering logistics costs"
+          ]
+        },
+        {
+          "heading": "Consolidation Imperatives",
+          "points": [
+            "High interest-payment share crowds out social/health spend",
+            "Debt sustainability shields against sovereign-rating downgrades & inflation; N.K. Singh debt-anchor"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "FRBM Act 2003",
+        "N.K. Singh Committee (2017)",
+        "Union Budget Capex Glide Path"
+      ],
+      "conclusion": "Highlight asset monetization, tax buoyancy, and subsidy rationalization as the bridge between growth and prudence.",
+      "keywords": [
+        "FRBM",
+        "capex multiplier",
+        "crowding in",
+        "debt-to-GDP",
+        "tax buoyancy"
+      ],
+      "fullModelAnswer": "Sound macroeconomic management requires striking a disciplined balance between **growth-enhancing capital expenditure (capex)** and **medium-term fiscal consolidation** under the FRBM Act.\n\n**Case for High Capex:** Public infrastructure spending carries a markedly higher **fiscal multiplier** than revenue transfers—lowering logistics costs, enhancing productivity, and *crowding in* stalled private investment across transport, ports, renewables, and digital rails.\n\n**Case for Fiscal Prudence:** Chronic high deficits inflate sovereign borrowing costs, crowd out private credit, fuel inflationary pressures, and enlarge interest payments that squeeze health, education, and R&D budgets—making India vulnerable to global interest-rate shocks.\n\n**Harmonizing Both:** Following the **N.K. Singh Committee's** debt-anchor approach, India can protect capex while consolidating by: (i) improving direct/GST **tax buoyancy** via formalization and widening the base; (ii) rationalizing untargeted subsidies through DBT; and (iii) recycling brownfield assets via the **National Monetisation Pipeline**.\n\n**Conclusion:** Credible debt reduction powered by productive asset creation—rather than slashing investment—anchors long-term macroeconomic stability."
+    }
+  },
+  {
+    "id": "mains-gs3-eco-3",
+    "year": 2023,
+    "paper": "GS-3",
+    "subject": "Indian Economy",
+    "topic": "Food Processing & Supply Chains",
+    "question": "India is among the world's largest food producers yet processes only a small fraction of its output. Analyze bottlenecks and policy levers to unlock this sector.",
+    "marks": 10,
+    "wordLimit": 150,
+    "directive": "Analyze",
+    "directiveGuidance": "Highlight post-harvest losses, fragmented farm sizes, cold-chain gaps, and PMKSY/PMFME/PLI-FPI levers.",
+    "syllabusTags": [
+      "GS-3",
+      "Economy",
+      "Food Processing"
+    ],
+    "framework": {
+      "introduction": "Note the paradox of India's top global ranking in milk, fruits, vegetables & spices alongside low formal processing and substantial post-harvest wastage.",
+      "dimensions": [
+        {
+          "heading": "Bottlenecks",
+          "points": [
+            "Farm fragmentation hindering uniform processing-grade sourcing",
+            "Severe cold-chain, pack-house, reefer & testing-lab deficits",
+            "Informal micro-scale units lacking branding, food-safety compliance & credit"
+          ]
+        },
+        {
+          "heading": "Policy Levers",
+          "points": [
+            "PM Kisan Sampada Yojana (Mega Food Parks, cold chains) & PMFME for micro-units",
+            "Contract farming/FPO linkages, export standards & PLI for Food Processing"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "PMKSY",
+        "PMFME",
+        "PLI-Food Processing"
+      ],
+      "conclusion": "Conclude that food processing simultaneously lifts farm incomes, reduces wastage, and creates rural non-farm jobs.",
+      "keywords": [
+        "cold chain",
+        "post-harvest loss",
+        "PMKSY",
+        "PMFME",
+        "FPO",
+        "value addition"
+      ],
+      "fullModelAnswer": "Despite ranking among the top global producers of milk, pulses, fruits, vegetables, and spices, India formally processes a far smaller share than developed peers—suffering heavy post-harvest losses in perishables.\n\n**Structural Bottlenecks:**\n• **Fragmented Sourcing:** Smallholdings hamper steady, uniform processing-grade supply.\n• **Infrastructure Gaps:** Acute shortages of farm-gate pack houses, pre-cooling units, reefer trucks, and irradiation/testing labs.\n• **Micro-Unit Constraints:** The largely informal sector struggles with hygiene accreditation (FSSAI), packaging, shelf-life R&D, and export phyto-sanitary compliance.\n\n**Policy Levers:**\n1. Build integrated **cold-chain and Mega Food Park clusters** under **PM Kisan Sampada Yojana (PMKSY)**.\n2. Formalize and brand grassroots enterprises under **PMFME** (*One District One Product*).\n3. Scale **PLI for Food Processing** to build global Indian food brands and link processors directly to **FPOs** for predictable pricing.\n\n**Conclusion:** Expanding farm-gate processing converts perishability into rural non-farm jobs, higher farmer realizations, and higher-value exports."
+    }
+  },
+  {
+    "id": "mains-gs3-eco-4",
+    "year": 2022,
+    "paper": "GS-3",
+    "subject": "Indian Economy",
+    "topic": "Digital Economy & Financial Inclusion",
+    "question": "Explain how India's JAM Trinity and UPI have expanded financial inclusion, and discuss the emerging risks requiring regulatory vigilance.",
+    "marks": 10,
+    "wordLimit": 150,
+    "directive": "Explain",
+    "directiveGuidance": "Cover scale of Jan Dhan-Aadhaar-Mobile + UPI alongside digital fraud, mule accounts, concentration risk, and financial literacy.",
+    "syllabusTags": [
+      "GS-3",
+      "Economy",
+      "Banking",
+      "UPI"
+    ],
+    "framework": {
+      "introduction": "Define the JAM Trinity (Jan Dhan–Aadhaar–Mobile) paired with UPI as the backbone of India's real-time digital financial inclusion.",
+      "dimensions": [
+        {
+          "heading": "Transformative Gains",
+          "points": [
+            "Massive formal bank-account access (especially rural & women), DBT savings",
+            "UPI lowered merchant transaction friction, powering gig & street-vendor formalization & global linkages"
+          ]
+        },
+        {
+          "heading": "Emerging Risks",
+          "points": [
+            "Phishing, deepfake scams, predatory instant-loan apps & mule accounts",
+            "Market concentration in top-2 TPAPs & rural operational/connectivity gaps"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "NPCI / RBI Guidelines",
+        "RBI Digital Payments Index"
+      ],
+      "conclusion": "Stress pairing innovation with consumer protection, zero-liability safeguards, and sustained financial literacy.",
+      "keywords": [
+        "JAM Trinity",
+        "UPI",
+        "TPAP concentration",
+        "mule accounts",
+        "digital fraud"
+      ],
+      "fullModelAnswer": "The **JAM Trinity (Jan Dhan–Aadhaar–Mobile)** combined with **Unified Payments Interface (UPI)** represents one of the fastest financial-inclusion expansions in global economic history.\n\n**Key Gains:**\n• Brought tens of crores of unbanked rural citizens and women into zero-balance formal accounts, enabling leak-proof **Direct Benefit Transfers (DBT)**.\n• Enabled frictionless, low-cost instant payments for street vendors, MSMEs, and rural households—creating verifiable digital footprints for formal credit.\n• Positioned UPI as a global soft-power export across multiple partner nations.\n\n**Emerging Risks:**\n• Escalating **cyber fraud**, UPI phishing, predatory digital-lending apps, and mule-account laundering targeting first-time users.\n• High **market concentration** among just two third-party payment apps (TPAPs), creating systemic fragility.\n• Merchant-revenue sustainability under zero-MDR norms and persistent digital-literacy gaps among elderly/rural users.\n\n**Conclusion:** Robust RBI consumer-protection rules, real-time AI fraud screening, diversified TPAP competition, and vernacular financial literacy are essential to sustain trust in India's digital payments revolution."
+    }
+  },
+  {
+    "id": "mains-gs3-eco-5",
+    "year": 2021,
+    "paper": "GS-3",
+    "subject": "Indian Economy",
+    "topic": "Infrastructure & PPP Reforms",
+    "question": "Examine the challenges that stalled India's earlier Public-Private Partnership (PPP) model and outline reforms suggested by the Kelkar Committee.",
+    "marks": 10,
+    "wordLimit": 150,
+    "directive": "Examine",
+    "directiveGuidance": "Cover aggressive bidding, land/clearance delays, bank NPAs, and Kelkar fixes (rebalancing risk, dispute tribunal, 3P India).",
+    "syllabusTags": [
+      "GS-3",
+      "Economy",
+      "Infrastructure",
+      "PPP"
+    ],
+    "framework": {
+      "introduction": "Frame PPPs as vital for bridging India's massive infrastructure financing gap without overburdening the sovereign budget.",
+      "dimensions": [
+        {
+          "heading": "Why Earlier PPPs Stalled",
+          "points": [
+            "Flawed risk allocation pushing land/clearance/demand risks solely onto private developers",
+            "Over-leveraged aggressive bidding causing twin-balance-sheet stress & stalled projects",
+            "Weak contract renegotiation & prolonged arbitration"
+          ]
+        },
+        {
+          "heading": "Kelkar Committee & Model Reforms",
+          "points": [
+            "Allocate risks to the party best able to manage them; Hybrid Annuity Model (HAM) & TOT",
+            "Independent dispute-resolution tribunal, Swiss Challenge caution & renegotiation framework"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "Vijay Kelkar Committee (2015)",
+        "Hybrid Annuity Model (HAM)",
+        "PM Gati Shakti"
+      ],
+      "conclusion": "Conclude that mature, balanced risk-sharing unlocks global pension and sovereign capital for Indian infrastructure.",
+      "keywords": [
+        "PPP",
+        "Kelkar Committee",
+        "HAM",
+        "risk allocation",
+        "twin balance sheet"
+      ],
+      "fullModelAnswer": "Public-Private Partnerships (**PPPs**) accelerated India's highways, airports, and ports in the 2000s, yet legacy contracts subsequently ran into severe distress.\n\n**Why Earlier PPPs Stalled:**\n• **Asymmetric Risk Transfer:** Private operators absorbed risks beyond their control—including delayed land acquisition, forest clearances, and unpredictable traffic demand.\n• **Aggressive Bidding & NPAs:** Unrealistic revenue projections financed via commercial bank loans triggered India's *twin-balance-sheet crisis*.\n• **Rigid Contracts:** Lack of transparent renegotiation mechanisms trapped distressed projects in lengthy arbitration.\n\n**Kelkar Committee (2015) Reforms:**\n1. **Optimal Risk Allocation:** Assign each risk to the party best equipped to mitigate it (government handles land/approvals).\n2. **Hybrid Models:** Shift to **Hybrid Annuity Model (HAM)**, Build-Operate-Transfer with balanced clauses, and **Toll-Operate-Transfer (TOT)** recycling.\n3. **Institutional Architecture:** Establish independent sectoral regulators, credible dispute-resolution tribunals, and pre-sanctioned clearances via **PM Gati Shakti**.\n\n**Conclusion:** Predictable, fairly balanced contracts rebuild private and global investor confidence essential for India's infrastructure build-out."
+    }
+  },
+  {
+    "id": "mains-gs3-sci-1",
+    "year": 2024,
+    "paper": "GS-3",
+    "subject": "Science & Technology",
+    "topic": "Artificial Intelligence Governance",
+    "question": "Generative AI promises major productivity gains for India but raises grave risks around misinformation, bias, and job displacement. Discuss a balanced governance approach.",
+    "marks": 15,
+    "wordLimit": 250,
+    "directive": "Discuss",
+    "directiveGuidance": "Balance IndiaAI Mission innovation goals with deepfake watermarking, bias mitigation, privacy, and human-in-the-loop workforce reskilling.",
+    "important": true,
+    "syllabusTags": [
+      "GS-3",
+      "S&T",
+      "AI",
+      "Governance"
+    ],
+    "framework": {
+      "introduction": "Locate AI as a general-purpose technology powering healthcare diagnostics, vernacular governance, agriculture advisories, and IT services.",
+      "dimensions": [
+        {
+          "heading": "Opportunities for India",
+          "points": [
+            "IndiaAI Mission (public compute, sovereign datasets, Bhashini multilingual models)",
+            "Productivity boost in education, telemedicine, climate forecasting & DPI services"
+          ]
+        },
+        {
+          "heading": "Core Risks",
+          "points": [
+            "Deepfakes, electoral disinformation & cyber phishing",
+            "Algorithmic bias, privacy leakage & opaque copyright scraping",
+            "Disruption in entry-level coding, BPO & routine clerical employment"
+          ]
+        },
+        {
+          "heading": "Pro-Innovation Governance",
+          "points": [
+            "Risk-tiered regulation (avoid stifling startups), mandatory synthetic-content provenance/watermarking",
+            "Algorithmic audits, DPDP compliance, IP clarity & massive AI reskilling"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "IndiaAI Mission",
+        "Bhashini",
+        "DPDP Act 2023",
+        "GPAI New Delhi Declaration"
+      ],
+      "conclusion": "Stress India's global role in championing *safe, trusted, and inclusive AI* for the Global South.",
+      "keywords": [
+        "IndiaAI Mission",
+        "deepfakes",
+        "watermarking",
+        "risk-tiered",
+        "Bhashini",
+        "algorithmic bias"
+      ],
+      "fullModelAnswer": "Generative AI is transforming global productivity, offering India unprecedented leverage to solve last-mile development challenges in healthcare, education, and agriculture—while simultaneously introducing novel governance risks.\n\n**Strategic Opportunities:** Through the **IndiaAI Mission** (public GPU compute, indigenous datasets) and **Bhashini** (multilingual voice/text AI), India can democratize tutoring, telemedicine, legal aid, and hyper-local weather advisories across 22+ scheduled languages.\n\n**Major Risks:**\n1. **Misinformation & Deepfakes:** Synthetic media threatens electoral integrity, financial fraud prevention, and women's online safety.\n2. **Bias & Exclusion:** Models trained predominantly on Western English corpora can embed cultural bias or underperform on Indian dialects and marginalized groups.\n3. **Data, IP & Liability:** Unconsented scraping erodes creator rights and collides with personal-data protection.\n4. **Workforce Disruption:** Routine coding, testing, and BPO roles face rapid automation, challenging India's services-led employment engine.\n\n**Balanced Governance Framework:**\n• **Risk-Based Guardrails:** Avoid heavy blanket licensing that hurts startups; regulate high-risk deployments (healthcare, finance, policing, elections) strictly via bias/safety audits.\n• **Content Provenance:** Mandate cryptographic watermarking and clear platform accountability for malicious deepfakes.\n• **Legal & Workforce Readiness:** Harmonize AI governance with the **DPDP Act**, clarify copyright/fair-use rules, and integrate AI literacy into schools, ITIs, and corporate reskilling.\n\n**Conclusion:** Consistent with the **GPAI New Delhi Declaration**, India must pursue *'innovation with guardrails'*—harnessing AI for inclusive public good while safeguarding rights and democratic trust."
+    }
+  },
+  {
+    "id": "mains-gs3-sci-2",
+    "year": 2023,
+    "paper": "GS-3",
+    "subject": "Science & Technology",
+    "topic": "Space Sector & Private Participation",
+    "question": "Evaluate how ISRO's landmark missions and recent space-sector liberalization are positioning India as a competitive global space power.",
+    "marks": 10,
+    "wordLimit": 150,
+    "directive": "Evaluate",
+    "directiveGuidance": "Combine Chandrayaan-3/Aditya-L1/Gaganyaan with IN-SPACe, 100% FDI opening, and rising private launch startups.",
+    "syllabusTags": [
+      "GS-3",
+      "S&T",
+      "ISRO",
+      "Space"
+    ],
+    "framework": {
+      "introduction": "Highlight India's transition from a cost-effective state-run launch agency to a vibrant commercial space ecosystem.",
+      "dimensions": [
+        {
+          "heading": "Mission & Tech Milestones",
+          "points": [
+            "Chandrayaan-3 (lunar south pole soft landing), Aditya-L1, XPoSat & Gaganyaan crewed prep",
+            "Frugal engineering, PSLV/LVM3 reliability & NavIC regional navigation"
+          ]
+        },
+        {
+          "heading": "Commercial Liberalization",
+          "points": [
+            "IN-SPACe & NSIL opening launch pads/data to startups (Skyroot, Agnikul, Pixxel)",
+            "100% FDI liberalized routes; focus on growing India's share from ~2% toward ~8–10% of global space economy"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "Indian Space Policy 2023",
+        "IN-SPACe",
+        "Chandrayaan-3"
+      ],
+      "conclusion": "Note the need for a dedicated Space Activities Act covering liability and debris mitigation.",
+      "keywords": [
+        "IN-SPACe",
+        "NSIL",
+        "Chandrayaan-3",
+        "NewSpace",
+        "debris mitigation"
+      ],
+      "fullModelAnswer": "Backed by frugal engineering and high launch reliability, India is reshaping its role from a niche launch provider into a full-spectrum space power.\n\n**Landmark Milestones:** The historic soft landing of **Chandrayaan-3** near the lunar south pole, solar observatory **Aditya-L1**, **XPoSat**, and indigenous human-rating progress for **Gaganyaan** showcase world-class deep-space capability at a fraction of peer budgets.\n\n**Liberalization & NewSpace Boom:**\n• The **Indian Space Policy, 2023**, alongside **IN-SPACe** (regulator/promoter) and **NSIL** (commercial arm), shifted ISRO's focus toward R&D while opening launches, satellites, and ground segments to private startups (e.g., Skyroot, Agnikul, Pixxel).\n• Liberalized **FDI rules** attract global capital aimed at lifting India's share of the global space economy substantially.\n\n**Remaining Gap:** Enacting a comprehensive **Space Activities Act** to codify third-party liability, spectrum certainty, and orbital debris norms remains crucial.\n\n**Conclusion:** Pairing ISRO's scientific excellence with agile private entrepreneurship anchors India's strategic, commercial, and developmental ambitions in orbit."
+    }
+  },
+  {
+    "id": "mains-gs3-sci-3",
+    "year": 2022,
+    "paper": "GS-3",
+    "subject": "Science & Technology",
+    "topic": "Gene Editing & Biotechnology",
+    "question": "Discuss the potential of CRISPR gene editing in Indian agriculture and healthcare, along with the ethical and biosafety concerns it raises.",
+    "marks": 10,
+    "wordLimit": 150,
+    "directive": "Discuss",
+    "directiveGuidance": "Distinguish SDN-1/SDN-2 exempt edits vs foreign-gene GMOs, cite sickle-cell/climate-resilient crops, and cover off-target/bioethics concerns.",
+    "syllabusTags": [
+      "GS-3",
+      "S&T",
+      "Biotechnology",
+      "CRISPR"
+    ],
+    "framework": {
+      "introduction": "Define CRISPR-Cas9 as a precise molecular tool enabling targeted DNA edits without necessarily introducing foreign genes.",
+      "dimensions": [
+        {
+          "heading": "High-Value Applications",
+          "points": [
+            "Agriculture: drought/salinity-tolerant rice, mustard, bananas & nutrient fortification (exempting SDN-1/SDN-2 from strict GM hurdles)",
+            "Healthcare: curative therapies for sickle-cell anaemia, thalassemia & cancer immunotherapy"
+          ]
+        },
+        {
+          "heading": "Ethical & Safety Concerns",
+          "points": [
+            "Off-target mutations, ecological gene flow & corporate seed monopolies",
+            "Germline editing ethics ('designer babies') & high therapy affordability barrier"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "GEAC",
+        "SDN-1/SDN-2 Exemption (2022)",
+        "National Sickle Cell Elimination Mission"
+      ],
+      "conclusion": "Conclude with transparent biosafety testing, public-sector R&D, and strict bans on heritable germline editing.",
+      "keywords": [
+        "CRISPR-Cas9",
+        "SDN-1/SDN-2",
+        "sickle-cell",
+        "off-target",
+        "germline editing"
+      ],
+      "fullModelAnswer": "**CRISPR-Cas9** acts as programmable molecular scissors, allowing precise, faster, and lower-cost edits to DNA than conventional breeding or transgenic GM methods.\n\n**Transformative Potential:**\n• **Agriculture:** Developing climate-resilient, pest-resistant, low-water rice, pulses, and oilseeds. In 2022, India exempted foreign-gene-free **SDN-1 and SDN-2** edited plants from stringent transgenic hurdles, accelerating ICAR research.\n• **Healthcare:** Breakthrough therapies for monogenic disorders like **sickle-cell anaemia** and beta-thalassemia (vital for India's tribal belts), alongside faster diagnostics and oncology research.\n\n**Ethical & Biosafety Concerns:**\n• **Scientific Risks:** Unintended *off-target* genetic mutations and unpredictable ecological cascades.\n• **Socio-Economic Equity:** Patent concentration in private hands risking farmer dependency, plus prohibitively expensive gene therapies.\n• **Bioethics:** Strong global consensus opposing heritable **human germline editing** (*'designer babies'*).\n\n**Conclusion:** Publicly funded ICAR/ICMR research, transparent biosafety oversight (GEAC), affordable access pathways, and strict ethical red lines are essential to unlock gene editing safely."
+    }
+  },
+  {
+    "id": "mains-gs3-env-1",
+    "year": 2024,
+    "paper": "GS-3",
+    "subject": "Environment",
+    "topic": "Air Pollution & Airshed Approach",
+    "question": "Despite the National Clean Air Programme (NCAP), North India's winter air quality crisis recurs annually. Examine the causes and the case for an 'airshed' governance model.",
+    "marks": 15,
+    "wordLimit": 250,
+    "directive": "Examine",
+    "directiveGuidance": "Explain geography/inversion trap + multi-sector emissions + why city-only plans fail without Indo-Gangetic airshed coordination.",
+    "important": true,
+    "syllabusTags": [
+      "GS-3",
+      "Environment",
+      "Air Pollution",
+      "NCAP"
+    ],
+    "framework": {
+      "introduction": "Highlight that the Indo-Gangetic Plain (IGP) faces chronic PM2.5 spikes far exceeding WHO and NAAQS safe limits each winter.",
+      "dimensions": [
+        {
+          "heading": "Geographic & Multi-Sector Drivers",
+          "points": [
+            "Thermal inversion, calm winds, valley-like topography trapping pollutants",
+            "Year-round base load: vehicles, construction dust, power plants, brick kilns & waste burning",
+            "Seasonal spike: paddy stubble burning & festive emissions"
+          ]
+        },
+        {
+          "heading": "Case for Airshed Governance",
+          "points": [
+            "Pollutants ignore municipal/state borders; single-city NCAP plans leak across boundaries",
+            "Coordinated emission inventories, CAQM-style statutory authority across IGP states, clean public EV transit & crop-residue monetization (CBG/pellets)"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "NCAP",
+        "CAQM Act 2021",
+        "WHO 2021 Guidelines"
+      ],
+      "conclusion": "Frame clean air as a fundamental right under Article 21 requiring sustained regional cooperation.",
+      "keywords": [
+        "airshed",
+        "thermal inversion",
+        "NCAP",
+        "CAQM",
+        "PM2.5",
+        "Indo-Gangetic Plain"
+      ],
+      "fullModelAnswer": "Every winter, cities across the **Indo-Gangetic Plain (IGP)** plunge into hazardous air quality despite years of action under the **National Clean Air Programme (NCAP)**. Because air knows no municipal boundaries, city-centric firefighting repeatedly falls short.\n\n**Why the Crisis Persists:**\n1. **Meteorological Trap:** Low wind speeds, cool surface air, and **thermal inversion** prevent vertical dispersion across the enclosed Himalayan-bounded IGP basin.\n2. **Year-Round Base Load:** Vehicular exhaust, road/construction dust, coal power plants failing FGD compliance, brick kilns, and open waste burning sustain high background PM2.5.\n3. **Seasonal Spike:** Short paddy-wheat sowing windows drive agricultural **stubble burning** in northwestern states, sharply compounding the winter haze.\n\n**Case for an Airshed Approach:**\n• **Cross-Border Reality:** Source-apportionment studies show a large share of a city's PM2.5 originates outside its administrative limits.\n• **Statutory Regional Body:** Strengthening **CAQM-like inter-state coordination** across the entire IGP enables unified emission inventories, joint enforcement on brick kilns/power plants, and equitable cost-sharing.\n• **Targeted Sector Shifts:** Scale electric public buses, strict dust-control norms, ex-situ paddy straw value chains (bio-CNG, power co-firing), and performance-linked **15th Finance Commission** clean-air grants.\n\n**Conclusion:** Moving from episodic emergency bans (GRAP) to permanent **airshed-level governance** is imperative to safeguard citizens' **Article 21** right to breathe clean air."
+    }
+  },
+  {
+    "id": "mains-gs3-env-2",
+    "year": 2023,
+    "paper": "GS-3",
+    "subject": "Environment",
+    "topic": "Wetlands & Ramsar Conservation",
+    "question": "India has expanded its Ramsar wetland tally significantly, yet urban wetlands continue to vanish. Analyze their ecological value and conservation gaps.",
+    "marks": 10,
+    "wordLimit": 150,
+    "directive": "Analyze",
+    "directiveGuidance": "Highlight ecosystem services ('kidneys of landscape', flood buffering, carbon sink) and gaps in enforcement, demarcation, and sewage.",
+    "syllabusTags": [
+      "GS-3",
+      "Environment",
+      "Wetlands",
+      "Ramsar"
+    ],
+    "framework": {
+      "introduction": "Note India's surging Ramsar Site network (80+ wetlands) alongside ongoing degradation of unnotified urban lakes and marshes.",
+      "dimensions": [
+        {
+          "heading": "Ecological & Economic Value",
+          "points": [
+            "Flood/storm buffering, groundwater recharge & natural sewage filtration",
+            "High biodiversity habitats (Central Asian Flyway) & 'blue carbon' sequestration"
+          ]
+        },
+        {
+          "heading": "Conservation Gaps & Fixes",
+          "points": [
+            "Real-estate encroachment, untreated sewage, invasive species & weak boundary demarcation",
+            "Strictly enforce Wetlands Rules 2017, notify small urban wetlands & empower local communities (Amrit Dharohar)"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "Ramsar Convention (1971)",
+        "Wetlands Rules 2017",
+        "Amrit Dharohar"
+      ],
+      "conclusion": "Conclude that recognizing wetlands as vital climate infrastructure—not wasteland—secures water and biodiversity.",
+      "keywords": [
+        "Ramsar",
+        "blue carbon",
+        "Wetlands Rules 2017",
+        "Amrit Dharohar",
+        "encroachment"
+      ],
+      "fullModelAnswer": "Often termed the *'kidneys of the landscape'*, wetlands act as natural flood sponges, groundwater rechargers, water purifiers, biodiversity havens along the Central Asian Flyway, and dense **carbon sinks**.\n\n**Paradox of Progress vs. Loss:** While India has rapidly expanded its **Ramsar Site** tally (over 80 sites), thousands of smaller urban lakes, ponds, and marshes continue shrinking due to:\n• **Encroachment & Land-Use Change:** Treating seasonal wetlands as disposable 'wastelands' for real estate and highways.\n• **Pollution & Eutrophication:** Untreated domestic sewage, industrial effluents, plastic dumping, and invasive weeds (water hyacinth).\n• **Weak Governance:** Incomplete cadastral demarcation, fragmented municipal control, and inadequate funding.\n\n**Way Forward:**\n1. Complete digital mapping and notify all urban wetlands under **Wetlands (Conservation and Management) Rules, 2017**.\n2. Integrate sewage-diversion STPs, decentralized constructed wetlands, and buffer zones into city master plans.\n3. Promote participatory stewardship under **Amrit Dharohar** and sustainable eco-livelihoods.\n\n**Conclusion:** Protecting wetlands is the lowest-cost nature-based defence against both urban floods and water scarcity."
+    }
+  },
+  {
+    "id": "mains-gs3-env-3",
+    "year": 2022,
+    "paper": "GS-3",
+    "subject": "Disaster Management",
+    "topic": "Heatwaves & Climate Adaptation",
+    "question": "Heatwaves are rapidly emerging as a 'silent disaster' across India. Discuss their socio-economic impact and key elements of effective Heat Action Plans.",
+    "marks": 10,
+    "wordLimit": 150,
+    "directive": "Discuss",
+    "directiveGuidance": "Cover wet-bulb risks, outdoor-labour productivity loss, and Ahmedabad-style HAP pillars (alerts, cool roofs, shaded hours, health readiness).",
+    "syllabusTags": [
+      "GS-3",
+      "Disaster Management",
+      "Heatwaves"
+    ],
+    "framework": {
+      "introduction": "Cite rising frequency, duration, and humidity-adjusted heat stress across Indian cities and rural plains.",
+      "dimensions": [
+        {
+          "heading": "Impacts",
+          "points": [
+            "Disproportionate toll on outdoor informal workers, elderly & pregnant women",
+            "Sharp labour-productivity & GDP loss, crop yield dips & power-grid spikes"
+          ]
+        },
+        {
+          "heading": "Effective Heat Action Plans (HAPs)",
+          "points": [
+            "IMD colour-coded early warnings, altered construction/school timings & drinking-water kiosks",
+            "Passive cooling (cool roofs, urban tree canopy, ventilation), ORS wards & heat-insurance triggers"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "NDMA Heatwave Guidelines",
+        "Ahmedabad HAP",
+        "Sendai Framework"
+      ],
+      "conclusion": "Stress recognizing heatwaves as notified disasters backed by dedicated urban adaptation finance.",
+      "keywords": [
+        "wet-bulb",
+        "Heat Action Plan",
+        "cool roofs",
+        "informal labour",
+        "Sendai Framework"
+      ],
+      "fullModelAnswer": "Intensifying extreme heat—often combined with high humidity elevating *wet-bulb temperatures*—has turned **heatwaves** into a recurring silent disaster threatening lives, livelihoods, and economic output across India.\n\n**Socio-Economic Impacts:**\n• **Human Vulnerability:** Outdoor informal labourers, street vendors, traffic police, elderly citizens, and children in tin-roof housing suffer heat exhaustion, dehydration, and mortality.\n• **Economic Loss:** Reduced daytime work capacity depresses productivity in construction and farming, wheat yields shrink, and cooling demand triggers peak power-grid strain.\n\n**Core Elements of Effective Heat Action Plans (HAPs):**\n1. **Early Warning & Triggers:** Hyper-local IMD impact-based alerts linked to pre-arranged municipal action.\n2. **Immediate Relief:** Mandatory mid-day work breaks, adjusted school/market hours, shaded transit shelters, public water stations, and heat-stroke wards stocked with ORS/ice packs.\n3. **Long-Term Passive Cooling:** White *cool roofs*, expanded urban forestry/blue-green corridors, heat-resilient building codes, and parametric heat-wave wage insurance.\n\n**Conclusion:** Moving HAPs from PDFs to funded, legally backed local execution saves lives while enhancing urban climate resilience under the **Sendai Framework**."
+    }
+  },
+  {
+    "id": "mains-gs3-sec-1",
+    "year": 2023,
+    "paper": "GS-3",
+    "subject": "Internal Security",
+    "topic": "Left-Wing Extremism (LWE)",
+    "question": "India has made substantial gains against Left-Wing Extremism (LWE) over the past decade. Analyze the dual strategy behind this decline and the remaining challenges.",
+    "marks": 10,
+    "wordLimit": 150,
+    "directive": "Analyze",
+    "directiveGuidance": "Explain SAMADHAN's security + development synergy (roads, mobile towers, Ekalavya schools, FRA) and address urban fronts/radicalization.",
+    "syllabusTags": [
+      "GS-3",
+      "Internal Security",
+      "LWE"
+    ],
+    "framework": {
+      "introduction": "Note the sharp contraction in LWE-affected districts and violent incidents due to sustained Centre–State coordination.",
+      "dimensions": [
+        {
+          "heading": "Dual Strategy (Security + Development)",
+          "points": [
+            "Security: intelligence-led ops, fortified police stations, inter-state grid, financial choke & surrender policy (SAMADHAN)",
+            "Development: all-weather roads, mobile connectivity, banking, Ekalavya schools & Forest Rights Act (FRA) titles"
+          ]
+        },
+        {
+          "heading": "Remaining Challenges",
+          "points": [
+            "Hardcore pockets (Bastar/Abujhmad), IED threats, illegal mining grievances & ideological/urban support networks"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "SAMADHAN Doctrine",
+        "PESA & Forest Rights Act 2006"
+      ],
+      "conclusion": "Conclude that winning hearts and minds through dignified tribal rights delivers permanent peace.",
+      "keywords": [
+        "SAMADHAN",
+        "PESA",
+        "FRA",
+        "IED",
+        "counter-insurgency"
+      ],
+      "fullModelAnswer": "Over the past decade, violent incidents and the geographical footprint of **Left-Wing Extremism (LWE)** have shrunk dramatically—reflecting India's calibrated **'Security + Development'** dual strategy anchored in the **SAMADHAN** framework.\n\n**Pillars of Success:**\n• **Security & Intelligence:** Modernized state police, fortified stations, real-time inter-state coordination, choking of extortion/funding channels, drones/tech tracking, and dignified surrender-cum-rehabilitation packages.\n• **Development & Connectivity:** Massive expansion of all-weather roads, 4G mobile towers, banking touchpoints, *Ekalavya* residential schools, and primary health centres broke geographic isolation.\n\n**Remaining Challenges:**\n• Resilient hardcore hideouts in dense **Bastar/Abujhmad** terrain deploying deadly improvised explosive devices (IEDs).\n• Unresolved grassroots grievances around land displacement, Forest Rights implementation, and local employment.\n• Evolving recruitment tactics targeting disaffected youth and urban networks.\n\n**Conclusion:** Sustaining hard-won peace demands combining firm, rights-respecting policing with faithful implementation of **PESA** and the **Forest Rights Act, 2006** so local communities hold a genuine stake in democratic development."
+    }
+  },
+  {
+    "id": "mains-gs3-sec-2",
+    "year": 2022,
+    "paper": "GS-3",
+    "subject": "Internal Security",
+    "topic": "Border Management & Drones",
+    "question": "Rogue drones and narco-terrorism are transforming India's border-security calculus. Discuss technological and institutional countermeasures.",
+    "marks": 10,
+    "wordLimit": 150,
+    "directive": "Discuss",
+    "directiveGuidance": "Highlight low-altitude drone payloads (drugs, arms, fake currency) along western borders plus CIBMS, counter-UAS radars, and state-central synergy.",
+    "syllabusTags": [
+      "GS-3",
+      "Internal Security",
+      "Border Management"
+    ],
+    "framework": {
+      "introduction": "Frame India's ~15,100 km land border and ~7,500+ km coastline as facing asymmetric, tech-enabled infiltration beyond traditional physical crossings.",
+      "dimensions": [
+        {
+          "heading": "Emerging Threat Vector",
+          "points": [
+            "Low-cost GPS drones smuggling heroin, pistols & detonators across Punjab/Rajasthan/J&K",
+            "Narco-terror nexus funding insurgency and destabilizing border youth"
+          ]
+        },
+        {
+          "heading": "Countermeasures",
+          "points": [
+            "Tech: CIBMS smart fencing, RF/acoustic anti-drone radars, jamming/kinetic interceptors & coastal radar chains",
+            "Institutional: seamless BSF–NCB–State Police intel grid, Vibrant Villages Programme & community vigilance"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "CIBMS",
+        "Vibrant Villages Programme",
+        "Drone Rules 2021"
+      ],
+      "conclusion": "Conclude that pairing high-tech border grids with prosperous border communities creates durable defence.",
+      "keywords": [
+        "CIBMS",
+        "narco-terrorism",
+        "counter-UAS",
+        "Vibrant Villages",
+        "BSF"
+      ],
+      "fullModelAnswer": "With over 15,000 km of diverse land borders, India's border security is confronting a rapid technological shift as adversaries deploy low-cost **unmanned aerial vehicles (UAVs)** for **narco-terrorism**—smuggling narcotics, small arms, and explosives under the radar.\n\n**Countermeasures Required:**\n1. **Integrated Anti-Drone Tech:** Deploy multi-layered **counter-UAS systems** combining RF detection, thermal/micro-Doppler radars, acoustic sensors, electronic jamming, and kinetic capture across sensitive Punjab and J&K corridors.\n2. **Smart Border Grid:** Accelerate **Comprehensive Integrated Border Management System (CIBMS)** laser/seismic sensors along riverine gaps.\n3. **Joint Intelligence & Law Enforcement:** Tighter real-time fusion among **BSF, NCB, NIA, IB, and State Police** to trace drone supply chains, hawala financing, and local receivers.\n4. **Community Resilience:** Expand drug-deaddiction outreach, youth jobs, and infrastructure under the **Vibrant Villages Programme** so border residents serve as trusted *eyes and ears*.\n\n**Conclusion:** Blending indigenous anti-drone innovation with empowered border communities secures India against evolving hybrid threats."
+    }
+  },
+  {
+    "id": "mains-gs3-eco-6",
+    "year": 2024,
+    "paper": "GS-3",
+    "subject": "Indian Economy",
+    "topic": "Inclusive Growth & Gig Economy",
+    "question": "India's rapidly expanding gig and platform economy creates flexible livelihoods but deepens worker precarity. Discuss a balanced regulatory framework.",
+    "marks": 10,
+    "wordLimit": 150,
+    "directive": "Discuss",
+    "directiveGuidance": "Cite NITI Aayog gig projections, algorithmic opacity, social security gaps under Code on Social Security 2020, and portable benefits.",
+    "syllabusTags": [
+      "GS-3",
+      "Economy",
+      "Inclusive Growth",
+      "Gig Economy"
+    ],
+    "framework": {
+      "introduction": "Cite NITI Aayog projections of India's gig workforce expanding steeply (toward ~2.3 crore by 2029–30), absorbing urban youth and migrants.",
+      "dimensions": [
+        {
+          "heading": "Opportunities & Precarity",
+          "points": [
+            "Low entry barrier, flexible hours & rapid urban job absorption",
+            "Zero sick/accident cover, algorithmic ID blocking, fuel-cost squeeze & no collective bargaining"
+          ]
+        },
+        {
+          "heading": "Balanced Framework",
+          "points": [
+            "Operationalize Code on Social Security 2020 with platform-contribution welfare fund",
+            "Portable e-Shram benefits, algorithmic transparency & transparent grievance redressal"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "NITI Aayog Gig Economy Report (2022)",
+        "Code on Social Security 2020",
+        "Rajasthan Platform Gig Workers Act 2023"
+      ],
+      "conclusion": "Conclude that protecting dignity without crushing platform agility secures decent work (SDG-8).",
+      "keywords": [
+        "gig economy",
+        "algorithmic transparency",
+        "e-Shram",
+        "portable benefits",
+        "SDG-8"
+      ],
+      "fullModelAnswer": "According to **NITI Aayog**, India's **gig and platform workforce** is projected to surge past 2.3 crore workers by 2029–30—offering accessible urban livelihoods across delivery, ride-hailing, and freelance tech services.\n\n**The Precarity Gap:** Classified as *independent partners* rather than employees, workers lack minimum-wage floors, paid leave, health/accident insurance, and protection against arbitrary **algorithmic deactivation** or opaque surge-pricing cuts.\n\n**Balanced Regulatory Approach:**\n1. **Portable Social Security:** Operationalize the **Code on Social Security, 2020** by pooling small per-transaction platform contributions into portable **e-Shram-linked welfare accounts** (health, accident, maternity, pension).\n2. **Algorithmic Fairness:** Mandate plain-language pay formulas, human review before ID blocking, and independent grievance channels (drawing from state pioneers like Rajasthan's 2023 Act).\n3. **Upskilling & Credit:** Offer micro-credit, EV-transition subsidies, and formal certification for upward career mobility.\n\n**Conclusion:** Guardrails should avoid rigid factory-era rules that choke flexibility—delivering **SDG-8 decent work** while preserving India's vibrant platform innovation."
+    }
+  },
+  {
+    "id": "mains-gs3-sci-4",
+    "year": 2023,
+    "paper": "GS-3",
+    "subject": "Science & Technology",
+    "topic": "Semiconductor Self-Reliance",
+    "question": "Analyze the strategic significance of India's semiconductor push and the key infrastructure, talent, and capital hurdles to building a resilient chip ecosystem.",
+    "marks": 10,
+    "wordLimit": 150,
+    "directive": "Analyze",
+    "directiveGuidance": "Cover design strength vs fab/ATMP deficit, geopolitical Taiwan risk, ISM subsidies, ultra-pure water/power, and R&D talent.",
+    "syllabusTags": [
+      "GS-3",
+      "S&T",
+      "Semiconductors",
+      "Make in India"
+    ],
+    "framework": {
+      "introduction": "Frame semiconductors as the 'new oil' powering AI, EVs, 5G telecom, defence, and sovereign electronics manufacturing.",
+      "dimensions": [
+        {
+          "heading": "Strategic Significance",
+          "points": [
+            "India accounts for ~20% of global chip design engineers yet minimal domestic wafer fabrication",
+            "Buffers against Taiwan/East Asia supply shocks & trims huge electronics import bill"
+          ]
+        },
+        {
+          "heading": "Hurdles & Strategy",
+          "points": [
+            "Multi-billion-dollar fab capex, ultra-pure water/uninterrupted power, specialty gases & long gestation",
+            "Focus via India Semiconductor Mission (ISM) on mature nodes, OSAT/ATMP, compound semis & R&D"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "India Semiconductor Mission (ISM)",
+        "Dholera/Sanand/Assam Fab & OSAT hubs"
+      ],
+      "conclusion": "Stress patient ecosystem building across design, packaging, chemicals, and trusted global alliances.",
+      "keywords": [
+        "ISM",
+        "OSAT/ATMP",
+        "mature nodes",
+        "ultra-pure water",
+        "supply-chain resilience"
+      ],
+      "fullModelAnswer": "Modern electronics—from EVs and UPI servers to missiles and AI clusters—run on **semiconductors**. While India hosts roughly a fifth of the world's **chip-design talent**, domestic wafer fabrication and assembly have historically been minimal.\n\n**Strategic Imperative:** Pandemic shortages and East Asian geopolitical tensions exposed extreme dependence on a handful of hubs (Taiwan, South Korea, China). Building domestic capacity protects national security, curbs soaring electronics imports, and strengthens *China+1* industrial integration.\n\n**Major Hurdles:**\n• **Massive Capital & Yield Risk:** Leading-edge fabs cost $10–20 billion and demand years to reach commercial yields.\n• **Precision Infrastructure:** Zero-blip power, millions of litres of **ultra-pure water**, specialty chemicals, and rapid customs logistics.\n• **Ecosystem Depth:** Gaps in raw wafers, photoresists, lithography tools, and fabrication-trained engineers.\n\n**Pragmatic Pathway:** Under the **India Semiconductor Mission (ISM)** (up to 50% fiscal support), targeting **mature legacy nodes (28–90 nm)** used in autos/telecom/appliances, scaling **ATMP/OSAT** packaging hubs, expanding chip-design startups, and securing global technology partnerships builds durable step-by-step resilience."
+    }
+  },
+  {
+    "id": "mains-gs3-env-4",
+    "year": 2024,
+    "paper": "GS-3",
+    "subject": "Environment",
+    "topic": "Carbon Markets & Climate Finance",
+    "question": "How can India's Carbon Credit Trading Scheme (CCTS) accelerate industrial decarbonization without compromising growth and competitiveness?",
+    "marks": 10,
+    "wordLimit": 150,
+    "directive": "Explain",
+    "directiveGuidance": "Distinguish compliance vs offset markets, address EU CBAM pressure, MRV credibility, and greenwashing avoidance.",
+    "syllabusTags": [
+      "GS-3",
+      "Environment",
+      "Carbon Market",
+      "CBAM"
+    ],
+    "framework": {
+      "introduction": "Define CCTS (under the amended Energy Conservation Act, 2022) as India's transition from PAT energy-efficiency certificates to an economy-wide emissions-intensity trading framework.",
+      "dimensions": [
+        {
+          "heading": "Strategic Rationale",
+          "points": [
+            "Lowers marginal abatement cost for steel, cement, aluminium & fertilizers",
+            "Helps exporters navigate EU's Carbon Border Adjustment Mechanism (CBAM) by demonstrating domestic carbon pricing"
+          ]
+        },
+        {
+          "heading": "Integrity Guardrails",
+          "points": [
+            "Strict MRV (Monitoring, Reporting & Verification) preventing double-counting & bogus offsets",
+            "Gradual intensity-based caps protecting industrial jobs while rewarding clean innovators"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "Energy Conservation (Amendment) Act 2022",
+        "BEE",
+        "Article 6 Paris Agreement"
+      ],
+      "conclusion": "Conclude that credible carbon pricing turns climate compliance into green-export competitiveness.",
+      "keywords": [
+        "CCTS",
+        "CBAM",
+        "MRV",
+        "emission intensity",
+        "Article 6"
+      ],
+      "fullModelAnswer": "Notified under the **Energy Conservation (Amendment) Act, 2022**, India's **Carbon Credit Trading Scheme (CCTS)**—steered by the Bureau of Energy Efficiency (BEE)—shifts heavy industry from energy-efficiency trading (PAT) toward a comprehensive **emissions-intensity carbon market**.\n\n**Accelerating Decarbonization:**\n• **Cost-Effective Transition:** Hard-to-abate sectors (steel, cement, aluminium, petrochemicals) can cut emissions where cheapest—purchasing credits while investing in green hydrogen, electric furnaces, or CCUS.\n• **CBAM Buffer:** Demonstrating verified domestic carbon pricing strengthens Indian exporters' standing against border tariffs like the **EU's CBAM**.\n• **Finance Mobilization:** Voluntary offset segments channel capital into agro-forestry, mangroves, and rural clean cookstoves.\n\n**Credibility Guardrails:** High-trust markets demand rigorous third-party **MRV (Monitoring, Reporting & Verification)**, strict *additionality* rules preventing greenwashing, transparent registries, and calibrated intensity caps that avoid sudden price shocks to MSMEs and consumers.\n\n**Conclusion:** Executed transparently, CCTS aligns industrial competitiveness, clean-tech innovation, and India's updated NDC commitments seamlessly."
+    }
+  },
+  {
+    "id": "mains-gs3-sec-3",
+    "year": 2021,
+    "paper": "GS-3",
+    "subject": "Internal Security",
+    "topic": "Money Laundering & Crypto Risks",
+    "question": "Analyze the linkages between money laundering, illicit financial flows, and organized crime/terrorism, and assess India's legal response.",
+    "marks": 10,
+    "wordLimit": 150,
+    "directive": "Analyze",
+    "directiveGuidance": "Cover placement-layering-integration stages, hawala/shell firms/VDA crypto challenges, and PMLA/FIU-IND/FATF compliance.",
+    "syllabusTags": [
+      "GS-3",
+      "Internal Security",
+      "Money Laundering",
+      "FATF"
+    ],
+    "framework": {
+      "introduction": "Define money laundering (placement, layering, integration) as the financial bloodstream enabling terrorism, narcotics, human trafficking, and corruption.",
+      "dimensions": [
+        {
+          "heading": "Evolving Channels",
+          "points": [
+            "Traditional: hawala, trade-based laundering, shell companies & real estate",
+            "Modern: privacy crypto/Virtual Digital Assets (VDAs), darknet mixers & cross-border gaming apps"
+          ]
+        },
+        {
+          "heading": "India's Legal & Enforcement Shield",
+          "points": [
+            "PMLA 2002 (extended to VDA exchanges), FIU-IND analytics, Enforcement Directorate & 30% VDA tax",
+            "Strong FATF mutual-evaluation alignment; need for speedier trials & global MLAT cooperation"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "PMLA 2002",
+        "FIU-IND",
+        "FATF Recommendations"
+      ],
+      "conclusion": "Conclude that following the money electronically while safeguarding due process cripples organized crime.",
+      "keywords": [
+        "PMLA",
+        "hawala",
+        "FIU-IND",
+        "FATF",
+        "VDA",
+        "layering"
+      ],
+      "fullModelAnswer": "Money laundering—converting illicit proceeds through **placement, layering, and integration**—serves as the indispensable financial lifeline sustaining terrorism, narcotics cartels, cybercrime, and grand corruption.\n\n**Modern Threat Channels:** Alongside informal *hawala* networks, shell firms, and trade mis-invoicing, syndicates increasingly exploit **Virtual Digital Assets (VDAs)**, unhosted crypto wallets, darknet tumblers, and cross-border online betting platforms for near-instant, pseudonymous value transfer.\n\n**India's Response:**\n• **Statutory Core:** The **Prevention of Money Laundering Act (PMLA), 2002**—expanded in 2023 to cover VDA exchanges and custodians—empowers asset attachment and KYC scrutiny.\n• **Financial Intelligence:** **FIU-IND**, **ED**, **CBDT**, and **NIA** coordinate suspicious-transaction reporting across banks and reporting entities, reinforcing strong **FATF** compliance.\n\n**Way Forward:** Deepen real-time blockchain analytics, accelerate **Mutual Legal Assistance Treaties (MLATs)** to dismantle overseas safe havens, maintain transparent judicial safeguards against misuse, and close shell-company beneficial-ownership loopholes.\n\n**Conclusion:** Choking illicit financial flows turns enforcement from catching foot-soldiers to dismantling entire transnational criminal architectures."
+    }
+  }
+]

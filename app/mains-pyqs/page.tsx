@@ -46,6 +46,23 @@ const LOCAL_STORAGE_MAINS_PRACTICED_KEY = "redroom_mains_practiced";
 
 const GS_PAPERS = ["All Papers", "GS-1", "GS-2", "GS-3", "GS-4", "Essay"] as const;
 
+function renderRichModelAnswer(text: string) {
+  return text.split("\n").map((line, i) => {
+    const trimmed = line.trim();
+    if (!trimmed) return <div key={i} className="h-1.5" />;
+    const parts = line.split(/(\*\*.*?\*\*|\*[^*]+\*)/g).map((part, j) => {
+      if (part.startsWith("**") && part.endsWith("**")) {
+        return <strong key={j} className="font-bold text-white">{part.slice(2, -2)}</strong>;
+      }
+      if (part.startsWith("*") && part.endsWith("*") && part.length > 2) {
+        return <em key={j} className="italic text-[#F4C95D]/90">{part.slice(1, -1)}</em>;
+      }
+      return <span key={j}>{part}</span>;
+    });
+    return <p key={i} className="leading-relaxed">{parts}</p>;
+  });
+}
+
 export default function MainsPYQCommandCenter() {
   const router = useRouter();
   const { isSyncing, lastSyncTime, triggerManualSync } = useCloudSync();
@@ -80,6 +97,7 @@ export default function MainsPYQCommandCenter() {
   const [essayStudioOpen, setEssayStudioOpen] = useState<boolean>(false);
   const [qcabGeneratorOpen, setQcabGeneratorOpen] = useState<boolean>(false);
   const [topperMirrorOpen, setTopperMirrorOpen] = useState<boolean>(false);
+  const [directiveGuideOpen, setDirectiveGuideOpen] = useState<boolean>(false);
   const [scannedSheets, setScannedSheets] = useState<string[]>([]);
   const [ocrTextExtracted, setOcrTextExtracted] = useState<string | null>(null);
   const [isEnhancingImage, setIsEnhancingImage] = useState<boolean>(false);
@@ -613,6 +631,22 @@ export default function MainsPYQCommandCenter() {
                 <span>{topperMirrorOpen ? "Hide Topper" : "Topper Mirror"}</span>
               </button>
 
+              {/* DIRECTIVE WORDS GUIDE */}
+              <button
+                onClick={() => {
+                  setDirectiveGuideOpen((prev) => !prev);
+                  sound.playLock();
+                }}
+                className={`flex items-center gap-1.5 rounded-xl border px-2.5 py-1 text-xs font-bold transition ${
+                  directiveGuideOpen
+                    ? "border-[#D8A63A] bg-[#D8A63A] text-black shadow-lg"
+                    : "border-[#D8A63A]/40 bg-[#D8A63A]/10 text-[#F4C95D] hover:bg-[#D8A63A]/20"
+                }`}
+              >
+                <span>📖</span>
+                <span>{directiveGuideOpen ? "Hide Directives" : "Directives (12)"}</span>
+              </button>
+
               {/* UPLOAD CUSTOM JSON */}
               <button
                 onClick={() => setUploadModalOpen(true)}
@@ -626,6 +660,42 @@ export default function MainsPYQCommandCenter() {
         </div>
 
       <div className="mx-auto max-w-7xl px-4 py-6 sm:px-6">
+        {directiveGuideOpen && (
+          <section className="mb-6 rounded-3xl border border-[#D8A63A]/35 bg-[#0d0d0d] p-5 space-y-4">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <h3 className="font-mono text-xs font-black uppercase tracking-wider text-[#F4C95D]">
+                  📖 UPSC Mains Directive Words Cheat Sheet ({Object.keys(DIRECTIVE_GUIDELINES).length} Core Directives)
+                </h3>
+                <p className="text-xs text-[#A1A1AA]">
+                  Match your intro, body balance, and conclusion directly to the question&apos;s tail word to earn 1–1.5 extra marks per answer.
+                </p>
+              </div>
+              <button
+                type="button"
+                onClick={() => setDirectiveGuideOpen(false)}
+                className="rounded-lg border border-white/10 px-2.5 py-1 font-mono text-xs text-[#D4D4D8] hover:text-white"
+              >
+                Close ✕
+              </button>
+            </div>
+            <div className="grid gap-3 md:grid-cols-2 lg:grid-cols-3">
+              {Object.values(DIRECTIVE_GUIDELINES).map((g) => (
+                <article
+                  key={g.directive}
+                  className="rounded-2xl border border-white/10 bg-[#0a0a0a] p-4 space-y-1.5 text-xs"
+                >
+                  <div className="font-mono text-xs font-black text-[#F4C95D]">{g.directive}</div>
+                  <p className="text-[#E4E4E7] leading-relaxed">{g.meaning}</p>
+                  <p className="text-[#A1A1AA]">
+                    <strong className="text-[#D4D4D8]">Flow:</strong> {g.structureRecommendation}
+                  </p>
+                </article>
+              ))}
+            </div>
+          </section>
+        )}
+
         {/* HERO STRIP */}
         <section className="mb-6 grid gap-4 lg:grid-cols-[1fr_360px]">
           <div>
@@ -1052,6 +1122,20 @@ export default function MainsPYQCommandCenter() {
                             </p>
                           </div>
 
+                          {/* 4B. FULL WRITTEN MODEL ANSWER */}
+                          {q.framework.fullModelAnswer && (
+                            <div className="mt-4 rounded-xl border border-[#D8A63A]/35 bg-[#D8A63A]/[0.06] p-4 space-y-2">
+                              <div className="flex flex-wrap items-center justify-between gap-2">
+                                <span className="font-mono text-xs font-black uppercase tracking-wider text-[#F4C95D]">
+                                  📝 Full Written Model Answer ({q.wordLimit}w target · {q.marks}M)
+                                </span>
+                              </div>
+                              <div className="space-y-1 text-xs sm:text-[13px] text-[#E4E4E7]">
+                                {renderRichModelAnswer(q.framework.fullModelAnswer)}
+                              </div>
+                            </div>
+                          )}
+
                           {/* 4. MAP / SPATIAL DIAGRAM IF AVAILABLE */}
                           {q.framework.mapDiagram && (
                             <div className="mt-4 rounded-xl border border-teal-500/30 bg-teal-500/5 p-3">
@@ -1421,6 +1505,17 @@ export default function MainsPYQCommandCenter() {
                         <h4 className="font-bold text-emerald-300">3. Conclusion:</h4>
                         <p className="mt-1 text-white/90">{activeWritingQ.framework.conclusion}</p>
                       </div>
+
+                      {activeWritingQ.framework.fullModelAnswer && (
+                        <div className="rounded-xl border border-[#D8A63A]/35 bg-[#D8A63A]/[0.06] p-4 space-y-2">
+                          <h4 className="font-mono text-xs font-black uppercase tracking-wider text-[#F4C95D]">
+                            📝 Full Written Model Answer ({activeWritingQ.wordLimit}w · {activeWritingQ.marks}M)
+                          </h4>
+                          <div className="space-y-1 text-xs sm:text-[13px] text-[#E4E4E7]">
+                            {renderRichModelAnswer(activeWritingQ.framework.fullModelAnswer)}
+                          </div>
+                        </div>
+                      )}
                     </>
                   ) : (
                     <p className="text-white/50 text-center py-12">No framework available for this question.</p>

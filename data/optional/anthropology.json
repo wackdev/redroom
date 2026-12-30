@@ -1,0 +1,1030 @@
+{
+  "id": "opt-anthropology",
+  "code": "ANTH",
+  "name": "Anthropology",
+  "tagline": "Biological objectivity + Tribal ethnography + Crisp 500-Mark syllabus",
+  "totalMarks": 500,
+  "is_popular": true,
+  "strategy_notes": "Anthropology rewards diagram precision (skulls, pedigrees, kinship charts), crisp definitions, thinker citations, and grounded Indian tribal case studies (e.g., Baiga, Chenchus, Jarawas, Todas, Dongria Kondh). Paper 1 delivers high biological accuracy; Paper 2 connects directly with GS-1 Society, GS-2 Vulnerable Sections, and GS-4 Ethics.",
+  "gsOverlap": [
+    {
+      "paper": "GS-1",
+      "area": "Indus Valley, Caste System, Indian Society, Kinship & Regional Cultures"
+    },
+    {
+      "paper": "GS-2",
+      "area": "Fifth & Sixth Schedules, PESA 1996, Forest Rights Act, NCST (Art. 338A), PVTG Welfare"
+    },
+    {
+      "paper": "GS-3",
+      "area": "Biotechnology, Genetics, Tribal Livelihoods & LWE Roots in Forest Belts"
+    },
+    {
+      "paper": "GS-4",
+      "area": "Ethical fieldwork, cultural relativism, empathy for marginalized communities"
+    },
+    {
+      "paper": "Essay",
+      "area": "Indigenous knowledge, modernity vs tradition, human evolution & diversity"
+    }
+  ],
+  "booklist": [
+    {
+      "paper": "Paper 1",
+      "title": "Physical Anthropology",
+      "author": "P. Nath (Selective chapters)",
+      "purpose": "Human evolution, fossils, primates & skeletal anatomy"
+    },
+    {
+      "paper": "Paper 1",
+      "title": "An Introduction to Social Anthropology",
+      "author": "D.N. Majumdar & T.N. Madan",
+      "purpose": "Marriage, family, kinship, religion, economic & political systems"
+    },
+    {
+      "paper": "Paper 1",
+      "title": "Anthropological Theories",
+      "author": "Upadhyay & Pandey / Makhan Jha",
+      "purpose": "Evolutionism, Diffusionism, Functionalism, Structuralism, Post-modernism"
+    },
+    {
+      "paper": "Paper 1 & 2",
+      "title": "e-PG Pathshala & IGNOU Anthropology Modules",
+      "author": "UGC / IGNOU (Free PDFs)",
+      "purpose": "Authoritative definitions, research methods & Indian ethnography"
+    },
+    {
+      "paper": "Paper 2",
+      "title": "Indian Anthropology",
+      "author": "Nadeem Hasnain",
+      "purpose": "Caste, village studies, Sanskritization, Sacred Complex, Indian prehistory"
+    },
+    {
+      "paper": "Paper 2",
+      "title": "Tribal India & Xaxa Committee Report (2014)",
+      "author": "Nadeem Hasnain / Ministry of Tribal Affairs",
+      "purpose": "Tribal policy, PESA, FRA, PVTG status & official Government data"
+    }
+  ],
+  "topperTips": [
+    "Draw neat, labeled pencil/pen diagrams (skull comparisons, DNA replication, pedigree trees, kinship charts) in 80%+ of answers.",
+    "Maintain a 2-page 'Tribal Fact Sheet' with 20+ case studies (location, livelihood, issue, scheme) spanning North-East, Central, South & Island PVTGs.",
+    "Always cite exact year + scholar + monograph title (e.g., Malinowski, *Argonauts of the Western Pacific*, 1922; Vidyarthi, *The Maler*, 1963).",
+    "Use Xaxa Committee (2014), Census 2011, and Ministry of Tribal Affairs annual data in Paper 2 policy questions.",
+    "Attempt biological/physical short notes confidently—diagrams + terminology yield near-full marks."
+  ],
+  "highYieldAreas": [
+    "Unit 1.4–1.6: Human Evolution, Primate Adaptation & Fossil Record (Paper 1)",
+    "Unit 2.1–2.5 & 4: Marriage, Family, Kinship & Economic/Political Systems (Paper 1)",
+    "Unit 6: Anthropological Theories — Evolutionism to Post-Modernism (Paper 1)",
+    "Unit 9.1–9.8: Genetics, Hardy-Weinberg, Chromosomal Aberrations & Adaptation (Paper 1)",
+    "Unit 3.1–3.4 & 5.1: Varna-Jati, Dominant Caste, Sacred Complex & Village Studies (Paper 2)",
+    "Unit 6–9: Tribal Problems, Constitutional Safeguards, PESA, FRA & PVTGs (Paper 2)"
+  ],
+  "syllabus": {
+    "paper1": [
+      {
+        "unitCode": "P1-1",
+        "title": "1.1–1.8 Foundations, Scope & Prehistoric Archaeology",
+        "weightage": "High",
+        "gsOverlap": "GS-1 History",
+        "subtopics": [
+          "1.1 Meaning, Scope and Development of Anthropology",
+          "1.2 Relationships with other disciplines (Social Sciences, Behavioural Sciences, Life Sciences, Medical Sciences, Earth Sciences, Humanities)",
+          "1.3 Main branches: Social-Cultural, Biological, Archaeological & Linguistic Anthropology",
+          "1.4 Human Evolution and emergence of Man: Biological and Cultural factors, Synthetic Theory of Evolution, Micro vs Macro evolution",
+          "1.5 Primates: Classification, Characteristics, Skeletal changes due to erect posture, Primate behaviour",
+          "1.6 Phylogenetic status & features: Australopithecines, Homo erectus (Java/Peking), Neanderthal, Rhodesian, Cro-Magnon, Grimaldi, Chancelade",
+          "1.7 Biological basis of life: Cell, DNA, RNA, Protein synthesis, Mutation, Gene expression",
+          "1.8 Principles of Prehistoric Archaeology: Chronology (Relative & Absolute dating — C14, K-Ar, Dendrochronology), Palaeolithic, Mesolithic, Neolithic, Chalcolithic, Copper-Bronze & Iron Age"
+        ]
+      },
+      {
+        "unitCode": "P1-2",
+        "title": "2.1–2.5 Culture, Society, Marriage, Family & Kinship",
+        "weightage": "High",
+        "gsOverlap": "GS-1 Society",
+        "subtopics": [
+          "2.1 Nature of Culture & Civilization; Ethnocentrism vs Cultural Relativism",
+          "2.2 Nature of Society; Social Institutions, Groups, Stratification & Status/Role",
+          "2.3 Marriage: Definition, Universality, Incest taboo, Preferential/Prescriptive forms (Monogamy, Polygamy), Bride-price/Dowry, Marriage regulations",
+          "2.4 Family: Definition, Universality, Functions, Types, Impact of urbanization/industrialization & feminist movements",
+          "2.5 Kinship: Consanguinity & Affinity, Descent rules (Unilineal, Bilineal, Ambilineal), Lineage & Clan, Kinship terminology & behaviour (Avoidance, Joking, Avunculate, Teknonymy)"
+        ]
+      },
+      {
+        "unitCode": "P1-3",
+        "title": "3. Economic Organization",
+        "weightage": "Medium",
+        "gsOverlap": "GS-3 Rural Economy",
+        "subtopics": [
+          "Meaning, scope & relevance of Economic Anthropology; Formalist vs Substantivist debate (Polanyi, Dalton)",
+          "Modes of production: Hunting-gathering, Fishing, Pastoralism, Horticulture, Shifting cultivation, Settled agriculture",
+          "Exchange systems: Reciprocity (Sahlins), Redistribution (Potlatch), Barter, Market & Ceremonial exchange (Kula ring)"
+        ]
+      },
+      {
+        "unitCode": "P1-4",
+        "title": "4. Political Organization & Social Control",
+        "weightage": "Medium",
+        "gsOverlap": "GS-2 Polity",
+        "subtopics": [
+          "Band, Tribe, Chiefdom, Kingdom & State (Elman Service typology)",
+          "Power, Authority & Legitimacy; Stateless societies & segmentary lineage systems",
+          "Law and justice in simple societies; Oaths, Ordeals & Customary mechanisms of social control"
+        ]
+      },
+      {
+        "unitCode": "P1-5",
+        "title": "5. Religion & Magic",
+        "weightage": "Medium",
+        "gsOverlap": "GS-1 Culture",
+        "subtopics": [
+          "Anthropological approaches to Religion: Evolutionary (Tylor, Frazer), Psychological (Freud, Malinowski), Functional (Radcliffe-Brown, Durkheim)",
+          "Monotheism vs Polytheism, Animism, Animatism, Totemism, Taboo, Sacred vs Profane",
+          "Magic vs Religion vs Science; Witchcraft & Sorcery (Evans-Pritchard's Azande); Magico-religious functionaries (Shaman, Priest, Witch-doctor)"
+        ]
+      },
+      {
+        "unitCode": "P1-6",
+        "title": "6. Anthropological Theories",
+        "weightage": "High",
+        "gsOverlap": "GS-1 / Essay",
+        "subtopics": [
+          "Classical Evolutionism (Tylor, Morgan, Frazer) & Neo-Evolutionism (White, Steward, Sahlins-Service)",
+          "Historical Particularism (Franz Boas) & Diffusionism (British, German, American)",
+          "Functionalism (Malinowski) & Structural-Functionalism (Radcliffe-Brown)",
+          "Structuralism (Lévi-Strauss, Edmund Leach)",
+          "Culture & Personality (Ruth Benedict, Margaret Mead, Linton, Kardiner, Cora Du Bois)",
+          "Symbolic & Interpretive Theories (Victor Turner, Clifford Geertz, Schneider)",
+          "Cognitive Theories (Tyler, Conklin) & Post-modernism in Anthropology"
+        ]
+      },
+      {
+        "unitCode": "P1-7",
+        "title": "7. Culture, Language & Communication",
+        "weightage": "Low",
+        "gsOverlap": "GS-1 Culture",
+        "subtopics": [
+          "Nature, origin & characteristics of human language; Verbal & non-verbal communication",
+          "Sapir-Whorf Hypothesis (linguistic relativity); Social context of language use"
+        ]
+      },
+      {
+        "unitCode": "P1-8",
+        "title": "8. Research Methods in Anthropology",
+        "weightage": "High",
+        "gsOverlap": "GS-4 Ethics",
+        "subtopics": [
+          "Fieldwork tradition in Anthropology (Boas, Malinowski); Distinction between Technique, Method & Methodology",
+          "Tools of data collection: Observation (Participant/Non-participant), Interview, Schedules, Questionnaires, Case Study, Genealogy, Life-history, Oral history",
+          "Data analysis, interpretation, Emic vs Etic approaches & Ethics in fieldwork"
+        ]
+      },
+      {
+        "unitCode": "P1-9",
+        "title": "9.1–9.8 Human Genetics, Variation & Ecological Adaptation",
+        "weightage": "High",
+        "gsOverlap": "GS-3 SciTech",
+        "subtopics": [
+          "9.1–9.2 Human Genetics methods: Pedigree, Twin, Foster-child, Cytogenetics, Recombinant DNA, DNA sequencing",
+          "9.3 Mendelian Genetics: Single-factor, multi-factor, lethal, polygenic inheritance",
+          "9.4 Population Genetics: Hardy-Weinberg equilibrium, Genetic drift, Selection, Migration, Inbreeding, Genetic load",
+          "9.5 Chromosomal aberrations: Numerical (Down, Turner, Klinefelter) & Structural (Deletion, Translocation, Inversion)",
+          "9.6 Concept of Race & Racism; Genetic polymorphism (ABO, Rh, Sickle-cell, PTC)",
+          "9.7 Ecological Anthropology: Allen's, Bergmann's & Gloger's rules; High-altitude, Cold & Hot adaptation",
+          "9.8 Epidemiological Anthropology: Health, disease, infectious vs non-communicable & nutritional deficiencies"
+        ]
+      },
+      {
+        "unitCode": "P1-10",
+        "title": "10. Concept of Human Growth & Development",
+        "weightage": "Medium",
+        "gsOverlap": "GS-2 Health",
+        "subtopics": [
+          "Stages of growth (Prenatal to Senescence); Factors affecting growth (Genetic, Environmental, Socio-economic, Nutritional)",
+          "Aging & Senescence; Secular trend in growth; Somatotypes (Sheldon's Endomorph/Mesomorph/Ectomorph)"
+        ]
+      },
+      {
+        "unitCode": "P1-11",
+        "title": "11. Demography & Fertility",
+        "weightage": "Medium",
+        "gsOverlap": "GS-1 Society",
+        "subtopics": [
+          "Relevance of Menarche, Menopause & bio-events to fertility; Fertility patterns & differentials",
+          "Demographic theories (Biological, Social, Cultural); Factors influencing fecundity, fertility, natality & mortality"
+        ]
+      },
+      {
+        "unitCode": "P1-12",
+        "title": "12. Applications of Anthropology",
+        "weightage": "High",
+        "gsOverlap": "GS-3 SciTech & Defence",
+        "subtopics": [
+          "Anthropology of Sports, Nutritional Anthropology, Forensic Anthropology (Personal identification, Dental, Dermatoglyphics)",
+          "Anthropology in designing defence/ergonomic equipment",
+          "Applied genetics: Genetic counselling, Paternity testing, DNA fingerprinting, Eugenics & Gene therapy"
+        ]
+      }
+    ],
+    "paper2": [
+      {
+        "unitCode": "P2-1",
+        "title": "1.1–1.3 Evolution of Indian Culture & Palaeoanthropology",
+        "weightage": "High",
+        "gsOverlap": "GS-1 Ancient History",
+        "subtopics": [
+          "1.1 Evolution of Indian Culture: Prehistoric (Palaeolithic, Mesolithic, Neolithic, Chalcolithic) & Indus Valley Civilization (Decline theories)",
+          "1.2 Palaeoanthropological evidences from India: Siwaliks (Ramapithecus, Sivapithecus), Narmada Man (Hathnora), Bhimbetka",
+          "1.3 Ethno-archaeology in India: Concept & surviving hunter-gatherer/craft traditions"
+        ]
+      },
+      {
+        "unitCode": "P2-2",
+        "title": "2. Demographic Profile of India",
+        "weightage": "Medium",
+        "gsOverlap": "GS-1 Society",
+        "subtopics": [
+          "Ethnic & linguistic elements in Indian population (Risley, Guha, Sarkar classifications)",
+          "Demographic factors & diversity influencing population growth in India"
+        ]
+      },
+      {
+        "unitCode": "P2-3",
+        "title": "3.1–3.4 Structure & Nature of Traditional Indian Social System",
+        "weightage": "High",
+        "gsOverlap": "GS-1 Society",
+        "subtopics": [
+          "3.1 Varnashrama, Purushartha, Karma, Rina & Rebirth",
+          "3.2 Caste system: Structure, features, origin theories (Dumont, Risley, Hutton, Nesfield); Dominant Caste (Srinivas), Caste mobility",
+          "3.3 Sacred Complex (Vidyarthi — Gaya), Nature-Man-Spirit Complex (Maler tribe)",
+          "3.4 Impact of Buddhism, Jainism, Islam & Christianity on Indian society"
+        ]
+      },
+      {
+        "unitCode": "P2-4",
+        "title": "4. Emergence & Growth of Anthropology in India",
+        "weightage": "Medium",
+        "gsOverlap": "GS-1 History",
+        "subtopics": [
+          "Three phases (Formative, Constructive, Analytical — Vidyarthi)",
+          "Contributions of Indian scholars: S.C. Roy, D.N. Majumdar, N.K. Bose, M.N. Srinivas, L.P. Vidyarthi, Irawati Karve, Verrier Elwin, B.S. Guha"
+        ]
+      },
+      {
+        "unitCode": "P2-5",
+        "title": "5.1–5.3 Indian Village & Agrarian Systems",
+        "weightage": "High",
+        "gsOverlap": "GS-1 Society / GS-3",
+        "subtopics": [
+          "5.1 Significance of Village Studies in India; Little Republic debate (Metcalfe vs Srinivas/Beteille); Great & Little Tradition (Redfield, McKim Marriott — Universalization & Parochialization)",
+          "5.2 Linguistic & religious minorities and their social/political status",
+          "5.3 Indigenous & exogenous processes of socio-cultural change: Sanskritization, Westernization, Modernization, Globalization & Panchayati Raj"
+        ]
+      },
+      {
+        "unitCode": "P2-6",
+        "title": "6.1–6.3 Tribal Situation in India",
+        "weightage": "High",
+        "gsOverlap": "GS-2 Vulnerable",
+        "subtopics": [
+          "6.1 Bio-genetic variability, linguistic & socio-economic characteristics of tribes across India",
+          "6.2 Problems of tribal communities: Land alienation, Debt, Indebtedness, Loss of forest access, Education, Health, Displacement & Rehabilitation",
+          "6.3 Developmental projects & impact on tribal displacement; Forest policies (1865–FRA 2006) & tribes"
+        ]
+      },
+      {
+        "unitCode": "P2-7",
+        "title": "7.1–7.3 Problems of Exploitation & Constitutional Safeguards",
+        "weightage": "High",
+        "gsOverlap": "GS-2 Polity",
+        "subtopics": [
+          "7.1 Problems of exploitation & deprivation of SCs, STs & OBCs; Constitutional safeguards (Arts. 15, 16, 17, 46, 244, 275, 330, 332, 338, 338A, 342)",
+          "7.2 Social change & contemporary tribal societies: Impact of industrialization, urbanization & democratic politics",
+          "7.3 Concept of Ethnicity, Regionalism, Tribal Unrest & Ethno-nationalism (NE India, Central India)"
+        ]
+      },
+      {
+        "unitCode": "P2-8",
+        "title": "8.1–8.2 Impact of Religions on Tribal Societies",
+        "weightage": "Medium",
+        "gsOverlap": "GS-1 Culture",
+        "subtopics": [
+          "8.1 Impact of Hinduism, Buddhism, Christianity, Islam & other religions on tribal societies",
+          "8.2 Tribe-Caste Continuum (Surajit Sinha, F.G. Bailey, N.K. Bose — Hindu Method of Tribal Absorption)"
+        ]
+      },
+      {
+        "unitCode": "P2-9",
+        "title": "9.1–9.3 Tribal Administration, Policy & Role of Anthropology",
+        "weightage": "High",
+        "gsOverlap": "GS-2 Governance",
+        "subtopics": [
+          "9.1 History of Tribal Administration: Isolation (Elwin's National Park), Assimilation (Ghurye) & Integration (Nehru's Tribal Panchsheel); Fifth & Sixth Schedules, PESA 1996, TSP",
+          "9.2 Role of Anthropology in tribal & rural development; Participatory Rural Appraisal (PRA) & Action Anthropology (Sol Tax)",
+          "9.3 Contribution of Anthropology to understanding Regionalism, Communalism, Ethnic & Political Movements; PVTG welfare (PM-JANMAN)"
+        ]
+      }
+    ]
+  },
+  "thinkers": [
+    {
+      "name": "E.B. Tylor",
+      "school": "Classical Evolutionism",
+      "keyConcept": "Animism, Cultural Survivals & Definition of Culture (1871)",
+      "classicWork": "Primitive Culture (1871)"
+    },
+    {
+      "name": "L.H. Morgan",
+      "school": "Classical Evolutionism",
+      "keyConcept": "Savagery–Barbarism–Civilization; Classificatory vs Descriptive Kinship",
+      "classicWork": "Ancient Society (1877)"
+    },
+    {
+      "name": "Franz Boas",
+      "school": "Historical Particularism",
+      "keyConcept": "Cultural Relativism, Rejecting Unilinear Evolution & Race Hierarchy",
+      "classicWork": "The Mind of Primitive Man (1911)"
+    },
+    {
+      "name": "Bronisław Malinowski",
+      "school": "Functionalism",
+      "keyConcept": "Participant Observation, Kula Ring, Theory of Basic & Derived Needs",
+      "classicWork": "Argonauts of the Western Pacific (1922)"
+    },
+    {
+      "name": "A.R. Radcliffe-Brown",
+      "school": "Structural-Functionalism",
+      "keyConcept": "Social Structure, Organic Analogy, Joking & Avoidance Relations",
+      "classicWork": "The Andaman Islanders (1922)"
+    },
+    {
+      "name": "Claude Lévi-Strauss",
+      "school": "Structuralism",
+      "keyConcept": "Binary Oppositions, Alliance Theory of Kinship, Structural Study of Myth",
+      "classicWork": "Structural Anthropology (1958)"
+    },
+    {
+      "name": "Ruth Benedict",
+      "school": "Culture & Personality",
+      "keyConcept": "Cultural Configuration (Apollonian vs Dionysian ethos)",
+      "classicWork": "Patterns of Culture (1934)"
+    },
+    {
+      "name": "Margaret Mead",
+      "school": "Culture & Personality",
+      "keyConcept": "Culture shapes adolescence & gender temperament (Samoa, Arapesh/Mundugumor)",
+      "classicWork": "Coming of Age in Samoa (1928)"
+    },
+    {
+      "name": "Clifford Geertz",
+      "school": "Interpretive Anthropology",
+      "keyConcept": "Thick Description; Culture as 'webs of significance' (Balinese Cockfight)",
+      "classicWork": "The Interpretation of Cultures (1973)"
+    },
+    {
+      "name": "Julian Steward",
+      "school": "Neo-Evolutionism / Cultural Ecology",
+      "keyConcept": "Multilinear Evolution & Culture Core adapted to local environment",
+      "classicWork": "Theory of Culture Change (1955)"
+    },
+    {
+      "name": "E.E. Evans-Pritchard",
+      "school": "British Social Anthropology",
+      "keyConcept": "Segmentary Lineage (Nuer) & Witchcraft/Oracles (Azande)",
+      "classicWork": "The Nuer (1940)"
+    },
+    {
+      "name": "S.C. Roy",
+      "school": "Father of Indian Ethnography",
+      "keyConcept": "Foundational monographs on Mundas, Oraons, Birhors & Kharias",
+      "classicWork": "The Mundas and Their Country (1912)"
+    },
+    {
+      "name": "M.N. Srinivas",
+      "school": "Indian Village & Caste Studies",
+      "keyConcept": "Sanskritization, Westernization, Dominant Caste (Rampura study)",
+      "classicWork": "Religion & Society among the Coorgs (1952)"
+    },
+    {
+      "name": "L.P. Vidyarthi",
+      "school": "Indian Anthropology",
+      "keyConcept": "Sacred Complex (Gaya) & Nature-Man-Spirit Complex (Maler tribe)",
+      "classicWork": "The Maler (1963)"
+    },
+    {
+      "name": "N.K. Bose",
+      "school": "Indian Anthropology",
+      "keyConcept": "Hindu Method of Tribal Absorption & Civilizational perspective",
+      "classicWork": "Cultural Anthropology (1953)"
+    },
+    {
+      "name": "Verrier Elwin",
+      "school": "Tribal Policy & Ethnography",
+      "keyConcept": "Isolation / National Park debate later modified to empathetic integration",
+      "classicWork": "The Baiga (1939); A Philosophy for NEFA (1957)"
+    }
+  ],
+  "pyqs": [
+    {
+      "id": "anth-p1-1",
+      "paper": 1,
+      "year": 2024,
+      "unitCode": "P1-1",
+      "unitTitle": "Foundations & Prehistory",
+      "marks": 15,
+      "question": "Compare the skeletal and cultural features of Neanderthal Man with Homo sapiens sapiens. Critically examine the reasons proposed for Neanderthal disappearance.",
+      "thinkersOrCaseStudies": [
+        "La Chapelle-aux-Saints, Shanidar Cave (Iraq), Kebara",
+        "Mousterian vs Upper Palaeolithic tools"
+      ],
+      "diagramHint": "Draw a side-by-side cranium sketch contrasting brow ridge (supraorbital torus), occipital bun, forehead slope, and chin presence.",
+      "framework": {
+        "introduction": "Locate Neanderthals (*Homo neanderthalensis*, ~400–40 ka) in Europe/West Asia alongside early *Homo sapiens sapiens* (~300 ka–present).",
+        "dimensions": [
+          "Skeletal Contrast: cranial capacity (~1450–1600 cc vs ~1350–1450 cc), receding forehead, occipital bun, heavy brow ridge & absent chin vs globular skull & prominent chin.",
+          "Cultural Contrast: Mousterian flake tools (Levallois) & intentional burials (Shanidar flowers debated) vs Upper Palaeolithic blade/bone tools, cave art & long-distance networks.",
+          "Disappearance Hypotheses: Competitive exclusion/resource stress, climatic swings (MIS-3), low population density & genetic assimilation/interbreeding (Svante Pääbo — 1–4% DNA in non-Africans)."
+        ],
+        "conclusion": "Conclude via the modern *Assimilation / Leaky Replacement* model validated by palaeogenomics."
+      },
+      "fullModelAnswer": "*Homo neanderthalensis* (c. 400–40 ka) inhabited glacial Europe and West Asia, overlapping significantly with early anatomically modern humans (*Homo sapiens sapiens*).\n\n**Skeletal Comparison:**\n• **Cranium:** Neanderthals had equal or larger cranial capacity (~1,450–1,600 cc) housed in a long, low vault (*platycephalic*), pronounced **supraorbital torus (brow ridge)**, **occipital bun**, prognathous mid-face, and **absent chin**. *H. sapiens* displays a high globular skull, vertical forehead, reduced brow ridge, flat face, and distinct **mental eminence (chin)**.\n• **Post-Cranial:** Neanderthals had short, stocky, cold-adapted limbs (*Allen's/Bergmann's rules*) and heavy musculature; modern humans have gracile, long-limbed proportions suited to endurance mobility.\n\n**Cultural Comparison:** Neanderthals mastered **Mousterian flake tools** (Levallois technique), fire control, cooperative big-game hunting, care for the disabled (e.g., *La Chapelle*, *Shanidar 1*), and intentional burial. *H. sapiens* innovated **Upper Palaeolithic** specialized blade/bone/antler tools, symbolic cave art (Lascaux, Chauvet), personal ornaments, and wide social exchange networks.\n\n**Disappearance Hypotheses:**\n1. **Competitive Exclusion:** Broader diets and flexible social networks gave *H. sapiens* demographic edges.\n2. **Climatic Volatility:** Rapid MIS-3 freeze–thaw swings fragmented small, isolated Neanderthal bands, raising inbreeding load.\n3. **Genetic Assimilation:** Palaeogenomic sequencing (**Svante Pääbo**) revealed **1–4% Neanderthal DNA** in present-day non-African populations—proving interbreeding rather than abrupt extinction.\n\n**Conclusion:** Neanderthals neither vanished cleanly nor evolved linearly into us; they were partially absorbed into the expanding human gene pool."
+    },
+    {
+      "id": "anth-p1-2",
+      "paper": 1,
+      "year": 2023,
+      "unitCode": "P1-2",
+      "unitTitle": "Culture, Marriage, Family & Kinship",
+      "marks": 20,
+      "question": "Define Kinship. Discuss how descent rules, alliance theory, and kinship terminology shape social organization in simple and complex societies.",
+      "thinkersOrCaseStudies": [
+        "Radcliffe-Brown & Fortes (Descent Theory)",
+        "Claude Lévi-Strauss (Alliance Theory)",
+        "L.H. Morgan & G.P. Murdock (Terminologies)"
+      ],
+      "diagramHint": "Include standard triangular/circle kinship notation showing ego, cross-cousin vs parallel-cousin marriage.",
+      "framework": {
+        "introduction": "Define kinship as the culturally recognized web of social relationships arising from consanguinity (blood) and affinity (marriage).",
+        "dimensions": [
+          "Descent Rules: Patrilineal (Nuer), Matrilineal (Khasi, Garo, Nayar), Double (Yako) & Bilateral (modern industrial).",
+          "Descent vs Alliance Debate: Fortes/Radcliffe-Brown emphasize lineage solidarity & property; Lévi-Strauss emphasizes incest taboo & bride exchange creating inter-group alliances (elementary/complex).",
+          "Terminology: Morgan's Classificatory vs Descriptive; Murdock's six systems (Hawaiian, Eskimo, Iroquois, Omaha, Crow, Sudanese)."
+        ],
+        "conclusion": "Show how modern urbanization shifts kinship from corporate jural units toward affective, voluntary support networks."
+      },
+      "fullModelAnswer": "**Kinship** denotes the culturally structured network of social ties derived from **consanguinity** (real or fictive blood descent) and **affinity** (marriage). In simple societies without formal courts or welfare states, kinship functions as the total scaffolding organizing economy, law, religion, and polity.\n\n**1. Descent Rules & Corporate Groups:**\n• **Unilineal:** Patrilineal descent (e.g., *Nuer*, North Indian castes) transmits name/land along male lines; Matrilineal descent (e.g., **Khasi**, **Garo**, traditional **Nayar**) anchors property and residence through women.\n• **Double & Cognatic:** Double descent (e.g., *Yako*) divides rights between both lines; Bilateral descent predominates in industrial urban families.\n\n**2. Descent vs. Alliance Theory:**\n• **Descent Theory** (Radcliffe-Brown, Meyer Fortes) prioritizes internal solidarity of unilineal lineages maintaining property and authority across generations.\n• **Alliance Theory** (**Claude Lévi-Strauss**, *The Elementary Structures of Kinship*, 1949) emphasizes the universal **incest taboo** forcing exogamy—treating marriage as *reciprocity/exchange* binding distinct groups through symmetric or asymmetric cross-cousin alliances.\n\n**3. Kinship Terminology:** **L.H. Morgan** separated *Classificatory* (merging lineal and collateral kin, common in tribal clans) from *Descriptive* systems. **G.P. Murdock** classified six global patterns—*Eskimo* (modern nuclear focus), *Hawaiian* (generational), *Iroquois*, *Crow*, *Omaha*, and *Sudanese*.\n\n**Conclusion:** While industrial economies weaken corporate clan control, kinship continues shaping emotional security, inheritance, and social capital worldwide."
+    },
+    {
+      "id": "anth-p1-3",
+      "paper": 1,
+      "year": 2024,
+      "unitCode": "P1-3",
+      "unitTitle": "Economic Organization",
+      "marks": 15,
+      "question": "Examine the Formalist–Substantivist debate in Economic Anthropology, illustrating with the Kula Ring and Potlatch.",
+      "thinkersOrCaseStudies": [
+        "Karl Polanyi, George Dalton (Substantivists)",
+        "Raymond Firth, Robbins Burling (Formalists)",
+        "Malinowski (Kula), Franz Boas (Potlatch)"
+      ],
+      "diagramHint": "Draw a neat circular Trobriand Islands Kula Ring arrow diagram: Soulava (red shell necklaces, clockwise) vs Mwali (white armshells, counter-clockwise).",
+      "framework": {
+        "introduction": "Frame the core question: Are Western neoclassical economics tools universally valid in tribal economies?",
+        "dimensions": [
+          "Formalist View (Firth, Burling): Scarcity & rational choice are universal; primitives maximize prestige/status too.",
+          "Substantivist View (Polanyi, Dalton): Economy is embedded in kinship, magic & status; operates via Reciprocity, Redistribution & Market exchange.",
+          "Ethnographic Proof: Kula Ring (Malinowski — ceremonial reciprocity cementing political peace) & Potlatch (Kwakiutl — competitive redistribution validating rank)."
+        ],
+        "conclusion": "Conclude that modern neo-institutional and cultural-economy approaches integrate both insights."
+      },
+      "fullModelAnswer": "The **Formalist–Substantivist debate** asks whether neoclassical economic tools (utility maximization under scarcity) can explain non-market tribal economies.\n\n**Formalist Position** (*Raymond Firth, Robbins Burling, Harold Schneider*): Defines economics *formally* as allocating scarce means among competing ends. Even where cash is absent, people rationally maximize culturally valued goals—prestige, wives, security, or spiritual favour.\n\n**Substantivist Position** (*Karl Polanyi, George Dalton, Paul Bohannan*): Argues neoclassical theory fits only modern market societies. In tribal societies, the economy is **'embedded'** inside kinship, religion, and politics—operating via **Reciprocity** (generalized, balanced, negative — *Sahlins*), **Redistribution**, and limited market exchange.\n\n**Classic Ethnographic Illustrations:**\n• **Kula Ring (Malinowski, Trobriand Islanders):** Men sail dangerous open seas trading *Soulava* (red shell necklaces, clockwise) for *Mwali* (white shell armshells, counter-clockwise). Objects yield zero material profit yet forge lifelong political alliances, prestige, and inter-island peace—supporting *embedded reciprocity*.\n• **Potlatch (Franz Boas, Kwakiutl of NW America):** Chiefs lavishly distribute or destroy blankets, canoes, and coppers—redistributing surplus ecologically while fiercely competing for social rank (blending *redistribution* with *prestige maximization*).\n\n**Conclusion:** Rather than mutually exclusive, Formalism illuminates *individual agency* while Substantivism illuminates *institutional context*."
+    },
+    {
+      "id": "anth-p1-4",
+      "paper": 1,
+      "year": 2022,
+      "unitCode": "P1-4",
+      "unitTitle": "Political Organization & Social Control",
+      "marks": 10,
+      "question": "Distinguish between stateless and state societies in simple populations, highlighting the role of segmentary lineage systems and customary law.",
+      "thinkersOrCaseStudies": [
+        "Meyer Fortes & E.E. Evans-Pritchard (*African Political Systems*, 1940)",
+        "Nuer (Sudan) & Leopard-Skin Chief"
+      ],
+      "diagramHint": "Sketch the nested Nuer opposition pyramid (primary → secondary → tertiary sections uniting against external threats).",
+      "framework": {
+        "introduction": "Cite *African Political Systems (1940)* distinguishing centralized states (Group A) from acephalous stateless societies (Group B).",
+        "dimensions": [
+          "Key Contrasts: Monopoly on coercive force, formal bureaucracy & taxation (States) vs diffused authority, kinship mediation & consensus (Stateless bands/tribes).",
+          "Segmentary Lineage (Nuer): Complementary opposition balances order without kings; Leopard-Skin Chief mediates blood feuds.",
+          "Customary Social Control: Taboo, ridicule, ostracism, oaths & divine ordeals."
+        ],
+        "conclusion": "Highlight restorative harmony over punitive incarceration in tribal justice."
+      },
+      "fullModelAnswer": "In *African Political Systems (1940)*, **Fortes and Evans-Pritchard** contrasted **centralized state societies** (e.g., Zulu, Ankole)—featuring kings, courts, taxes, and coercive monopoly—with **acephalous (stateless) societies** (e.g., *Nuer*, *Tallensi*, !Kung bands) lacking permanent rulers or prisons.\n\n**Segmentary Lineage System (The Nuer):** Without centralized police, the pastoral Nuer maintain order through **complementary opposition**—nested lineage segments that feud internally yet automatically unite when facing a wider outside segment or rival tribe. Homicide disputes are settled through sacred mediation by the **Leopard-Skin Chief** negotiating cattle compensation (*blood-wealth*) rather than violent escalation.\n\n**Customary Law & Social Control:** Order is maintained via internalized moral **taboos**, public ridicule, supernatural fear of witchcraft/ancestors, village panchayat restitution, **oaths**, and ritual **ordeals**.\n\n**Conclusion:** Acephalous societies demonstrate that social harmony rests fundamentally on moral consensus and restorative kinship reciprocity—not solely on state coercion."
+    },
+    {
+      "id": "anth-p1-5",
+      "paper": 1,
+      "year": 2023,
+      "unitCode": "P1-5",
+      "unitTitle": "Religion & Magic",
+      "marks": 15,
+      "question": "Critically evaluate functionalist and psychological theories of religion and magic in anthropology.",
+      "thinkersOrCaseStudies": [
+        "Malinowski (Trobriand deep-sea vs lagoon fishing)",
+        "Radcliffe-Brown (Andaman Islanders)",
+        "Émile Durkheim (Arunta Totemism)"
+      ],
+      "diagramHint": "Draw a 3-column comparison: Malinowski (Individual Anxiety) | Radcliffe-Brown (Social Solidarity) | Durkheim (Sacred/Profane).",
+      "framework": {
+        "introduction": "Contrast early evolutionary origins (Tylor, Frazer) with 20th-century functionalist inquiries asking *what religion does* for individuals and society.",
+        "dimensions": [
+          "Malinowski (Psychological Functionalism): Magic lowers personal anxiety in uncertain domains (deep-sea vs safe lagoon fishing); religion validates crises of life (birth, death).",
+          "Radcliffe-Brown (Structural-Functionalism): Rituals generate collective 'sentiments' sustaining social cohesion (Andaman mourning rites).",
+          "Durkheim: Totemism worships society itself via Sacred vs Profane divide.",
+          "Critique: Overstates harmony/stability; underplays religious conflict, power asymmetry & historical change."
+        ],
+        "conclusion": "Conclude with Geertz's interpretive shift capturing meaning, symbols, and agency."
+      },
+      "fullModelAnswer": "Unlike 19th-century evolutionists (**Tylor**, **Frazer**) who speculated on religion's intellectual *origins*, 20th-century functionalists examined its **living psychological and social roles**.\n\n**1. Malinowski (Bio-Psychological Functionalism):** Studying **Trobriand Islanders**, Malinowski noted fishermen skipped magic in calm, predictable *lagoons*, yet performed elaborate rituals before risky *open-sea fishing*. Magic thus plugs gaps of **individual uncertainty and anxiety**, while religion sacralizes life crises (death, marriage) and restores emotional equilibrium.\n\n**2. Radcliffe-Brown (Structural-Functionalism):** Inverting Malinowski, he argued rituals actually *create* anxiety if neglected—keeping collective social sentiments alive (e.g., **Andaman Islander** ceremonial weeping reinforcing community ties).\n\n**3. Émile Durkheim:** Analyzing Australian **Arunta totemism** (*Elementary Forms of Religious Life*, 1912), Durkheim separated the **Sacred** from the **Profane**—holding that the totem symbolizes society's collective moral power over individuals.\n\n**Critique:** Functionalism struggles to explain **religious schisms, persecution, ideological manipulation, and rapid conversion**; it also borders on circularity (*ritual exists because it maintains order*).\n\n**Conclusion:** Pairing functional insight with **Clifford Geertz's** symbolic interpretation offers a richer lens on both faith's solidarity and its capacity for conflict."
+    },
+    {
+      "id": "anth-p1-6",
+      "paper": 1,
+      "year": 2024,
+      "unitCode": "P1-6",
+      "unitTitle": "Anthropological Theories",
+      "marks": 20,
+      "question": "Trace the shift from Classical Evolutionism to Historical Particularism and Clifford Geertz's Interpretive Anthropology.",
+      "thinkersOrCaseStudies": [
+        "Tylor/Morgan",
+        "Franz Boas",
+        "Clifford Geertz (*Balinese Cockfight*)"
+      ],
+      "diagramHint": "Timeline flowchart: Unilinear Evolution (1860s–90s) → Particularism/Fieldwork (1900s–30s) → Functionalism/Structuralism → Interpretive Turn (1970s).",
+      "framework": {
+        "introduction": "Frame anthropological theory as a century-long maturation from armchair speculation toward rigorous ethnography and meaning-centred interpretation.",
+        "dimensions": [
+          "Classical Evolutionism (Tylor, Morgan, Frazer): Psychic unity of mankind, unilinear stages (Savagery → Barbarism → Civilization), armchair comparative method, ethnocentric bias.",
+          "Historical Particularism (Franz Boas): Rejected grand laws; insisted every culture has a unique history; pioneered inductive fieldwork & cultural relativism.",
+          "Interpretive Turn (Clifford Geertz): Culture as text/'webs of significance'; 'thick description' revealing layered insider meanings (Deep Play: Balinese Cockfight)."
+        ],
+        "conclusion": "Show how post-modern reflexivity today combines empirical rigour with humble multi-vocal storytelling."
+      },
+      "fullModelAnswer": "Anthropological theory evolved from grand 19th-century armchair schemes to nuanced, meaning-centred ethnography.\n\n**1. Classical Evolutionism (Late 19th Century):** **E.B. Tylor**, **L.H. Morgan**, and **J.G. Frazer** posited the *psychic unity of mankind*—arguing all societies ascend fixed **unilinear stages** (*Savagery → Barbarism → Civilization*). Relying on secondary missionary reports (*armchair anthropology*) and the *comparative method*, it suffered from severe **Eurocentric ethnocentrism** and ignored diffusion.\n\n**2. Historical Particularism (Franz Boas, Early 20th Century):** Rebelling against unilinear laws, Boas advocated **inductive, first-hand fieldwork**, native-language mastery, and strict **cultural relativism**. Each society must be studied through its own unique historical, geographical, and ecological trajectory—never ranked on a Western ladder.\n\n**3. Interpretive Anthropology (Clifford Geertz, 1970s):** Rejecting both rigid positivism and structuralist binary codes, Geertz defined culture as **'webs of significance'** spun by humans themselves. Using **'thick description'** (distinguishing an involuntary twitch from a conspiratorial wink), his famous *Deep Play: Notes on the Balinese Cockfight* read rituals like literary texts illuminating status, honour, and worldview.\n\n**Critique & Synthesis:** Interpretive approaches can appear overly subjective and underplay material power structures—yet together with Boasian relativism, they cured anthropology of ethnocentrism and placed human meaning at the discipline's core."
+    },
+    {
+      "id": "anth-p1-7",
+      "paper": 1,
+      "year": 2022,
+      "unitCode": "P1-8",
+      "unitTitle": "Research Methods in Anthropology",
+      "marks": 15,
+      "question": "Explain the significance of Participant Observation in Anthropology. Contrast Emic and Etic perspectives and key ethical dilemmas in fieldwork.",
+      "thinkersOrCaseStudies": [
+        "Malinowski (Trobriand Islands)",
+        "Kenneth Pike (Emic/Etic coinage)",
+        "AAA Code of Ethics"
+      ],
+      "diagramHint": "Draw concentric circle showing Rapport → Immersion → Emic capture → Etic analytical synthesis.",
+      "framework": {
+        "introduction": "Define fieldwork as anthropology's defining rite of passage, codified by Malinowski's immersive stay in the Trobriand Islands.",
+        "dimensions": [
+          "Participant Observation: Living with, speaking the tongue of & joining daily routines to bridge 'what people say' vs 'what people actually do'.",
+          "Emic vs Etic: Insider native categories/meanings vs outsider cross-cultural scientific concepts (Pike).",
+          "Fieldwork Ethics: Informed consent, anonymity, 'Do No Harm', power asymmetry & reciprocity/benefit-sharing."
+        ],
+        "conclusion": "Conclude that ethical reflexivity transforms subjects from passive 'informants' into respected collaborators."
+      },
+      "fullModelAnswer": "**Participant Observation**—pioneered systematically by **Bronisław Malinowski** in the Trobriand Islands (1915–18)—is anthropology's hallmark research method: living within a community over extended periods, learning the vernacular, and balancing *participation* with *analytical observation*.\n\n**Why It Is Irreplaceable:** Unlike snap surveys, immersion reveals **tacit norms**, emotional nuance, and the gap between *ideal culture* (what people claim) and *real culture* (what they practice).\n\n**Emic vs. Etic Perspectives (Kenneth Pike):**\n• **Emic (Insider):** Captures phenomena through the native's own categories, symbols, and worldview (e.g., understanding *pollution* or *mana* as locals experience it).\n• **Etic (Outsider):** Applies standardized, cross-cultural scientific categories enabling comparison across societies (e.g., *caloric yield* or *patrilocal residence*).\nSound ethnography captures *emic* depth first, then translates rigorously into *etic* theory.\n\n**Core Ethical Dilemmas:**\n• Obtaining genuine **informed consent** across language/literacy divides.\n• Protecting **anonymity** and vulnerable communities from state/commercial exploitation (echoed in historical misuse controversies).\n• Upholding **'Do No Harm'** and ensuring **reciprocity**—returning research insights and benefits rather than practising extractive fieldwork.\n\n**Conclusion:** Rigorous participant observation guided by transparent ethics delivers both scientific accuracy and human dignity."
+    },
+    {
+      "id": "anth-p1-8",
+      "paper": 1,
+      "year": 2024,
+      "unitCode": "P1-9",
+      "unitTitle": "Human Genetics & Ecological Adaptation",
+      "marks": 15,
+      "question": "Explain the Hardy–Weinberg Principle and discuss the evolutionary forces that disturb genetic equilibrium in human populations.",
+      "thinkersOrCaseStudies": [
+        "G.H. Hardy & W. Weinberg (1908)",
+        "Sickle-Cell heterozygote advantage (Africa/India)",
+        "Founder Effect (Amish/Island isolates)"
+      ],
+      "diagramHint": "Write out `p + q = 1` and `p² + 2pq + q² = 1` cleanly with a 2×2 Punnett square.",
+      "framework": {
+        "introduction": "State the Hardy–Weinberg Law (1908): allele and genotype frequencies remain constant generation to generation in an ideal, infinitely large, randomly mating population absent evolutionary forces.",
+        "dimensions": [
+          "Core Equations: p + q = 1 and p² + 2pq + q² = 1; list 5 equilibrium assumptions.",
+          "Forces Disturbing Equilibrium: (1) Mutation, (2) Natural Selection (balancing selection: Sickle-cell HbAS & malaria), (3) Genetic Drift (Bottleneck & Founder effects), (4) Gene Flow / Migration, (5) Non-random mating / Inbreeding (recessive load)."
+        ],
+        "conclusion": "Highlight its utility in measuring evolutionary change and screening disease-carrier frequencies in Indian endogamous communities."
+      },
+      "fullModelAnswer": "Proposed independently by **G.H. Hardy and Wilhelm Weinberg (1908)**, the **Hardy–Weinberg Equilibrium** states that in a large, randomly mating population free from evolutionary pressures, allele and genotype frequencies stay mathematically constant across generations.\n\n**Equations:** For two alleles (*p* and *q*):\n`p + q = 1`  and  `p² (AA) + 2pq (Aa) + q² (aa) = 1`\n\n**Five Equilibrium Assumptions:** Infinite size, panmictic (random) mating, zero mutation, zero migration, and zero selection.\n\n**Forces Disrupting Equilibrium (Drivers of Evolution):**\n1. **Mutation:** Introduces brand-new alleles—slowly shifting frequencies yet providing raw evolutionary variation.\n2. **Natural Selection:** Differential survival alters gene pools. *Balancing selection* preserves deleterious alleles where heterozygotes gain advantage—e.g., **Sickle-cell trait (HbAS)** conferring malaria resistance in Central India and West Africa.\n3. **Genetic Drift:** Random sampling fluctuations in *small populations* (**Bottleneck Effect** after disasters; **Founder Effect**, e.g., high Ellis–van Creveld frequency among Old Order Amish or island isolates).\n4. **Gene Flow (Migration):** Admixture homogenizes populations while introducing novel variants.\n5. **Non-Random Mating / Inbreeding:** Consanguinity raises homozygosity (*q²*), exposing rare recessive disorders without directly shifting *p/q*.\n\n**Conclusion:** Though real populations rarely meet ideal assumptions, Hardy–Weinberg acts as the crucial *null baseline* quantifying active human evolution and clinical carrier screening."
+    },
+    {
+      "id": "anth-p1-9",
+      "paper": 1,
+      "year": 2023,
+      "unitCode": "P1-9",
+      "unitTitle": "Ecological Adaptation",
+      "marks": 10,
+      "question": "Discuss human physiological and cultural adaptations to high-altitude hypoxia, illustrating with Tibetan, Andean, and Ethiopian populations.",
+      "thinkersOrCaseStudies": [
+        "EPAS1 gene (Tibetan Denisovan introgression)",
+        "Andean polycythemia",
+        "Bergmann's & Allen's rules"
+      ],
+      "diagramHint": "3-column mini table comparing Tibetan (high ventilation/NO), Andean (high Hb), and Ethiopian (balanced Hb + blood flow).",
+      "framework": {
+        "introduction": "Define high-altitude hypoxia (>2,500–3,000 m) as low barometric oxygen pressure causing physiological stress alongside cold and UV exposure.",
+        "dimensions": [
+          "Acclimatization vs Genetic Adaptation: Short-term hyperventilation/heart rate vs lifelong developmental chest depth & multi-generational genetic traits.",
+          "Convergent Population Pathways: Tibetans (EPAS1 gene, higher ventilation/nitric oxide, normal Hb), Andeans (elevated Hb/polycythemia, barrel chest), Ethiopians (moderate Hb + enhanced arterial saturation).",
+          "Cultural Buffers: Yak wool clothing, terraced barley, butter tea calories, stone dwellings."
+        ],
+        "conclusion": "Conclude that human altitude survival showcases remarkable *bio-cultural plasticity*."
+      },
+      "fullModelAnswer": "Above 2,500–3,000 m, reduced barometric pressure induces **hypoxia** (low inspired oxygen) alongside cold, aridity, and intense UV radiation. Human populations survive through **acclimatization**, **genetic adaptation**, and **cultural buffering**.\n\n**Three Distinct Biological Pathways:**\n• **Tibetans / Sherpas:** Rather than thickening blood, they exhibit elevated resting **ventilation**, higher **nitric oxide** vasodilation, and a favourable **EPAS1 gene variant** (linked to ancient Denisovan introgression)—maintaining lower, healthier haemoglobin levels and avoiding altitude sickness.\n• **Andeans (Quechua/Aymara):** Rely heavily on **elevated haemoglobin concentration (polycythemia)**, expanded lung volume, and a *barrel-shaped chest* developed through high-altitude childhood.\n• **Ethiopian Highlanders (Amhara):** Sustain near-sea-level haemoglobin with unusually efficient arterial oxygen saturation—suggesting yet another evolutionary pathway.\n\n**Cultural Adaptations:** Layered woollen garments, windproof stone housing, high-calorie diets (*tsampa*, yak-butter tea), seasonal transhumance, and pacing labour during thin-air exertion.\n\n**Conclusion:** Convergent evolution across the Himalayas, Andes, and Ethiopian highlands illustrates the extraordinary synergy of **genetic diversity and cultural ingenuity**."
+    },
+    {
+      "id": "anth-p1-10",
+      "paper": 1,
+      "year": 2022,
+      "unitCode": "P1-12",
+      "unitTitle": "Applications of Anthropology",
+      "marks": 10,
+      "question": "Outline the major applications of Forensic Anthropology in criminal investigations, mass disasters, and human rights identification.",
+      "thinkersOrCaseStudies": [
+        "Krogman (*The Human Skeleton in Forensic Medicine*)",
+        "Disaster Victim Identification (DVI)"
+      ],
+      "diagramHint": "Draw a neat 4-step workflow: Skeletal Recovery → Biological Profile (Age/Sex/Stature/Ancestry) → Trauma Analysis → DNA/Odontology Match.",
+      "framework": {
+        "introduction": "Define Forensic Anthropology as applying skeletal biology, osteometry, and archaeological recovery to medico-legal contexts.",
+        "dimensions": [
+          "Biological Profile: Sex (pelvis sciatic notch/skull), Age (pubic symphysis, epiphyseal fusion, tooth eruption), Stature (long-bone regression), Ancestry.",
+          "Trauma & Time Since Death (PMI): Antemortem vs perimortem vs postmortem fractures; entomology & taphonomy.",
+          "Disaster & Rights Role: DVI in air crashes/tsunamis, DNA fingerprinting, forensic odontology & mass-grave human-rights inquiries."
+        ],
+        "conclusion": "Highlight its humanitarian duty in restoring identity and dignity to missing victims."
+      },
+      "fullModelAnswer": "**Forensic Anthropology** applies human osteology, skeletal biology, and archaeological excavation techniques to legal investigations involving decomposed, burned, or skeletonized remains.\n\n**Core Applications:**\n1. **Establishing the Biological Profile:**\n   • **Sex:** Best judged from the **pelvis** (wider greater sciatic notch, broader sub-pubic angle in females) and skull (prominent brow ridge/mastoid in males).\n   • **Age:** Estimated via dental eruption/wear, epiphyseal fusion of long bones, cranial sutures, and pubic symphysis morphology.\n   • **Stature & Ancestry:** Reconstructed via femur/tibia regression equations (Trotter–Gleser) and craniofacial landmarks.\n2. **Individualization & Identification:** Facial superimposition, dental records (**forensic odontology**), healed bone implants, and **STR DNA fingerprinting**.\n3. **Trauma & Taphonomy:** Distinguishing *antemortem*, *perimortem* (sharp/blunt/ballistic force), and *postmortem* scavenging damage, plus estimating **Post-Mortem Interval (PMI)**.\n4. **Disaster Victim Identification (DVI) & Human Rights:** Identifying victims of earthquakes, plane crashes, war crimes, and mass graves.\n\n**Conclusion:** Beyond solving crimes, Forensic Anthropology serves a profound humanitarian purpose—delivering justice and restoring identity to families."
+    },
+    {
+      "id": "anth-p2-1",
+      "paper": 2,
+      "year": 2024,
+      "unitCode": "P2-1",
+      "unitTitle": "Indian Palaeoanthropology & Prehistory",
+      "marks": 15,
+      "question": "Examine the evolutionary significance of Narmada Man (Hathnora) and the Siwalik hominoid fossils in reconstructing South Asian human evolution.",
+      "thinkersOrCaseStudies": [
+        "Arun Sonakia (1982 — Hathnora cranium)",
+        "Ramapithecus & Sivapithecus (Siwaliks, Pilgrim/Pilbeam)"
+      ],
+      "diagramHint": "Sketch a clean South Asian map pinpointing Siwaliks (Himachal/Potwar), Hathnora (Narmada valley, MP), and Bhimbetka.",
+      "framework": {
+        "introduction": "Highlight South Asia's crucial fossil link bridging Miocene apes and Pleistocene hominins despite acidic soil limiting preservation.",
+        "dimensions": [
+          "Siwalik Fossils (Miocene, 12–7 Ma): Ramapithecus (once claimed human ancestor, now linked to Sivapithecus–orangutan clade via Pilbeam/DNA); key insight into Miocene radiation.",
+          "Narmada Man (Hathnora, MP — Arun Sonakia, 1982): Only confirmed Middle Pleistocene hominin fossil in India (~250–300 ka); archaic Homo sapiens / advanced Homo erectus debate (~1200–1400 cc); accompanied by Acheulian handaxes.",
+          "Significance & Gaps: Challenges simple Eurocentric narratives, underlines need for more systematic Pleistocene fieldwork."
+        ],
+        "conclusion": "Conclude that Narmada Valley remains a priceless missing link in *Out-of-Africa* and South Asian dispersal debates."
+      },
+      "fullModelAnswer": "Although tropical humidity and soil acidity limit fossil preservation across India, two discoveries anchor South Asian palaeoanthropology:\n\n**1. Siwalik Hominoids (Miocene, ~12–7 Ma):** Discovered across Himachal Pradesh, Punjab, and Pakistan's Potwar Plateau, **Ramapithecus** and **Sivapithecus** reshaped ape evolution studies. Early scholars considered *Ramapithecus* the earliest hominid ancestor due to its thick enamel and parabolic jaw. Later cranial finds and molecular clocks (**David Pilbeam**, 1970s–80s) established *Ramapithecus* as likely the female/synonym of **Sivapithecus**—ancestral to the **orangutan clade**, not humans.\n\n**2. Narmada Man (Hathnora, MP — Arun Sonakia, 1982):** Found alongside late **Acheulian stone handaxes** and extinct fauna, this partial calvarium (plus later clavicle finds) represents India's **sole undisputed Pleistocene hominin fossil** (estimated ~250–300 ka). Its intermediate cranial capacity (~1,200–1,400 cc), thick vault, and curved parietal sparked debate classifying it as either *evolved Homo erectus* or **archaic Homo sapiens** (sometimes *H. heidelbergensis*).\n\n**Evolutionary Significance:** Both finds disprove the myth of South Asia as an evolutionary backwater, revealing deep Miocene diversity and long-term Pleistocene hominin habitation across the Narmada corridor.\n\n**Conclusion:** Renewed excavations across Narmada, Son, and Godavari basins remain vital to clarify South Asia's exact role in modern human dispersal."
+    },
+    {
+      "id": "anth-p2-2",
+      "paper": 2,
+      "year": 2023,
+      "unitCode": "P2-3",
+      "unitTitle": "Indian Social System & Caste",
+      "marks": 20,
+      "question": "Critically analyze Louis Dumont's 'Homo Hierarchicus' perspective on the Indian caste system and contrast it with M.N. Srinivas's Dominant Caste and empirical village studies.",
+      "thinkersOrCaseStudies": [
+        "Louis Dumont (*Homo Hierarchicus*, 1966)",
+        "M.N. Srinivas (Rampura study)",
+        "Gerald Berreman, André Béteille, Dipankar Gupta"
+      ],
+      "diagramHint": "Contrast two boxes: Dumont (Ideological/Book-View: Purity–Pollution, Encompassing Status) vs Srinivas (Empirical/Field-View: Dominant Caste, Land, Numbers, Politics).",
+      "framework": {
+        "introduction": "Define the central debate between Dumont's *structuralist-ideological* view of caste and Srinivas's *empirical functionalist* view.",
+        "dimensions": [
+          "Dumont's Core Thesis: Caste driven by binary opposition of **Purity vs Pollution**; Status (Brahmin) encompasses Power (Kshatriya); *Homo Hierarchicus* vs Western *Homo Aequalis*.",
+          "Critiques of Dumont: Too 'book-view'/Brahminical (ignores Dalit dissent — Berreman), freezes caste as timeless, misses economic/political power (Béteille) & ignores multiple competing hierarchies (Dipankar Gupta).",
+          "Srinivas's Empirical Counter: **Dominant Caste** (numerical strength + arable land + ritual status + education/jobs) drives real power and **Sanskritization**—dynamic, not static."
+        ],
+        "conclusion": "Conclude that contemporary India requires studying *both* ideology and fluid political-economic power."
+      },
+      "fullModelAnswer": "Few debates illuminate Indian anthropology more sharply than the contrast between **Louis Dumont's** ideological structuralism and **M.N. Srinivas's** empirical fieldwork.\n\n**Dumont's *Homo Hierarchicus* (1966):** Drawing on Indological texts and structuralism, Dumont argued Western society is *Homo Aequalis* (individual equality), whereas traditional Indian society is ***Homo Hierarchicus*** organized around one overarching binary: **Pure vs. Impure**. Crucially, ritual **status** (Brahmin) *encompasses* temporal **power** (Kshatriya), making hierarchy a consensual cultural principle rather than mere inequality.\n\n**Major Critiques of Dumont:**\n• **Brahminical 'Book-View':** Critics like **Gerald Berreman** showed oppressed castes experienced hierarchy as coercion, not cheerful consensus.\n• **Ahistorical & Rigid:** Treats caste as frozen, ignoring mobility, Buddhism/Bhakti rebellions, and modern democratic change.\n• **Separate Power:** **André Béteille** (*Sripuram* study) proved caste, class, and power no longer neatly overlap.\n• **Single-Hierarchy Myth:** **Dipankar Gupta** demonstrated every *jati* holds its own pride narrative—rejecting universal acceptance of Brahmin superiority.\n\n**Srinivas's Empirical Counter:** From his Mysore (**Rampura**) fieldwork, **M.N. Srinivas** coined **Dominant Caste**—proving real village authority rests on **landownership, numerical strength, local political muscle, education, and jobs**, often held by non-Brahmin middle castes. Through **Sanskritization**, groups actively contest and ascend the hierarchy.\n\n**Conclusion:** While Dumont sharpened sensitivity to cultural symbolism, **field-view empiricism** reveals caste as a fluid, contested nexus of identity, land, and modern democratic politics."
+    },
+    {
+      "id": "anth-p2-3",
+      "paper": 2,
+      "year": 2024,
+      "unitCode": "P2-3",
+      "unitTitle": "Sacred Complex & Nature-Man-Spirit",
+      "marks": 10,
+      "question": "Explain L.P. Vidyarthi's concepts of 'Sacred Complex' and 'Nature–Man–Spirit Complex' and assess their enduring relevance in Indian Anthropology.",
+      "thinkersOrCaseStudies": [
+        "L.P. Vidyarthi — *The Sacred Complex in Hindu Gaya* (1961) & *The Maler* (1963)",
+        "Makhan Jha (Ratanpur/Janakpur)"
+      ],
+      "diagramHint": "Draw a neat triangle linking Nature (forest/hills) ↔ Man (kinship/economy) ↔ Spirit (Gossaiyan/ancestors).",
+      "framework": {
+        "introduction": "Credit L.P. Vidyarthi with crafting truly *indigenous analytical models* bridging Redfield's Great–Little Traditions and tribal ecology.",
+        "dimensions": [
+          "Sacred Complex (Gaya, 1961): Three analytic pillars — Sacred Geography (kshetra), Sacred Performances (pindadaan, rituals) & Sacred Specialists (Gayawals/Pandas) linking folk & textual India.",
+          "Nature–Man–Spirit Complex (Maler tribe, 1963): Dynamic triad where *Khallu* shifting cultivation, social kinship & *Gossaiyan* spirit beliefs reinforce ecological balance.",
+          "Relevance & Critique: Guides heritage tourism, tribal displacement sensitivity (e.g., Niyamgiri), though challenged by modernization & monetization."
+        ],
+        "conclusion": "Affirm both concepts as cornerstones of Indian ecological and civilizational anthropology."
+      },
+      "fullModelAnswer": "**L.P. Vidyarthi** pioneered indigenous analytical frameworks capturing both India's civilizational pilgrimage towns and forest tribal ecosystems.\n\n**1. Sacred Complex (*The Sacred Complex in Hindu Gaya*, 1961):** Built around three interconnected elements:\n• **Sacred Geography:** Specific shrines, rivers, and hills (*kshetras*).\n• **Sacred Performances:** Rites like *pindadaan*, festivals, and baths.\n• **Sacred Specialists:** Priests and ritual guides (*Gayawals*) bridging Sanskritic **Great Tradition** texts with village **Little Tradition** pilgrims.\nIt demonstrated how pilgrimage networks forged India's cultural unity across linguistic borders.\n\n**2. Nature–Man–Spirit Complex (*The Maler*, 1963):** Studying the Pahariya (**Maler**) hill tribe of Rajmahal Hills (Jharkhand), Vidyarthi modeled an indivisible ecological triad: **Nature** (forests supporting *Khallu* shifting cultivation), **Man** (family, village *Manjhi*, livelihood), and **Spirit** (*Gossaiyan* deities and ancestors regulating taboo and gratitude). Disturbing one corner—such as forest eviction—fractures the whole society.\n\n**Enduring Relevance:** Both tools remain vital—guiding sensitive pilgrim-town planning (e.g., Varanasi, Puri) and explaining why tribal opposition to mining (e.g., Dongria Kondh on **Niyamgiri Hills**) is simultaneously ecological, social, and sacred."
+    },
+    {
+      "id": "anth-p2-4",
+      "paper": 2,
+      "year": 2023,
+      "unitCode": "P2-5",
+      "unitTitle": "Indian Village Studies",
+      "marks": 15,
+      "question": "Examine the significance of Indian Village Studies in dispelling colonial myths of the 'unchanging little republic'.",
+      "thinkersOrCaseStudies": [
+        "Charles Metcalfe",
+        "M.N. Srinivas (Rampura)",
+        "McKim Marriott (Kishan Garhi)",
+        "Kathleen Gough (Kumbapettai)",
+        "S.C. Dube (Shamirpet)"
+      ],
+      "diagramHint": "Flowchart showing Colonial Stereotype (Isolated, Static) → Post-1950 Fieldwork → Real Village (Linked via Caste, Markets, Pilgrimage, State).",
+      "framework": {
+        "introduction": "Recall Charles Metcalfe's 1830 remark casting Indian villages as stagnant, self-sufficient 'little republics'—a myth also echoed by early colonial administrators.",
+        "dimensions": [
+          "Empirical Refutation: Village exogamy & affinal ties (Lewis, Marriott), weekly haats/trade, pilgrimage & Sacred Complex networks, state taxation & Panchayati Raj.",
+          "Internal Inequality Revealed: Far from egalitarian idylls, villages exhibited sharp caste, land & gender asymmetries (Béteille, Gough).",
+          "Dynamic Change: Universalization & Parochialization (Marriott), Green Revolution, migration & digital penetration today."
+        ],
+        "conclusion": "Conclude that village studies anchored policy realism for community development, land reforms, and grassroots democracy."
+      },
+      "fullModelAnswer": "In 1830, British administrator **Charles Metcalfe** famously portrayed Indian villages as *'little republics'*, timeless, isolated, and largely independent of outside empires. Starting in the 1950s, intensive **Indian Village Studies** systematically dismantled that colonial stereotype.\n\n**How Fieldwork Refuted Isolation & Stagnation:**\n1. **External Kinship & Marriage:** Studying *Kishan Garhi* and *Rampur*, **McKim Marriott** and **Oscar Lewis** proved **village exogamy** constantly weaves hundreds of villages into regional affinal webs.\n2. **Cultural & Trade Integration:** Through **Universalization and Parochialization**, local deities interacted with pan-Indian Sanskritic epics, while weekly *haats* and pilgrimage circuits integrated villages into wider economies.\n3. **Internal Hierarchy vs. Romanticism:** **André Béteille** (*Sripuram*) and **Kathleen Gough** (*Kumbapettai*) exposed deep caste-land-power inequities—dispelling myths of harmonious egalitarian republics.\n4. **Ongoing Change:** **M.N. Srinivas** (*Rampura*) and **S.C. Dube** (*Shamirpet*) documented active shifts driven by land reforms, cash crops, adult franchise, education, and migration.\n\n**Contemporary Value:** Though rural India is today deeply networked via roads, remittances, and smartphones, village studies laid the empirical foundation for realistic **Panchayati Raj**, livelihood missions, and inclusive agrarian policy."
+    },
+    {
+      "id": "anth-p2-5",
+      "paper": 2,
+      "year": 2024,
+      "unitCode": "P2-6",
+      "unitTitle": "Tribal Problems & Displacement",
+      "marks": 15,
+      "question": "Analyze the socio-cultural and economic impacts of development-induced displacement on Scheduled Tribes in India. Suggest rights-based rehabilitation safeguards.",
+      "thinkersOrCaseStudies": [
+        "Xaxa Committee Report (2014)",
+        "Narmada/Polavaram/Kalinganagar contexts",
+        "RFCTLARR Act 2013 & FRA 2006"
+      ],
+      "diagramHint": "Michael Cernea's **Impoverishment Risks & Reconstruction (IRR)** 8-risk ring diagram (Landlessness, Joblessness, Homelessness, Marginalization, Food insecurity, Morbidity, Loss of CPRs, Social disarticulation).",
+      "framework": {
+        "introduction": "Cite Xaxa Committee (2014) noting STs (~8.6% of India's population) account for roughly ~40%+ of people displaced by dams, mines, sanctuaries, and industries.",
+        "dimensions": [
+          "Multidimensional Loss (Cernea IRR): Loss of customary land & Common Property Resources (NTFPs), cultural/sacred alienation, disintegration of clan networks, health & debt traps.",
+          "Rights-Based Safeguards: Free, Prior and Informed Consent (FPIC) via Gram Sabha under PESA 1996, full FRA 2006 settlement before land transfer, land-for-land compensation under RFCTLARR 2013 & DMF benefit-sharing."
+        ],
+        "conclusion": "Conclude that tribes must become **co-owners and partners** in development—never sacrificial casualties."
+      },
+      "fullModelAnswer": "As highlighted by the **Xaxa Committee Report (2014)**, Scheduled Tribes—just **8.6%** of India's population (Census 2011)—have borne roughly **40%+** of total post-Independence displacement caused by mega-dams, mines, industrial corridors, and wildlife reserves.\n\n**Impacts (Michael Cernea's IRR Model):**\n• **Economic Impoverishment:** Cash compensation fails landless and forest-dependent communities lacking formal titles (*patta*). Loss of **Common Property Resources (CPRs)**—minor forest produce, grazing, fuelwood—pushes families into chronic debt and precarious urban labour.\n• **Social Disarticulation:** Scattering tight-knit clan hamlets breaks reciprocal labour, customary dispute bodies, and elder care.\n• **Cultural & Sacred Loss:** Uprooting disrupts *Nature–Man–Spirit* bonds, mother tongues, and ancestral burial/sacred groves.\n• **Gender & Health Stress:** Tribal women lose independent forest livelihoods; relocated camps see higher anaemia, mental distress, and substance abuse.\n\n**Rights-Based Safeguards:**\n1. Enforce **Free, Prior, and Informed Consent (FPIC)** through empowered Gram Sabhas under **PESA, 1996** and the **Samatha Judgment (1997)** spirit.\n2. Strictly complete **Forest Rights Act (2006)** individual and community titles *before* project diversion.\n3. Deliver **land-for-land rehabilitation**, transparent Social Impact Assessments (SIAs) under **RFCTLARR Act, 2013**, and direct livelihood equity via **District Mineral Foundations (DMF)**.\n\n**Conclusion:** Humane, rights-aligned rehabilitation ensures national infrastructure respects constitutional dignity (**Articles 21, 244, Fifth & Sixth Schedules**)."
+    },
+    {
+      "id": "anth-p2-6",
+      "paper": 2,
+      "year": 2023,
+      "unitCode": "P2-9",
+      "unitTitle": "Tribal Policy & Constitutional Safeguards",
+      "marks": 20,
+      "question": "Trace the debate between Isolation, Assimilation, and Integration approaches to Indian tribal policy, and evaluate the effectiveness of Nehru's Tribal Panchsheel and contemporary PVTG missions.",
+      "thinkersOrCaseStudies": [
+        "Verrier Elwin (National Park)",
+        "G.S. Ghurye ('Backward Hindus')",
+        "Jawaharlal Nehru (Tribal Panchsheel)",
+        "PM-JANMAN (75 PVTGs)"
+      ],
+      "diagramHint": "3-pillar timeline: Isolation (Elwin, 1939) → Assimilation (Ghurye, 1943) → Integration / Panchsheel (Nehru–Elwin, 1957) → Rights-Based (PESA/FRA/PM-JANMAN).",
+      "framework": {
+        "introduction": "Frame India's foundational post-1947 policy choice: preserving tribal cultural autonomy while ensuring equal socio-economic opportunity.",
+        "dimensions": [
+          "Isolation (Early Elwin): Protect tribes (e.g., Baiga) in 'National Parks' against exploitative outsiders/moneylenders; later critiqued as freezing culture ('human zoo').",
+          "Assimilation (G.S. Ghurye): Viewed tribes as 'Backward Hindus' advocating mainstream absorption; critiqued for eroding distinct heritage & land vulnerability.",
+          "Integration (Nehru's 5 Principles of Tribal Panchsheel, 1957): Develop along own genius, respect land/forest rights, train tribal teams, avoid over-administering, judge by human character—not money spent.",
+          "Contemporary Evaluation: Constitutional backbone (5th/6th Schedules, PESA, FRA, NCST) & **PM-JANMAN** for 75 PVTGs vs persisting gaps in health (sickle-cell), literacy & weak PESA rules."
+        ],
+        "conclusion": "Conclude that realizing true *participatory integration* demands tribal-led governance and unwavering land/forest rights."
+      },
+      "fullModelAnswer": "Independent India's tribal policy emerged out of an iconic intellectual debate among anthropologists, administrators, and constitutional framers.\n\n**1. Isolation (*Early Verrier Elwin*, 1939):** Witnessing brutal exploitation of the **Baiga** by contractors and moneylenders, Elwin proposed temporary protective *'National Parks'* restricting outside entry. *Critique:* Dismissed as romantic stasis turning vibrant communities into *'museum specimens'*.\n\n**2. Assimilation (*G.S. Ghurye*, 1943):** Viewing tribes as **'Backward Hindus'**, Ghurye argued isolation kept them poor and urged seamless absorption into mainstream Hindu agrarian life. *Critique:* Undervalued distinct tribal identities, matrilineal freedoms, and languages—risking forced detribalization.\n\n**3. Integration (*Nehru's Tribal Panchsheel*, 1957):** Synthesized with a later, moderated Elwin, Nehru's five principles became India's guiding ethos:\n1. Tribes should develop along lines of their **own genius**.\n2. **Land and forest rights** must be respected.\n3. Train **tribal teams** to administer themselves.\n4. Avoid **over-administering** or overwhelming schemes.\n5. Judge results by **human character evolved**, not funds spent.\n\n**Evaluation Today:** Constitutional safeguards (**Fifth & Sixth Schedules, Art. 244, NCST Art. 338A**), **PESA (1996)**, **FRA (2006)**, Eklavya schools, **Sickle Cell Elimination Mission**, and **PM-JANMAN** (targeting **75 PVTGs**) mark major advances. Yet poor state PESA framing, mining displacement, healthcare deficits, and top-down bureaucratic targets keep Panchsheel partially unfulfilled.\n\n**Conclusion:** Pairing empathetic **integration** with genuine **Gram Sabha self-determination** fulfils India's constitutional promise of equality with dignity."
+    },
+    {
+      "id": "anth-p1-11",
+      "paper": 1,
+      "year": 2021,
+      "unitCode": "P1-6",
+      "unitTitle": "Anthropological Theories",
+      "marks": 15,
+      "question": "Critically examine the Culture and Personality school with reference to Ruth Benedict and Margaret Mead.",
+      "thinkersOrCaseStudies": [
+        "Ruth Benedict (*Patterns of Culture*, 1934)",
+        "Margaret Mead (*Coming of Age in Samoa*, 1928; *Sex & Temperament*, 1935)",
+        "Derek Freeman critique"
+      ],
+      "diagramHint": "3-circle triad: Zuni (Apollonian) | Kwakiutl (Dionysian) | Dobu (Paranoid) — illustrating modal personality.",
+      "framework": {
+        "introduction": "Locate the Culture & Personality school (Boas's students, 1920s–40s) as exploring how enculturation moulds adult temperament and emotional norms.",
+        "dimensions": [
+          "Ruth Benedict: *Configurationalism* — cultures select specific psychological arcs (*Apollonian* Zuni vs *Dionysian* Kwakiutl vs *Dobu*).",
+          "Margaret Mead: Proved adolescent storm-and-stress (Samoa) and gender temperaments (Arapesh, Mundugumor, Tchambuli) are culturally sculpted, not biologically fixed.",
+          "Critique: Over-homogenizes complex societies (individual variation ignored), *Derek Freeman's* Samoan restudy debate & wartime national-character stereotyping."
+        ],
+        "conclusion": "Credit the school with dismantling biological determinism of race and gender."
+      },
+      "fullModelAnswer": "Emerging from **Franz Boas's** American circle in the 1920s–40s, the **Culture and Personality school** merged anthropology with psychoanalysis to investigate how child-rearing and cultural norms shape shared adult temperament.\n\n**Ruth Benedict (*Patterns of Culture*, 1934):** Argued each culture selects a dominant psychological ethos (*'personality writ large'*): **Zuni** Pueblo (*Apollonian*—calm, cooperative), **Kwakiutl** (*Dionysian*—competitive, ecstatic Potlatch), and **Dobu** (*paranoid/suspicious*).\n\n**Margaret Mead:** In ***Coming of Age in Samoa (1928)***, she concluded adolescent turmoil is culturally produced rather than biologically inevitable. In ***Sex and Temperament (1935)***, comparing three New Guinea tribes (*Arapesh*—both gentle; *Mundugumor*—both fierce; *Tchambuli*—reversed Western stereotypes), she demonstrated gender traits are largely socially learned.\n\n**Major Critiques:**\n• **Derek Freeman (1983)** challenged Mead's Samoan fieldwork as romanticized.\n• Tended to **homogenize** entire societies into single labels—ignoring internal class, rebel, and subcultural variation (*Ruth Benedict's* wartime *Chrysanthemum and the Sword* risked national stereotyping).\n\n**Conclusion:** Despite methodological flaws, the school delivered a decisive blow against rigid biological determinism of gender, youth, and race."
+    },
+    {
+      "id": "anth-p1-12",
+      "paper": 1,
+      "year": 2023,
+      "unitCode": "P1-10",
+      "unitTitle": "Human Growth & Development",
+      "marks": 10,
+      "question": "What is meant by the 'secular trend' in human growth? Discuss the genetic and environmental factors driving human growth and senescence.",
+      "thinkersOrCaseStudies": [
+        "J.M. Tanner (human auxology)",
+        "W.H. Sheldon somatotypes",
+        "NFHS-5 child stunting insights"
+      ],
+      "diagramHint": "Sketch a neat S-shaped distance curve + bimodal velocity curve highlighting Infant & Adolescent growth spurts.",
+      "framework": {
+        "introduction": "Define the *secular trend* as progressive inter-generational shifts toward greater adult stature, heavier birth weights, and earlier age at menarche.",
+        "dimensions": [
+          "Genetic vs Environmental Drivers: Polygenic height potential realized only under optimal nutrition, low infectious load, clean WASH & healthcare.",
+          "Growth Curves & Catch-Up Growth: Rapid infancy spurt, steady childhood, adolescent spurt; *secular slowdown/reversal* under famine/conflict.",
+          "Senescence: Declining cellular repair, telomere shortening, hormonal shifts & socio-economic care determining healthy ageing."
+        ],
+        "conclusion": "Link nutrition-driven catch-up growth to India's POSHAN Abhiyaan and stunting reduction goals."
+      },
+      "fullModelAnswer": "In human auxology (**J.M. Tanner**), the **secular trend** refers to sustained, multi-generational changes in physical maturation—chiefly **taller adult stature**, increased average birth weight, and **earlier age at menarche** observed globally over the past century.\n\n**Interaction of Genetics & Environment:**\n• **Genetics** sets the *reaction range* (maximum growth ceiling, e.g., polygenic height loci, hormonal axis).\n• **Environment** determines how much of that potential is realized: protein-energy nutrition, micronutrients (iron, zinc, calcium), safe drinking water/sanitation (**curbing diarrhoeal stunting**), vaccination, reduced child labour, and maternal health. Where deprivation persists, secular trends stall or reverse.\n\n**Senescence:** Post-peak physiological decline reflects cumulative oxidative stress, telomere shortening, reduced bone density, and sarcopenia—strongly modulated by diet, physical activity, and healthcare access.\n\n**Indian Relevance:** Persistent stunting flagged in NFHS surveys underscores why **POSHAN Abhiyaan** and sanitation directly unlock India's genetic human-capital potential."
+    },
+    {
+      "id": "anth-p2-7",
+      "paper": 2,
+      "year": 2022,
+      "unitCode": "P2-1",
+      "unitTitle": "Indus Valley Civilization",
+      "marks": 15,
+      "question": "Critically evaluate the various theories proposed for the decline of the Indus Valley Civilization from an anthropological and ecological perspective.",
+      "thinkersOrCaseStudies": [
+        "Mortimer Wheeler (Aryan invasion)",
+        "Robert Raikes & G.F. Dales (tectonic/flooding)",
+        "Gurdip Singh & R. Possehl (aridity/monsoon shift)"
+      ],
+      "diagramHint": "Flowchart of Multi-Causal Decline: Monsoon Weakening + Ghaggar-Hakra Drying + Trade Collapse → De-urbanization (Late Harappan Rural Continuity).",
+      "framework": {
+        "introduction": "Frame the decline (~1900 BCE) not as sudden violent extinction, but **de-urbanization and eastward/southward rural dispersion** (Late Harappan phase).",
+        "dimensions": [
+          "Discredited Single-Cause Theory: Wheeler's *Aryan Invasion* ('Indra stands accused') refuted by skeletal analysis (no massacre trauma, Kenneth Kennedy) & timeline mismatch.",
+          "Ecological & Hydrological Drivers: Weakening Holocene monsoon (~4.2 ka aridification event — Gurdip Singh, Dixit), tectonic river shifts (Ghaggar-Hakra/Saraswati drying), flooding & soil salinization.",
+          "Economic & Cultural Shift: Collapse of Mesopotamian maritime trade, civic breakdown, loss of script/seals → resilient village continuity (Gujarat, Haryana, Ganga-Yamuna doab)."
+        ],
+        "conclusion": "Highlight the modern *multi-causal climate-adaptation* consensus and lessons for contemporary water stress."
+      },
+      "fullModelAnswer": "Around **1900 BCE**, the Mature Harappan urban system fractured—abandoning planned citadels, uniform seals, and long-distance trade. Modern archaeology treats this not as abrupt biological annihilation, but as **phased de-urbanization**.\n\n**Critique of Single-Cause Theories:**\n• **Aryan Invasion (*Mortimer Wheeler*):** Pointing to Mohenjo-daro skeletons, Wheeler blamed violent invasion. Bio-archaeological audits (**Kenneth Kennedy**, **George Dales**) refuted this—finding no battle wounds, unaligned strata, and no contemporaneous massacre.\n• **Tectonic Floods (*Robert Raikes*):** Explains localized siltation at Mohenjo-daro, not dry-zone collapse in Rajasthan or Gujarat.\n\n**Modern Multi-Causal Ecological Consensus:**\n1. **Monsoon Weakening (4.2 ka Event):** Palaeoclimatic lake-core data (**Gurdip Singh**, *Kotla Dahar*) confirm prolonged aridification weakening summer monsoons.\n2. **Fluvial Re-organization:** Shift/drying of the **Ghaggar–Hakra** river system forced agricultural retreat eastward toward the Ganga–Yamuna doab.\n3. **Trade Contraction & Salinization:** Declining Mesopotamian demand reduced urban surplus while over-irrigation hurt soils.\n\n**Conclusion:** People did not disappear; they **adapted regionally** into smaller farming villages (*Late Harappan*), preserving agricultural and craft lineages that nourished later Indian civilization."
+    },
+    {
+      "id": "anth-p2-8",
+      "paper": 2,
+      "year": 2023,
+      "unitCode": "P2-2",
+      "unitTitle": "Demographic Profile of India",
+      "marks": 10,
+      "question": "Critically examine the racial classifications of the Indian population proposed by H.H. Risley and B.S. Guha in light of modern population genetics.",
+      "thinkersOrCaseStudies": [
+        "H.H. Risley (1901 Census — 7 types)",
+        "B.S. Guha (1931 Census — 6 main types)",
+        "ASI People of India / Reich et al. (ASI & ANI ancestry)"
+      ],
+      "diagramHint": "Draw a 2-column contrast: Risley (7 racial types, nasal index, colonial caste bias) vs Guha (6 types, anthropometric rigour) → Modern Genomics (Continuous clines, ASI + ANI).",
+      "framework": {
+        "introduction": "Define early 20th-century typological classifications based on anthropometry (cephalic/nasal index) versus modern genomic cline analysis.",
+        "dimensions": [
+          "H.H. Risley (1901): 7 types (Turko-Iranian, Indo-Aryan, Scytho-Dravidian, etc.); heavily criticized for colonial 'caste = race' equation via nasal index.",
+          "B.S. Guha (1931): 6 primary races (Negrito, Proto-Australoid, Mongoloid, Mediterranean, Western Brachycephals, Nordic); methodologically superior yet still typological.",
+          "Modern Genetics Refutation: *Ancient DNA* proves **Indians share deep shared admixture (ASI + ANI)** across castes/regions; race as rigid discrete biology is scientifically invalid."
+        ],
+        "conclusion": "Conclude that human variation across India is **clinal and continuous**, not divided into pure racial boxes."
+      },
+      "fullModelAnswer": "During the early 20th century, colonial administrators and anthropologists classified India's diverse population using **anthropometry** (stature, cephalic, and nasal indices).\n\n**1. H.H. Risley (1901 Census):** Proposed **7 racial types** (*Turko-Iranian, Indo-Aryan, Scytho-Dravidian, Aryo-Dravidian, Mongolo-Dravidian, Mongoloid, Dravidian*). **Severe Critique:** Risley notoriously claimed caste hierarchy matched racial purity (*'nasal index inversely tracks social rank'*), feeding colonial divisions and scientific racism.\n\n**2. B.S. Guha (1931 Census):** Offered a more rigorous **6-type classification** (*Negrito, Proto-Australoid, Mongoloid, Mediterranean, Western Brachycephals, Nordic*). Though free of Risley's overt caste-purity dogma, it still treated populations as **static, discrete 'types'** rather than dynamic admixtures (also disputed by **S.S. Sarkar**).\n\n**Modern Genomic Reality:** Ancient and population DNA studies (**Reich et al., CCMB**) establish that nearly all South Asian groups descend from deep, centuries-long admixture of **Ancestral South Indians (ASI)**, **Ancestral North Indians (ANI)**, plus Austro-Asiatic and Tibeto-Burman lineages—making biological 'pure races' scientifically obsolete.\n\n**Conclusion:** Typological schemes remain historically instructive, yet modern anthropology recognizes Indian diversity as a **continuous genetic mosaic**, shaped by millennia of migration and unity."
+    },
+    {
+      "id": "anth-p2-9",
+      "paper": 2,
+      "year": 2024,
+      "unitCode": "P2-7",
+      "unitTitle": "Tribal Health & PVTGs",
+      "marks": 10,
+      "question": "What are Particularly Vulnerable Tribal Groups (PVTGs)? Discuss their key socio-economic and health challenges along with targeted interventions under PM-JANMAN.",
+      "thinkersOrCaseStudies": [
+        "Dhebar Commission (1960–61)",
+        "75 PVTGs across 18 States & 1 UT (Odisha highest: 13)",
+        "Jarawa, Sentinelese, Onge, Baiga, Birhor, Toda"
+      ],
+      "diagramHint": "Draw a 4-point criteria box: Pre-agricultural tech | Stagnant/declining pop. | Very low literacy | Subsistence economy.",
+      "framework": {
+        "introduction": "Define PVTGs (originally PTGs created on Dhebar Commission recommendation, renamed in 2006) — currently **75 groups** across 18 states and Andaman & Nicobar.",
+        "dimensions": [
+          "Four Identification Criteria: Pre-agricultural tech, stagnant/declining population, extremely low literacy, subsistence-level economy.",
+          "Acute Vulnerabilities: Malnutrition, **sickle-cell anaemia**, malaria, TB, poor road/school connectivity, fragile habitat & lack of legal land/FRA titles.",
+          "PM-JANMAN Mission (2023): 11 critical interventions across 9 ministries (pucca houses, safe water, mobile medical units, Anganwadis, roads, van dhan hubs) + Sickle Cell Mission."
+        ],
+        "conclusion": "Stress culturally tailored, consent-based delivery avoiding forced assimilation of sensitive island tribes."
+      },
+      "fullModelAnswer": "Following the **Dhebar Commission (1960–61)**, India identified the most vulnerable sub-set of Scheduled Tribes as Primitive Tribal Groups—renamed **Particularly Vulnerable Tribal Groups (PVTGs)** in 2006. Today **75 PVTGs** reside across 18 states and Andaman & Nicobar Islands (Odisha hosting the largest share: 13).\n\n**Four Criteria:** (1) Pre-agricultural technology, (2) Stagnant or declining population, (3) Extremely low literacy, and (4) Subsistence-level economy.\n\n**Key Challenges:**\n• **Health Crisis:** Disproportionately high **sickle-cell anaemia**, malaria, tuberculosis, maternal mortality, and childhood wasting.\n• **Habitat & Rights Gaps:** Exclusion from formal land titles, forest access restrictions, and climate shocks harming foraging livelihoods.\n• **Connectivity Deficit:** Remote hamlets lacking all-weather roads, electricity, safe water, and mother-tongue schooling.\n\n**Targeted Interventions:** Launched in 2023, **PM-JANMAN** converges **11 mission-mode interventions** across 9 ministries—housing, piped water, mobile medical units, solar power, roads, *Van Dhan* livelihood centres, and hostel education—complemented by the **National Sickle Cell Anaemia Elimination Mission (2047)**.\n\n**Conclusion:** Effective PVTG welfare requires *culturally respectful, participatory execution*—especially strict **non-interference** for uncontacted groups like the Sentinelese."
+    },
+    {
+      "id": "anth-p2-10",
+      "paper": 2,
+      "year": 2022,
+      "unitCode": "P2-8",
+      "unitTitle": "Tribe-Caste Continuum",
+      "marks": 15,
+      "question": "Explain the concept of 'Tribe–Caste Continuum' with reference to F.G. Bailey, Surajit Sinha, and N.K. Bose's 'Hindu Method of Tribal Absorption'.",
+      "thinkersOrCaseStudies": [
+        "F.G. Bailey (*Tribe, Caste and Nation*, 1960 — Kondh/Oriya)",
+        "Surajit Sinha (Bhumij-Rajput continuum)",
+        "N.K. Bose (Juang/Bhumij)"
+      ],
+      "diagramHint": "Draw a horizontal spectrum arrow: Ideal Tribe (Egalitarian, Direct Land Access, Animism) ↔ Intermediate Continuum ↔ Ideal Caste (Hierarchy, Jajmani, Purity-Pollution).",
+      "framework": {
+        "introduction": "Challenge rigid colonial census binaries separating 'tribe' and 'caste' as airtight silos; frame Indian reality as a dynamic **structural continuum**.",
+        "dimensions": [
+          "F.G. Bailey (Odisha — Kondh vs Caste villages): Ideal tribe has direct egalitarian access to land & lineage unity; ideal caste has organic specialization & hierarchy.",
+          "Surajit Sinha (*Bhumij–Rajput Continuum*): Showed state formation, feudalism & landholding gradually transformed egalitarian Bhumij tribes into stratified Rajputized castes.",
+          "N.K. Bose (*Hindu Method of Tribal Absorption*): Tribes entered Hindu fold smoothly via economic interdependence (*jajmani* crafts), gaining security while preserving local customs/deities—though entering at lower status."
+        ],
+        "conclusion": "Note modern **re-tribalization** driven by constitutional ST identity politics and pride movements reversing unidirectional absorption."
+      },
+      "fullModelAnswer": "Colonial ethnography drew a sharp line between *'isolated egalitarian tribes'* and *'hierarchical Hindu castes.'* Post-Independence Indian anthropologists revealed that in practice both sit along a fluid **Tribe–Caste Continuum**.\n\n**1. F.G. Bailey (*Tribe, Caste and Nation*, 1960):** Studying the **Kondh** and Oriya caste villages of Odisha, Bailey defined the poles structurally: the *tribal pole* features segmentary egalitarianism with direct land access; the *caste pole* features organic interdependence and hierarchy. Most communities occupy intermediate points.\n\n**2. Surajit Sinha (*State Formation & Rajput Myth*, 1962):** Studying the **Bhumij** of central/eastern India, Sinha showed how settled plough agriculture, kingship, and land surplus turned tribal chiefs into *Kshatriya/Rajput* lineages—bridging tribe and caste over centuries.\n\n**3. N.K. Bose (*Hindu Method of Tribal Absorption*, 1941):** Observing **Juang** and **Bhumij** shifts, Bose argued economically pressured tribes willingly joined the caste system for craft-exchange security and famine protection—retaining native gods and customs inside plural Hinduism, albeit typically absorbed near lower ranks.\n\n**Critique & Contemporary Twist:** Modern democratic incentives (**ST reservations, PESA, cultural pride**) increasingly drive **re-tribalization**—communities asserting distinct *Adivasi* identity rather than seeking Sanskritic absorption.\n\n**Conclusion:** Indian social categories are never static; they shift continuously with land, state power, and political identity."
+    },
+    {
+      "id": "anth-p2-11",
+      "paper": 2,
+      "year": 2023,
+      "unitCode": "P2-9",
+      "unitTitle": "Fifth vs Sixth Schedule & PESA",
+      "marks": 15,
+      "question": "Compare the constitutional provisions of the Fifth and Sixth Schedules and critically evaluate the implementation of the PESA Act, 1996.",
+      "thinkersOrCaseStudies": [
+        "Article 244(1) & 244(2)",
+        "Bhuriya Committee (1995)",
+        "Samatha Judgment (1997)",
+        "Niyamgiri Gram Sabha Verdict (2013)"
+      ],
+      "diagramHint": "2-column comparison table: Fifth Schedule (10 mainland states, Tribes Advisory Council + PESA) vs Sixth Schedule (Assam, Meghalaya, Tripura, Mizoram — Autonomous District Councils).",
+      "framework": {
+        "introduction": "Frame Article 244's asymmetric federalism as designed to protect tribal land, forests, and customary governance across diverse regions.",
+        "dimensions": [
+          "Fifth vs Sixth Schedule: 10 mainland states (President notifies, Governor reports, TAC advisory) vs 4 NE states — AMTM (elected Autonomous District Councils with legislative, judicial & tax powers).",
+          "PESA Act, 1996 (Bhuriya Committee): Empowers **Gram Sabha** over jal-jangal-jameen, minor forest produce (MFP), land alienation prevention, mining consent & liquor control.",
+          "Implementation Deficits: Delayed/diluted state rules, bureaucratic overriding, non-functional TACs, weak Gram Sabha financial autonomy & mining pressures."
+        ],
+        "conclusion": "Urge strengthening Gram Sabha capacity and harmonizing state forest/mining acts with *PESA* and *FRA*."
+      },
+      "fullModelAnswer": "Under **Article 244**, the Indian Constitution establishes **two distinct asymmetric frameworks** protecting Scheduled Areas from exploitation and forced assimilation.\n\n**Fifth Schedule vs. Sixth Schedule:**\n• **Scope:** Fifth Schedule covers **10 mainland states** (MP, Chhattisgarh, Jharkhand, Odisha, Maharashtra, Gujarat, Rajasthan, Andhra Pradesh, Telangana, Himachal). Sixth Schedule covers **4 Northeastern states** (**AMTM**: Assam, Meghalaya, Tripura, Mizoram).\n• **Autonomy Level:** Fifth Schedule relies on a *largely advisory* **Tribes Advisory Council (TAC)** plus Governor's regulatory powers. Sixth Schedule establishes elected **Autonomous District Councils (ADCs)** wielding genuine legislative, judicial, civil-police, and taxation powers.\n\n**PESA Act, 1996 (Based on Bhuriya Committee):** Extending Panchayati Raj to Fifth Schedule Areas, PESA crowns the **Gram Sabha** as the sovereign local pillar—granting rights over **minor forest produce (MFP)**, mandatory consultation on **land acquisition/rehabilitation**, approval of minor-mineral leases, moneylender control, and cultural preservation (powerfully affirmed in the ***Samatha (1997)*** and ***Niyamgiri (2013)*** verdicts).\n\n**Critical Implementation Gaps:**\n• Several states delayed framing PESA rules or diluted consent into mere *'non-binding consultation.'*\n• Poor alignment between state Mining/Forest Acts and PESA creates bureaucratic friction.\n• Weak digital/administrative capacity and limited independent funds hinder Gram Sabha enforcement.\n\n**Conclusion:** True self-rule demands uniform enforcement of PESA rules, empowered TACs, and treating Gram Sabhas as constitutional partners rather than rubber stamps."
+    },
+    {
+      "id": "anth-p2-12",
+      "paper": 2,
+      "year": 2021,
+      "unitCode": "P2-5",
+      "unitTitle": "Sanskritization & Social Change",
+      "marks": 10,
+      "question": "Define Sanskritization. Discuss its limitations and contrast it with Westernization and Modernization in contemporary India.",
+      "thinkersOrCaseStudies": [
+        "M.N. Srinivas (Coorg & Rampura)",
+        "M.S.A. Rao",
+        "Yogendra Singh"
+      ],
+      "diagramHint": "3-step ladder: Sanskritization (Positional cultural change within caste) | Westernization (Colonial rational/secular shift) | Modernization (Global universal values & structural mobility).",
+      "framework": {
+        "introduction": "Define Sanskritization (M.N. Srinivas) as the process whereby a lower caste or tribe adopts rituals, diet, and ideology of a higher/twice-born caste to claim higher status.",
+        "dimensions": [
+          "Key Features: Cultural/positional mobility (not structural annihilation of caste); group-based, not individual; often relies on local **Dominant Caste** model.",
+          "Limitations: Can worsen gender subordination (curtailing widow remarriage/divorce), assumes upper-caste norm desirability & misses **De-Sanskritization** (claims for OBC/ST reservation status).",
+          "Vs Westernization & Modernization: Westernization stems from British rule (humanitarianism, technology); Modernization embraces universal science, rights & democratic equity."
+        ],
+        "conclusion": "Highlight contemporary shift toward **politicized caste pride & affirmative assertion** over Sanskritic emulation."
+      },
+      "fullModelAnswer": "Coined by **M.N. Srinivas** in his Coorg study (1952), **Sanskritization** describes the process by which a lower *jati*, tribe, or group alters its customs, rituals, diet, and pantheon in the direction of a higher—often *twice-born* or locally **Dominant Caste**—to claim upward status over one or two generations.\n\n**Key Limitations:**\n• **Positional, Not Structural:** Shifts a group's rung without dismantling caste hierarchy itself.\n• **Gender Cost:** Historically tightened patriarchal restrictions (dowry, seclusion, banning widow remarriage) in emulating upper-caste norms.\n• **Counter-Currents:** Fails to explain **De-Sanskritization**—asserting tribal/Dalit/OBC pride and seeking affirmative-action classification.\n\n**Contrast with Westernization & Modernization:**\n• **Westernization** denotes institutional, technological, and value changes triggered directly by **British colonial contact** (secular law, print, education).\n• **Modernization** represents broader global transitions toward **rationality, scientific temper, individual rights, and industrial democracy**.\n\n**Conclusion:** While Sanskritization clarified pre-1970s cultural mobility, democratic reservations, education, and media today power far more assertive **egalitarian identity politics**."
+    }
+  ]
+}

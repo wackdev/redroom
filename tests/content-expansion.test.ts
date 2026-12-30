@@ -107,11 +107,10 @@ export function runContentExpansionTests() {
   assert.ok(emptyHtml.includes("No current affairs briefings found for November 2026"));
   console.log("    ✔ Magazine HTML generator verified (GS ordering, A4 print CSS, XSS & URL sanitization)");
 
-  // 3. Original Mains practice prompts dataset (15 total: 3 per paper)
-  assert.strictEqual(
-    STATIC_MAINS_PYQ_DATASET.length,
-    15,
-    `Expected 15 Mains practice prompts, got ${STATIC_MAINS_PYQ_DATASET.length}`
+  // 3. Expanded Mains PYQ & practice dataset (>=75 Qs across GS-1..GS-4 & Essay, all with full written model answers)
+  assert.ok(
+    STATIC_MAINS_PYQ_DATASET.length >= 75,
+    `Expected >=75 Mains questions, got ${STATIC_MAINS_PYQ_DATASET.length}`
   );
   const paperCounts = new Map<string, number>();
   const seenIds = new Set<string>();
@@ -119,7 +118,7 @@ export function runContentExpansionTests() {
   for (const item of STATIC_MAINS_PYQ_DATASET) {
     assert.ok(!seenIds.has(item.id), `Duplicate Mains prompt id: ${item.id}`);
     seenIds.add(item.id);
-    assert.strictEqual(item.year, 2026, `Expected year 2026 for ${item.id}`);
+    assert.ok(item.year >= 2013 && item.year <= 2026, `Unexpected year ${item.year} for ${item.id}`);
     assert.ok(item.question.trim().length > 25, `Question too short for ${item.id}`);
     assert.ok((item.directiveGuidance || "").trim().length > 10, `Missing directiveGuidance for ${item.id}`);
     assert.ok(item.framework, `Missing framework for ${item.id}`);
@@ -127,15 +126,20 @@ export function runContentExpansionTests() {
     assert.ok(item.framework!.conclusion.trim().length > 10, `Missing conclusion for ${item.id}`);
     assert.ok(item.framework!.dimensions.length >= 2, `Need >=2 dimensions for ${item.id}`);
     assert.ok((item.framework!.keywords || []).length >= 3, `Need >=3 keywords for ${item.id}`);
+    assert.ok(
+      (item.framework!.fullModelAnswer || "").trim().length >= 150,
+      `Missing or short fullModelAnswer for ${item.id}`
+    );
     paperCounts.set(item.paper, (paperCounts.get(item.paper) || 0) + 1);
   }
 
   for (const paper of ["GS-1", "GS-2", "GS-3", "GS-4", "Essay"]) {
-    assert.strictEqual(
-      paperCounts.get(paper),
-      3,
-      `Expected 3 prompts for ${paper}, got ${paperCounts.get(paper)}`
+    assert.ok(
+      (paperCounts.get(paper) || 0) >= 5,
+      `Expected >=5 prompts for ${paper}, got ${paperCounts.get(paper)}`
     );
   }
-  console.log("    ✔ Static Mains dataset verified: 15 original prompts (3 each for GS-1..GS-4 & Essay)");
+  console.log(
+    `    ✔ Static Mains dataset verified: ${STATIC_MAINS_PYQ_DATASET.length} Qs with full model answers (GS-1:${paperCounts.get("GS-1")}, GS-2:${paperCounts.get("GS-2")}, GS-3:${paperCounts.get("GS-3")}, GS-4:${paperCounts.get("GS-4")}, Essay:${paperCounts.get("Essay")})`
+  );
 }

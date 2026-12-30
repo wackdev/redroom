@@ -1,0 +1,495 @@
+[
+  {
+    "id": "mains-prac-gs1-1",
+    "year": 2026,
+    "paper": "GS-1",
+    "subject": "Modern History",
+    "topic": "Socio-Religious Reform Movements",
+    "question": "Analyze how 19th-century socio-religious reform movements simultaneously fostered cultural revivalism and modern constitutional values in India.",
+    "marks": 15,
+    "wordLimit": 250,
+    "directive": "Analyze",
+    "directiveGuidance": "Break down both progressive rationalist strands and revivalist currents with balanced historical examples.",
+    "important": true,
+    "syllabusTags": ["GS-1", "Modern History", "Reform Movements"],
+    "framework": {
+      "introduction": "Frame 19th-century reform movements as India's intellectual response to colonial modernity and internal social orthodoxy.",
+      "dimensions": [
+        { "heading": "Modern Constitutional Values", "points": ["Anti-caste & equality ideals (Phule, Narayana Guru)", "Gender justice & abolition of Sati/child marriage (Raja Ram Mohan Roy, Vidyasagar)", "Rationalism & scientific inquiry"] },
+        { "heading": "Cultural Revivalist Currents", "points": ["Vedic/indigenous pride (Arya Samaj, Swami Vivekananda)", "Linguistic & vernacular literary awakening", "Countering colonial cultural hegemony"] },
+        { "heading": "Critical Limitations", "points": ["Largely urban middle-class base initially", "Occasional communal polarization unintended outcomes"] }
+      ],
+      "caseLawsOrArticlesOrCommittees": ["Article 14, 15, 17, 25 roots", "Brahmo Samaj (1828), Satyashodhak Samaj (1873)"],
+      "conclusion": "Synthesize how the Constitution of 1950 codified the egalitarian synthesis of these movements.",
+      "keywords": ["rationalism", "humanism", "cultural renaissance", "egalitarianism", "social reform"],
+      "fullModelAnswer": "The 19th-century Indian Renaissance emerged as a dual intellectual response to colonial critiques of Indian society and deep-rooted internal orthodoxy. Rather than being purely westernizing or purely conservative, these movements simultaneously incubated modern constitutional values and cultural revivalism.\n\n**Fostering Modern Constitutional Values:**\n1. **Equality & Anti-Caste Ethos:** Jyotirao Phule's Satyashodhak Samaj (1873) and Sri Narayana Guru's SNDP movement challenged graded caste hierarchy, laying the moral foundation for Articles 14, 15, and 17.\n2. **Gender Justice & Dignity:** Raja Ram Mohan Roy's campaign against Sati (abolished in 1829) and Ishwar Chandra Vidyasagar's push for the Hindu Widows' Remarriage Act (1856) championed individual liberty and equality before law.\n3. **Rationalism & Freedom of Conscience:** Thinkers like Henry Derozio (Young Bengal) and Akshay Kumar Dutt promoted scientific temper and scriptural scrutiny, echoing Article 51A(h).\n\n**Fostering Cultural Revivalism:**\n1. **Indigenous Confidence:** Swami Dayananda Saraswati (Arya Samaj) and Swami Vivekananda invoked Upanishadic and Vedic egalitarianism to refute colonial claims of civilizational inferiority.\n2. **Vernacular & Literary Awakening:** Reformist journals and translations fostered pride in Indian languages, history, and collective identity.\n3. **Anti-Colonial Mobilization:** Cultural pride provided psychological solidarity for later mass nationalism.\n\n**Limitations:** Most early movements had a narrow urban, educated base, and selective invocation of religious golden ages occasionally sharpened sectarian boundaries.\n\n**Conclusion:** Despite internal tensions, the 19th-century reforms catalyzed India's social democratization. The 1950 Constitution ultimately synthesized their humanist essence—preserving cultural pluralism while guaranteeing fundamental equality and rational modernity."
+    }
+  },
+  {
+    "id": "mains-prac-gs1-2",
+    "year": 2026,
+    "paper": "GS-1",
+    "subject": "Geography",
+    "topic": "Urban Flooding & Climate Change",
+    "question": "Urban flooding in Indian metropolitan cities is as much a governance and ecological failure as a meteorological extreme. Discuss with suitable measures.",
+    "marks": 15,
+    "wordLimit": 250,
+    "directive": "Discuss",
+    "directiveGuidance": "Cover both climatic triggers and man-made urban planning gaps, closing with actionable mitigation frameworks.",
+    "important": true,
+    "syllabusTags": ["GS-1", "Geography", "Urbanization"],
+    "framework": {
+      "introduction": "Define the rising frequency of extreme urban precipitation events alongside rapid impervious concretization.",
+      "dimensions": [
+        { "heading": "Meteorological Factors", "points": ["Cloudbursts & short-duration high-intensity rainfall", "Urban Heat Island effect intensifying convection"] },
+        { "heading": "Ecological & Planning Failures", "points": ["Encroachment on wetlands, floodplains & natural drains", "Outdated British-era stormwater drainage design", "Solid waste choking culverts"] },
+        { "heading": "Way Forward", "points": ["Sponge city infrastructure & permeable pavements", "GIS-based drainage master plans", "Strict wetland protection enforcement"] }
+      ],
+      "caseLawsOrArticlesOrCommittees": ["NDMA Urban Flood Guidelines", "AMRUT 2.0 & Wetland Conservation Rules 2017"],
+      "conclusion": "Advocate nature-based urban planning aligned with SDG 11 (Sustainable Cities).",
+      "keywords": ["sponge city", "impervious surfaces", "urban heat island", "stormwater", "SDG-11"],
+      "fullModelAnswer": "Indian megacities—from Mumbai and Chennai to Bengaluru and Delhi—increasingly experience paralyzing floods even during moderate monsoon spells. While climate change intensifies extreme rainfall, urban flooding today is fundamentally amplified by ecological neglect and planning deficits.\n\n**Meteorological Triggers:**\n• **Extreme Short-Duration Rainfall:** Warming oceans and altered monsoon dynamics generate concentrated bursts exceeding traditional hourly drainage capacity.\n• **Urban Heat Island (UHI) Effect:** Dense concrete traps heat, driving localized convective storms over metropolitan cores.\n\n**Governance & Ecological Failures:**\n• **Loss of Natural Sponges:** Systematic encroachment of lakes, tanks, marshes, and river floodplains removes natural water-retention buffers (e.g., shrinking wetlands around Chennai and Bengaluru).\n• **Impervious Urbanization:** Asphalt roads and concrete plazas block groundwater recharge, turning rainfall instantly into high-velocity surface runoff.\n• **Outdated Drainage & Solid Waste:** Colonial-era drains designed for low intensity and lower populations are routinely choked by unsegregated plastics and construction debris.\n• **Fragmented Institutions:** Overlapping mandates among municipal bodies, development authorities, and irrigation departments delay desilting and accountability.\n\n**Actionable Way Forward:**\n1. **Sponge City Design:** Adopt permeable pavements, bioswales, rain gardens, and rooftop harvesting under AMRUT 2.0.\n2. **GIS-Based Master Plans:** Map contours, paleo-channels, and floodplains using LiDAR/GIS; enforce strict Wetland (Conservation and Management) Rules, 2017.\n3. **Early Warning & Accountability:** Integrate IMD Doppler radar with ward-level SMS alerts and pre-monsoon desilting audits as per NDMA Urban Flood Guidelines.\n\n**Conclusion:** Moving from reactive relief to nature-based urban resilience is essential to meet SDG-11 and keep India's economic engines climate-safe."
+    }
+  },
+  {
+    "id": "mains-prac-gs1-3",
+    "year": 2026,
+    "paper": "GS-1",
+    "subject": "Indian Society",
+    "topic": "Demographic Transition & Ageing",
+    "question": "India faces a dual demographic challenge of reaping its youth dividend in northern states while preparing for rapid ageing in southern states. Examine.",
+    "marks": 10,
+    "wordLimit": 150,
+    "directive": "Examine",
+    "directiveGuidance": "Use regional TFR divergence, migration, and fiscal/health policy implications concisely.",
+    "syllabusTags": ["GS-1", "Society", "Demography"],
+    "framework": {
+      "introduction": "Cite regional divergence in Total Fertility Rate (TFR) across states as highlighted by NFHS-5.",
+      "dimensions": [
+        { "heading": "Regional Opportunities & Pressures", "points": ["Inter-state labour migration to southern industrial hubs", "Skilling & female labour force participation (FLFP) urgency"] },
+        { "heading": "Silver Economy & Ageing", "points": ["Geriatric healthcare, pensions & care economy demand", "Federal fiscal balance & Finance Commission criteria"] }
+      ],
+      "caseLawsOrArticlesOrCommittees": ["NFHS-5 Data", "15th/16th Finance Commission Demographic Performance criterion"],
+      "conclusion": "Conclude with differentiated state-specific human capital investments and cooperative federalism.",
+      "keywords": ["demographic dividend", "TFR", "silver economy", "inter-state migration", "FLFP"],
+      "fullModelAnswer": "According to NFHS-5, India's overall Total Fertility Rate (TFR) has declined to 2.0, masking sharp regional divergence: southern and western states sit well below replacement level (around 1.5–1.8), while populous northern states such as Bihar and Uttar Pradesh remain above replacement.\n\n**Dual Challenges & Opportunities:**\n• **Northern Youth Dividend:** States with a growing working-age cohort require rapid investment in foundational education, vocational skilling, and higher female labour force participation (FLFP) to avoid a demographic burden.\n• **Inter-State Migration:** Youth from northern states increasingly fill labour shortages in ageing, industrialized southern states—requiring portable social security (e.g., One Nation One Ration Card, e-Shram), affordable rental housing, and social integration.\n• **Southern Ageing & Silver Economy:** Rising old-age dependency demands geriatric healthcare, long-term elder care infrastructure, and sustainable pension coverage.\n• **Federal Fiscal Tensions:** Balancing equity with rewarding demographic stabilization remains central to Finance Commission devolution criteria.\n\n**Conclusion:** India must pursue differentiated, state-specific human capital policies backed by cooperative federalism to simultaneously harness its youth dividend and ensure dignified ageing."
+    }
+  },
+  {
+    "id": "mains-gs1-art-1",
+    "year": 2024,
+    "paper": "GS-1",
+    "subject": "Art and Culture",
+    "topic": "Temple Architecture",
+    "question": "Compare and contrast the Nagara and Dravida styles of Indian temple architecture with suitable examples.",
+    "marks": 10,
+    "wordLimit": 150,
+    "directive": "Compare and Contrast",
+    "directiveGuidance": "Use a sharp dimension-by-dimension comparison covering spires, gateways, water tanks, and boundary walls, citing canonical temples.",
+    "important": true,
+    "syllabusTags": ["GS-1", "Art and Culture", "Architecture"],
+    "framework": {
+      "introduction": "Introduce Nagara (North) and Dravida (South) as the two classical idioms of Indian stone temple architecture emerging during the Gupta–post-Gupta period.",
+      "dimensions": [
+        { "heading": "Structural Similarities", "points": ["Core elements: Garbhagriha (sanctum), Mandapa (hall), and axial alignment", "Sacred Vastu Purusha Mandala cosmology and rich sculptural narrative"] },
+        { "heading": "Key Architectural Differences", "points": ["Superstructure: curvilinear Shikhara (Nagara) vs pyramidal terraced Vimana (Dravida)", "Gateway & Enclosure: open plinth without massive walls (Nagara) vs towering Gopurams & compound walls (Dravida)", "Water Tanks & Subsidiary Shrines: Kalyani tank prominent in Dravida; Panchayatan style common in Nagara"] }
+      ],
+      "caseLawsOrArticlesOrCommittees": ["Kandariya Mahadeva (Khajuraho), Sun Temple (Modhera)", "Brihadisvara (Thanjavur), Meenakshi Temple (Madurai)"],
+      "conclusion": "Note how regional synthesis produced the Vesara hybrid idiom under Chalukyas and Hoysalas.",
+      "keywords": ["garbhagriha", "shikhara", "vimana", "gopuram", "panchayatan", "vesara"],
+      "fullModelAnswer": "Flourishing between the 5th and 13th centuries CE, the **Nagara** (North Indian) and **Dravida** (South Indian) styles represent the two classical canons of Hindu temple architecture.\n\n**Similarities:** Both share the sacred *Garbhagriha* housing the presiding deity, a pillared *Mandapa* for devotees, *Vastu Purusha Mandala* geometry, and didactic sculptural decoration.\n\n**Contrasts:**\n• **Superstructure:** Nagara temples feature a curvilinear tower (*Shikhara*—Rekha-prasada, Phamsana, or Valabhi) crowned by an *Amalaka* and *Kalasha*. Dravida temples rise in stepped, pyramidal tiers (*Vimana*) topped by an octagonal cupola (*Shikhara*).\n• **Compound & Gateways:** Nagara complexes generally stand on elevated stone platforms without high boundary walls; Dravida temples sit within vast walled enclosures entered via monumental sculpted *Gopurams*.\n• **Subsidiary Features:** Dravida temples almost always include sacred water tanks (*Kalyani*/*Pushkarini*) and carved *Dvarapalas*; Nagara shrines often follow the five-shrine *Panchayatan* layout with Ganga–Yamuna river goddesses at the sanctum door.\n\n*Examples:* Kandariya Mahadeva (Khajuraho) and Konark Sun Temple (Nagara); Brihadisvara at Thanjavur and Meenakshi at Madurai (Dravida).\n\n**Conclusion:** Together with the hybrid **Vesara** style of the Deccan, they reflect India's unity in sacred geometry alongside rich regional aesthetic diversity."
+    }
+  },
+  {
+    "id": "mains-gs1-art-2",
+    "year": 2023,
+    "paper": "GS-1",
+    "subject": "Art and Culture",
+    "topic": "Indus Valley Civilization",
+    "question": "Explain the urban planning and artistic achievements of the Indus Valley Civilization and highlight their contemporary relevance.",
+    "marks": 10,
+    "wordLimit": 150,
+    "directive": "Explain",
+    "directiveGuidance": "Cover grid planning, sanitation, standardized weights, sculpture/seals, and direct lessons for modern sustainable cities.",
+    "syllabusTags": ["GS-1", "Art and Culture", "Ancient History"],
+    "framework": {
+      "introduction": "Locate the Harappan (Mature IVC, 2600–1900 BCE) as the world's earliest planned bronze-age urban civilization in South Asia.",
+      "dimensions": [
+        { "heading": "Urban Planning & Sanitation", "points": ["Citadel and Lower Town with orthogonal grid roads", "Covered brick drains, soak pits, private wells & Great Bath", "Standardized burnt bricks (4:2:1 ratio) and granaries"] },
+        { "heading": "Artistic & Civic Craft", "points": ["Steatite seals (Pashupati, Unicorn) & undeciphered script", "Lost-wax bronze Dancing Girl, bearded Priest-King, terracotta figurines", "Water harvesting reservoirs at Dholavira"] }
+      ],
+      "caseLawsOrArticlesOrCommittees": ["Mohenjo-daro, Harappa, Lothal (dockyard), Dholavira (UNESCO site 2021)"],
+      "conclusion": "Connect Dholavira's water conservation and civic drainage directly to modern AMRUT/Smart Cities principles.",
+      "keywords": ["orthogonal grid", "lost-wax casting", "steatite seals", "Dholavira", "civic sanitation"],
+      "fullModelAnswer": "The Mature Harappan Civilization (c. 2600–1900 BCE) pioneered large-scale urban engineering and refined craft traditions across northwestern South Asia.\n\n**Urban Planning:** Cities like Mohenjo-daro and Harappa featured a raised *Citadel* and a *Lower Town* laid on an orthogonal north–south/east–west grid. Houses used standardized burnt bricks (4:2:1 ratio), opened inward to courtyards for privacy and ventilation, and connected to covered street drains with inspection chambers. Lothal exhibited a tidal dockyard, while UNESCO-listed **Dholavira** engineered cascading rainwater harvesting reservoirs.\n\n**Artistic Achievements:** Craftsmanship shone in **lost-wax (cire perdue)** bronze casting (Dancing Girl), steatite sculpture (Priest-King), finely carved square steatite seals bearing animal motifs and script, carnelian bead-making, and expressive terracotta figurines.\n\n**Contemporary Relevance:** Harappan civic standards—universal household sanitation, decentralized rainwater storage in arid regions, disaster-resilient planning, and uniform weights/measures—offer timeless blueprints for India's Smart Cities, Jal Shakti Abhiyan, and climate-resilient urban design."
+    }
+  },
+  {
+    "id": "mains-gs1-anc-1",
+    "year": 2023,
+    "paper": "GS-1",
+    "subject": "Ancient History",
+    "topic": "Buddhism & Jainism",
+    "question": "Evaluate the role of Buddhism and Jainism in reshaping India's social fabric, art, and intellectual traditions.",
+    "marks": 15,
+    "wordLimit": 250,
+    "directive": "Evaluate",
+    "directiveGuidance": "Assess both progressive social impacts and enduring contributions to sculpture, rock-cut architecture, logic, and education.",
+    "syllabusTags": ["GS-1", "Ancient History", "Buddhism & Jainism"],
+    "framework": {
+      "introduction": "Contextualize both Shramana movements (6th century BCE) as ethical protests against rigid Vedic ritualism and varna hierarchy.",
+      "dimensions": [
+        { "heading": "Social & Ethical Transformation", "points": ["Opened monastic orders (Sangha) across caste and gender lines", "Promoted Ahimsa, compassion, and vernacular Pali/Prakrit discourse", "Supported mercantile urban ethics and animal protection"] },
+        { "heading": "Art, Architecture & Education", "points": ["Stupas (Sanchi, Amaravati), rock-cut Chaityas/Viharas (Ajanta, Ellora, Barabar)", "Gandhara, Mathura & Sarnath sculptural idioms; Dilwara Jain temples", "Universities of Nalanda, Vikramashila, Vallabhi as global knowledge hubs"] },
+        { "heading": "Intellectual Legacy & Limits", "points": ["Buddhist logic/epistemology (Nagarjuna, Dignaga) & Jain Anekantavada/Syadvada", "Limits: gradual monastic wealth accumulation and survival tensions"] }
+      ],
+      "caseLawsOrArticlesOrCommittees": ["Ashokan Rock Edicts (Dhamma)", "Sanchi Stupa & Ajanta Caves (UNESCO)"],
+      "conclusion": "Highlight how Ahimsa, tolerance, and dialogue deeply shaped Gandhian ethics and India's constitutional pluralism.",
+      "keywords": ["Shramana", "Ahimsa", "Anekantavada", "Stupa", "Nalanda", "Pali"],
+      "fullModelAnswer": "Emerging in the 6th century BCE amidst the second urbanization of the Gangetic plain, Buddhism and Jainism challenged ritual orthodoxy and profoundly reshaped Indian society, aesthetics, and philosophy.\n\n**Social Transformation:**\n• **Egalitarian Ethos:** By opening monastic orders (*Sanghas*) to lower varnas and women (e.g., Bhikkhuni Sangha), both traditions softened rigid social stratification.\n• **Vernacular Accessibility:** Preaching in **Pali** and **Prakrit** democratized ethical philosophy beyond Sanskrit elites.\n• **Ahimsa & Mercantile Harmony:** Emphasis on non-violence, truthfulness, and thrift discouraged costly animal sacrifices and resonated strongly with rising agrarian and trading communities.\n\n**Art, Architecture & Higher Learning:**\n• **Architecture:** Pioneers of rock-cut caves (Barabar, Ajanta, Ellora, Udayagiri), monumental Stupas (Sanchi, Bharhut, Amaravati), and intricately carved Jain marble temples (Dilwara, Ranakpur).\n• **Sculpture:** Fostered the Gandhara (Greco-Buddhist), Mathura (indigenous red sandstone), and Sarnath schools, plus monumental Jain Gommateshwara statue at Shravanabelagola.\n• **Learning Centres:** Nalanda, Vikramashila, and Vallabhi emerged as cosmopolitan universities attracting scholars across Asia.\n\n**Intellectual Legacy:** Buddhist philosophy (*Pratityasamutpada*, Nagarjuna's *Madhyamika*) and Jain epistemology (*Anekantavada*—many-sidedness of truth, *Syadvada*) pioneered rigorous logic, debate, and pluralism.\n\n**Limitations:** Over time, dependence on royal patronage weakened grassroots outreach, while internal sectarianism and assimilation into mainstream traditions diminished Buddhism's institutional footprint in India.\n\n**Conclusion:** Despite institutional shifts, the core Shramana values of *Ahimsa*, ecological restraint, and intellectual tolerance became permanent pillars of India's civilizational ethos and Gandhian thought."
+    }
+  },
+  {
+    "id": "mains-gs1-med-1",
+    "year": 2022,
+    "paper": "GS-1",
+    "subject": "Medieval History",
+    "topic": "Bhakti & Sufi Movements",
+    "question": "Bhakti and Sufi traditions functioned as powerful bridges of syncretism and social equality in medieval India. Substantiate with examples.",
+    "marks": 10,
+    "wordLimit": 150,
+    "directive": "Substantiate",
+    "directiveGuidance": "Provide concrete saint-poets, vernacular works, institutions (langar, khanqah), and anti-caste verses as direct proof.",
+    "syllabusTags": ["GS-1", "Medieval History", "Bhakti & Sufi"],
+    "framework": {
+      "introduction": "Define Bhakti (devotional mysticism) and Sufism (Islamic mysticism) as parallel grassroots spiritual currents emphasizing direct love of God over dogma.",
+      "dimensions": [
+        { "heading": "Social Equality & Anti-Orthodoxy", "points": ["Kabir, Ravidas, Basavanna & Chokhamela critiqued caste purity and empty rituals", "Guru Nanak's Langar and Sangat institutionalized practical equality"] },
+        { "heading": "Cultural Syncretism & Vernacular Boom", "points": ["Chishti Sufis (Nizamuddin Auliya, Amir Khusrau) embraced local music (Qawwali) and Hindavi", "Enriched regional languages: Marathi, Tamil, Bengali, Kannada, Punjabi"] }
+      ],
+      "caseLawsOrArticlesOrCommittees": ["Alvars & Nayanars (South)", "Chishti Silsila, Guru Granth Sahib"],
+      "conclusion": "Conclude that these traditions forged India's composite *Ganga-Jamuni tehzeeb*.",
+      "keywords": ["syncretism", "Nirguna", "Saguna", "Khanqah", "Langar", "Ganga-Jamuni"],
+      "fullModelAnswer": "Between the 7th and 17th centuries, the **Bhakti** and **Sufi** movements democratized spirituality across India by replacing priestly mediation and sectarian boundaries with personal devotion (*Prem* and *Ishq*).\n\n**Social Equality:**\n• **Anti-Caste Critique:** Virashaiva leader **Basavanna** (*Anubhava Mandapa*), **Kabir**, **Ravidas**, and **Chokhamela** openly questioned caste hierarchy and ritual exclusivity.\n• **Gender Voice:** Women saints like **Akka Mahadevi**, **Mirabai**, **Andal**, and **Lal Ded** challenged patriarchal norms through fearless devotional poetry.\n• **Institutional Equality:** **Guru Nanak** institutionalized *Sangat* (congregation) and *Langar* (community kitchen), erasing commensal barriers.\n\n**Syncretism & Cultural Synthesis:**\n• **Chishti Sufis** such as **Khwaja Moinuddin Chishti** and **Nizamuddin Auliya** kept open *Khanqahs* welcoming people across faiths; **Amir Khusrau** blended Persian and Indian musical idioms into *Qawwali* and *Hindavi* verse.\n• **Vernacular Renaissance:** Tamil Alvars/Nayanars, Tukaram, Chaitanya, and Tulsidas elevated living regional tongues into classical literature.\n\n**Conclusion:** Collectively, Bhakti and Sufi saints constructed India's enduring pluralistic *Ganga-Jamuni tehzeeb*—providing the spiritual bedrock for modern secular fraternity."
+    }
+  },
+  {
+    "id": "mains-gs1-med-2",
+    "year": 2022,
+    "paper": "GS-1",
+    "subject": "Medieval History",
+    "topic": "Vijayanagara & Chola Heritage",
+    "question": "Examine the administrative efficiency and cultural contributions of the Chola Empire, with special reference to local self-governance.",
+    "marks": 10,
+    "wordLimit": 150,
+    "directive": "Examine",
+    "directiveGuidance": "Spotlight the Uttaramerur inscription, Sabha/Ur assemblies, naval expansion, bronze art, and temple economies.",
+    "syllabusTags": ["GS-1", "Medieval History", "Cholas"],
+    "framework": {
+      "introduction": "Locate the Imperial Cholas (9th–13th century CE) as a maritime, bureaucratic, and cultural powerhouse of South India.",
+      "dimensions": [
+        { "heading": "Local Self-Governance", "points": ["Ur (non-brahmadeya), Sabha (brahmadeya) & Nagaram (merchant) assemblies", "Uttaramerur inscription detailing Kudavolai lottery election, qualifications & audits"] },
+        { "heading": "Cultural & Maritime Legacy", "points": ["Lost-wax Chola bronzes (Nataraja), Brihadisvara & Gangaikondacholapuram temples", "Blue-water navy projecting trade & culture to Srivijaya (Southeast Asia)"] }
+      ],
+      "caseLawsOrArticlesOrCommittees": ["Uttaramerur Inscription (Parantaka I)", "Great Living Chola Temples (UNESCO)"],
+      "conclusion": "Highlight Chola village republics as ancient precursors to India's 73rd Constitutional Amendment.",
+      "keywords": ["Uttaramerur", "Kudavolai", "Sabha", "Nataraja", "maritime trade", "temple economy"],
+      "fullModelAnswer": "The Imperial Cholas (9th–13th century CE) combined a sophisticated central bureaucracy with remarkably decentralized village governance and artistic brilliance.\n\n**Local Self-Governance:** As recorded in the **Uttaramerur inscription** of Parantaka I, rural administration functioned through autonomous assemblies—*Ur* (general village), *Sabha* (Brahmin settlement), and *Nagaram* (mercantile towns). The *Sabha* constituted functional committees (*Variyams*) for irrigation tanks, justice, gardens, and roads using the **Kudavolai** (pot-ticket) selection system, complete with strict property, literacy, and anti-corruption disqualification rules.\n\n**Maritime & Cultural Achievements:** Under Rajaraja I and Rajendra I, a powerful navy secured Bay of Bengal trade with China and Srivijaya. Chola patronage created the UNESCO-listed **Great Living Chola Temples** (Thanjavur, Gangaikondacholapuram, Darasuram) and iconic lost-wax **Nataraja bronzes**. Temples also functioned as employers, granaries, banks, and schools.\n\n**Conclusion:** Chola local assemblies stand as one of world history's earliest codified blueprints for participatory grassroots democracy—directly echoing the spirit of India's 73rd Constitutional Amendment."
+    }
+  },
+  {
+    "id": "mains-gs1-mod-1",
+    "year": 2024,
+    "paper": "GS-1",
+    "subject": "Modern History",
+    "topic": "Economic Impact of British Rule",
+    "question": "Analyze the concept of 'Drain of Wealth' and evaluate how economic nationalism galvanized India's freedom struggle.",
+    "marks": 15,
+    "wordLimit": 250,
+    "directive": "Analyze",
+    "directiveGuidance": "Explain Dadabhai Naoroji's framework, mechanisms of drain, deindustrialization, and how it shifted politics from petitions to mass Swadeshi.",
+    "important": true,
+    "syllabusTags": ["GS-1", "Modern History", "Economic Nationalism"],
+    "framework": {
+      "introduction": "Define the 'Drain of Wealth' thesis articulated by Dadabhai Naoroji (*Poverty and Un-British Rule in India*, 1901) as unilateral resource transfer without adequate economic return.",
+      "dimensions": [
+        { "heading": "Mechanisms of Colonial Drain", "points": ["Home Charges (salaries, pensions, India Office expenses, debt interest)", "Guaranteed railway returns & military expenditures outside India", "Export surplus financing British trade deficits via Council Bills"] },
+        { "heading": "Structural Impact on India", "points": ["Deindustrialization of textiles & handicrafts", "Commercialization & impoverishment of agriculture driving recurrent famines", "Chronic capital scarcity delaying indigenous industrialization"] },
+        { "heading": "Galvanizing the National Movement", "points": ["Exposed myth of 'benevolent British rule'", "Provided scientific, statistical foundation uniting Moderates, Extremists & masses", "Directly catalyzed the Swadeshi & Boycott Movement (1905) and Gandhian Khadi"] }
+      ],
+      "caseLawsOrArticlesOrCommittees": ["Dadabhai Naoroji, R.C. Dutt (*Economic History of India*), M.G. Ranade"],
+      "conclusion": "Show how economic nationalism evolved into the post-1947 constitutional vision of self-reliant development.",
+      "keywords": ["Home Charges", "deindustrialization", "Swadeshi", "Dadabhai Naoroji", "economic nationalism"],
+      "fullModelAnswer": "Formulated systematically by **Dadabhai Naoroji** (*Poverty and Un-British Rule in India*) and elaborated by **R.C. Dutt** and **M.G. Ranade**, the *Drain of Wealth* thesis exposed the structural transfer of India's surplus income to Britain without commensurate economic or material return.\n\n**Key Mechanisms of the Drain:**\n1. **Home Charges:** Expenditures incurred in London on behalf of India—salaries/pensions of British officials, India Office upkeep, and interest on public debt.\n2. **Trade & Council Bills:** India's consistent export surplus (raw cotton, jute, opium) was absorbed against unilateral sterling obligations rather than accumulating as domestic capital.\n3. **Imperial War & Railway Costs:** Guaranteed minimum returns (5%) to British railway investors and overseas military expeditions billed to Indian taxpayers.\n\n**Impact on the Indian Economy:**\n• **Deindustrialization:** Free-trade imports ruined Indian artisanal textiles, pushing displaced weavers onto land.\n• **Agrarian Distress:** Exploitative revenue settlements (Permanent, Ryotwari) combined with forced commercialization triggered recurrent devastating famines.\n\n**Galvanizing Freedom Struggle:**\nEconomic nationalism dismantled the moral justification of the 'civilizing mission' and united India across linguistic and regional divides. Moderate critique laid the intellectual foundation for Extremist **Swadeshi & Boycott (1905)**, domestic enterprise, and ultimately Mahatma Gandhi's **Khadi** and **Civil Disobedience** mass campaigns targeting colonial salt and textile monopolies.\n\n**Conclusion:** By turning abstract imperial rule into a tangible livelihood grievance, economic nationalism transformed elite constitutionalism into a broad-based anti-colonial struggle for *Purna Swaraj*."
+    }
+  },
+  {
+    "id": "mains-gs1-mod-2",
+    "year": 2023,
+    "paper": "GS-1",
+    "subject": "Modern History",
+    "topic": "Gandhian Mass Movements",
+    "question": "Compare the strategies, social base, and outcomes of the Non-Cooperation, Civil Disobedience, and Quit India Movements.",
+    "marks": 15,
+    "wordLimit": 250,
+    "directive": "Compare",
+    "directiveGuidance": "Structure across Strategy, Participation/Social Base, Regional Spread, Violence/State Response, and Long-Term Outcome.",
+    "important": true,
+    "syllabusTags": ["GS-1", "Modern History", "Gandhian Era"],
+    "framework": {
+      "introduction": "Frame the three Gandhian campaigns as an escalating continuum of mass anti-colonial struggle culminating in the end of British legitimacy.",
+      "dimensions": [
+        { "heading": "Strategic Escalation", "points": ["NCM (1920–22): withdrawal of cooperation (boycott of courts, schools, titles)", "CDM (1930–34): deliberate illegal breach of colonial laws (Salt March, tax refusal)", "QIM (1942): 'Do or Die' decentralized rebellion demanding immediate withdrawal"] },
+        { "heading": "Social Base Evolution", "points": ["NCM: urban middle class, students, Khilafat unity; rural peasants entering", "CDM: massive women's participation, business class, rural salt/forest satyagrahas", "QIM: youth/student leadership, parallel governments (Ballia, Tamluk, Satara)"] },
+        { "heading": "Outcomes", "points": ["NCM: halted after Chauri Chaura but awakened national consciousness", "CDM: Gandhi-Irwin Pact, GoI Act 1935 & moral victory globally", "QIM: proved Britain could no longer govern without Indian consent"] }
+      ],
+      "caseLawsOrArticlesOrCommittees": ["Chauri Chaura (1922), Dandi March (1930), August Kranti (1942)"],
+      "conclusion": "Conclude that together they shifted Indian independence from a concession to an inevitable historical outcome.",
+      "keywords": ["Satyagraha", "Dandi March", "parallel governments", "Chauri Chaura", "August Kranti"],
+      "fullModelAnswer": "Between 1920 and 1942, Mahatma Gandhi led three landmark movements that progressively widened India's anti-colonial base and eroded the moral authority of British rule.\n\n**1. Strategy & Objective:**\n• **Non-Cooperation (NCM, 1920–22):** Peaceful withdrawal of collaboration—boycotting foreign cloth, legislatures, titles, and courts—for *Swaraj* and Khilafat redressal.\n• **Civil Disobedience (CDM, 1930–34):** Escalated from non-cooperation to deliberate, non-violent breaking of unjust colonial laws, symbolized by the **Salt March (Dandi)** and refusal to pay chowkidari/forest taxes, targeting *Purna Swaraj*.\n• **Quit India (QIM, 1942):** Amid WWII crisis, issued the uncompromising *'Do or Die'* call for immediate British exit; after top leaders' arrest, it turned decentralized and spontaneous.\n\n**2. Social Base:**\n• **NCM** drew unprecedented **Hindu–Muslim unity**, students, lawyers, and early peasant mobilization (Awadh, Malabar).\n• **CDM** dramatically expanded **women's participation** (Sarojini Naidu, Kamaladevi Chattopadhyay) and Indian business support, though Muslim participation thinned.\n• **QIM** saw intense underground youth/socialist activism (JP, Aruna Asaf Ali) and **parallel governments (*Prati Sarkar*)** in Ballia, Tamluk, and Satara.\n\n**3. Outcomes:**\n• **NCM**, withdrawn after Chauri Chaura, made the Congress a mass organization.\n• **CDM** secured diplomatic parity (Gandhi–Irwin Pact) and global moral sympathy.\n• **QIM**, despite brutal repression, convinced London that post-war India was ungovernable by force.\n\n**Conclusion:** Together, the three waves transitioned the freedom struggle from moral protest to decisive political inevitability."
+    }
+  },
+  {
+    "id": "mains-gs1-mod-3",
+    "year": 2021,
+    "paper": "GS-1",
+    "subject": "Modern History",
+    "topic": "Revolt of 1857",
+    "question": "Why is the Revolt of 1857 regarded as a watershed in modern Indian history? Examine its major consequences for British policy.",
+    "marks": 10,
+    "wordLimit": 150,
+    "directive": "Examine",
+    "directiveGuidance": "Cover constitutional transfer, army reorganization, princely states, divide-and-rule policy, and growth of Indian nationalism.",
+    "syllabusTags": ["GS-1", "Modern History", "1857 Revolt"],
+    "framework": {
+      "introduction": "Describe 1857 as the largest armed challenge to Company rule, forcing fundamental restructuring of imperial governance.",
+      "dimensions": [
+        { "heading": "Institutional & Military Shifts", "points": ["Government of India Act 1858: Crown rule replaces East India Company", "Peel Commission: European ratio raised, 'martial races' recruitment, artillery exclusively British"] },
+        { "heading": "Political & Social Policy Shifts", "points": ["End of Doctrine of Lapse; princely states preserved as loyal bulwarks", "Policy of 'Divide and Rule' hardening communal/caste identities; retreat from social reform"] }
+      ],
+      "caseLawsOrArticlesOrCommittees": ["Government of India Act 1858", "Queen's Proclamation (1858)", "Peel Commission"],
+      "conclusion": "Note that while 1857 failed militarily, it bequeathed potent symbols of unified anti-colonial resistance.",
+      "keywords": ["Crown rule", "Peel Commission", "martial races", "Divide and Rule", "Queen's Proclamation"],
+      "fullModelAnswer": "The Revolt of 1857 marked a decisive turning point separating the expansionist era of the East India Company from direct British Imperial administration.\n\n**Major Policy Consequences:**\n1. **Transfer to the Crown:** The **Government of India Act, 1858** abolished Company rule, replacing it with a Secretary of State for India and a Viceroy. The *Queen's Proclamation* promised religious non-interference and equal opportunity on paper.\n2. **Military Restructuring:** Based on the **Peel Commission**, the British increased the European-to-Indian soldier ratio (1:2 in Bengal), kept artillery strictly under British hands, and shifted recruitment to supposedly loyal *'martial races'*.\n3. **Princely States & Conservatives:** Annexation policies (Doctrine of Lapse) were abandoned; princely rulers were cultivated as *'breakwaters in the storm'*.\n4. **Divide and Rule & Social Caution:** Alarmed by Hindu–Muslim solidarity during the revolt, colonial policy systematically deepened sectarian categories via censuses and separate electorates while halting bold social reforms.\n\n**Conclusion:** Though suppressed, 1857 ended the illusion of effortless imperial rule and became a foundational memory fueling India's subsequent national movement."
+    }
+  },
+  {
+    "id": "mains-gs1-world-1",
+    "year": 2022,
+    "paper": "GS-1",
+    "subject": "World History",
+    "topic": "Decolonization & Industrialization",
+    "question": "How did the Industrial Revolution in Europe reshape global colonial networks and economic geography?",
+    "marks": 10,
+    "wordLimit": 150,
+    "directive": "Explain",
+    "directiveGuidance": "Link factory mechanization to raw material extraction, captive markets, railway/canal corridors, and asymmetrical global trade.",
+    "syllabusTags": ["GS-1", "World History", "Industrial Revolution"],
+    "framework": {
+      "introduction": "Frame the 18th–19th century Industrial Revolution as a structural shift from artisanal production to mechanized fossil-fuel capitalism.",
+      "dimensions": [
+        { "heading": "Colonial Expansion & Extraction", "points": ["Scramble for Africa & deepening Asian control for cotton, rubber, minerals & tea", "Colonies restructured as raw-material exporters and captive manufactured-goods markets"] },
+        { "heading": "Economic Geography Shifts", "points": ["Railways, steamships & Suez Canal (1869) reoriented internal trade toward coastal port cities", "Urbanization in Europe vs deindustrialization in India & China"] }
+      ],
+      "caseLawsOrArticlesOrCommittees": ["Suez Canal (1869)", "Berlin Conference (1884–85)"],
+      "conclusion": "Conclude that this asymmetric core–periphery division produced enduring global North–South inequalities.",
+      "keywords": ["deindustrialization", "captive markets", "Suez Canal", "Scramble for Africa", "core-periphery"],
+      "fullModelAnswer": "The European Industrial Revolution (c. 1760–1870) transformed global power relations by tying mechanized industrial growth in Europe directly to imperial resource extraction in Asia, Africa, and the Americas.\n\n**Reshaping Colonial Networks:** Industrial factories needed uninterrupted supplies of raw cotton, indigo, rubber, tin, and food grains—and vast captive markets for surplus textiles and machinery. This drove aggressive *New Imperialism*, exemplified by Britain's tightening control over India and the **Scramble for Africa** (formalized at the 1884–85 Berlin Conference).\n\n**Transforming Economic Geography:**\n• **Core–Periphery Divide:** Former manufacturing hubs like Bengal and China experienced deindustrialization while shifting to raw-material exporters.\n• **Transport Corridors:** Steamships, the **Suez Canal (1869)**, and dendritic colonial railways redirected inland trade to port cities (Bombay, Calcutta, Madras, Singapore) built to serve metropoles.\n• **Global Migration:** Indentured labour networks moved millions across continents to plantations.\n\n**Conclusion:** Industrialization did not merely modernize Europe—it forged an unequal global economic geography whose developmental legacies continue to shape North–South relations."
+    }
+  },
+  {
+    "id": "mains-gs1-world-2",
+    "year": 2021,
+    "paper": "GS-1",
+    "subject": "Post-Independence India",
+    "topic": "Linguistic Reorganization",
+    "question": "Linguistic reorganization of Indian states, initially feared as divisive, ultimately strengthened national unity. Critically examine.",
+    "marks": 10,
+    "wordLimit": 150,
+    "directive": "Critically Examine",
+    "directiveGuidance": "Balance early apprehensions (Dhar/JVP) with positive democratic consolidation (SRC 1953) and persisting sub-regional challenges.",
+    "syllabusTags": ["GS-1", "Post-Independence", "Federalism"],
+    "framework": {
+      "introduction": "Contextualize post-1947 anxieties amid Partition trauma that led the Dhar Commission (1948) and JVP Committee to caution against linguistic states.",
+      "dimensions": [
+        { "heading": "How It Strengthened Unity", "points": ["Accommodated regional cultural pride democratically (States Reorganisation Act 1956)", "Enabled vernacular administration, higher literacy & grassroots participation", "Prevented violent separatist trajectories seen in unitary neighbours"] },
+        { "heading": "Persisting Challenges", "points": ["Inter-state river/border disputes (Belagavi, Cauvery)", "Sub-regional developmental grievances & periodic parochial sons-of-the-soil politics"] }
+      ],
+      "caseLawsOrArticlesOrCommittees": ["Fazl Ali Commission (1953)", "States Reorganisation Act 1956", "Article 3"],
+      "conclusion": "Conclude that accommodating diversity—not suppressing it—became the cornerstone of resilient Indian federalism.",
+      "keywords": ["Fazl Ali Commission", "cooperative federalism", "linguistic states", "Article 3", "vernacular governance"],
+      "fullModelAnswer": "In the shadow of Partition, India's early leadership—backed by the **Dhar Commission (1948)** and **JVP Committee**—feared that redrawing borders along linguistic lines would trigger Balkanization. Yet following popular movements (notably Potti Sreeramulu's sacrifice), the **Fazl Ali Commission (1953)** and **States Reorganisation Act (1956)** proved those fears largely unfounded.\n\n**How It Strengthened Unity:**\n• **Democratic Accommodation:** Giving regional identities institutional dignity neutralized secessionist pressures—contrasting starkly with Pakistan's coercive linguistic centralization prior to 1971.\n• **Effective Governance:** Administration, schooling, and judiciary in regional tongues expanded civic participation and literacy.\n• **Pluralistic Federalism:** Strong states became stable partners within a single constitutional Union.\n\n**Remaining Challenges:** Linguistic boundaries occasionally fuel parochial *'sons-of-the-soil'* rhetoric, inter-state boundary disputes (e.g., Maharashtra–Karnataka), and heightened rivalry over shared rivers, while non-linguistic developmental demands later spurred states like Jharkhand, Uttarakhand, and Telangana.\n\n**Conclusion:** Overall, linguistic reorganization demonstrated that India's unity grows stronger when diversity is respected rather than homogenized."
+    }
+  },
+  {
+    "id": "mains-gs1-geo-1",
+    "year": 2024,
+    "paper": "GS-1",
+    "subject": "Geography",
+    "topic": "Indian Monsoon & ENSO",
+    "question": "Explain the mechanism of the Indian Southwest Monsoon and analyze how ENSO and the Indian Ocean Dipole (IOD) modulate its variability.",
+    "marks": 15,
+    "wordLimit": 250,
+    "directive": "Explain",
+    "directiveGuidance": "Cover thermal-dynamic drivers (ITCZ, Tibetan Plateau, Mascarene High, TEJ) before comparing El Niño/La Niña and positive/negative IOD effects.",
+    "important": true,
+    "syllabusTags": ["GS-1", "Geography", "Monsoon", "Climatology"],
+    "framework": {
+      "introduction": "Define the Indian Southwest Monsoon (June–September) as a planetary-scale seasonal wind reversal delivering ~75% of India's annual rainfall.",
+      "dimensions": [
+        { "heading": "Driving Mechanisms", "points": ["Northward shift of ITCZ & intense heating of the Tibetan Plateau", "Mascarene High pushing cross-equatorial trade winds deflected right by Coriolis force", "Tropical Easterly Jet (TEJ) & withdrawal of Sub-Tropical Westerly Jet (STWJ)"] },
+        { "heading": "ENSO Modulation", "points": ["El Niño: warming of eastern Pacific weakens Walker Cell → subsidence over India → weaker monsoon/drought risk", "La Niña: stronger trade winds & ascending limb over Indo-Pacific → normal/excess rainfall"] },
+        { "heading": "Indian Ocean Dipole (IOD) Interaction", "points": ["Positive IOD: warmer western Indian Ocean enhances moisture flux, often buffering El Niño (e.g., 1997, 2019)", "Negative IOD: suppresses moisture transport toward the subcontinent"] }
+      ],
+      "caseLawsOrArticlesOrCommittees": ["IMD Seasonal Forecast", "1997 & 2019 Positive IOD buffer years"],
+      "conclusion": "Stress modern coupled ocean-atmosphere forecasting (Monsoon Mission) to safeguard rainfed Indian agriculture.",
+      "keywords": ["ITCZ", "Mascarene High", "TEJ", "Walker Cell", "El Niño", "positive IOD"],
+      "fullModelAnswer": "The **Indian Southwest Monsoon (June–September)** is a dynamic seasonal reversal of winds that supplies roughly 75% of India's annual precipitation, sustaining agriculture, hydropower, and groundwater.\n\n**Core Mechanisms:**\n1. **Differential Heating & ITCZ:** Intense summer insolation shifts the *Inter-Tropical Convergence Zone (ITCZ)* northward over the Indo-Gangetic plain, reinforced by sensible/latent heating over the **Tibetan Plateau**.\n2. **Sub-Tropical & Easterly Jets:** Northward shift of the Sub-Tropical Westerly Jet allows the **Tropical Easterly Jet (TEJ)** to establish strong upper-air divergence, pulling surface air upward.\n3. **Mascarene High & Coriolis Force:** A strong high-pressure cell near Madagascar drives southeast trade winds across the equator; upon crossing, the Coriolis force deflects them into moist southwest monsoon winds splitting into Arabian Sea and Bay of Bengal branches.\n\n**Modulation by ENSO:**\n• **El Niño:** Unusual warming of the central/eastern equatorial Pacific weakens or reverses the Pacific **Walker Circulation**, shifting the descending limb over the Indian Ocean and raising drought risk.\n• **La Niña:** Stronger cooling in the eastern Pacific intensifies upward motion over the Indo-Pacific warm pool, typically bringing normal-to-excess rainfall.\n\n**Role of the Indian Ocean Dipole (IOD):**\n• **Positive IOD** (warmer western Indian Ocean, cooler eastern) boosts moisture convergence toward India and can partially neutralize El Niño deficits—as seen in **1997 and 2019**.\n• **Negative IOD** weakens monsoon inflow and exacerbates dry spells.\n\n**Conclusion:** Because climate change amplifies extreme intra-seasonal variability, strengthening coupled ocean–atmosphere modeling (e.g., IMD's *Monsoon Mission*) is vital for resilient farming and water security."
+    }
+  },
+  {
+    "id": "mains-gs1-geo-2",
+    "year": 2023,
+    "paper": "GS-1",
+    "subject": "Geography",
+    "topic": "Himalayan Ecosystem & Landslides",
+    "question": "Examine why the Himalayan region is highly vulnerable to landslides and flash floods, distinguishing between geological and anthropogenic causes.",
+    "marks": 10,
+    "wordLimit": 150,
+    "directive": "Examine",
+    "directiveGuidance": "Clearly separate tectonic/young-fold factors from unscientific road cutting, hydropower tunnelling, and unregulated tourism.",
+    "syllabusTags": ["GS-1", "Geography", "Himalayas", "Disasters"],
+    "framework": {
+      "introduction": "Note that the tectonically active young fold Himalayas combine fragile geology with rapid climate warming and infrastructure stress.",
+      "dimensions": [
+        { "heading": "Geological & Climatic Causes", "points": ["Active Indian–Eurasian plate convergence, thrust faults (MCT, MBT) & seismic shaking", "Steep slopes, fractured sedimentary rocks, cloudbursts & Glacial Lake Outburst Floods (GLOFs)"] },
+        { "heading": "Anthropogenic Accelerators", "points": ["Unscientific slope-cutting for highways & hydropower blasting", "Deforestation, unregulated urban sprawl (e.g., Joshimath subsidence) & debris dumping in riverbeds"] }
+      ],
+      "caseLawsOrArticlesOrCommittees": ["NDMA Landslide & GLOF Guidelines", "Mishra Committee Report (Joshimath)"],
+      "conclusion": "Recommend carrying-capacity-based development, slope bio-engineering, and GLOF early-warning stations.",
+      "keywords": ["MCT/MBT", "GLOF", "carrying capacity", "slope stability", "Joshimath", "bio-engineering"],
+      "fullModelAnswer": "From Kedarnath (2013) to Joshimath subsidence and Sikkim's South Lhonak GLOF (2023), the Himalayan belt faces escalating multi-hazard vulnerability.\n\n**Geological & Climatic Triggers:**\n• **Tectonic Fragility:** Ongoing convergence of the Indian and Eurasian plates fractures rocks along major thrusts (MCT, MBT), triggering earthquakes that destabilize steep slopes.\n• **Cryospheric & Rain Extremes:** Rising temperatures accelerate glacier melt, swelling unstable moraine-dammed lakes prone to **GLOFs**, while intense cloudbursts saturate loose debris.\n\n**Anthropogenic Drivers:**\n• **Unscientific Construction:** Steep vertical road-cutting, heavy blasting for tunnels/hydropower, and obstruction of natural spring drainage trigger slope failure.\n• **Carrying-Capacity Breach:** Rapid multi-storey construction on ancient landslide debris (highlighted by the **Mishra Committee** in Joshimath), deforestation, and muck dumping in river channels multiply flood damage.\n\n**Conclusion:** Sustainable Himalayan infrastructure requires strict geological zoning, carrying-capacity caps, retaining bio-engineering, and real-time GLOF/landslide early warning systems under NDMA protocols."
+    }
+  },
+  {
+    "id": "mains-gs1-geo-3",
+    "year": 2022,
+    "paper": "GS-1",
+    "subject": "Geography",
+    "topic": "Critical Minerals & Resource Distribution",
+    "question": "What are critical minerals? Discuss their geographical concentration and India's strategic imperatives to secure their supply chains.",
+    "marks": 10,
+    "wordLimit": 150,
+    "directive": "Discuss",
+    "directiveGuidance": "Cover clean-tech uses, geographic concentration (Lithium Triangle, DRC, China refining), and India's policy mix (KABIL, PLI, recycling).",
+    "syllabusTags": ["GS-1", "Geography", "Resources", "Critical Minerals"],
+    "framework": {
+      "introduction": "Define critical minerals (lithium, cobalt, nickel, rare earths) as essential inputs for clean energy, semiconductors, and defence with high supply-chain disruption risk.",
+      "dimensions": [
+        { "heading": "Global Concentration", "points": ["Lithium: Australia, Chile/Argentina/Bolivia ('Lithium Triangle')", "Cobalt: DRC (~70%); Rare Earths & refining: China dominates processing"] },
+        { "heading": "India's Strategic Imperatives", "points": ["Domestic exploration (30 identified critical minerals, Reasi/Korba blocks) & auction reforms", "Overseas acquisitions via KABIL; mineral diplomacy (MSP); battery recycling & circular economy"] }
+      ],
+      "caseLawsOrArticlesOrCommittees": ["National Critical Mineral Mission", "KABIL (Khanij Bidesh India Ltd.)", "Minerals Security Partnership (MSP)"],
+      "conclusion": "Conclude that diversified sourcing plus domestic refining autonomy underpins India's Net-Zero 2070 goal.",
+      "keywords": ["critical minerals", "Lithium Triangle", "KABIL", "MSP", "refining", "circular economy"],
+      "fullModelAnswer": "**Critical minerals**—such as lithium, cobalt, nickel, graphite, and rare earth elements (REEs)—are indispensable for EV batteries, solar panels, wind turbines, semiconductors, and defence systems, yet carry elevated supply-chain vulnerability.\n\n**Global Concentration:** Extraction and especially *processing* are highly skewed: Australia and the **Lithium Triangle** (Chile, Argentina, Bolivia) lead lithium mining; the **Democratic Republic of Congo** accounts for ~70% of cobalt; Indonesia dominates nickel; while **China** controls the majority of global REE mining and battery-grade refining.\n\n**India's Strategic Imperatives:**\n1. **Domestic Exploration:** Fast-tracking Geological Survey of India blocks under the amended MMDR Act and the **National Critical Mineral Mission**.\n2. **Overseas Offtake:** Expanding equity stakes in Argentina, Chile, and Australia via **KABIL**.\n3. **Diversified Diplomacy:** Leveraging the US-led **Minerals Security Partnership (MSP)** and bilateral FTAs.\n4. **Circular Economy:** Incentivizing urban mining, e-waste recycling, and domestic cathode/anode refining.\n\n**Conclusion:** Moving from raw-import dependence to secure refining and recycling is vital to achieve India's Net-Zero 2070 and strategic electronics ambitions."
+    }
+  },
+  {
+    "id": "mains-gs1-geo-4",
+    "year": 2021,
+    "paper": "GS-1",
+    "subject": "Geography",
+    "topic": "Plate Tectonics & Pacific Ring of Fire",
+    "question": "Explain the correlation between plate tectonic boundaries and the global distribution of earthquakes and volcanoes, with emphasis on the Pacific Ring of Fire.",
+    "marks": 10,
+    "wordLimit": 150,
+    "directive": "Explain",
+    "directiveGuidance": "Link divergent, convergent, and transform margins directly to magma genesis and seismic depth, then explain the Pacific Ring.",
+    "syllabusTags": ["GS-1", "Geography", "Geomorphology"],
+    "framework": {
+      "introduction": "State the core premise of Plate Tectonics: lithospheric stress and partial melting concentrate seismicity and volcanism overwhelmingly along plate margins.",
+      "dimensions": [
+        { "heading": "Margin Types & Activity", "points": ["Convergent (subduction): explosive composite volcanoes & shallow-to-deep earthquakes (Wadati–Benioff zone)", "Divergent: Mid-Oceanic Ridges, basaltic effusive eruptions & shallow quakes", "Transform: strong shallow earthquakes, minimal volcanism (e.g., San Andreas)"] },
+        { "heading": "Pacific Ring of Fire", "points": ["~40,000 km horseshoe encircling Pacific plate subduction zones (Andes, Cascades, Aleutians, Japan, Philippines, Indonesia)", "Hosts ~75% of active volcanoes and ~90% of global earthquakes"] }
+      ],
+      "caseLawsOrArticlesOrCommittees": ["Wadati–Benioff Zone", "Mid-Atlantic Ridge"],
+      "conclusion": "Note the exception of intraplate hotspots (Hawaii, Yellowstone) driven by deep mantle plumes.",
+      "keywords": ["subduction", "Wadati-Benioff", "Ring of Fire", "divergent margin", "mantle plume"],
+      "fullModelAnswer": "According to the **Theory of Plate Tectonics**, Earth's lithosphere is divided into rigid plates floating over the plastic asthenosphere; their relative motion concentrates over 90% of global earthquakes and active volcanoes along plate boundaries.\n\n**Boundary Correlations:**\n• **Convergent (Destructive):** Dense oceanic plates subduct beneath continental/oceanic plates, releasing volatiles that trigger partial mantle melting—producing explosive, silica-rich volcanism and shallow-to-deep earthquakes along the **Wadati–Benioff zone** (e.g., Andes, Himalayas—collisional quakes without volcanoes).\n• **Divergent (Constructive):** Upwelling magma forms new crust at mid-oceanic ridges (Mid-Atlantic Ridge) with calm basaltic eruptions and shallow earthquakes.\n• **Transform:** Lateral grinding produces severe shallow earthquakes without significant volcanism (e.g., San Andreas Fault).\n\n**Pacific Ring of Fire:** Stretching ~40,000 km around the Pacific basin, continuous oceanic subduction forms deep trenches (Mariana), island arcs (Japan, Indonesia, Philippines), and fold mountains (Andes), accounting for roughly **75% of active volcanoes** and **90% of global earthquakes**.\n\n**Exception:** Intraplate hotspots (e.g., Hawaii, Réunion) arise from stationary deep mantle plumes rather than plate margins."
+    }
+  },
+  {
+    "id": "mains-gs1-soc-1",
+    "year": 2024,
+    "paper": "GS-1",
+    "subject": "Indian Society",
+    "topic": "Caste & Modernity",
+    "question": "Has caste in contemporary India disappeared or merely mutated into new social, political, and digital forms? Discuss.",
+    "marks": 15,
+    "wordLimit": 250,
+    "directive": "Discuss",
+    "directiveGuidance": "Balance declining ritual commensality/untouchability against enduring endogamy, electoral mobilization, occupational disparities, and online networks.",
+    "important": true,
+    "syllabusTags": ["GS-1", "Indian Society", "Caste"],
+    "framework": {
+      "introduction": "Frame caste as a resilient, adaptive social institution transitioning from traditional ritual hierarchy (*varna/jati*) to modern competitive identity.",
+      "dimensions": [
+        { "heading": "Signs of Decline / Weakening", "points": ["Urban anonymity, public transport, mixed offices & dining eroding overt purity-pollution rules", "Constitutional ban on untouchability (Art. 17), reservations & rising educational mobility"] },
+        { "heading": "New Mutated Forms", "points": ["Political mobilization: caste associations, vote banks & horizontal consolidation (Kothari's 'politicization of caste')", "Endogamy persistence: ~90%+ marriages remain intra-caste, now digitized via caste-filtered matrimonial apps", "Structural economy: glass ceilings in corporate leadership vs over-representation in informal/sanitation work"] }
+      ],
+      "caseLawsOrArticlesOrCommittees": ["Articles 15, 16, 17", "Rajni Kothari (*Caste in Indian Politics*)", "IHDS Survey insights"],
+      "conclusion": "Invoke Dr. B.R. Ambedkar's ideal of *'social democracy'*—combining legal equality with genuine fraternity.",
+      "keywords": ["endogamy", "politicization of caste", "sanskritization", "social democracy", "fraternity"],
+      "fullModelAnswer": "Modernization theorists once assumed urbanization, education, and market capitalism would eradicate caste. In contemporary India, however, caste has rarely vanished—it has shed certain overt ritual forms while **adapting into modern political, economic, and digital arenas**.\n\n**Evidence of Weakening:**\n• Constitutional guarantees (**Articles 15, 16, 17**), affirmative action, and expanding literacy have dismantled legally sanctioned hierarchy.\n• Urban spaces, public transport, workplaces, and commercial dining have significantly diluted traditional commensal taboos and overt untouchability in metros.\n\n**Mutations in Modern India:**\n1. **Politicization of Caste:** As political scientist **Rajni Kothari** noted, castes have formed horizontal associations and coalitions to bargain for power, representation, and welfare in democratic politics.\n2. **Digital Endogamy:** Surveys indicate over 90% of Indian marriages remain intra-caste; caste norms have migrated seamlessly onto algorithmic matrimonial portals and family messaging groups.\n3. **Economic Segmentation:** While formal barriers fell, stark asymmetries persist in landownership, higher-education access, corporate boards, and hazardous sanitation work.\n4. **Cultural Assertion:** Renewed pride assertions, caste surnames, and social-media echo chambers sustain identity politics.\n\n**Conclusion:** True transformation requires moving beyond formal equality toward **Dr. B.R. Ambedkar's vision of social democracy**—strengthening equitable education, decent employment, anti-discrimination enforcement, and inter-community fraternity."
+    }
+  },
+  {
+    "id": "mains-gs1-soc-2",
+    "year": 2023,
+    "paper": "GS-1",
+    "subject": "Indian Society",
+    "topic": "Women Empowerment & Care Economy",
+    "question": "Rising female education in India has not proportionally translated into higher paid workforce participation. Analyze the structural barriers and policy remedies.",
+    "marks": 15,
+    "wordLimit": 250,
+    "directive": "Analyze",
+    "directiveGuidance": "Explain the 'U-shaped' FLFP trend, unpaid care burden, safety/commute gaps, and targeted demand- and supply-side fixes.",
+    "syllabusTags": ["GS-1", "Indian Society", "Women"],
+    "framework": {
+      "introduction": "Cite the paradox of near-parity in school/college enrolment alongside lower urban salaried female labour force participation (FLFP) relative to global peers (PLFS data).",
+      "dimensions": [
+        { "heading": "Structural Barriers", "points": ["Disproportionate unpaid domestic & elder-care work ('time poverty')", "Safety deficits, poor last-mile transit & lack of affordable crèches/hostels", "Employer bias & 'motherhood penalty' in formal hiring", "Lack of suitable non-farm rural jobs pushing women into unpaid family labour"] },
+        { "heading": "Policy Remedies", "points": ["Invest in the care economy (Anganwadis, crèches under Palna/Mission Shakti) & paternity leave", "Safe public transport, working women's hostels & flexible/hybrid formal jobs", "Targeted skilling, SHG–enterprise scaling (Lakhpati Didi) & gender-responsive budgeting"] }
+      ],
+      "caseLawsOrArticlesOrCommittees": ["PLFS Data", "Maternity Benefit (Amendment) Act 2017", "SDG-5"],
+      "conclusion": "Link women's paid employment directly to Viksit Bharat's GDP growth and intra-household agency.",
+      "keywords": ["FLFP", "unpaid care economy", "motherhood penalty", "time poverty", "gender budgeting"],
+      "fullModelAnswer": "India has achieved remarkable progress in female schooling and tertiary enrolment, yet paid, formal **Female Labour Force Participation (FLFP)** lags behind peer economies—reflecting deep social, spatial, and economic bottlenecks rather than lack of aspiration.\n\n**Structural Barriers:**\n1. **Unpaid Care Burden:** Time-use surveys show Indian women spend dramatically more hours than men on unpaid household cooking, child care, and elder care, triggering severe *time poverty*.\n2. **Safety & Mobility Gaps:** Inadequate street lighting, unsafe last-mile transit, and scarce affordable working women's hostels restrict women from commuting to high-productivity jobs.\n3. **Labour Market Frictions:** Missing mid-skill non-farm jobs in semi-urban towns force many educated women either out of the workforce or into low-return self-employment.\n4. **Motherhood Penalty:** Unshared parental leave obligations and stereotyping deter private firms from hiring or promoting women into leadership.\n\n**Policy Remedies:**\n• **Expand Care Infrastructure:** Universalize quality crèches (*Palna*), modernize Anganwadis into full-day care hubs, and introduce incentivized paternity leave.\n• **Safe Mobility & Housing:** Expand women-friendly public transit, working women's hostels near industrial clusters, and strict PoSH Act compliance.\n• **Demand-Side Growth:** Promote labour-intensive manufacturing (textiles, electronics, food processing), flexible hybrid roles, and credit scaling for women-led SHGs and MSMEs.\n\n**Conclusion:** Unlocking women's equal economic participation is both a constitutional imperative (Articles 14–16, 39) and the single largest multiplier for achieving *Viksit Bharat* and SDG-5."
+    }
+  },
+  {
+    "id": "mains-gs1-soc-3",
+    "year": 2022,
+    "paper": "GS-1",
+    "subject": "Indian Society",
+    "topic": "Secularism",
+    "question": "How does Indian secularism differ from the Western model of secularism? Highlight its contemporary strengths and challenges.",
+    "marks": 10,
+    "wordLimit": 150,
+    "directive": "Explain",
+    "directiveGuidance": "Contrast Western strict wall of separation with India's principled distance / Sarva Dharma Sambhava.",
+    "syllabusTags": ["GS-1", "Indian Society", "Secularism"],
+    "framework": {
+      "introduction": "Define Indian secularism as *'principled distance'* (Rajeev Bhargava) and *Sarva Dharma Sambhava*, distinct from strict Church–State separation.",
+      "dimensions": [
+        { "heading": "Key Differences", "points": ["Western: strict mutual exclusion; emphasizes individual freedom from religion", "Indian: equal respect for all faiths; permits state reform of religious practices (e.g., abolition of untouchability) & protection of minority rights (Art. 25–30)"] },
+        { "heading": "Strengths & Challenges", "points": ["Strengths: accommodates deep pluralism across diverse faith communities", "Challenges: accusations of selective appeasement, politicization of identity & majoritarian pressures"] }
+      ],
+      "caseLawsOrArticlesOrCommittees": ["Kesavananda Bharati (1973)", "S.R. Bommai (1994)", "Articles 25–30"],
+      "conclusion": "Conclude that reinforcing impartial rule of law and inter-faith dialogue keeps India's Basic Structure secularism resilient.",
+      "keywords": ["principled distance", "Sarva Dharma Sambhava", "S.R. Bommai", "Basic Structure", "pluralism"],
+      "fullModelAnswer": "Unlike the Western model rooted in Europe's church–state conflict, Indian secularism evolved to manage deep multi-religious diversity harmoniously.\n\n**Western vs. Indian Secularism:**\n• **Separation vs. Principled Distance:** The Western (especially French/US) model builds a rigid wall of separation between religion and state. India adopts **'principled distance'**—the state maintains neutrality without indifference, intervening equally to uphold dignity (e.g., abolishing untouchability under Art. 17 or reforming personal laws) while respecting religious practice.\n• **Individual vs. Dual Rights:** Western secularism focuses primarily on individual liberty; India protects *both* individual conscience (Art. 25) and community cultural/educational rights (Arts. 29–30).\n\n**Strengths:** It fostered peaceful coexistence across extraordinary religious diversity and was affirmed as part of the **Basic Structure** in *S.R. Bommai (1994)*.\n\n**Challenges:** Electoral politicization of religion, debates over personal laws/Uniform Civil Code, misinformation on social media, and perceptions of uneven state intervention periodically strain social trust.\n\n**Conclusion:** Consistent, impartial adherence to constitutional morality—rather than sectarian politics—remains the strongest safeguard of Indian secularism."
+    }
+  }
+]

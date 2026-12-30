@@ -22,6 +22,7 @@ import { runP3UxSeoRetentionTests } from "../../tests/p3-ux-seo-retention.test";
 import { runWave1ContentTests } from "../../tests/wave1-content.test";
 import { runWave2KnowledgeVaultTests } from "../../tests/wave2-knowledge-vault.test";
 import { runWave3ReferenceHubTests } from "../../tests/wave3-reference-hub.test";
+import { runWave4MainsOptionalTests } from "../../tests/wave4-mains-optional.test";
 
 async function runAllSuites() {
   console.log("=================================================");
@@ -52,6 +53,7 @@ async function runAllSuites() {
     { name: "Wave 1 Content: CSAT (100), Ethics (15) & Essay (24)", fn: runWave1ContentTests },
     { name: "Wave 2 Knowledge Vault (7 Missing GS Subjects)", fn: runWave2KnowledgeVaultTests },
     { name: "Wave 3 Reference Hub (Schemes, Committees, Constitution, NCERT & Facts)", fn: runWave3ReferenceHubTests },
+    { name: "Wave 4 Mains (77 Full Answers) & Anthropology/Sociology Optional Hub", fn: runWave4MainsOptionalTests },
   ];
 
   for (const suite of suites) {

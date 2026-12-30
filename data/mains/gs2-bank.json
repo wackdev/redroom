@@ -1,0 +1,1070 @@
+[
+  {
+    "id": "mains-prac-gs2-1",
+    "year": 2026,
+    "paper": "GS-2",
+    "subject": "Polity",
+    "topic": "Federalism & Governor's Role",
+    "question": "Critically examine the constitutional role of the Governor in India's federal framework, especially in light of recent judicial pronouncements on legislative assent.",
+    "marks": 15,
+    "wordLimit": 250,
+    "directive": "Critically Examine",
+    "directiveGuidance": "Present both constitutional safeguards intended for the Governor and federal frictions with elected state cabinets.",
+    "important": true,
+    "syllabusTags": [
+      "GS-2",
+      "Polity",
+      "Federalism",
+      "Governor"
+    ],
+    "framework": {
+      "introduction": "Describe the dual constitutional role of the Governor under Articles 153–167 as constitutional head and Union link.",
+      "dimensions": [
+        {
+          "heading": "Areas of Friction",
+          "points": [
+            "Indefinite withholding of assent under Article 200",
+            "Discretion in hung assemblies & floor tests",
+            "Reservation of Bills for President under Article 201"
+          ]
+        },
+        {
+          "heading": "Judicial & Commission Guidance",
+          "points": [
+            "Shamsher Singh (1974): aid and advice norm",
+            "S.R. Bommai (1994): floor test supremacy",
+            "Sarkaria & Punchhi Commission reforms"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "Articles 153, 163, 200, 201, 356",
+        "Sarkaria Commission",
+        "Punchhi Commission"
+      ],
+      "conclusion": "Emphasize constitutional morality and time-bound conventions to sustain cooperative federalism.",
+      "keywords": [
+        "constitutional morality",
+        "Article 200",
+        "cooperative federalism",
+        "aid and advice"
+      ],
+      "fullModelAnswer": "Under Articles 153–167, the Governor occupies a dual constitutional position: the titular head of the State executive acting on the aid and advice of the elected Council of Ministers, and the vital constitutional link ensuring harmony between Union and States.\n\n**Rationale & Intended Safeguard:** Framers preserved the office as an apolitical stabilizing cushion during constitutional breakdowns (Art. 356), hung assemblies, or when bills appear manifestly unconstitutional or conflict with Union law (Art. 200/201).\n\n**Areas of Contemporary Friction:**\n1. **Pocket Veto on Bills:** Indefinite delay in granting assent under Article 200 stalls elected legislatures without accountability.\n2. **Discretion in Government Formation:** Perceived partisan timing in inviting leaders or calling floor tests undermines democratic mandates.\n3. **University & Executive Appointments:** Friction over Chancellor powers in state universities and public comments against state cabinets strain federal decorum.\n\n**Judicial & Commission Corrections:**\n• *Shamsher Singh (1974)* reaffirmed that the Governor is bound by ministerial aid and advice save in narrow constitutional exceptions.\n• *S.R. Bommai (1994)* established the legislative **floor test** as the sole objective measure of majority.\n• In recent Article 200 rulings (*State of Punjab v. Principal Secretary*, 2023), the Supreme Court held that a Governor returning a Bill must act *'as soon as possible'* and cannot exercise a pocket veto to stall re-passed bills.\n• **Sarkaria** and **Punchhi Commissions** urged appointing eminent outsiders in consultation with the Chief Minister and fixing security of tenure.\n\n**Conclusion:** Institutionalizing time-bound assent norms, transparent appointment conventions, and constitutional morality is essential to keep the Governor a unifying federal bridge."
+    }
+  },
+  {
+    "id": "mains-prac-gs2-2",
+    "year": 2026,
+    "paper": "GS-2",
+    "subject": "Governance",
+    "topic": "Citizen-Centric Administration",
+    "question": "Digital Public Infrastructure (DPI) has transformed service delivery in India, yet last-mile exclusion persists. Discuss reforms needed for inclusive governance.",
+    "marks": 10,
+    "wordLimit": 150,
+    "directive": "Discuss",
+    "directiveGuidance": "Contrast DPI achievements with digital divide barriers and practical offline-friendly fixes.",
+    "syllabusTags": [
+      "GS-2",
+      "Governance",
+      "DPI"
+    ],
+    "framework": {
+      "introduction": "Note the scale of India's interoperable DPI stack (Aadhaar, UPI, DigiLocker, CoWIN) in reducing leakages and friction.",
+      "dimensions": [
+        {
+          "heading": "Achievements",
+          "points": [
+            "Direct Benefit Transfer (DBT) curbing ghost beneficiaries",
+            "Paperless KYC & instant micro-payments expanding financial inclusion"
+          ]
+        },
+        {
+          "heading": "Exclusion Gaps & Fixes",
+          "points": [
+            "Biometric failure, patchy rural connectivity, low digital literacy & privacy risks",
+            "Mandatory offline fallback channels, assisted CSCs, vernacular voice UX & robust DPDP enforcement"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "DPDP Act 2023",
+        "Justice K.S. Puttaswamy (2017)",
+        "2nd ARC e-Governance"
+      ],
+      "conclusion": "Conclude that DPI must remain an enabler—never a gatekeeper—to constitutional welfare rights.",
+      "keywords": [
+        "DPI",
+        "DBT",
+        "biometric exclusion",
+        "offline fallback",
+        "DPDP Act"
+      ],
+      "fullModelAnswer": "India's **Digital Public Infrastructure (DPI)**—spanning Aadhaar, UPI, DigiLocker, and ONDC—has lowered transaction costs, scaled Direct Benefit Transfers (DBT), and significantly pruned ghost beneficiaries and intermediaries.\n\n**Persistent Last-Mile Exclusion:**\n• Manual labourers and senior citizens frequently suffer biometric authentication failures, risking denial of rations or pensions.\n• Rural bandwidth gaps, smartphone affordability, and language barriers disproportionately exclude women, tribes, and persons with disabilities.\n• Opaque algorithms and weak grievance redressal erode citizen trust, alongside data-privacy vulnerabilities.\n\n**Reforms for Inclusive Governance:**\n1. **Non-Exclusion Mandate:** Ensure offline/paper fallback channels so authentication glitches never deny statutory entitlements.\n2. **Assisted & Vernacular Access:** Upgrade Common Service Centres (CSCs), Gram Panchayat touchpoints, and voice-enabled regional-language interfaces.\n3. **Privacy & Accountability:** Operationalize the **DPDP Act, 2023** independently in line with *Puttaswamy (2017)* and enforce independent social audits.\n\n**Conclusion:** Technology must serve constitutional justice—acting as a seamless bridge to welfare rather than a digital barrier."
+    }
+  },
+  {
+    "id": "mains-prac-gs2-3",
+    "year": 2026,
+    "paper": "GS-2",
+    "subject": "International Relations",
+    "topic": "Strategic Autonomy & Multipolarity",
+    "question": "India's pursuit of 'multi-alignment' allows it to balance competing global powers, but poses diplomatic trade-offs. Evaluate with current examples.",
+    "marks": 15,
+    "wordLimit": 250,
+    "directive": "Evaluate",
+    "directiveGuidance": "Explain how multi-alignment differs from Cold War non-alignment and cite concrete forums (Quad, BRICS, SCO, I2U2).",
+    "important": true,
+    "syllabusTags": [
+      "GS-2",
+      "IR",
+      "Foreign Policy",
+      "Multipolarity"
+    ],
+    "framework": {
+      "introduction": "Define multi-alignment as issue-based strategic partnerships protecting India's national interest without rigid bloc alliances.",
+      "dimensions": [
+        {
+          "heading": "Strategic Gains",
+          "points": [
+            "Simultaneous engagement across Quad, I2U2, BRICS, SCO & G20",
+            "Diversified defence, energy & semiconductor supply chains",
+            "Leadership voice of the Global South"
+          ]
+        },
+        {
+          "heading": "Diplomatic Trade-Offs",
+          "points": [
+            "Friction balancing US Indo-Pacific ties with Russian energy/defence links",
+            "Navigating China's border assertiveness inside multilateral forums",
+            "Managing West Asia tensions between Israel, Gulf & Iran interests"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "G20 New Delhi Leaders' Declaration (2023)",
+        "Quad & BRICS+ platforms"
+      ],
+      "conclusion": "Conclude that calibrated strategic autonomy rooted in domestic economic strength sustains India's global rise.",
+      "keywords": [
+        "multi-alignment",
+        "strategic autonomy",
+        "Global South",
+        "Quad",
+        "BRICS+"
+      ],
+      "fullModelAnswer": "In an increasingly fragmented, multipolar world, India has evolved Cold War *non-alignment* into proactive **multi-alignment**—building issue-specific coalitions without binding military alliances.\n\n**Strategic Gains:**\n1. **Broad Issue Leverage:** India collaborates on maritime security and critical tech in the **Quad**, clean energy/food security in **I2U2**, and reform of global finance via **BRICS+** and the **SCO**.\n2. **Economic & Security Hedging:** Diversified arms sourcing (France, US, Israel, Russia, indigenous production) and affordable energy imports cushion domestic growth from geopolitical shocks.\n3. **Global South Leadership:** Securing African Union membership during the **2023 G20 New Delhi Summit** demonstrated bridge-building credibility between G7 and developing nations.\n\n**Diplomatic Trade-Offs & Pressures:**\n• **West vs. Russia Balancing:** Sustaining discounted Russian oil and legacy defence spares invites periodic scrutiny from Western partners.\n• **China Conundrum:** Engaging Beijing within BRICS/SCO while countering LAC assertiveness requires steady deterrence and careful messaging.\n• **West Asia Tightrope:** Deepening strategic ties with Israel alongside energy, diaspora, and connectivity stakes in Gulf states and Iran (Chabahar) demands agile diplomacy.\n\n**Conclusion:** Multi-alignment succeeds when backed by domestic economic scale, defence self-reliance, and principled consistency—enabling India to act as a stabilizing *Vishwamitra* rather than a camp follower."
+    }
+  },
+  {
+    "id": "mains-gs2-pol-1",
+    "year": 2024,
+    "paper": "GS-2",
+    "subject": "Polity",
+    "topic": "Basic Structure Doctrine",
+    "question": "Trace the evolution of the Basic Structure Doctrine and evaluate its role in safeguarding Indian constitutional democracy.",
+    "marks": 15,
+    "wordLimit": 250,
+    "directive": "Evaluate",
+    "directiveGuidance": "Trace Shankari Prasad → Golaknath → Kesavananda Bharati → Minerva Mills and assess both protections and counter-majoritarian critique.",
+    "important": true,
+    "syllabusTags": [
+      "GS-2",
+      "Polity",
+      "Basic Structure",
+      "Judiciary"
+    ],
+    "framework": {
+      "introduction": "Define the Basic Structure Doctrine articulated in *Kesavananda Bharati v. State of Kerala (1973)* as an implied limitation on Parliament's amending power under Article 368.",
+      "dimensions": [
+        {
+          "heading": "Evolution Timeline",
+          "points": [
+            "Shankari Prasad (1951): unlimited amending power",
+            "Golaknath (1967): Fundamental Rights unamendable",
+            "Kesavananda Bharati (1973): Parliament can amend anything except 'basic structure'",
+            "Indira Nehru Gandhi (1975), Minerva Mills (1980), S.R. Bommai (1994), NJAC (2015)"
+          ]
+        },
+        {
+          "heading": "Safeguards & Critiques",
+          "points": [
+            "Protected federalism, secularism, judicial review, free elections & FR–DPSP harmony",
+            "Critique: judicially invented, undefined list risking judicial overreach & democratic deficit"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "Article 368",
+        "Kesavananda Bharati (1973)",
+        "Minerva Mills (1980)"
+      ],
+      "conclusion": "Affirm that despite ambiguity, Basic Structure acts as the constitution's ultimate safety valve against authoritarian capture.",
+      "keywords": [
+        "Basic Structure",
+        "Article 368",
+        "Kesavananda Bharati",
+        "Minerva Mills",
+        "judicial review"
+      ],
+      "fullModelAnswer": "Articulated by a 13-judge Supreme Court bench in ***Kesavananda Bharati v. State of Kerala (1973)***, the **Basic Structure Doctrine** holds that Parliament's amending power under Article 368 is wide, but cannot destroy or abrogate the Constitution's core identity.\n\n**Evolution:**\n• *Shankari Prasad (1951)* & *Sajjan Singh (1965)* allowed Parliament to amend Fundamental Rights.\n• *Golaknath (1967)* reversed this, placing Fundamental Rights beyond amendment.\n• *Kesavananda Bharati (1973)* forged a durable compromise: Parliament may amend any provision—including Fundamental Rights—provided it leaves the **basic structure** intact.\n• Subsequent benches embedded free elections (*Indira Nehru Gandhi*, 1975), FR–DPSP balance (*Minerva Mills*, 1980), secularism and federalism (*S.R. Bommai*, 1994), and judicial independence (*NJAC*, 2015).\n\n**Safeguarding Democracy:** The doctrine prevented unchecked majoritarianism during and after the Emergency, protected federal autonomy, preserved independent judicial review, and kept the Constitution flexible yet principled.\n\n**Constructive Critique:** Critics argue the doctrine lacks explicit textual mooring, carries an open-ended list of features, and risks concentrating unelected power in the judiciary—as debated during the NJAC invalidation.\n\n**Conclusion:** While requiring disciplined judicial restraint, the Basic Structure Doctrine remains India's most consequential constitutional innovation—keeping transient legislative majorities anchored to enduring democratic values."
+    }
+  },
+  {
+    "id": "mains-gs2-pol-2",
+    "year": 2023,
+    "paper": "GS-2",
+    "subject": "Polity",
+    "topic": "Decline of Parliamentary Functioning",
+    "question": "Frequent disruptions, shrinking sitting days, and reduced committee scrutiny weaken parliamentary accountability in India. Discuss reforms required.",
+    "marks": 15,
+    "wordLimit": 250,
+    "directive": "Discuss",
+    "directiveGuidance": "Quantify institutional trends (sittings, bills referred to committees, guillotine, anti-defection whip) and provide concrete structural reforms.",
+    "important": true,
+    "syllabusTags": [
+      "GS-2",
+      "Polity",
+      "Parliament"
+    ],
+    "framework": {
+      "introduction": "Underscore Parliament's triple constitutional role: legislation, executive oversight, and financial authorization.",
+      "dimensions": [
+        {
+          "heading": "Core Fault Lines",
+          "points": [
+            "Sitting days fell from ~120+ (1950s) to ~55–65/year recently",
+            "Falling share of Bills referred to Department-Related Standing Committees (DRSCs)",
+            "Overuse of Ordinances, Money Bill disputes & 'guillotining' Demands for Grants",
+            "Anti-defection law (10th Schedule) stifling independent MP dissent"
+          ]
+        },
+        {
+          "heading": "Institutional Reforms",
+          "points": [
+            "Mandate minimum 100–120 sitting days & opposition agenda days",
+            "Mandatory DRSC referral with pre-legislative public consultation",
+            "Reform 10th Schedule whip strictly to confidence/money bills",
+            "Live productivity scorecards & research support to MPs"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "10th Schedule",
+        "M.N. Venkatachaliah Commission (NCRWC)",
+        "Articles 110, 123"
+      ],
+      "conclusion": "Stress that reviving deliberative Parliament restores citizens' trust in representative democracy.",
+      "keywords": [
+        "DRSC",
+        "guillotine",
+        "10th Schedule",
+        "anti-defection",
+        "NCRWC",
+        "sitting days"
+      ],
+      "fullModelAnswer": "In a Westminster democracy, Parliament is the primary forum enforcing collective executive responsibility (Article 75). Yet declining deliberation threatens to turn legislative chambers into rubber stamps.\n\n**Key Diagnostic Issues:**\n1. **Shrinking Sittings:** Annual Lok Sabha sittings have halved from over 120 days in the 1950s to roughly 55–65 days recently, compressing Question Hour and debates.\n2. **Weakened Committee Scrutiny:** Fewer complex bills are referred to **Department-Related Standing Committees (DRSCs)**, sacrificing non-partisan technical examination and stakeholder feedback.\n3. **Financial & Procedural Shortcuts:** Frequent *guillotining* of Demands for Grants without discussion, re-promulgation of Ordinances (Article 123), and classification controversies around Money Bills dilute Rajya Sabha oversight.\n4. **Whip Rigidity:** The **10th Schedule** discourages MPs from voicing constituency-specific dissent even on ordinary legislation.\n\n**Actionable Reforms:**\n• Implement the **NCRWC recommendation** of a fixed calendar mandating ~100–120 Lok Sabha and 90–100 Rajya Sabha sitting days, including dedicated Opposition days.\n• Institutionalize **pre-legislative consultation** and mandatory DRSC scrutiny for major bills.\n• Limit anti-defection whips strictly to no-confidence and core financial votes.\n• Empower independent Speaker neutrality and expand MP research staff.\n\n**Conclusion:** Restoring robust debate and committee rigour is essential to produce durable, citizen-centric laws and preserve constitutional accountability."
+    }
+  },
+  {
+    "id": "mains-gs2-pol-3",
+    "year": 2023,
+    "paper": "GS-2",
+    "subject": "Polity",
+    "topic": "Judicial Pendency & Reforms",
+    "question": "With over 5 crore pending cases across Indian courts, justice delayed risks becoming justice denied. Suggest structural and technological reforms.",
+    "marks": 10,
+    "wordLimit": 150,
+    "directive": "Discuss",
+    "directiveGuidance": "Cover judge-population ratio, government litigation, ADR/Gram Nyayalayas, AI/e-Courts Phase III, and judicial infrastructure.",
+    "syllabusTags": [
+      "GS-2",
+      "Polity",
+      "Judiciary"
+    ],
+    "framework": {
+      "introduction": "Frame backlog (>5 crore cases, ~87% in district courts) as an Article 21 speedy-trial and ease-of-doing-business challenge.",
+      "dimensions": [
+        {
+          "heading": "Root Causes",
+          "points": [
+            "Low judge-to-population ratio (~21 per million vs Law Commission's 50)",
+            "Government as largest litigant (~45–50% of cases) & frequent adjournments",
+            "Underfunded district-court infrastructure & vacancies"
+          ]
+        },
+        {
+          "heading": "Multi-Pronged Reforms",
+          "points": [
+            "Fast-track filling of vacancies & All-India Judicial Service debate",
+            "Enforce National Litigation Policy; cap adjournments; scale Mediation Act 2023 & Lok Adalats",
+            "e-Courts Phase III: e-filing, AI transcription, regional translation & virtual hearings"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "Article 21 & 39A",
+        "Mediation Act 2023",
+        "e-Courts Phase III"
+      ],
+      "conclusion": "Conclude that holistic district-level empowerment is the fastest route to accessible justice.",
+      "keywords": [
+        "pendency",
+        "e-Courts Phase III",
+        "Mediation Act",
+        "Article 21",
+        "ADR"
+      ],
+      "fullModelAnswer": "With over 5 crore pending cases—predominantly in subordinate courts—India faces a structural justice bottleneck implicating both **Article 21** (speedy trial) and economic competitiveness.\n\n**Primary Causes:** An inadequate judge-to-population ratio (~21 per million versus the Law Commission's 50 benchmark), chronic vacancies, weak district infrastructure, indiscriminate adjournments, and the **State itself acting as the largest litigant**.\n\n**Structural & Tech Reforms:**\n1. **Capacity & Appointments:** Fill vacancies proactively with time-bound recruitment calendars and upgrade district courtrooms and research clerks.\n2. **Curbing Frivolous Litigation:** Enforce a binding **National Litigation Policy** to curb routine government appeals.\n3. **Mainstream ADR:** Operationalize the **Mediation Act, 2023**, strengthen Lok Adalats, commercial benches, and Gram Nyayalayas to divert routine disputes.\n4. **e-Courts Phase III:** Scale paperless e-filing, smart case scheduling, virtual hearings, and AI-enabled vernacular translation of judgments.\n\n**Conclusion:** Pairing judicial capacity with mediation and digital transparency fulfills Article 39A's promise of timely, affordable justice."
+    }
+  },
+  {
+    "id": "mains-gs2-pol-4",
+    "year": 2022,
+    "paper": "GS-2",
+    "subject": "Polity",
+    "topic": "Local Self-Government",
+    "question": "Three decades after the 73rd and 74th Amendments, Panchayats and Municipalities still suffer from the '3F' deficit. Examine.",
+    "marks": 10,
+    "wordLimit": 150,
+    "directive": "Examine",
+    "directiveGuidance": "Diagnose Funds, Functions, and Functionaries gaps in PRIs/ULBs and give practical SFC/property-tax/capacity solutions.",
+    "syllabusTags": [
+      "GS-2",
+      "Polity",
+      "PRIs",
+      "ULBs"
+    ],
+    "framework": {
+      "introduction": "Recall the 73rd/74th Constitutional Amendments (1992) envisioning PRIs and ULBs as institutions of self-government, not mere implementing agencies.",
+      "dimensions": [
+        {
+          "heading": "The 3F Deficit",
+          "points": [
+            "Funds: low own-source revenue (<1% of GDP for ULBs), irregular State Finance Commissions (SFCs), tied grants",
+            "Functions: incomplete devolution of 11th/12th Schedule subjects; parallel parastatal bodies",
+            "Functionaries: staff shortages, dual control, weak technical capacity & Sarpanch Pati phenomenon"
+          ]
+        },
+        {
+          "heading": "Reforms",
+          "points": [
+            "GIS-based property tax, municipal bonds & timely SFC implementation",
+            "Activity mapping, single-line district cadres & real social audits"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "73rd & 74th Amendments",
+        "15th Finance Commission grants",
+        "2nd ARC Local Governance"
+      ],
+      "conclusion": "Stress that genuine fiscal and administrative autonomy turns local bodies into resilient engines of inclusive growth.",
+      "keywords": [
+        "3F deficit",
+        "State Finance Commission",
+        "parastatals",
+        "own-source revenue",
+        "activity mapping"
+      ],
+      "fullModelAnswer": "Despite providing constitutional status to rural and urban local bodies via the **73rd and 74th Amendments (1992)**, India's third tier remains hamstrung by the persistent **'3F' deficit**—Funds, Functions, and Functionaries.\n\n**Diagnostic Gaps:**\n• **Funds:** Local own-source revenues remain negligible; **State Finance Commissions (SFCs)** are irregularly constituted and their recommendations selectively adopted. Grants are heavily *tied*, leaving little discretion.\n• **Functions:** Many states have not executed clear activity mapping across the **11th and 12th Schedules**, while parallel parastatal agencies bypass elected municipalities.\n• **Functionaries:** Acute shortages of urban planners, engineers, and accountants—alongside proxy leadership (*Sarpanch Pati*)—weaken planning and execution.\n\n**Way Forward:**\n1. Incentivize **GIS-based property tax reforms**, land-value capture, and municipal bonds alongside untied Finance Commission grants.\n2. Mandate **activity mapping** to merge overlapping parastatals under elected Mayor/Council oversight.\n3. Create dedicated municipal/panchayat cadres, e-GramSwaraj audits, and genuine capacity building for women/SC/ST representatives.\n\n**Conclusion:** Moving from 'decentralized schemes' to true *local self-government* is indispensable for livable cities and empowered villages."
+    }
+  },
+  {
+    "id": "mains-gs2-pol-5",
+    "year": 2022,
+    "paper": "GS-2",
+    "subject": "Polity",
+    "topic": "Electoral Reforms",
+    "question": "Critically analyze the challenges of money power, criminalization, and opaque campaign finance in Indian elections.",
+    "marks": 15,
+    "wordLimit": 250,
+    "directive": "Critically Analyze",
+    "directiveGuidance": "Cite ADR/Law Commission concerns, the 2024 Electoral Bonds SC verdict, and pragmatic multi-tier reforms.",
+    "important": true,
+    "syllabusTags": [
+      "GS-2",
+      "Polity",
+      "Elections",
+      "ECI"
+    ],
+    "framework": {
+      "introduction": "Frame free and fair elections as the lifeblood of Indian democracy under Article 324 and the Basic Structure.",
+      "dimensions": [
+        {
+          "heading": "Core Pathologies",
+          "points": [
+            "Rising share of MPs/MLAs with serious pending criminal cases",
+            "Escalating illicit cash, liquor & digital spend circumventing candidate caps",
+            "Opaque corporate donations & post-*ADR v. UoI (2024)* transparency vacuum"
+          ]
+        },
+        {
+          "heading": "Constitutional & Legal Milestones",
+          "points": [
+            "ADR v. UoI (2002): mandatory asset/criminal disclosure",
+            "Lily Thomas (2013): immediate disqualification upon conviction ≥2 yrs",
+            "Electoral Bonds Verdict (2024): struck down anonymous scheme under Art. 19(1)(a)"
+          ]
+        },
+        {
+          "heading": "Reforms Needed",
+          "points": [
+            "Strengthen ECI appointment neutrality & statutory rule-making powers",
+            "Bring political parties under audit/transparency norms; fast-track MP/MLA courts",
+            "Explore partial state funding & realistic spending ceilings including party spend"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "Article 324",
+        "Lily Thomas (2013)",
+        "Electoral Bonds Verdict (2024)",
+        "Indrajit Gupta Committee"
+      ],
+      "conclusion": "Conclude that voters' right to know and institutional independence are non-negotiable for electoral legitimacy.",
+      "keywords": [
+        "Electoral Bonds",
+        "Article 19(1)(a)",
+        "Lily Thomas",
+        "money power",
+        "state funding"
+      ],
+      "fullModelAnswer": "Regular, free, and fair elections under **Article 324** are India's proudest democratic achievement—yet escalating criminalization, unaccounted money power, and opaque political finance threaten voter sovereignty.\n\n**Core Challenges:**\n1. **Criminalization of Politics:** Winnability-driven ticket distribution has steadily increased legislators facing serious criminal charges, undermining rule of law and legislative credibility.\n2. **Money Power & Unlevel Field:** Candidates routinely bypass statutory expenditure caps through undeclared cash, surrogates, and party-level media/social-media blitzes—pricing honest, modest aspirants out.\n3. **Opaque Campaign Finance:** Anonymous funding fuels fears of *quid pro quo* policy capture. Striking down the Electoral Bonds scheme in ***ADR v. Union of India (2024)***, the Supreme Court affirmed that unlimited anonymous corporate funding violates voters' **Article 19(1)(a) right to know**.\n\n**Reform Agenda:**\n• **Decriminalization:** Expedite special fast-track courts for sitting legislators and mandate public party justification for fielding tainted candidates.\n• **Transparent Finance:** Replace opaque vehicles with fully disclosed digital banking channels, mandatory independent audits, and inclusion of party expenditure inside legal ceilings—plus evaluate partial **state funding** (Indrajit Gupta Committee).\n• **Stronger ECI:** Guarantee insulated appointment processes, independent secretariat funding, and tighter regulation of paid digital misinformation.\n\n**Conclusion:** Clean democratic financing and ethical candidate selection are essential to safeguard India's electoral legitimacy in the decades ahead."
+    }
+  },
+  {
+    "id": "mains-gs2-pol-6",
+    "year": 2021,
+    "paper": "GS-2",
+    "subject": "Polity",
+    "topic": "Right to Privacy & Data Protection",
+    "question": "Examine the constitutional significance of the Puttaswamy judgment and assess the strengths and gaps of the DPDP Act, 2023.",
+    "marks": 10,
+    "wordLimit": 150,
+    "directive": "Examine",
+    "directiveGuidance": "Explain the 3-fold proportionality test from Puttaswamy (2017) alongside DPDP strengths and state-exemption/RTI concerns.",
+    "syllabusTags": [
+      "GS-2",
+      "Polity",
+      "Privacy",
+      "DPDP"
+    ],
+    "framework": {
+      "introduction": "Locate *K.S. Puttaswamy v. Union of India (2017)* (9-judge bench) as elevating privacy to an intrinsic Fundamental Right under Article 21.",
+      "dimensions": [
+        {
+          "heading": "Proportionality Test & DPDP Strengths",
+          "points": [
+            "Legality, legitimate state aim & proportionality (necessity + least intrusive means)",
+            "DPDP Act 2023: notice & consent framework, Data Fiduciary duties, breach alerts & heavy penalties"
+          ]
+        },
+        {
+          "heading": "Critical Gaps",
+          "points": [
+            "Sweeping exemptions for government agencies (Sec. 17)",
+            "Weakening of RTI Sec. 8(1)(j) personal-info balance & lack of explicit right-to-be-forgotten/compensation",
+            "Executive dominance concerns over Data Protection Board independence"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "Puttaswamy (2017)",
+        "DPDP Act 2023",
+        "Justice B.N. Srikrishna Committee"
+      ],
+      "conclusion": "Conclude that pairing innovation with robust oversight ensures trustworthy digital governance.",
+      "keywords": [
+        "Puttaswamy",
+        "proportionality test",
+        "DPDP Act",
+        "Data Fiduciary",
+        "RTI"
+      ],
+      "fullModelAnswer": "In ***Justice K.S. Puttaswamy v. Union of India (2017)***, a unanimous 9-judge bench affirmed **Right to Privacy** as an intrinsic part of **Article 21**, mandating a strict three-part test for any state restriction: *legality, legitimate state aim, and proportionality*.\n\n**DPDP Act, 2023 — Key Strengths:**\n• Establishes clear rights for *Data Principals* (consent, access, correction, erasure) and strict duties for *Data Fiduciaries*.\n• Mandates security safeguards, breach notifications, child-data protections, and deterrent financial penalties (up to ₹250 crore).\n\n**Critical Gaps:**\n• **Broad State Exemptions:** Wide executive discretion under Section 17 risks unchecked surveillance without independent parliamentary or judicial oversight.\n• **RTI Dilution:** Amending Section 8(1)(j) of the RTI Act to blanket-exempt personal data risks obscuring public-interest accountability.\n• **Board Independence:** Concerns remain over executive appointments to the **Data Protection Board**.\n\n**Conclusion:** Strengthening independent oversight and harmonizing privacy with RTI transparency are vital to realize *Puttaswamy's* promise in India's data-driven economy."
+    }
+  },
+  {
+    "id": "mains-gs2-gov-1",
+    "year": 2024,
+    "paper": "GS-2",
+    "subject": "Governance",
+    "topic": "Right to Information (RTI)",
+    "question": "Two decades on, the Right to Information Act faces institutional fatigue. Evaluate its achievements and suggest measures to revitalize it.",
+    "marks": 10,
+    "wordLimit": 150,
+    "directive": "Evaluate",
+    "directiveGuidance": "Cover transparency victories, backlog/vacancies/2019 amendment/whistleblower safety, and proactive Section 4 disclosures.",
+    "syllabusTags": [
+      "GS-2",
+      "Governance",
+      "RTI",
+      "Accountability"
+    ],
+    "framework": {
+      "introduction": "Frame the RTI Act, 2005 as a landmark participatory accountability tool giving practical teeth to Article 19(1)(a).",
+      "dimensions": [
+        {
+          "heading": "Achievements",
+          "points": [
+            "Exposed high-level irregularities & improved ration, pension and school-record delivery",
+            "Shifted administrative culture toward reason-giving and citizen empowerment"
+          ]
+        },
+        {
+          "heading": "Challenges & Revitalization",
+          "points": [
+            "High appeals backlog, Information Commission vacancies, 2019 tenure amendments & attacks on activists",
+            "Enforce proactive Sec. 4(1)(b) digital disclosures, fill vacancies, operationalize Whistleblowers Act & digital filing"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "RTI Act 2005 (Sec. 4)",
+        "Whistle Blowers Protection Act 2014",
+        "2nd ARC First Report"
+      ],
+      "conclusion": "Conclude that active citizen oversight depends on well-staffed, autonomous Information Commissions.",
+      "keywords": [
+        "Section 4",
+        "proactive disclosure",
+        "Information Commission",
+        "whistleblower",
+        "transparency"
+      ],
+      "fullModelAnswer": "Enacted in 2005, the **Right to Information (RTI) Act** revolutionized Indian governance by operationalizing citizens' **Article 19(1)(a)** right to know and shifting public authorities toward transparency.\n\n**Key Achievements:** RTI empowered ordinary citizens—especially via grassroots audits—to track ration quotas, pensions, road contracts, and recruitment records while uncovering major procurement irregularities and curbing bureaucratic arbitrariness.\n\n**Institutional Fatigue:**\n• Persistent **vacancies** in Central and State Information Commissions produce lakhs of pending appeals and multi-year delays.\n• Weak compliance with **Section 4(1)(b) proactive disclosures** forces repetitive filings.\n• The 2019 amendment altering commissioners' tenure/salary security, DPDP privacy overlaps, and violent attacks on RTI activists threaten deterrence and independence.\n\n**Revitalization Measures:**\n1. Mandate **timely, bilingual digital Section 4 disclosures**.\n2. Create unified online RTI portals with strict penalty enforcement for wilful delays.\n3. Fill vacancies through transparent search panels and operationalize the **Whistle Blowers Protection Act, 2014**.\n\n**Conclusion:** Protecting RTI's autonomy transforms secrecy into accountable, trust-based democracy."
+    }
+  },
+  {
+    "id": "mains-gs2-gov-2",
+    "year": 2023,
+    "paper": "GS-2",
+    "subject": "Governance",
+    "topic": "Civil Service Reforms",
+    "question": "Mission Karmayogi marks a shift from 'rule-based' to 'role-based' civil services capacity building. Discuss its potential and implementation hurdles.",
+    "marks": 10,
+    "wordLimit": 150,
+    "directive": "Discuss",
+    "directiveGuidance": "Highlight iGOT Karmayogi, behavioural/domain competencies, lateral expertise vs generalist inertia, and performance appraisal links.",
+    "syllabusTags": [
+      "GS-2",
+      "Governance",
+      "Civil Services"
+    ],
+    "framework": {
+      "introduction": "Define *Mission Karmayogi* (National Programme for Civil Services Capacity Building) as modernizing India's bureaucracy for complex 21st-century governance.",
+      "dimensions": [
+        {
+          "heading": "Transformative Potential",
+          "points": [
+            "Maps every post to behavioural, functional & domain competencies via FRAC",
+            "iGOT digital platform enables continuous, self-paced learning across ~3 million+ staff",
+            "Complements specialized domain needs alongside lateral entry"
+          ]
+        },
+        {
+          "heading": "Implementation Hurdles",
+          "points": [
+            "Legacy 'silo' culture, transfer churn & weak linkage between training and promotions",
+            "Digital adoption uneven at grassroots Group B/C levels"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "2nd ARC Refurbishing Personnel Admin",
+        "Hota Committee",
+        "iGOT Karmayogi"
+      ],
+      "conclusion": "Conclude that lasting impact requires pairing continuous learning with stable tenure and outcome-based appraisals.",
+      "keywords": [
+        "Mission Karmayogi",
+        "iGOT",
+        "role-based",
+        "FRAC",
+        "outcome-based appraisal"
+      ],
+      "fullModelAnswer": "Approved in 2020, **Mission Karmayogi** seeks to future-proof India's bureaucracy by transitioning civil service training from rigid, *rule-based* generalism to agile, **role-based competency development**.\n\n**Potential Impact:**\n• **FRAC Framework:** Defines specific domain, functional, and behavioural competencies required for each job role rather than generic seniority.\n• **Democratized Learning (iGOT):** Reaches all tiers—including frontline Group C staff—with anytime micro-courses on AI, climate finance, public procurement, and citizen empathy.\n• **Institutional Architecture:** Backed by the PM's Public HR Council and Capacity Building Commission for continuous alignment with national missions.\n\n**Hurdles:** Frequent mid-career transfers prevent officers from deploying acquired domain skills; routine completion of online modules risks becoming a *tick-box exercise* unless tied to promotions; and deep hierarchical silos resist agile cross-departmental teamwork.\n\n**Conclusion:** Integrating iGOT credentials with stable tenures, measurable outcome-based appraisals, and citizen-feedback scores can turn Mission Karmayogi into a genuine catalyst for *Amrit Kaal* governance."
+    }
+  },
+  {
+    "id": "mains-gs2-gov-3",
+    "year": 2022,
+    "paper": "GS-2",
+    "subject": "Governance",
+    "topic": "Self-Help Groups & NGOs",
+    "question": "Self-Help Groups (SHGs) have emerged as silent engines of rural empowerment. Analyze their achievements and constraints in scaling livelihoods.",
+    "marks": 10,
+    "wordLimit": 150,
+    "directive": "Analyze",
+    "directiveGuidance": "Cite DAY-NRLM / Kudumbashree / Bank-Linkage achievements alongside credit concentration, marketing bottlenecks, and quality governance.",
+    "syllabusTags": [
+      "GS-2",
+      "Governance",
+      "SHGs"
+    ],
+    "framework": {
+      "introduction": "Define SHGs (10–20 rural women pooling savings) under the SHG–Bank Linkage Programme and DAY-NRLM as India's largest grassroots mobilization.",
+      "dimensions": [
+        {
+          "heading": "Achievements",
+          "points": [
+            "Financial inclusion, near-zero NPAs & reduced reliance on predatory moneylenders",
+            "Enhanced women's voice in Gram Sabhas, nutrition & sanitation campaigns",
+            "Models like Kudumbashree (Kerala) & Lakhpati Didi"
+          ]
+        },
+        {
+          "heading": "Constraints",
+          "points": [
+            "Regional skew (strong South, weaker North/East), small ticket sizes & low value-addition",
+            "Marketing, branding & digital logistics gaps; elite capture within some groups"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "DAY-NRLM",
+        "Kudumbashree",
+        "NABARD SHG-Bank Linkage"
+      ],
+      "conclusion": "Recommend federating SHGs into FPOs/value-chain enterprises backed by GeM/ONDC market access.",
+      "keywords": [
+        "DAY-NRLM",
+        "Kudumbashree",
+        "Lakhpati Didi",
+        "FPO",
+        "collateral-free credit"
+      ],
+      "fullModelAnswer": "With over 10 crore rural women organized under **DAY-NRLM**, Self-Help Groups (SHGs) have evolved from micro-savings circles into vital platforms for financial dignity, livelihood creation, and social agency.\n\n**Key Achievements:**\n• **Financial Inclusion:** NABARD's SHG–Bank Linkage provides collateral-free credit with high repayment discipline, liberating households from predatory moneylenders.\n• **Social Capital:** Flagship ecosystems like Kerala's **Kudumbashree** and Odisha's *Mission Shakti* deliver public meals, waste management, and stronger female participation in local Gram Sabhas.\n\n**Scaling Constraints:**\n• **Regional Imbalance:** Dense maturity in southern states contrasts with thinner credit absorption in parts of the North and East.\n• **Micro-Scale Trap:** Many enterprises stall at low-margin handicrafts due to weak branding, packaging, cold-chain logistics, and market linkages.\n• **Capacity Gaps:** Limited bookkeeping, digital literacy, and occasional dominance by better-off members hinder inclusivity.\n\n**Conclusion:** Moving from *credit access* to *enterprise scale* requires linking SHGs to **ONDC/GeM**, clustering them into Farmer Producer Organizations (FPOs), and delivering sustained business mentoring to achieve the *Lakhpati Didi* goal."
+    }
+  },
+  {
+    "id": "mains-gs2-socj-1",
+    "year": 2024,
+    "paper": "GS-2",
+    "subject": "Social Justice",
+    "topic": "Public Health & Universal Coverage",
+    "question": "High out-of-pocket expenditure (OOPE) continues to push millions into poverty in India. Discuss reforms needed to strengthen primary healthcare and achieve Universal Health Coverage.",
+    "marks": 15,
+    "wordLimit": 250,
+    "directive": "Discuss",
+    "directiveGuidance": "Use National Health Policy 2017 target (2.5% GDP), Ayushman Bharat pillars (AAM + PM-JAY), workforce gaps, and preventive focus.",
+    "important": true,
+    "syllabusTags": [
+      "GS-2",
+      "Social Justice",
+      "Healthcare"
+    ],
+    "framework": {
+      "introduction": "Highlight that public health expenditure hovering around ~1.8–2% of GDP leaves ~40%+ spending out-of-pocket, creating catastrophic household shocks.",
+      "dimensions": [
+        {
+          "heading": "Systemic Bottlenecks",
+          "points": [
+            "Weak rural PHCs/CHCs pushing citizens toward costly unregulated private care",
+            "Acute specialist, nurse & diagnostic shortages; urban–rural skew",
+            "High medicine costs & rising Non-Communicable Disease (NCD) burden"
+          ]
+        },
+        {
+          "heading": "Reforms for UHC",
+          "points": [
+            "Raise public health spend toward 2.5%+ of GDP (National Health Policy 2017)",
+            "Prioritize Ayushman Arogya Mandirs (comprehensive primary care + free generics/diagnostics)",
+            "Expand PM-JAY outpatient/missing-middle coverage, ABDM interoperability & preventive nutrition/WASH"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "Article 21 & 47",
+        "National Health Policy 2017",
+        "Ayushman Bharat",
+        "15th Finance Commission"
+      ],
+      "conclusion": "Link healthy human capital directly to demographic dividend capture and SDG-3.",
+      "keywords": [
+        "OOPE",
+        "UHC",
+        "Ayushman Arogya Mandir",
+        "PM-JAY",
+        "generics",
+        "SDG-3"
+      ],
+      "fullModelAnswer": "Affordable healthcare is central to **Article 21** (right to life with dignity) and **Article 47**. While insurance schemes like **PM-JAY** cushion secondary/tertiary hospitalization, persistently high **Out-of-Pocket Expenditure (OOPE)**—driven largely by outpatient visits and medicines—continues to erode household savings.\n\n**Structural Challenges:**\n1. **Under-Investment:** Public health expenditure remains below the **National Health Policy 2017** target of 2.5% of GDP (and global benchmarks).\n2. **Primary-Care Deficit:** Understaffed rural PHCs/CHCs compel citizens to seek costly, sometimes unregulated private care even for basic ailments.\n3. **Rising Double Burden:** Rapidly escalating **Non-Communicable Diseases (NCDs)**—diabetes, hypertension, cancers—demand lifelong diagnostics and drugs alongside persistent maternal/child nutrition gaps.\n4. **Human Resource Skew:** Acute shortages of specialists, nurses, and paramedics outside metro clusters.\n\n**Reforms for Universal Health Coverage (UHC):**\n• **Strengthen Primary Care:** Fully equip **Ayushman Arogya Mandirs** for NCD screening, mental health, free essential diagnostics, and generic medicines (*Jan Aushadhi*).\n• **Address Outpatient & Missing Middle:** Gradually expand PM-JAY/contributory pooling to cover outpatient care and vulnerable non-poor households.\n• **Digital & Workforce Push:** Scale **ABDM** electronic health records, telemedicine (*eSanjeevani*), and rural service incentives alongside standardized clinical quality accreditation.\n\n**Conclusion:** Treating health spending as productive human-capital investment—not fiscal cost—is essential to eliminate catastrophic OOPE and achieve **SDG-3**."
+    }
+  },
+  {
+    "id": "mains-gs2-socj-2",
+    "year": 2023,
+    "paper": "GS-2",
+    "subject": "Social Justice",
+    "topic": "Education & Foundational Learning",
+    "question": "NEP 2020 provides an ambitious blueprint for transforming Indian education, yet foundational learning deficits persist. Critically examine.",
+    "marks": 15,
+    "wordLimit": 250,
+    "directive": "Critically Examine",
+    "directiveGuidance": "Contrast NEP's bold reforms (5+3+3+4, FLN, mother tongue, multidisciplinary HEIs) against fiscal, teacher-training, and federal constraints.",
+    "syllabusTags": [
+      "GS-2",
+      "Social Justice",
+      "Education",
+      "NEP 2020"
+    ],
+    "framework": {
+      "introduction": "Frame NEP 2020 as India's first comprehensive education overhaul in 34 years targeting equity, quality, and critical thinking over rote learning.",
+      "dimensions": [
+        {
+          "heading": "Promising Pillars",
+          "points": [
+            "NIPUN Bharat mission prioritizing Foundational Literacy & Numeracy (FLN) by Grade 3",
+            "5+3+3+4 ECCE-integrated structure, mother-tongue medium & vocational exposure",
+            "Academic Bank of Credits, multiple entry/exit & research focus (ANRF)"
+          ]
+        },
+        {
+          "heading": "Implementation Bottlenecks",
+          "points": [
+            "Public spending well short of recommended 6% of GDP",
+            "Teacher vacancies, non-teaching burdens & uneven Anganwadi readiness",
+            "Concurrent List federal coordination frictions & rural digital divide"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "Article 21A & RTE Act 2009",
+        "Kasturirangan Committee",
+        "NIPUN Bharat",
+        "ASER Survey insights"
+      ],
+      "conclusion": "Stress that closing the learning crisis requires state-led execution, empowered teachers, and sustained public funding.",
+      "keywords": [
+        "NEP 2020",
+        "FLN",
+        "NIPUN Bharat",
+        "ASER",
+        "6% GDP",
+        "Concurrent List"
+      ],
+      "fullModelAnswer": "The **National Education Policy (NEP) 2020** (Kasturirangan Committee) seeks to shift Indian education from exam-centric rote memorization toward holistic, equitable, and skill-oriented learning.\n\n**Key Strengths:**\n• **Foundational Focus:** Recognizes Early Childhood Care and **Foundational Literacy & Numeracy (FLN)** via **NIPUN Bharat** as the top priority under a restructured **5+3+3+4** framework.\n• **Multilingual & Vocational Inclusion:** Advocates mother-tongue instruction through primary grades, coding/vocational integration from Grade 6, and barrier-free multidisciplinary higher education (Academic Bank of Credits, ANRF).\n\n**Persistent Gaps:**\n1. **Fiscal Shortfall:** Combined Centre–State education outlay still hovers far below NEP's **6% of GDP** benchmark.\n2. **Learning Crisis:** Recurring **ASER survey** findings show substantial proportions of rural Grade 5 children struggling with basic Grade 2 reading and arithmetic—compounded by post-pandemic losses.\n3. **Teacher Capacity:** Heavy vacancies, weak pre-service mentoring, and administrative duties dilute classroom time.\n4. **Federal Coordination:** Because Education sits on the **Concurrent List**, differing state views on language formulas, standardized tests, and curricula slow uniform rollout.\n\n**Conclusion:** Realizing NEP 2020's promise requires steady funding, cooperative Centre–State flexibility, and investing first in energized, well-trained primary teachers."
+    }
+  },
+  {
+    "id": "mains-gs2-ir-1",
+    "year": 2024,
+    "paper": "GS-2",
+    "subject": "International Relations",
+    "topic": "Neighbourhood First Policy",
+    "question": "India's 'Neighbourhood First' policy faces growing geopolitical headwinds from China's economic footprint and domestic transitions across South Asia. Analyze.",
+    "marks": 15,
+    "wordLimit": 250,
+    "directive": "Analyze",
+    "directiveGuidance": "Cover achievements (connectivity, power grids, aid) vs headwinds (BRI debt, domestic regime shifts, river/border issues) and calibrated way forward.",
+    "important": true,
+    "syllabusTags": [
+      "GS-2",
+      "IR",
+      "Neighbourhood First",
+      "China"
+    ],
+    "framework": {
+      "introduction": "State the strategic centrality of South Asian stability under India's *Neighbourhood First* doctrine—combining *Gujral Doctrine* non-reciprocity with development partnership.",
+      "dimensions": [
+        {
+          "heading": "Achievements",
+          "points": [
+            "Cross-border power trade (Nepal, Bhutan, Bangladesh), rail/inland waterway links",
+            "Swift humanitarian/crisis aid (Sri Lanka 2022–23, vaccines, HADR)"
+          ]
+        },
+        {
+          "heading": "Geopolitical Headwinds",
+          "points": [
+            "China's BRI ports/infrastructure (Gwadar, Hambantota, CPEC) offering alternative capital",
+            "Domestic volatility & regime shifts (Bangladesh, Maldives, Sri Lanka, Nepal)",
+            "Unresolved water-sharing (Teesta, Indus), trade deficits & perceived 'big-brother' anxieties"
+          ]
+        },
+        {
+          "heading": "Strategic Adjustments",
+          "points": [
+            "Non-intrusive, people-centric delivery & faster project execution",
+            "Sub-regional BBIN connectivity, green energy grids & transparent debt-free grants"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "Gujral Doctrine",
+        "BBIN",
+        "SAGAR / MAHASAGAR vision"
+      ],
+      "conclusion": "Conclude that durable neighbourhood leadership rests on timely delivery, cultural empathy, and shared prosperity.",
+      "keywords": [
+        "Neighbourhood First",
+        "Gujral Doctrine",
+        "BRI",
+        "BBIN",
+        "debt sustainability"
+      ],
+      "fullModelAnswer": "India's **Neighbourhood First** policy treats a stable, connected, and prosperous South Asia as indispensable to its own security and economic ascent. Yet shifting regional politics and deepening Chinese engagement create complex tests.\n\n**Tangible Gains:**\n• **Connectivity & Energy:** Integrated cross-border electricity grids (Nepal, Bhutan, Bangladesh), upgraded rail/port links, and digital payment corridors.\n• **First Responder Credibility:** Unmatched swiftness during crises—from Sri Lanka's 2022 economic bailout (~$4 billion) to disaster relief and vaccine supply.\n\n**Major Headwinds:**\n1. **China's Economic Leverage:** Under the **Belt and Road Initiative (BRI)**, Beijing funds big-ticket ports, highways, and power plants—raising debt-trap risks while giving neighbours hedging leverage against New Delhi.\n2. **Domestic Political Churn:** Recent transitions in Bangladesh, shifting postures in Maldives and Nepal, and persistent friction with Pakistan test continuity of bilateral understandings.\n3. **Structural Grievances:** Large bilateral trade deficits, delayed project execution, pending river treaties (e.g., Teesta), and domestic perception sensitivities sometimes fuel anti-India rhetoric.\n\n**Way Forward:**\n• Re-anchor diplomacy in **non-reciprocal patience** (*Gujral Doctrine* spirit), avoiding partisan domestic alignment.\n• Deliver visible, debt-sustainable, time-bound infrastructure with strong **BBIN** sub-regional energy and port integration.\n• Deepen people-to-people links—healthcare, education scholarships, tourism, and DPI sharing.\n\n**Conclusion:** Consistent reliability and respectful partnership—not reactive zero-sum rivalry—will keep India the natural anchor of South Asia."
+    }
+  },
+  {
+    "id": "mains-gs2-ir-2",
+    "year": 2023,
+    "paper": "GS-2",
+    "subject": "International Relations",
+    "topic": "Indo-Pacific & Quad",
+    "question": "Evaluate the evolution of the Quad from a maritime security dialogue into a comprehensive public-goods coalition in the Indo-Pacific.",
+    "marks": 10,
+    "wordLimit": 150,
+    "directive": "Evaluate",
+    "directiveGuidance": "Cover free-and-open Indo-Pacific principles, concrete non-military deliverables (IPMDA, cables, health, tech), and limits (ASEAN centrality, differing China appetites).",
+    "syllabusTags": [
+      "GS-2",
+      "IR",
+      "Indo-Pacific",
+      "Quad"
+    ],
+    "framework": {
+      "introduction": "Locate the Quad (India, US, Japan, Australia) as a flexible plurilateral anchor for a Free, Open, and Inclusive Indo-Pacific (FOIP).",
+      "dimensions": [
+        {
+          "heading": "Public-Goods Pivot",
+          "points": [
+            "Indo-Pacific Partnership for Maritime Domain Awareness (IPMDA) tackling IUU fishing & disasters",
+            "Subsea cables, Open-RAN 5G, critical mineral supply chains & climate/vaccine cooperation"
+          ]
+        },
+        {
+          "heading": "Strategic Limits",
+          "points": [
+            "Not a treaty alliance; divergent risk appetites & economic ties with China",
+            "Need to reassure ASEAN centrality and avoid perception of military containment"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "IPMDA",
+        "Malabar Naval Exercise",
+        "UNCLOS"
+      ],
+      "conclusion": "Conclude that delivering tangible regional goods strengthens rules-based order more durably than military bloc politics.",
+      "keywords": [
+        "Quad",
+        "FOIP",
+        "IPMDA",
+        "ASEAN centrality",
+        "UNCLOS"
+      ],
+      "fullModelAnswer": "Revived in 2017 and elevated to leader-level summits in 2021, the **Quad** (India, US, Japan, Australia) has deliberately broadened beyond naval coordination into a **regional public-goods coalition**.\n\n**Shift Toward Public Goods:**\n• **Maritime Transparency:** The **Indo-Pacific Partnership for Maritime Domain Awareness (IPMDA)** uses satellite data to help smaller littoral states curb illegal fishing, piracy, and smuggling.\n• **Tech & Resilience:** Joint initiatives cover subsea fibre cables, trusted 5G/Open-RAN, critical minerals, semiconductor supply chains, and climate/disaster response alongside HADR readiness.\n• **Rules-Based Order:** Reaffirms **UNCLOS** freedom of navigation and peaceful dispute resolution.\n\n**Constraints:** Unlike NATO, the Quad avoids mutual-defence commitments; members hold differing threat perceptions and economic dependencies on China, while India insists on **ASEAN centrality** and inclusive regionalism.\n\n**Conclusion:** By offering credible, transparent alternatives in infrastructure, tech, and maritime safety, the Quad stabilizes the Indo-Pacific without triggering rigid bloc confrontation."
+    }
+  },
+  {
+    "id": "mains-gs2-ir-3",
+    "year": 2022,
+    "paper": "GS-2",
+    "subject": "International Relations",
+    "topic": "UNSC Reform & Multilateralism",
+    "question": "Reforming the UN Security Council is overdue to reflect 21st-century realities. Discuss the structural hurdles and India's case for permanent membership.",
+    "marks": 10,
+    "wordLimit": 150,
+    "directive": "Discuss",
+    "directiveGuidance": "Combine India's credentials (population, peacekeeping, economy, Global South voice) with the P5 veto deadlock and Coffee Club resistance.",
+    "syllabusTags": [
+      "GS-2",
+      "IR",
+      "UNSC",
+      "Multilateralism"
+    ],
+    "framework": {
+      "introduction": "Note that the UNSC's P5 reflects the 1945 post-WWII order rather than today's multipolar population and economic geography.",
+      "dimensions": [
+        {
+          "heading": "India's Case",
+          "points": [
+            "World's largest democracy & most populous nation; top-5 economy",
+            "Major UN Peacekeeping troop contributor & voice of the Global South",
+            "Responsible nuclear power committed to UN Charter & climate action"
+          ]
+        },
+        {
+          "heading": "Reform Hurdles",
+          "points": [
+            "UN Charter amendment requires 2/3rd UNGA vote + ratification by ALL P5 (veto bottleneck)",
+            "Rivalry from 'Uniting for Consensus' (Coffee Club) & divergent Africa/G4 formulas"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "G4 (India, Brazil, Germany, Japan)",
+        "UN Charter Art. 108/109",
+        "Pact for the Future"
+      ],
+      "conclusion": "Conclude that without reform, multilateral bodies risk losing legitimacy to ad hoc minilaterals.",
+      "keywords": [
+        "UNSC",
+        "G4",
+        "P5 veto",
+        "Coffee Club",
+        "UN Charter Art. 108"
+      ],
+      "fullModelAnswer": "Reflecting the geopolitical settlement of 1945, the **UN Security Council (UNSC)** leaves Africa, Latin America, and South Asia without permanent representation—eroding legitimacy amid contemporary crises.\n\n**India's Compelling Case:**\n• World's most populous nation, largest democracy, and a rapidly rising top-five global economy.\n• Historically one of the largest contributors to **UN Peacekeeping Forces** (with supreme sacrifices).\n• Consistent advocate of **Global South** priorities, rule of law, and non-proliferation credibility.\n\n**Structural Hurdles:**\n• **Veto Trap:** Amending the UN Charter (Articles 108/109) demands two-thirds General Assembly support *plus* ratification by **all five permanent members**—giving P5 effective veto power over dilution of their own privilege.\n• **Regional Rivalries:** The **'Uniting for Consensus' (Coffee Club)**—including Pakistan, Italy, and South Korea—opposes new permanent seats, preferring expanded non-permanent terms.\n\n**Conclusion:** Pairing persistent **G4** diplomacy with broader African and developing-world solidarity is essential to create *reformed multilateralism* before rising powers bypass the UN altogether."
+    }
+  },
+  {
+    "id": "mains-gs2-ir-4",
+    "year": 2021,
+    "paper": "GS-2",
+    "subject": "International Relations",
+    "topic": "India & West Asia / IMEC",
+    "question": "Examine the growing strategic convergence between India and Gulf nations, highlighting the role of energy, diaspora, and connectivity corridors like IMEC.",
+    "marks": 10,
+    "wordLimit": 150,
+    "directive": "Examine",
+    "directiveGuidance": "Move beyond buyer-seller oil ties to remittances, CEPA/investment, security cooperation, IMEC, and conflict-de-escalation risks.",
+    "syllabusTags": [
+      "GS-2",
+      "IR",
+      "West Asia",
+      "IMEC"
+    ],
+    "framework": {
+      "introduction": "Frame India's *Link West* policy as transforming transactional oil-and-labour ties into comprehensive strategic partnerships with UAE, Saudi Arabia, and Oman.",
+      "dimensions": [
+        {
+          "heading": "Pillars of Convergence",
+          "points": [
+            "Energy & food security; ~9 million Indian diaspora generating major remittances",
+            "Trade & investment: India–UAE CEPA, sovereign wealth funds, rupee-dirham settlement",
+            "Connectivity: IMEC corridor linking India–Gulf–Europe as sustainable alternative"
+          ]
+        },
+        {
+          "heading": "Key Risks",
+          "points": [
+            "Regional escalation (Gaza/Red Sea/Iran–Israel tensions) disrupting shipping & diaspora safety"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "India–UAE CEPA (2022)",
+        "IMEC (G20 2023)",
+        "I2U2"
+      ],
+      "conclusion": "Stress agile de-hyphenation balancing Arab partners, Israel, and Iran simultaneously.",
+      "keywords": [
+        "Link West",
+        "IMEC",
+        "CEPA",
+        "remittances",
+        "de-hyphenation"
+      ],
+      "fullModelAnswer": "Over the past decade, India's **Link West** strategy has elevated relations with Gulf states—especially the UAE, Saudi Arabia, Qatar, and Oman—well beyond transactional hydrocarbon imports.\n\n**Strategic Pillars:**\n• **Energy & Food Security:** Reliable crude/LNG supplies pair with Gulf investments in Indian refining and strategic reserves, while India offers reliable food exports.\n• **Diaspora & Remittances:** Nearly **9 million Indians** live across the Gulf, forming the largest source of India's inward remittances and a vital human bridge.\n• **Trade, Tech & Connectivity:** Agreements like the **India–UAE CEPA**, local-currency trade, sovereign wealth investments, and the **India–Middle East–Europe Economic Corridor (IMEC)** deepen geoeconomic integration alongside counter-terror and maritime coordination.\n\n**Risks:** Escalating West Asian conflicts and Red Sea disruptions pose direct threats to oil prices, maritime routes, IMEC timelines, and diaspora safety.\n\n**Conclusion:** Sustaining this convergence demands steady **de-hyphenated diplomacy**—protecting economic partnerships across Arab states, Israel, and Iran while championing regional peace and maritime stability."
+    }
+  },
+  {
+    "id": "mains-gs2-pol-7",
+    "year": 2024,
+    "paper": "GS-2",
+    "subject": "Polity",
+    "topic": "Cooperative & Fiscal Federalism",
+    "question": "How far has the GST Council functioned as a successful template of cooperative federalism in India? Critically evaluate emerging federal tensions.",
+    "marks": 15,
+    "wordLimit": 250,
+    "directive": "Critically Evaluate",
+    "directiveGuidance": "Highlight pooled sovereignty, consensus decisions, revenue buoyancy vs compensation cess expiry, cess/surcharge erosion of divisible pool, and rate disputes.",
+    "important": true,
+    "syllabusTags": [
+      "GS-2",
+      "Polity",
+      "GST Council",
+      "Federalism"
+    ],
+    "framework": {
+      "introduction": "Define the GST Council (Article 279A, 101st Amendment) as India's premier institutional experiment in pooled fiscal sovereignty.",
+      "dimensions": [
+        {
+          "heading": "Cooperative Successes",
+          "points": [
+            "Unified national indirect-tax market replacing cascading state levies",
+            "Overwhelming consensus-based decisions across party lines",
+            "Strong formalization & rising monthly GST collections"
+          ]
+        },
+        {
+          "heading": "Emerging Federal Tensions",
+          "points": [
+            "Union holds 1/3rd voting weightage effectively granting veto power",
+            "Post-2022 end of guaranteed GST compensation widening fiscal anxieties",
+            "Growing cesses & surcharges outside the divisible pool shrinking states' effective devolution",
+            "Multiple tax slabs & compliance friction for MSMEs"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "Article 279A (101st Amendment)",
+        "Mohit Minerals (2022) SC Ruling",
+        "15th/16th Finance Commission"
+      ],
+      "conclusion": "Urge upholding Mohit Minerals cooperative spirit via slab rationalization, fair dispute mechanisms, and equitable cess discipline.",
+      "keywords": [
+        "Article 279A",
+        "pooled sovereignty",
+        "Mohit Minerals",
+        "divisible pool",
+        "GST compensation"
+      ],
+      "fullModelAnswer": "Created under **Article 279A** (101st Constitutional Amendment), the **GST Council** represents India's boldest institutional model of *pooled fiscal sovereignty*, bringing the Union and States onto a shared constitutional table.\n\n**Successes as Cooperative Federalism:**\n• **Unified Market:** Subsumed 17 central and state indirect taxes, eliminating cascading taxes and border check-post delays.\n• **Consensus Culture:** Despite political polarization, nearly all major decisions have been adopted by consensus rather than divisive voting.\n• **Revenue Buoyancy:** E-invoicing, digital audits, and formalization steadily lifted gross GST collections post-pandemic.\n\n**Emerging Federal Tensions:**\n1. **Asymmetric Voting:** With the Union holding **one-third vote weight** and a three-fourths majority required, the Centre retains an effective veto over rate changes.\n2. **Post-Compensation Vulnerability:** Expiry of the five-year assured compensation regime (2022) heightened revenue anxiety among manufacturing-heavy states.\n3. **Cesses & Surcharges:** Rising Union reliance on non-shareable cesses shrinks the effective *divisible pool* devolved under Finance Commission awards.\n4. **Non-Binding Recommendations:** In ***Union of India v. Mohit Minerals (2022)***, the Supreme Court clarified that Council recommendations hold *persuasive*, not coercive, force—underscoring mutual respect.\n\n**Way Forward:** Rationalize complex rate slabs, institute a neutral GST Dispute Settlement body, cap non-divisible cesses, and bring excluded sectors (electricity, fuel, real estate) gradually via state consensus.\n\n**Conclusion:** Sustaining the GST Council's credibility requires protecting fiscal fairness alongside tax efficiency."
+    }
+  },
+  {
+    "id": "mains-gs2-gov-4",
+    "year": 2021,
+    "paper": "GS-2",
+    "subject": "Governance",
+    "topic": "Citizens' Charter & Social Audit",
+    "question": "Why have Citizens' Charters largely fallen short in Indian public offices? Suggest measures inspired by the Sevottam model and social audits.",
+    "marks": 10,
+    "wordLimit": 150,
+    "directive": "Discuss",
+    "directiveGuidance": "Diagnose top-down drafting, zero legal backing, and weak grievance loops; propose Sevottam 3-pillar fix and Meghalaya-style social audit law.",
+    "syllabusTags": [
+      "GS-2",
+      "Governance",
+      "Citizens Charter",
+      "Sevottam"
+    ],
+    "framework": {
+      "introduction": "Define Citizens' Charters as voluntary commitments spelling out service standards, timelines, and grievance-redressal channels.",
+      "dimensions": [
+        {
+          "heading": "Reasons for Underperformance",
+          "points": [
+            "Top-down copy-paste drafting without citizen or frontline staff consultation",
+            "No statutory enforceability or penalty for delay; outdated English-only PDFs"
+          ]
+        },
+        {
+          "heading": "Remedies (Sevottam & Social Audit)",
+          "points": [
+            "Adopt 2nd ARC Sevottam model (Charters + Public Grievance Redressal + Service Capability)",
+            "Legally backed Right to Public Services Acts & Meghalaya-style Social Audit law"
+          ]
+        }
+      ],
+      "caseLawsOrArticlesOrCommittees": [
+        "2nd ARC 12th Report (Citizen-Centric Admin)",
+        "Sevottam Model",
+        "Meghalaya Social Audit Act"
+      ],
+      "conclusion": "Conclude that enforceable timelines and participatory audits shift citizens from petitioners to rights-holders.",
+      "keywords": [
+        "Sevottam",
+        "Right to Services",
+        "social audit",
+        "2nd ARC",
+        "grievance redressal"
+      ],
+      "fullModelAnswer": "Introduced in 1997, **Citizens' Charters** promised transparent, time-bound public services—yet in practice most remain symbolic noticeboards.\n\n**Why They Fell Short:**\n• **Top-Down Design:** Drafted inside headquarters without consulting citizens or frontline staff, leaving unrealistic standards.\n• **No Legal Teeth:** Unlike statutory *Right to Public Services Acts*, breach carries no automatic penalty or compensation.\n• **Low Awareness & Accessibility:** Rarely updated, often buried in dense official English without regional translations.\n• **Weak Grievance Loops:** Poorly resourced complaint desks and frequent staff transfers undermine follow-through.\n\n**Revival via Sevottam & Social Audits:**\n1. **Sevottam Framework (2nd ARC):** Unifies three pillars—(i) *co-created, measurable Citizens' Charters*, (ii) *responsive Public Grievance Redressal (CPGRAMS-linked)*, and (iii) *frontline delivery capability*.\n2. **Statutory Backing:** Enact uniform, enforceable *Right to Services* timelines with automatic escalation.\n3. **Participatory Social Audits:** Replicate **Meghalaya's Community Participation and Public Services Social Audit Act** alongside MGNREGA-style public hearings.\n\n**Conclusion:** Accountable charters turn passive beneficiaries into empowered citizens exercising enforceable rights."
+    }
+  }
+]

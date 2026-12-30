@@ -120,7 +120,7 @@ export const APP_ROUTES: AppRoute[] = [
   { path: "/mains-writing", label: "Mains Speed Lab & QCAB", icon: "⏱️", description: "Timed 10 & 15-marker answer lab with WPM tracking, diagram studio & QCAB export.", sector: "mains", badge: "SPEED LAB" },
   { path: "/essay", label: "Essay Studio & Lab", icon: "🖋️", description: "250-mark UPSC Essay frameworks, quotes vault & AI rubric grading.", sector: "mains", badge: "ESSAY" },
   { path: "/ethics", label: "Ethics & Dilemma Simulator", icon: "⚖️", description: "GS-4 Case Studies, stakeholder mapping, ethical dilemmas & Nolan principles.", sector: "mains", badge: "ETHICS" },
-  { path: "/optional", label: "500-Mark Optional Hub", icon: "🏛️", description: "25 Optional subjects catalogue, strategy notes & Paper 1/2 guides.", sector: "mains", badge: "OPTIONAL" },
+  { path: "/optional", label: "Anthropology & Sociology Hub", icon: "🏛️", description: "Complete Paper 1/2 syllabus mapping, PYQs, full model answers & thinkers for Anthropology & Sociology.", sector: "mains", badge: "OPTIONAL" },
 
   // 4. Recall & Community Sanctuary
   { path: "/revision", label: "SM-2 Spaced Revision", icon: "🔄", description: "Spaced repetition flashcards & forgetting curve memory drills.", sector: "routine", badge: "SM-2 MEMORY" },
