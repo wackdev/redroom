@@ -20,6 +20,7 @@ import { runDynamicMocksTests } from "../../tests/dynamic-mocks.test";
 import { runContentExpansionTests } from "../../tests/content-expansion.test";
 import { runP3UxSeoRetentionTests } from "../../tests/p3-ux-seo-retention.test";
 import { runWave1ContentTests } from "../../tests/wave1-content.test";
+import { runWave2KnowledgeVaultTests } from "../../tests/wave2-knowledge-vault.test";
 
 async function runAllSuites() {
   console.log("=================================================");
@@ -48,6 +49,7 @@ async function runAllSuites() {
     { name: "Content Expansion: References, Magazine & Mains Prompts", fn: runContentExpansionTests },
     { name: "P3 UX, SEO Catalog, Error Notebook & i18n", fn: runP3UxSeoRetentionTests },
     { name: "Wave 1 Content: CSAT (100), Ethics (15) & Essay (24)", fn: runWave1ContentTests },
+    { name: "Wave 2 Knowledge Vault (7 Missing GS Subjects)", fn: runWave2KnowledgeVaultTests },
   ];
 
   for (const suite of suites) {

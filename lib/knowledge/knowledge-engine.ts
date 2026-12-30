@@ -35,23 +35,83 @@ import {
   ECONOMICS_REVISION_CARDS,
   ECONOMICS_PILLARS_DATASET,
 } from "./datasets/economics-seed";
+import {
+  ENVIRONMENT_TOPICS,
+  ENVIRONMENT_RELATIONSHIPS,
+  ENVIRONMENT_REVISION_CARDS,
+} from "./datasets/environment-seed";
+import {
+  GEOGRAPHY_TOPICS,
+  GEOGRAPHY_RELATIONSHIPS,
+  GEOGRAPHY_REVISION_CARDS,
+} from "./datasets/geography-seed";
+import {
+  SCITECH_TOPICS,
+  SCITECH_RELATIONSHIPS,
+  SCITECH_REVISION_CARDS,
+} from "./datasets/scitech-seed";
+import {
+  ANCIENT_MEDIEVAL_TOPICS,
+  ANCIENT_MEDIEVAL_RELATIONSHIPS,
+  ANCIENT_MEDIEVAL_REVISION_CARDS,
+} from "./datasets/ancient-medieval-seed";
+import {
+  ART_CULTURE_TOPICS,
+  ART_CULTURE_RELATIONSHIPS,
+  ART_CULTURE_REVISION_CARDS,
+} from "./datasets/art-culture-seed";
+import {
+  GOVERNANCE_IR_TOPICS,
+  GOVERNANCE_IR_RELATIONSHIPS,
+  GOVERNANCE_IR_REVISION_CARDS,
+} from "./datasets/governance-ir-seed";
+import {
+  SOCIETY_SECURITY_DM_TOPICS,
+  SOCIETY_SECURITY_DM_RELATIONSHIPS,
+  SOCIETY_SECURITY_DM_REVISION_CARDS,
+} from "./datasets/society-security-dm-seed";
 import { executeKnowledgeSearch } from "./search-engine";
 import { STATIC_PYQ_DATASET } from "@/lib/study/pyq-engine";
 import { STATIC_MAINS_PYQ_DATASET } from "@/lib/mains-pyq/static-dataset";
 
 // In-Memory mutable registry for runtime expansion and admin operations
-let runtimeTopics: UniversalTopic[] = [...UNIVERSAL_TOPICS_DATASET, ...MODERN_HISTORY_TOPICS, ...ECONOMICS_TOPICS];
+let runtimeTopics: UniversalTopic[] = [
+  ...UNIVERSAL_TOPICS_DATASET,
+  ...MODERN_HISTORY_TOPICS,
+  ...ECONOMICS_TOPICS,
+  ...ENVIRONMENT_TOPICS,
+  ...GEOGRAPHY_TOPICS,
+  ...SCITECH_TOPICS,
+  ...ANCIENT_MEDIEVAL_TOPICS,
+  ...ART_CULTURE_TOPICS,
+  ...GOVERNANCE_IR_TOPICS,
+  ...SOCIETY_SECURITY_DM_TOPICS,
+];
 let runtimeSources: KnowledgeSource[] = [...CANONICAL_SOURCES_DATASET];
 let runtimeChunks: SourceChunk[] = [...POLITY_SOURCE_CHUNKS];
 let runtimeRelationships: TopicRelationship[] = [
   ...KNOWLEDGE_RELATIONSHIPS_DATASET,
   ...MODERN_HISTORY_RELATIONSHIPS,
   ...ECONOMICS_RELATIONSHIPS,
+  ...ENVIRONMENT_RELATIONSHIPS,
+  ...GEOGRAPHY_RELATIONSHIPS,
+  ...SCITECH_RELATIONSHIPS,
+  ...ANCIENT_MEDIEVAL_RELATIONSHIPS,
+  ...ART_CULTURE_RELATIONSHIPS,
+  ...GOVERNANCE_IR_RELATIONSHIPS,
+  ...SOCIETY_SECURITY_DM_RELATIONSHIPS,
 ];
 let runtimeCards: TopicRevisionCard[] = [
   ...TOPIC_REVISION_CARDS_DATASET,
   ...MODERN_HISTORY_REVISION_CARDS,
   ...ECONOMICS_REVISION_CARDS,
+  ...ENVIRONMENT_REVISION_CARDS,
+  ...GEOGRAPHY_REVISION_CARDS,
+  ...SCITECH_REVISION_CARDS,
+  ...ANCIENT_MEDIEVAL_REVISION_CARDS,
+  ...ART_CULTURE_REVISION_CARDS,
+  ...GOVERNANCE_IR_REVISION_CARDS,
+  ...SOCIETY_SECURITY_DM_REVISION_CARDS,
 ];
 let studentProgressStore: Map<string, StudentTopicProgress> = new Map();
 
