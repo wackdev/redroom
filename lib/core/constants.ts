@@ -102,6 +102,7 @@ export const APP_ROUTES: AppRoute[] = [
   // 1. Core Routine & Tactical HUD
   { path: "/dashboard", label: "Command Centre", icon: "⚡", description: "Central tactical HUD, priority missions & readiness radar.", sector: "core", badge: "OS HUB" },
   { path: "/knowledge", label: "Universal Knowledge Vault", icon: "🏛️", description: "Unified UPSC topic notes, source chunks, knowledge graph & flashcards.", sector: "routine", badge: "KNOWLEDGE" },
+  { path: "/reference", label: "Reference & Schemes Hub", icon: "📘", description: "45 flagship schemes, 35 committees, Constitution cheat sheet, NCERT tracker & static fact sheets.", sector: "routine", badge: "REFERENCE" },
   { path: "/syllabus", label: "Syllabus Matrix", icon: "📚", description: "GS-1 to GS-4 & CSAT micro-topic tracker with yield analysis & PYQ cross-links.", sector: "routine", badge: "MATRIX" },
   { path: "/current-affairs", label: "Current Affairs & Editorials", icon: "📰", description: "The Hindu, Indian Express, PIB & PRS daily digests with news quizzes.", sector: "routine", badge: "DAILY" },
   { path: "/study-plan", label: "Study Plan & Sanctuary", icon: "📅", description: "Dynamic daily schedule, Pomodoro sprints & active study tracker.", sector: "routine", badge: "ROUTINE" },

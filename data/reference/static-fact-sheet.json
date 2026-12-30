@@ -1,0 +1,61 @@
+{
+  "mountainPasses": [
+    { "pass": "Zoji La", "location": "Ladakh / J&K", "connects": "Srinagar ↔ Leh (NH-1)" },
+    { "pass": "Banihal (Jawahar / Qazigund Tunnel)", "location": "Jammu & Kashmir", "connects": "Jammu ↔ Srinagar (Pir Panjal)" },
+    { "pass": "Khardung La", "location": "Ladakh", "connects": "Leh ↔ Shyok & Nubra Valleys" },
+    { "pass": "Rohtang Pass (Atal Tunnel)", "location": "Himachal Pradesh", "connects": "Kullu ↔ Lahaul & Spiti" },
+    { "pass": "Baralacha La", "location": "Himachal Pradesh", "connects": "Manali ↔ Leh (Zanskar range)" },
+    { "pass": "Shipki La", "location": "Himachal Pradesh", "connects": "India ↔ Tibet (Sutlej enters India)" },
+    { "pass": "Mana / Niti / Lipulekh", "location": "Uttarakhand", "connects": "Garhwal/Kumaon ↔ Tibet (Kailash-Mansarovar)" },
+    { "pass": "Nathu La & Jelep La", "location": "Sikkim", "connects": "Sikkim ↔ Chumbi Valley (Tibet)" },
+    { "pass": "Bomdi La & Sela Pass", "location": "Arunachal Pradesh", "connects": "Tezpur ↔ Tawang" },
+    { "pass": "Diphu Pass", "location": "Arunachal Pradesh", "connects": "India–China–Myanmar tri-junction" },
+    { "pass": "Thal Ghat", "location": "Maharashtra (W. Ghats)", "connects": "Mumbai ↔ Nashik" },
+    { "pass": "Bhor Ghat", "location": "Maharashtra (W. Ghats)", "connects": "Mumbai ↔ Pune" },
+    { "pass": "Palakkad (Palghat) Gap", "location": "Kerala–Tamil Nadu", "connects": "Kochi ↔ Coimbatore (Nilgiri/Anaimalai)" },
+    { "pass": "Shencottah Gap", "location": "Kerala–Tamil Nadu", "connects": "Kollam ↔ Madurai (Cardamom Hills)" },
+    { "pass": "Dihang Pass", "location": "Arunachal Pradesh", "connects": "Arunachal ↔ Myanmar" }
+  ],
+  "worldStraits": [
+    { "strait": "Strait of Hormuz", "connects": "Persian Gulf ↔ Gulf of Oman", "note": "Key global oil chokepoint (~20% sea oil trade)" },
+    { "strait": "Bab-el-Mandeb", "connects": "Red Sea ↔ Gulf of Aden", "note": "Between Yemen & Djibouti/Eritrea" },
+    { "strait": "Strait of Malacca", "connects": "Andaman Sea ↔ South China Sea", "note": "Between Malay Peninsula & Sumatra" },
+    { "strait": "Sunda Strait", "connects": "Java Sea ↔ Indian Ocean", "note": "Between Java & Sumatra (Krakatau)" },
+    { "strait": "Lombok Strait", "connects": "Java Sea ↔ Indian Ocean", "note": "Alternative deep-draft route east of Bali" },
+    { "strait": "Bosphorus & Dardanelles", "connects": "Black Sea ↔ Sea of Marmara ↔ Aegean", "note": "Turkish Straits (Montreux Convention)" },
+    { "strait": "Strait of Gibraltar", "connects": "Atlantic Ocean ↔ Mediterranean Sea", "note": "Separates Spain & Morocco" },
+    { "strait": "Palk Strait", "connects": "Bay of Bengal ↔ Gulf of Mannar", "note": "Separates Tamil Nadu & Sri Lanka" },
+    { "strait": "Bering Strait", "connects": "Arctic Ocean ↔ Bering Sea (Pacific)", "note": "Between Russia & Alaska; Intl Date Line" },
+    { "strait": "Strait of Magellan", "connects": "Atlantic ↔ Pacific (southern S. America)", "note": "Alternative to Panama Canal" },
+    { "strait": "Davis Strait", "connects": "Baffin Bay ↔ Labrador Sea", "note": "Between Greenland & Baffin Island" },
+    { "strait": "Kerch Strait", "connects": "Black Sea ↔ Sea of Azov", "note": "Strategic Eastern European waterway" }
+  ],
+  "biosphereReserves": [
+    { "name": "Nilgiri", "state": "TN, Kerala, Karnataka", "unescoMab": "Yes (1st — 1986)" },
+    { "name": "Nanda Devi", "state": "Uttarakhand", "unescoMab": "Yes" },
+    { "name": "Nokrek", "state": "Meghalaya", "unescoMab": "Yes" },
+    { "name": "Gulf of Mannar", "state": "Tamil Nadu", "unescoMab": "Yes" },
+    { "name": "Sundarbans", "state": "West Bengal", "unescoMab": "Yes" },
+    { "name": "Simlipal", "state": "Odisha", "unescoMab": "Yes" },
+    { "name": "Pachmarhi", "state": "Madhya Pradesh", "unescoMab": "Yes" },
+    { "name": "Achanakmar-Amarkantak", "state": "MP / Chhattisgarh", "unescoMab": "Yes" },
+    { "name": "Great Nicobar", "state": "Andaman & Nicobar", "unescoMab": "Yes" },
+    { "name": "Agasthyamalai", "state": "Kerala / Tamil Nadu", "unescoMab": "Yes" },
+    { "name": "Khangchendzonga", "state": "Sikkim", "unescoMab": "Yes (Mixed Heritage)" },
+    { "name": "Panna", "state": "Madhya Pradesh", "unescoMab": "Yes (12th MAB)" }
+  ],
+  "confusionPairs": [
+    { "pair": "Repo Rate vs Bank Rate", "diff": "Repo is short-term RBI lending with collateral/repurchase; Bank Rate is long-term rediscounting without collateral (aligned with MSF)." },
+    { "pair": "FDI vs FPI", "diff": "FDI is long-term lasting stake (≥10% equity in listed firm, management interest); FPI is passive short-term 'hot money' (<10%)." },
+    { "pair": "GDP vs GVA", "diff": "GDP (MP) = GVA (Basic Prices) + Product Taxes − Product Subsidies." },
+    { "pair": "Money Bill vs Financial Bill", "diff": "Every Money Bill (Art. 110) is a Financial Bill, but NOT vice versa. Financial Bill (I/II) needs joint sitting possibility; Money Bill does NOT." },
+    { "pair": "Adjournment vs Prorogation", "diff": "Adjournment pauses a sitting (by Speaker/Chair); Prorogation ends a full session (by President/Governor); neither lapses pending bills." },
+    { "pair": "Zero Hour vs Question Hour", "diff": "Question Hour (first hour) is formal in Rules; Zero Hour (Indian innovation, ~12 PM) is informal with no mention in Rules." },
+    { "pair": "National Park vs Wildlife Sanctuary", "diff": "NP bans grazing & private rights strictly and cannot downgrade easily; WLS permits regulated community activities." },
+    { "pair": "Bioaccumulation vs Biomagnification", "diff": "Bioaccumulation = build-up inside one organism over time; Biomagnification = rising concentration up trophic food-chain levels." },
+    { "pair": "Primary vs Secondary Pollutants", "diff": "Primary emitted directly (SO2, CO, NO, PM); Secondary formed chemically in air (O3, PAN, smog, acid rain)." },
+    { "pair": "Ballistic vs Cruise Missile", "diff": "Ballistic arcs above atmosphere on gravity after boost; Cruise flies inside atmosphere continuously powered (e.g., BrahMos)." },
+    { "pair": "Habeas Corpus vs Mandamus", "diff": "Habeas Corpus commands release of unlawful detainee (even private person); Mandamus commands a public official to perform legal duty." },
+    { "pair": "Art. 72 vs Art. 161", "diff": "President (72) can pardon death sentences & court-martials; Governor (161) cannot pardon court-martials or fully pardon death sentence." }
+  ]
+}

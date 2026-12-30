@@ -17,6 +17,7 @@ const PUBLIC_ROUTES = [
   "/ethics",
   "/essay",
   "/knowledge",
+  "/reference",
   "/optional",
   "/leaderboard",
 ];
@@ -34,6 +35,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
         ? 1.0
         : route === "/pyqs" || route === "/tests" || route === "/syllabus" || route === "/current-affairs"
         ? 0.9
+        : route === "/reference"
+        ? 0.85
         : 0.75,
   }));
 

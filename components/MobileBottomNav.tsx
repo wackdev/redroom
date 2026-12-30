@@ -28,8 +28,11 @@ export default function MobileBottomNav() {
   const moreLinks = [
     { href: "/tests", label: t.mocks, icon: "📝" },
     { href: "/syllabus", label: t.syllabus, icon: "📚" },
+    { href: "/reference", label: "Refs", icon: "📘" },
     { href: "/mains-pyqs", label: t.mains, icon: "🏛️" },
     { href: "/csat", label: t.csat, icon: "📐" },
+    { href: "/ethics", label: "Ethics", icon: "⚖️" },
+    { href: "/essay", label: "Essay", icon: "🖋️" },
     { href: "/notes", label: t.notes, icon: "✍️" },
     { href: "/knowledge", label: t.knowledge, icon: "💡" },
     { href: "/study-plan", label: "Plan", icon: "📅" },
