@@ -338,12 +338,22 @@ export default function CurrentAffairsPage() {
               ))}
             </div>
 
-            <button
-              onClick={() => loadArticles(true)}
-              disabled={refreshing}
-              className="px-4 py-2 rounded-xl text-xs font-bold text-black bg-[#D8A63A] hover:bg-[#F4C95D] transition-all flex items-center gap-2 shrink-0 shadow-lg">
-              <span>{refreshing ? "🔄 Syncing..." : "⚡ Refresh Feed"}</span>
-            </button>
+            <div className="flex items-center gap-2 shrink-0">
+              <a
+                href={`/api/current-affairs/magazine?month=${new Date().toISOString().slice(0, 7)}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="px-4 py-2 rounded-xl text-xs font-bold text-[#F4C95D] border border-[#D8A63A]/40 bg-[#D8A63A]/10 hover:bg-[#D8A63A]/20 transition-all flex items-center gap-1.5 whitespace-nowrap"
+              >
+                <span>📄 Monthly Magazine</span>
+              </a>
+              <button
+                onClick={() => loadArticles(true)}
+                disabled={refreshing}
+                className="px-4 py-2 rounded-xl text-xs font-bold text-black bg-[#D8A63A] hover:bg-[#F4C95D] transition-all flex items-center gap-2 shrink-0 shadow-lg">
+                <span>{refreshing ? "🔄 Syncing..." : "⚡ Refresh Feed"}</span>
+              </button>
+            </div>
           </div>
 
           {/* Feedback banner */}

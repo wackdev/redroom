@@ -22,6 +22,7 @@ import { sound } from "@/lib/audio/sound-engine";
 import dynamic from "next/dynamic";
 import AuthGuard from "@/components/auth/AuthGuard";
 import AppUniversalHeader from "@/components/AppUniversalHeader";
+import PYQStudyReferenceCard from "@/components/pyq/PYQStudyReferenceCard";
 
 const LabLoader = () => (
   <div className="flex items-center justify-center min-h-[320px] rounded-2xl border border-[#D8A63A]/20 bg-black/40 text-sm text-[#D8A63A]/80 animate-pulse">
@@ -747,9 +748,17 @@ export default function PYQCommandCenter() {
                       {isCorrect ? "✓ Correct Deduction" : "✕ Trap Triggered"}
                     </span>
                   </div>
-                  <p className="mt-2 text-xs leading-relaxed text-emerald-200/90 font-sans">
-                    {currentQ.explanation}
-                  </p>
+                  {currentQ.explanation?.trim() ? (
+                    <p className="mt-2 text-xs leading-relaxed text-emerald-200/90 font-sans">
+                      {currentQ.explanation}
+                    </p>
+                  ) : (
+                    <PYQStudyReferenceCard
+                      subject={currentQ.subject}
+                      topic={currentQ.topic}
+                      correctAnswer={currentQ.correctAnswer}
+                    />
+                  )}
                 </div>
               )}
 
@@ -917,7 +926,15 @@ export default function PYQCommandCenter() {
                 {examSubmitted && (
                   <div className="mt-6 rounded-2xl border border-[#D8A63A]/30 bg-[#D8A63A]/10 p-5 text-xs sm:text-sm leading-relaxed">
                     <p className="font-bold text-[#F4C95D]">Official UPSC Key: {currentQ.correctAnswer}</p>
-                    <p className="mt-2 text-white/90">{currentQ.explanation}</p>
+                    {currentQ.explanation?.trim() ? (
+                      <p className="mt-2 text-white/90">{currentQ.explanation}</p>
+                    ) : (
+                      <PYQStudyReferenceCard
+                        subject={currentQ.subject}
+                        topic={currentQ.topic}
+                        correctAnswer={currentQ.correctAnswer}
+                      />
+                    )}
                   </div>
                 )}
 
@@ -1559,16 +1576,28 @@ export default function PYQCommandCenter() {
                                   ? isCorrect
                                     ? "✓ Correct (+2.00)"
                                     : "✕ Incorrect (-0.66)"
-                                  : "Official Solution"}
+                                  : q.explanation?.trim()
+                                  ? "Official Solution"
+                                  : "Official Key & Study Sources"}
                               </span>
                               <span className="font-bold text-white">
                                 Correct Option: <span className="text-emerald-300 font-black">{q.correctAnswer}</span>
                               </span>
                             </div>
 
-                            <p className="mt-2 text-white/90 leading-relaxed border-t border-white/10 pt-2 font-sans">
-                              {q.explanation}
-                            </p>
+                            {q.explanation?.trim() ? (
+                              <p className="mt-2 text-white/90 leading-relaxed border-t border-white/10 pt-2 font-sans">
+                                {q.explanation}
+                              </p>
+                            ) : (
+                              <div className="border-t border-white/10 pt-1">
+                                <PYQStudyReferenceCard
+                                  subject={q.subject}
+                                  topic={q.topic}
+                                  correctAnswer={q.correctAnswer}
+                                />
+                              </div>
+                            )}
 
                             {/* WHYNOTUPSC SUPER HINT BOX */}
                             {q.superHint && (

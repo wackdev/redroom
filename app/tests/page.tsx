@@ -29,6 +29,7 @@ import {
   getCombinedMistakeIds,
   syncMockOutcomesToMistakesAndRevision,
 } from "@/lib/mock-tests/mistake-queue";
+import PYQStudyReferenceCard from "@/components/pyq/PYQStudyReferenceCard";
 
 const RESULT_STORAGE_KEY = "redroom_test_results";
 
@@ -993,11 +994,19 @@ export default function TestsPage() {
                                 <p className="mt-1 text-white/90 leading-relaxed">{stVal}</p>
                               </div>
                             ))
+                          ) : quest.explanation?.trim() ? (
+                            <p className="text-white/75">{quest.explanation}</p>
                           ) : (
-                            <p className="text-white/75">
-                              {quest.explanation ||
-                                `Official Answer Key: (${quest.answer}). Missed or skipped questions are automatically queued in Revision for spaced-repetition practice.`}
-                            </p>
+                            <div className="space-y-2">
+                              <p className="text-white/75">
+                                Official Answer Key: ({quest.answer}). Missed or skipped questions are automatically queued in Revision for spaced-repetition practice.
+                              </p>
+                              <PYQStudyReferenceCard
+                                subject={quest.subject}
+                                topic={quest.topic}
+                                correctAnswer={quest.answer}
+                              />
+                            </div>
                           )}
 
                           {detailed?.reference_sources && detailed.reference_sources.length > 0 && (
