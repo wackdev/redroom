@@ -1,3 +1,8 @@
+import {
+  clearUserScopedBrowserData,
+  LAST_OWNER_STORAGE_KEY,
+} from "./account-isolation";
+
 export interface CadetProfile {
   id: string;
   email: string;
@@ -161,6 +166,12 @@ export class UserSessionManager {
   public static setActiveUser(cadet: CadetProfile) {
     if (typeof window === "undefined") return;
     try {
+      const previousOwnerId = localStorage.getItem(LAST_OWNER_STORAGE_KEY);
+      if (previousOwnerId && previousOwnerId !== cadet.id) {
+        clearUserScopedBrowserData();
+      }
+      localStorage.setItem(LAST_OWNER_STORAGE_KEY, cadet.id);
+
       const updated: CadetProfile = {
         ...cadet,
         lastActiveAt: new Date().toISOString(),
@@ -174,7 +185,7 @@ export class UserSessionManager {
   }
 
   /**
-   * Clear active user session (Logout)
+   * Clear active user session (Logout) and wipe user-scoped browser caches
    */
   public static logout() {
     if (typeof window === "undefined") return;
@@ -182,6 +193,8 @@ export class UserSessionManager {
       this.cachedUser = null;
       localStorage.removeItem(ACTIVE_USER_STORAGE_KEY);
       sessionStorage.removeItem(ACTIVE_USER_STORAGE_KEY);
+      localStorage.removeItem(LAST_OWNER_STORAGE_KEY);
+      clearUserScopedBrowserData();
       void fetch("/api/auth/logout", { method: "POST", credentials: "same-origin" });
       window.dispatchEvent(new CustomEvent("whynotupsc_user_changed", { detail: null }));
     } catch {}

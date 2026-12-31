@@ -31,8 +31,8 @@ export function subscribeToStudyHallPresence(
       } catch {}
     }
     const userId = user?.id || anonId;
-    const displayName =
-      user?.fullName || (user?.email ? user.email.split("@")[0] : "Cadet Aspirant");
+    const firstName = user?.fullName?.trim().split(/\s+/)[0];
+    const displayName = firstName ? firstName.slice(0, 24) : "Aspirant";
 
     const channel = supabase.channel(`presence:${roomName}`, {
       config: { presence: { key: userId } },
