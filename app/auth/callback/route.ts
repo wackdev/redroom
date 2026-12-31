@@ -79,16 +79,8 @@ export async function GET(request: NextRequest) {
 
     if (roleRow?.role && roleRow.role !== "ASPIRANT") {
       resolvedRole = roleRow.role as CadetProfile["role"];
-    } else if (!roleRow) {
-      await supabaseAdmin.from("user_roles").upsert(
-        {
-          user_id: user.id,
-          role: "ASPIRANT",
-          assigned_at: new Date().toISOString(),
-        },
-        { onConflict: "user_id" }
-      );
     }
+    // Regular aspirant accounts have no row in public.user_roles (admin_role_type enum is strictly for staff roles).
   } catch (err) {
     console.warn("[AuthCallback] Profile/role sync warning:", err);
   }
