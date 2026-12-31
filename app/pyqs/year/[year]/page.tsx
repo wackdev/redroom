@@ -76,7 +76,7 @@ export default async function YearPYQSeoPage({
       <AppUniversalHeader moduleName={`Prelims ${summary.year}`} moduleBadge="PAPER ARCHIVE" />
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }}
       />
 
       <div className="mx-auto max-w-5xl px-4 py-8 sm:px-6 space-y-6">

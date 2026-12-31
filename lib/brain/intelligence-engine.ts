@@ -272,16 +272,19 @@ export async function calculateStudyConsistency(
     if (typeof window !== "undefined" && typeof indexedDB !== "undefined" && dexieDb) {
       const plans = await dexieDb.study_plans.toArray();
       if (Array.isArray(plans) && plans.length > 0) {
+        let activeDays = 0;
         totalMinutes = plans.reduce((sum, p) => {
           const taskMinutes = Array.isArray(p.tasks)
             ? p.tasks.reduce(
-                (tSum, t) => tSum + (t.completed ? Math.round((t.hours || 1) * 60) : 0),
+                (tSum, t) => tSum + (t.completed ? Math.round((t.hours || 0) * 60) : 0),
                 0
               )
             : 0;
-          return sum + (taskMinutes || ((p as any).completedMinutes || 60));
+          const dayMinutes = taskMinutes || Number((p as any).completedMinutes || 0);
+          if (dayMinutes > 0) activeDays += 1;
+          return sum + dayMinutes;
         }, 0);
-        streakDays = Math.min(30, Math.max(1, plans.length));
+        streakDays = Math.min(30, activeDays);
       }
     }
 

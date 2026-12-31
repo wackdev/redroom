@@ -132,7 +132,20 @@ export async function POST(
           );
 
           if (taskRows.length > 0) {
-            await supabase.from("study_tasks").upsert(taskRows, { onConflict: "id" });
+            const candidateIds = taskRows.map((row) => row.id).filter(Boolean);
+            const { data: existingOwners } = await supabase
+              .from("study_tasks")
+              .select("id, user_id")
+              .in("id", candidateIds);
+            const foreignIds = new Set(
+              (existingOwners || [])
+                .filter((row) => row.user_id !== sessionUser.id)
+                .map((row) => row.id)
+            );
+            const safeTaskRows = taskRows.filter((row) => !foreignIds.has(row.id));
+            if (safeTaskRows.length > 0) {
+              await supabase.from("study_tasks").upsert(safeTaskRows, { onConflict: "id" });
+            }
           }
           synced = true;
         }

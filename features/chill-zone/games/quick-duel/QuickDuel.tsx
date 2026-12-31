@@ -80,6 +80,7 @@ export default function QuickDuel({ onBack, onFinish }: QuickDuelProps) {
     channelManagerRef.current = dummyManager;
 
     void dummyManager.findOrHostQuickMatch("Cadet", (code, isHost) => {
+      dummyManager.cleanup();
       setDuelState({
         roomId: `room_${code}`,
         roomCode: code,

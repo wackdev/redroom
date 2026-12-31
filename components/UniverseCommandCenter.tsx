@@ -195,7 +195,10 @@ export default function UniverseCommandCenter() {
       const pendingRev = revItems.filter((i: any) => new Date(i.nextReviewDate || 0) <= new Date()).length;
 
       const totalActivities = pyqCount + testsCount * 5 + mainsCount * 8 + syllCount;
-      const calculatedHealth = Math.min(100, Math.max(30, 60 + totalActivities * 2 - pendingRev * 3));
+      const calculatedHealth =
+        totalActivities === 0
+          ? 0
+          : Math.min(100, Math.max(0, 40 + totalActivities * 2 - pendingRev * 3));
 
       setStats({
         pyqSolved: pyqCount,
@@ -203,7 +206,7 @@ export default function UniverseCommandCenter() {
         mainsDrafted: mainsCount,
         syllabusDone: syllCount,
         revisionPending: pendingRev,
-        streakDays: Math.max(1, Math.min(30, Math.floor(totalActivities / 4) + 1)),
+        streakDays: totalActivities === 0 ? 0 : Math.min(30, Math.floor(totalActivities / 4)),
         coreHealth: calculatedHealth,
       });
     } catch {}

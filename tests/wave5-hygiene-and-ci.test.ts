@@ -37,8 +37,17 @@ export function runWave5HygieneAndCiTests() {
   const battleArena = read("components/chill-zone/MultiplayerBattleArena.tsx");
   assert.ok(!battleArena.includes("Rohan Verma"), "Battle arena must not impersonate real peer Rohan Verma");
   assert.ok(!battleArena.includes("Aarav K."), "Battle arena must not impersonate real peer Aarav K.");
+  assert.ok(!battleArena.includes("1,420 Aspirants"), "Battle arena must not hardcode fake online user count");
   assert.ok(battleArena.includes("AI Bot"), "Battle arena must label simulated rivals transparently as AI Bots");
-  console.log("    ✔ Demo cleanup verified: live leaderboard & transparent AI practice bots");
+
+  const studyPlanEngine = read("lib/study/study-plan-engine.ts");
+  assert.ok(!/NextIAS/i.test(studyPlanEngine), "Study plan engine must not leak coaching brand names");
+
+  const adminUserDetail = read("app/admin/users/[id]/page.tsx");
+  assert.ok(!adminUserDetail.includes("184 Days"), "Admin user detail must not hardcode account age");
+  assert.ok(!adminUserDetail.includes("1,420 pts"), "Admin user detail must not hardcode game score");
+  assert.ok(!adminUserDetail.includes("94.2%"), "Admin user detail must not hardcode retention index");
+  console.log("    ✔ Demo cleanup verified: live leaderboard, honest admin detail & transparent AI bots");
 
   // 3. Extracted Mains components exist and are wired into app/mains-pyqs/page.tsx
   assert.ok(fs.existsSync(path.join(root, "components/mains/MainsModelAnswerBox.tsx")));

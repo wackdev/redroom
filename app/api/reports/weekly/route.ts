@@ -2,6 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { computeWeeklyReport, generateAIWeeklyMentorReview } from "@/lib/performance/weekly-report-engine";
 import { ApiResponse, WeeklyReportSummary } from "@/lib/core/types";
 import { getDateKey } from "@/lib/core/utils";
+import { checkRateLimit } from "@/lib/ai/rate-limiter";
 
 export async function POST(
   request: NextRequest
@@ -13,6 +14,19 @@ export async function POST(
     const summary = computeWeeklyReport(plans, testResults, referenceDate);
 
     if (generateAI) {
+      const rl = await checkRateLimit(request);
+      if (!rl.allowed) {
+        return NextResponse.json(
+          {
+            success: false,
+            error: {
+              code: "RATE_LIMITED",
+              message: `Rate limit reached. Try again in ${rl.resetSeconds}s.`,
+            },
+          },
+          { status: 429, headers: { "Retry-After": String(rl.resetSeconds) } }
+        );
+      }
       summary.aiMentorReview = await generateAIWeeklyMentorReview(summary);
     }
 

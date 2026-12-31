@@ -163,16 +163,16 @@ export async function calculateExamReadiness(userId?: string): Promise<Readiness
     };
   }
 
-  // Normalize metrics for users with active data
-  const syllabusCoverage = Math.min(100, Math.round((completedTopicsCount / 140) * 100)) || 25;
-  const pyqAccuracy = pyqAttemptsCount > 0 ? Math.round((pyqCorrectCount / pyqAttemptsCount) * 100) : 60;
-  const mockPerformance = mockTestsCount > 0 ? mockAverageScore : 65;
+  // Normalize metrics strictly from real recorded activity (zero fabricated baselines)
+  const syllabusCoverage = completedTopicsCount > 0 ? Math.min(100, Math.round((completedTopicsCount / 140) * 100)) : 0;
+  const pyqAccuracy = pyqAttemptsCount > 0 ? Math.round((pyqCorrectCount / pyqAttemptsCount) * 100) : 0;
+  const mockPerformance = mockTestsCount > 0 ? mockAverageScore : 0;
   const revisionConsistency =
     totalRevisionsCount > 0
-      ? Math.max(20, Math.round(((totalRevisionsCount - dueRevisionsCount) / totalRevisionsCount) * 100))
-      : 70;
-  const currentAffairs = 68;
-  const studyConsistency = Math.min(100, 40 + Math.max(1, studyDaysStreak) * 10);
+      ? Math.max(0, Math.round(((totalRevisionsCount - dueRevisionsCount) / totalRevisionsCount) * 100))
+      : 0;
+  const currentAffairs = 0;
+  const studyConsistency = studyDaysStreak > 0 ? Math.min(100, studyDaysStreak * 15) : 0;
 
   const prelimsBreakdown: PrelimsReadinessComponents = {
     syllabusCoverage,
@@ -184,35 +184,28 @@ export async function calculateExamReadiness(userId?: string): Promise<Readiness
   };
 
   const prelimsScore = Math.round(
-    syllabusCoverage * 0.2 +
-      pyqAccuracy * 0.25 +
+    syllabusCoverage * 0.25 +
+      pyqAccuracy * 0.3 +
       mockPerformance * 0.2 +
       revisionConsistency * 0.15 +
-      currentAffairs * 0.1 +
       studyConsistency * 0.1
   );
 
   const mainsBreakdown: MainsReadinessComponents = {
     syllabus: syllabusCoverage,
-    answerWriting: 52,
-    optional: 55,
-    essay: 60,
-    ethics: 58,
+    answerWriting: 0,
+    optional: 0,
+    essay: 0,
+    ethics: 0,
     currentAffairs,
     revision: revisionConsistency,
   };
 
   const mainsScore = Math.round(
-    mainsBreakdown.syllabus * 0.2 +
-      mainsBreakdown.answerWriting * 0.25 +
-      mainsBreakdown.optional * 0.2 +
-      mainsBreakdown.essay * 0.1 +
-      mainsBreakdown.ethics * 0.1 +
-      mainsBreakdown.currentAffairs * 0.08 +
-      mainsBreakdown.revision * 0.07
+    mainsBreakdown.syllabus * 0.6 + mainsBreakdown.revision * 0.4
   );
 
-  const overallScore = Math.round(prelimsScore * 0.55 + mainsScore * 0.45);
+  const overallScore = Math.round(prelimsScore * 0.7 + mainsScore * 0.3);
 
   // Generate "WHY THIS SCORE?" Diagnostic Explanations
   const strengths: string[] = [];
@@ -221,7 +214,15 @@ export async function calculateExamReadiness(userId?: string): Promise<Readiness
   const declinesOrRisks: string[] = [];
   const nextActions: ReadinessActionStep[] = [];
 
-  if (pyqAccuracy >= 60) {
+  if (pyqAttemptsCount === 0) {
+    weaknesses.push("No Prelims PYQ attempts recorded yet.");
+    nextActions.push({
+      step: "Solve 20 Prelims PYQs in PYQ Arena",
+      reason: "Establish your real baseline accuracy across core subjects",
+      urgency: "IMMEDIATE",
+      route: "/pyqs",
+    });
+  } else if (pyqAccuracy >= 60) {
     strengths.push(`Strong core accuracy in Prelims MCQs (${pyqAccuracy}% accuracy rate).`);
   } else {
     weaknesses.push(`Prelims MCQ accuracy is currently below benchmark at ${pyqAccuracy}%.`);
@@ -239,13 +240,12 @@ export async function calculateExamReadiness(userId?: string): Promise<Readiness
     declinesOrRisks.push("Ebbinghaus forgetting curve risk: memory retention dropping on older subjects.");
     nextActions.push({
       step: "Complete pending SM-2 Spaced Flashcards",
-      reason: "Prevent memory decay on Article 14-32 & Monetary Policy",
+      reason: "Prevent memory decay on overdue revision items",
       urgency: "IMMEDIATE",
       route: "/revision",
     });
-  } else {
+  } else if (totalRevisionsCount > 0) {
     strengths.push("Spaced repetition schedule is healthy with zero critical backlogs.");
-    recentImprovements.push("Active recall latency improved by 18% over the past 7 days.");
   }
 
   if (syllabusCoverage < 40) {

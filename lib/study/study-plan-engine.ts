@@ -35,7 +35,7 @@ export const DEFAULT_DAILY_STUDY_BLOCKS: StudyTask[] = [
   {
     id: "task-current-affairs",
     subject: "Current Affairs",
-    title: "Daily NextIAS Editorials & MCQs",
+    title: "Daily Editorial Analysis & MCQs",
     description: "Read daily news analysis, review Prelims points, and solve daily current affairs quiz.",
     hours: 1.0,
     completed: false,
