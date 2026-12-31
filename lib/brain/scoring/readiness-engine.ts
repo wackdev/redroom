@@ -61,7 +61,7 @@ export async function calculateExamReadiness(userId?: string): Promise<Readiness
   let studyDaysStreak = 0;
 
   try {
-    if (typeof window !== "undefined" || dexieDb) {
+    if (typeof window !== "undefined" && typeof indexedDB !== "undefined" && dexieDb) {
       const attempts = await dexieDb.pyq_attempts.toArray();
       if (Array.isArray(attempts) && attempts.length > 0) {
         pyqAttemptsCount = attempts.length;

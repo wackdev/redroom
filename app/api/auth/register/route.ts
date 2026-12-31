@@ -149,20 +149,9 @@ export async function POST(
       if (profileErr) {
         console.warn("[AuthRegister] Profile upsert warning:", profileErr.message);
       }
-
-      const { error: roleErr } = await supabaseAdmin.from("user_roles").upsert(
-        {
-          user_id: userId,
-          role: "ASPIRANT",
-          assigned_at: new Date().toISOString(),
-        },
-        { onConflict: "user_id" }
-      );
-      if (roleErr) {
-        console.warn("[AuthRegister] Role upsert warning:", roleErr.message);
-      }
+      // Regular aspirant accounts have no row in public.user_roles (admin_role_type enum is strictly for staff roles).
     } catch (syncErr) {
-      console.warn("[AuthRegister] Profile/role sync warning:", syncErr);
+      console.warn("[AuthRegister] Profile sync warning:", syncErr);
     }
 
     const cadet: CadetProfile = {

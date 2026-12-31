@@ -11,6 +11,15 @@ import {
 import { createAdminClient, isSupabaseConfigured } from "@/lib/db/supabase";
 import { UserSessionManager, CadetProfile, MASTER_ADMIN_IDENTITY } from "@/lib/core/user-context";
 
+const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+const STAFF_ROLE_SET = new Set<string>([
+  "SUPER_ADMIN",
+  "ADMIN",
+  "CONTENT_ADMIN",
+  "MODERATOR",
+  "ANALYST",
+]);
+
 // In-Memory Fallback Stores
 let auditLogsStore: AdminAuditRecord[] = [];
 let activityStreamStore: ActivityEvent[] = [];
@@ -194,8 +203,10 @@ export class AdminService {
     if (isSupabaseConfigured()) {
       try {
         const supabase = createAdminClient();
+        const validAdminUuid =
+          record.adminId && UUID_RE.test(record.adminId) ? record.adminId : null;
         await supabase.from("admin_audit_logs").insert({
-          admin_id: record.adminId || null,
+          admin_id: validAdminUuid,
           admin_email: record.adminEmail || MASTER_ADMIN_IDENTITY.email,
           admin_role: record.adminRole,
           action: record.action,
@@ -445,10 +456,12 @@ export class AdminService {
       });
 
       if (authError || !authData.user) {
-        return { user: { id: fallbackId, email, user_metadata: { full_name: fullName, role } } };
+        serverRegisteredCadets.delete(fallbackId);
+        return { error: authError?.message || "Failed to create user in Supabase Auth." };
       }
 
       const userId = authData.user.id;
+      serverRegisteredCadets.delete(fallbackId);
       serverRegisteredCadets.set(userId, { ...fallbackCadet, id: userId });
 
       // 2. Upsert profile
@@ -461,12 +474,17 @@ export class AdminService {
         updated_at: new Date().toISOString(),
       });
 
-      // 3. Upsert user role
-      await supabase.from("user_roles").upsert({
-        user_id: userId,
-        role,
-        assigned_at: new Date().toISOString(),
-      });
+      // 3. Upsert user role (only valid admin_role_type enum values belong in public.user_roles)
+      if (STAFF_ROLE_SET.has(role)) {
+        await supabase.from("user_roles").upsert(
+          {
+            user_id: userId,
+            role,
+            assigned_at: new Date().toISOString(),
+          },
+          { onConflict: "user_id" }
+        );
+      }
 
       // 4. Audit Log
       await this.logAuditAction({
@@ -538,13 +556,22 @@ export class AdminService {
 
       await supabase.from("profiles").update(profileUpdates).eq("id", userId);
 
-      // 3. Update Role
+      // 3. Update Role (admin_role_type enum stores staff roles only; demoting removes the row)
       if (role) {
-        await supabase.from("user_roles").upsert({
-          user_id: userId,
-          role,
-          assigned_at: new Date().toISOString(),
-        });
+        if (STAFF_ROLE_SET.has(role)) {
+          const { error: roleErr } = await supabase.from("user_roles").upsert(
+            {
+              user_id: userId,
+              role,
+              assigned_at: new Date().toISOString(),
+            },
+            { onConflict: "user_id" }
+          );
+          if (roleErr) return { success: false, error: roleErr.message };
+        } else {
+          const { error: delErr } = await supabase.from("user_roles").delete().eq("user_id", userId);
+          if (delErr) return { success: false, error: delErr.message };
+        }
       }
 
       // 4. Audit Log
@@ -629,15 +656,61 @@ export class AdminService {
   }
 
   public static async getFeatureFlags(): Promise<FeatureFlagItem[]> {
+    if (isSupabaseConfigured()) {
+      try {
+        const supabase = createAdminClient();
+        const { data, error } = await supabase
+          .from("feature_flags")
+          .select("id, key, name, description, is_enabled, is_beta, target_audience, updated_at")
+          .order("name", { ascending: true });
+
+        if (!error && data && data.length > 0) {
+          return data.map((row) => ({
+            id: row.id,
+            key: row.key,
+            name: row.name,
+            description: row.description || "",
+            isEnabled: Boolean(row.is_enabled),
+            isBeta: Boolean(row.is_beta),
+            targetAudience: (row.target_audience as FeatureFlagItem["targetAudience"]) || "ALL",
+            updatedAt: row.updated_at || new Date().toISOString(),
+          }));
+        }
+      } catch {}
+    }
     return featureFlagsStore;
   }
 
   public static async toggleFeatureFlag(flagId: string, isEnabled: boolean, adminEmail: string): Promise<boolean> {
-    const flag = featureFlagsStore.find((f) => f.id === flagId);
-    if (!flag) return false;
+    let flagKey = flagId;
+    let updated = false;
 
-    flag.isEnabled = isEnabled;
-    flag.updatedAt = new Date().toISOString();
+    if (isSupabaseConfigured()) {
+      try {
+        const supabase = createAdminClient();
+        const { data, error } = await supabase
+          .from("feature_flags")
+          .update({ is_enabled: isEnabled, updated_at: new Date().toISOString() })
+          .eq("id", flagId)
+          .select("key")
+          .single();
+
+        if (!error && data) {
+          flagKey = data.key || flagId;
+          updated = true;
+        }
+      } catch {}
+    }
+
+    const memFlag = featureFlagsStore.find((f) => f.id === flagId);
+    if (memFlag) {
+      memFlag.isEnabled = isEnabled;
+      memFlag.updatedAt = new Date().toISOString();
+      flagKey = memFlag.key;
+      updated = true;
+    }
+
+    if (!updated) return false;
 
     await this.logAuditAction({
       adminId: "admin_acting",
@@ -645,8 +718,8 @@ export class AdminService {
       adminRole: "SUPER_ADMIN",
       action: isEnabled ? "ENABLE_FEATURE_FLAG" : "DISABLE_FEATURE_FLAG",
       targetType: "FLAG",
-      targetId: flag.key,
-      metadata: { flagKey: flag.key, isEnabled },
+      targetId: flagKey,
+      metadata: { flagKey, isEnabled },
     });
 
     return true;

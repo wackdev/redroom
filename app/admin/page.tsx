@@ -60,7 +60,10 @@ export default function AdminPage() {
             role === "CONTENT_ADMIN" ||
             role === "MODERATOR" ||
             role === "ANALYST");
-        if (active) setIsAuthenticatedAdmin(isAdmin);
+        if (active) {
+          setIsAuthenticatedAdmin(isAdmin);
+          if (isAdmin && role) setCurrentRole(role as AdminRole);
+        }
       } catch {
         if (active) setIsAuthenticatedAdmin(false);
       }
@@ -100,6 +103,7 @@ export default function AdminPage() {
       if (isAdmin && user) {
         UserSessionManager.setActiveUser(user);
         sound.playVictory();
+        setCurrentRole(role as AdminRole);
         setIsAuthenticatedAdmin(true);
         setGateLoading(false);
         return;

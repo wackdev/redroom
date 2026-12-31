@@ -269,7 +269,7 @@ export async function calculateStudyConsistency(
     let streakDays = 0;
     let totalMinutes = 0;
 
-    if (typeof window !== "undefined" || dexieDb) {
+    if (typeof window !== "undefined" && typeof indexedDB !== "undefined" && dexieDb) {
       const plans = await dexieDb.study_plans.toArray();
       if (Array.isArray(plans) && plans.length > 0) {
         totalMinutes = plans.reduce((sum, p) => {
