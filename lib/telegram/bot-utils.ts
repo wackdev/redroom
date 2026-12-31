@@ -80,6 +80,79 @@ export function escapeHtml(input: unknown): string {
 }
 
 /**
+ * Returns YYYY-MM-DD in India Standard Time (Asia/Kolkata, UTC+5:30).
+ * Prevents midnight-to-05:30-IST off-by-one date bugs in study plans, revisions & digests.
+ */
+export function getISTDateKey(offsetDays = 0): string {
+  const istOffsetMs = 5.5 * 60 * 60 * 1000;
+  const targetMs = Date.now() + istOffsetMs + offsetDays * 24 * 60 * 60 * 1000;
+  return new Date(targetMs).toISOString().slice(0, 10);
+}
+
+const tgAiHits = new Map<string, number[]>();
+const TG_AI_WINDOW_MS = 60 * 60 * 1000; // 1 hour
+const TG_AI_MAX_PER_HOUR = 12;
+
+export function checkTelegramAiRateLimit(chatId: string | number): { allowed: boolean; resetMinutes: number } {
+  const key = String(chatId);
+  const now = Date.now();
+  const recent = (tgAiHits.get(key) || []).filter((ts) => now - ts < TG_AI_WINDOW_MS);
+  if (recent.length >= TG_AI_MAX_PER_HOUR) {
+    tgAiHits.set(key, recent);
+    const oldest = recent[0] || now;
+    const resetMinutes = Math.max(1, Math.ceil((TG_AI_WINDOW_MS - (now - oldest)) / 60000));
+    return { allowed: false, resetMinutes };
+  }
+  recent.push(now);
+  tgAiHits.set(key, recent);
+  return { allowed: true, resetMinutes: 0 };
+}
+
+export async function sendTelegramChatAction(
+  token: string,
+  chatId: string | number,
+  action: "typing" | "upload_document" = "typing"
+): Promise<void> {
+  try {
+    await fetch(`https://api.telegram.org/bot${token}/sendChatAction`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ chat_id: chatId, action }),
+    });
+  } catch {}
+}
+
+export const FALLBACK_UPSC_VOCAB: Array<{
+  word: string;
+  category: string;
+  meaning: string;
+  upsc_context: string;
+  example_sentence: string;
+}> = [
+  {
+    word: "Cooperative Federalism",
+    category: "Polity (GS-2)",
+    meaning: "A model where Union and State governments interact collaboratively on shared policy goals.",
+    upsc_context: "Frequently cited with GST Council, NITI Aayog, and Finance Commission devolution.",
+    example_sentence: "India's GST Council exemplifies institutionalised cooperative federalism.",
+  },
+  {
+    word: "Fiscal Consolidation",
+    category: "Economy (GS-3)",
+    meaning: "Policy measures aimed at reducing government fiscal deficits and debt accumulation.",
+    upsc_context: "Anchored in the FRBM Act, 2003 and Union Budget glide paths.",
+    example_sentence: "Credible fiscal consolidation lowers sovereign borrowing costs and crowds in private investment.",
+  },
+  {
+    word: "Probity in Governance",
+    category: "Ethics (GS-4)",
+    meaning: "Strict adherence to integrity, transparency, accountability, and moral uprightness in public office.",
+    upsc_context: "Core theme of GS-4 and the Second ARC 4th Report on Ethics in Governance.",
+    example_sentence: "Probity requires civil servants to place public interest above personal gain.",
+  },
+];
+
+/**
  * Splits long text cleanly along newline boundaries to respect Telegram's 4096-char limit.
  */
 export function splitTelegramMessage(text: string, maxLen = 3900): string[] {
@@ -361,7 +434,31 @@ export async function editTelegramMessageText(
       body: JSON.stringify(payload),
     });
     const json = await res.json().catch(() => ({}));
-    return Boolean(res.ok && json.ok);
+    if (res.ok && json.ok) return true;
+    if (String(json.description || "").toLowerCase().includes("parse entities")) {
+      const plainText = htmlText
+        .slice(0, 4050)
+        .replace(/<[^>]+>/g, "")
+        .replace(/&lt;/g, "<")
+        .replace(/&gt;/g, ">")
+        .replace(/&quot;/g, '"')
+        .replace(/&amp;/g, "&");
+      const fallbackPayload: Record<string, unknown> = {
+        chat_id: chatId,
+        message_id: messageId,
+        text: plainText,
+        disable_web_page_preview: true,
+      };
+      if (replyMarkup) fallbackPayload.reply_markup = replyMarkup;
+      const retryRes = await fetch(`https://api.telegram.org/bot${token}/editMessageText`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(fallbackPayload),
+      });
+      const retryJson = await retryRes.json().catch(() => ({}));
+      return Boolean(retryRes.ok && retryJson.ok);
+    }
+    return false;
   } catch {
     return false;
   }
@@ -532,7 +629,8 @@ export async function fetchUserWeeklyTelemetry(
   userId: string
 ): Promise<UserWeeklyTelemetry> {
   const weekAgoIso = new Date(Date.now() - 7 * 24 * 60 * 60 * 1000).toISOString();
-  const todayStr = new Date().toISOString().slice(0, 10);
+  const todayStr = getISTDateKey(0);
+  const weekAgoDate = getISTDateKey(-7);
 
   const [
     profileRes,
@@ -544,7 +642,7 @@ export async function fetchUserWeeklyTelemetry(
   ] = await Promise.all([
     supabase
       .from("profiles")
-      .select("full_name, email, streak_days, daily_goal_hours")
+      .select("full_name, streak_days, daily_goal_hours")
       .eq("id", userId)
       .maybeSingle(),
     supabase
@@ -567,7 +665,7 @@ export async function fetchUserWeeklyTelemetry(
       .from("study_tasks")
       .select("title, completed, plan_date")
       .eq("user_id", userId)
-      .gte("plan_date", weekAgoIso.slice(0, 10)),
+      .gte("plan_date", weekAgoDate),
     supabase
       .from("mains_answers")
       .select("id", { count: "exact", head: true })
@@ -605,11 +703,12 @@ export async function fetchUserWeeklyTelemetry(
   const hoursRatio = weeklyTargetHours > 0 ? Math.min(1, totalStudyHours / weeklyTargetHours) : 0;
   const tasksRatio = taskRows.length > 0 ? completedTasksCount / taskRows.length : 0;
   const consistencyScore = Math.round((hoursRatio * 0.6 + tasksRatio * 0.4) * 100);
+  const firstName = profile?.full_name ? String(profile.full_name).trim().split(/\s+/)[0] : "";
 
   return {
     userId,
-    displayName: profile?.full_name || (profile?.email ? String(profile.email).split("@")[0] : "Aspirant"),
-    email: profile?.email || "",
+    displayName: firstName || "Aspirant",
+    email: "",
     streakDays: Number(profile?.streak_days) || 0,
     dailyGoalHours,
     weeklyTargetHours,

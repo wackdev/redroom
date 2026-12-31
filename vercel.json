@@ -10,6 +10,16 @@
       "path": "/api/telegram/dispatch?type=daily_brief",
       "requestMethod": "GET"
     },
+    "telegram-daily-quiz": {
+      "schedule": "30 3 * * *",
+      "path": "/api/telegram/dispatch?type=daily_quiz",
+      "requestMethod": "GET"
+    },
+    "telegram-evening-revision": {
+      "schedule": "30 14 * * *",
+      "path": "/api/telegram/dispatch?type=evening_revision",
+      "requestMethod": "GET"
+    },
     "telegram-weekly-audit": {
       "schedule": "30 1 * * 0",
       "path": "/api/telegram/dispatch?type=weekly_audit",

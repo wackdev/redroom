@@ -7,9 +7,11 @@ import { requireAdminSession, safeEqual } from "@/lib/auth/server-session";
 import { STATIC_PYQ_DATASET } from "@/lib/study/pyq-engine";
 import {
   deliverToRecipients,
+  encodeQuizCallback,
   escapeHtml,
   fetchUserWeeklyTelemetry,
   generateWeeklyDigestHtml,
+  getISTDateKey,
   normalizeBotToken,
   sendTelegramDocument,
   sendTelegramMessage,
@@ -152,8 +154,8 @@ async function executeDispatch(params: {
   // 2. WEEKLY REAL TELEMETRY AUDIT + PRINTABLE HTML DIGEST (NO FAKE STATS, NO FAKE PDF MIME)
   else if (dispatchType === "weekly_audit") {
     broadcastTitle = "📊 Sunday Performance Audit";
-    const endDate = new Date().toISOString().slice(0, 10);
-    const startDate = new Date(Date.now() - 7 * 24 * 60 * 60 * 1000).toISOString().slice(0, 10);
+    const endDate = getISTDateKey(0);
+    const startDate = getISTDateKey(-7);
 
     if (isSupabaseConfigured()) {
       const supabase = createAdminClient();
@@ -258,7 +260,7 @@ async function executeDispatch(params: {
       previewHtml = "Evening revision nudge skipped (no linked users or bot token).";
     }
   }
-  // 4. DAILY QUIZ POLL FAN-OUT
+  // 4. DAILY QUIZ POLL FAN-OUT (falls back to interactive A/B/C/D buttons when PYQ exceeds poll limits)
   else if (dispatchType === "daily_quiz") {
     broadcastTitle = "🎯 Daily Prelims Quiz Poll";
     if (STATIC_PYQ_DATASET.length > 0) {
@@ -269,22 +271,45 @@ async function executeDispatch(params: {
         const m = (q.options || []).find((o) => String(o.key || o.id || "").toUpperCase() === l);
         return `${l}. ${m?.text || q.options?.[idx]?.text || `Option ${l}`}`;
       });
-      const correctIdx = Math.max(0, letters.indexOf((String(q.correctAnswer || "A").toUpperCase() as "A" | "B" | "C" | "D")));
-      previewHtml = `<b>🎯 Daily Quiz:</b> [${escapeHtml(q.year)} ${escapeHtml(q.subject)}] ${escapeHtml(q.question)}`;
+      const rawAns = String(q.correctAnswer || "A").toUpperCase();
+      const correctLetter: "A" | "B" | "C" | "D" =
+        rawAns === "B" || rawAns === "C" || rawAns === "D" ? rawAns : "A";
+      const correctIdx = Math.max(0, letters.indexOf(correctLetter));
+      const fitsNativePoll =
+        q.question.length <= 275 && opts.every((o) => o.length <= 95);
+
+      previewHtml =
+        `<b>🎯 DAILY PRELIMS QUIZ</b>\n` +
+        `<i>${escapeHtml(q.year)} &middot; ${escapeHtml(q.subject)}</i>\n\n` +
+        `<b>Q:</b> ${escapeHtml(q.question)}\n\n` +
+        opts.map((o) => escapeHtml(o)).join("\n") +
+        `\n\n<i>Tap an option below to check your answer:</i>`;
 
       if (token) {
         const dailySubs = subscribers.filter((s) => s.telegram_daily_brief);
         const targets = getDefaultRecipients(params.chatId, dailySubs);
-        const summary = await deliverToRecipients(targets, (id) =>
-          sendTelegramPoll(
-            token,
-            id,
-            `[${q.year} ${q.subject}] ${q.question}`,
-            opts,
-            correctIdx,
-            q.explanation
-          )
-        );
+        const quizMarkup = {
+          inline_keyboard: [
+            letters.map((l) => ({
+              text: l,
+              callback_data: encodeQuizCallback("p", String(q.id), l, correctLetter),
+            })),
+          ],
+        };
+        const summary = await deliverToRecipients(targets, async (id) => {
+          if (fitsNativePoll) {
+            const pollRes = await sendTelegramPoll(
+              token,
+              id,
+              `[${q.year} ${q.subject}] ${q.question}`,
+              opts,
+              correctIdx,
+              q.explanation
+            );
+            if (pollRes.ok) return pollRes;
+          }
+          return sendTelegramMessage(token, id, previewHtml, { replyMarkup: quizMarkup });
+        });
         deliveredCount = summary.sent;
         failedCount = summary.failed;
         await clearBlockedChatIds(summary.blockedChatIds);
@@ -297,25 +322,31 @@ async function executeDispatch(params: {
   else {
     const articles = await getDailyCurrentAffairs();
     const topArticles = articles.slice(0, 4);
+    const todayIst = getISTDateKey(0);
 
     previewHtml =
       `<b>🏛️ WHYNOTUPSC DAILY INTELLIGENCE BRIEF</b>\n` +
-      `<i>${escapeHtml(new Date().toLocaleDateString("en-IN"))}</i>\n\n`;
+      `<i>${escapeHtml(todayIst)} (IST)</i>\n\n`;
 
-    topArticles.forEach((art, i) => {
-      previewHtml += `<b>${i + 1}. [${escapeHtml(art.gsPaper || "GS-2")}] ${escapeHtml(art.title)}</b>\n`;
-      previewHtml += `<i>Source: ${escapeHtml(art.source)}</i>\n`;
-      previewHtml += `${escapeHtml((art.summary || "").slice(0, 180))}...\n`;
-      if (art.prelimsPoints && art.prelimsPoints.length > 0) {
-        previewHtml += `🎯 <b>Prelims Pointer:</b> ${escapeHtml(art.prelimsPoints[0])}\n`;
-      }
-      if (art.sourceUrl) {
-        previewHtml += `<a href="${escapeHtml(art.sourceUrl)}">Read full article →</a>\n`;
-      }
-      previewHtml += `\n`;
-    });
+    if (topArticles.length === 0) {
+      previewHtml +=
+        `Today's editorial feed is still refreshing. Check back soon or tap /daily_quiz, /prelims_pyq polity, or /vocab to keep your momentum going!`;
+    } else {
+      topArticles.forEach((art, i) => {
+        previewHtml += `<b>${i + 1}. [${escapeHtml(art.gsPaper || "GS-2")}] ${escapeHtml(art.title)}</b>\n`;
+        previewHtml += `<i>Source: ${escapeHtml(art.source)}</i>\n`;
+        previewHtml += `${escapeHtml((art.summary || "").slice(0, 180))}...\n`;
+        if (art.prelimsPoints && art.prelimsPoints.length > 0) {
+          previewHtml += `🎯 <b>Prelims Pointer:</b> ${escapeHtml(art.prelimsPoints[0])}\n`;
+        }
+        if (art.sourceUrl) {
+          previewHtml += `<a href="${escapeHtml(art.sourceUrl)}">Read full article →</a>\n`;
+        }
+        previewHtml += `\n`;
+      });
+    }
 
-    previewHtml += `<i>Reply /daily_quiz for today's Prelims MCQ or /vocab for Word of the Day.</i>`;
+    previewHtml += `\n<i>Reply /daily_quiz for today's Prelims MCQ or /vocab for Word of the Day.</i>`;
 
     if (token) {
       const dailySubs = subscribers.filter((s) => s.telegram_daily_brief);

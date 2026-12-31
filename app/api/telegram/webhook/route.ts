@@ -1,3 +1,4 @@
+import { randomUUID } from "crypto";
 import { NextRequest, NextResponse } from "next/server";
 import { queryAI } from "@/lib/ai/client";
 import { UPSC_MENTOR_SYSTEM_PROMPT } from "@/lib/ai/prompts";
@@ -10,18 +11,22 @@ import { safeEqual } from "@/lib/auth/server-session";
 import csatQuestionsData from "@/data/csat-questions.json";
 import quotesData from "@/data/upsc-quotes.json";
 import {
+  FALLBACK_UPSC_VOCAB,
   ReplyMarkup,
   answerCallbackQuery,
+  checkTelegramAiRateLimit,
   deliverToRecipients,
   detectNoteSubject,
   editTelegramMessageText,
   encodeQuizCallback,
   escapeHtml,
   fetchUserWeeklyTelemetry,
+  getISTDateKey,
   normalizeBotToken,
   normalizePyqSubjectQuery,
   parseQuizCallback,
   registerTelegramCommands,
+  sendTelegramChatAction,
   sendTelegramMessage,
   sendTelegramPoll,
   verifyTelegramLinkToken,
@@ -139,6 +144,21 @@ function normalizeStaticPyq(q: (typeof STATIC_PYQ_DATASET)[number]): NormalizedQ
 async function fetchRandomPyq(subjectQuery?: string | null): Promise<NormalizedQuizItem | null> {
   const normalizedSubject = normalizePyqSubjectQuery(subjectQuery || "");
 
+  // Sample directly across all 2,223 bundled PYQs (zero empty-DB round-trips & true uniform sampling)
+  let pool = STATIC_PYQ_DATASET;
+  if (normalizedSubject) {
+    const filtered = pool.filter(
+      (q) =>
+        q.subject.toLowerCase().includes(normalizedSubject.toLowerCase()) ||
+        (q.topic || "").toLowerCase().includes(normalizedSubject.toLowerCase())
+    );
+    if (filtered.length > 0) pool = filtered;
+  }
+
+  if (pool.length > 0) {
+    return normalizeStaticPyq(pool[Math.floor(Math.random() * pool.length)]);
+  }
+
   if (isSupabaseConfigured()) {
     try {
       const supabase = createAdminClient();
@@ -172,23 +192,10 @@ async function fetchRandomPyq(subjectQuery?: string | null): Promise<NormalizedQ
           explanation: String(row.explanation || "Review the static concept notes in WHYNOTUPSC."),
         };
       }
-    } catch {
-      // Fall back to bundled JSON dataset
-    }
+    } catch {}
   }
 
-  let pool = STATIC_PYQ_DATASET;
-  if (normalizedSubject) {
-    const filtered = pool.filter(
-      (q) =>
-        q.subject.toLowerCase().includes(normalizedSubject.toLowerCase()) ||
-        (q.topic || "").toLowerCase().includes(normalizedSubject.toLowerCase())
-    );
-    if (filtered.length > 0) pool = filtered;
-  }
-
-  if (pool.length === 0) return null;
-  return normalizeStaticPyq(pool[Math.floor(Math.random() * pool.length)]);
+  return null;
 }
 
 function pickCsatQuestion(categoryQuery?: string | null): NormalizedQuizItem | null {
@@ -349,7 +356,7 @@ async function handleSendTodayNews(token: string, chatId: string | number) {
     return;
   }
 
-  let html = `<b>📰 DAILY EDITORIAL DIGEST</b>\n<i>${escapeHtml(new Date().toLocaleDateString("en-IN"))}</i>\n\n`;
+  let html = `<b>📰 DAILY EDITORIAL DIGEST</b>\n<i>${escapeHtml(getISTDateKey(0))} (IST)</i>\n\n`;
   top.forEach((n, idx) => {
     html += `<b>${idx + 1}. [${escapeHtml(n.gsPaper || "GS-2")}] ${escapeHtml(n.title)}</b>\n`;
     html += `${escapeHtml((n.summary || "").slice(0, 220))}\n`;
@@ -358,7 +365,16 @@ async function handleSendTodayNews(token: string, chatId: string | number) {
     }
     html += `\n`;
   });
-  await sendTelegramMessage(token, chatId, html);
+  await sendTelegramMessage(token, chatId, html, {
+    replyMarkup: {
+      inline_keyboard: [
+        [
+          { text: "🎯 Daily Quiz", callback_data: "menu:daily_quiz" },
+          { text: "📖 Word of Day", callback_data: "menu:vocab" },
+        ],
+      ],
+    },
+  });
 }
 
 async function handleSendVocab(token: string, chatId: string | number) {
@@ -385,7 +401,15 @@ async function handleSendVocab(token: string, chatId: string | number) {
     } catch {}
   }
 
-  await sendTelegramMessage(token, chatId, "📖 Daily vocabulary bank is currently empty. Seed Supabase to enable /vocab.");
+  const idx = Math.floor(Date.now() / (24 * 60 * 60 * 1000)) % FALLBACK_UPSC_VOCAB.length;
+  const v = FALLBACK_UPSC_VOCAB[idx];
+  const html =
+    `<b>📖 UPSC WORD OF THE DAY</b>\n\n` +
+    `<b>${escapeHtml(v.word)}</b> <i>(${escapeHtml(v.category)})</i>\n\n` +
+    `<b>Meaning:</b> ${escapeHtml(v.meaning)}\n\n` +
+    `<b>GS Context:</b> ${escapeHtml(v.upsc_context)}\n\n` +
+    `<i>"${escapeHtml(v.example_sentence)}"</i>`;
+  await sendTelegramMessage(token, chatId, html);
 }
 
 async function handleSendQuote(token: string, chatId: string | number) {
@@ -402,7 +426,11 @@ async function handleSendQuote(token: string, chatId: string | number) {
     (q.theme ? `<b>Theme:</b> ${escapeHtml(q.theme)}\n` : "") +
     (papers ? `<b>Papers:</b> ${escapeHtml(papers)}\n` : "") +
     (q.placement ? `<b>Usage Tip:</b> ${escapeHtml(q.placement)}` : "");
-  await sendTelegramMessage(token, chatId, html);
+  await sendTelegramMessage(token, chatId, html, {
+    replyMarkup: {
+      inline_keyboard: [[{ text: "💡 Another Quote →", callback_data: "menu:quote" }]],
+    },
+  });
 }
 
 async function handleSendUserStreak(token: string, chatId: string | number) {
@@ -448,7 +476,7 @@ async function handleSendTodayPlan(token: string, chatId: string | number) {
     return;
   }
 
-  const today = new Date().toISOString().slice(0, 10);
+  const today = getISTDateKey(0);
   const supabase = createAdminClient();
   const { data: tasks } = await supabase
     .from("study_tasks")
@@ -462,7 +490,7 @@ async function handleSendTodayPlan(token: string, chatId: string | number) {
     await sendTelegramMessage(
       token,
       chatId,
-      `📋 <b>No tasks scheduled for ${escapeHtml(today)}.</b>\nAdd one right here:\n<code>/add_task Revise Polity Fundamental Rights</code>`
+      `📋 <b>No tasks scheduled for ${escapeHtml(today)} (IST).</b>\nAdd one right here:\n<code>/add_task Revise Polity Fundamental Rights</code>`
     );
     return;
   }
@@ -474,7 +502,7 @@ async function handleSendTodayPlan(token: string, chatId: string | number) {
   await sendTelegramMessage(
     token,
     chatId,
-    `<b>📋 TODAY'S STUDY PLAN (${escapeHtml(today)})</b>\n\n${lines.join("\n")}\n\n<i>Tip: Use /add_task &lt;title&gt; to add more.</i>`
+    `<b>📋 TODAY'S STUDY PLAN (${escapeHtml(today)} IST)</b>\n\n${lines.join("\n")}\n\n<i>Tip: Use /add_task &lt;title&gt; to add more.</i>`
   );
 }
 
@@ -485,7 +513,7 @@ async function handleSendDueRevision(token: string, chatId: string | number) {
     return;
   }
 
-  const today = new Date().toISOString().slice(0, 10);
+  const today = getISTDateKey(0);
   const supabase = createAdminClient();
   const { data: items } = await supabase
     .from("revision_items")
@@ -624,28 +652,34 @@ export async function POST(request: NextRequest): Promise<NextResponse> {
           }
         }
 
-        // Persist attempt straight to Supabase for linked users on numeric PYQs
+        // Persist attempt/mistake honestly (check DB errors — public.pyqs may be empty when served from static JSON)
         let loggedMsg = "";
         if (parsed.kind === "p" && isSupabaseConfigured()) {
           const userId = await lookupLinkedUserId(chatId);
           const numId = Number(parsed.id);
-          if (userId && Number.isInteger(numId) && numId > 0) {
+          if (userId) {
             try {
               const supabase = createAdminClient();
-              await supabase.from("pyq_attempts").insert({
-                user_id: userId,
-                pyq_id: numId,
-                selected_option: parsed.choice,
-                is_correct: isCorrect,
-                time_spent_seconds: 0,
-                mistake_type: isCorrect ? null : "conceptual_error",
-                notes: "Attempted via Telegram Coach",
-              });
+              let attemptSaved = false;
+              let mistakeSaved = false;
 
-              if (!isCorrect && details) {
-                await supabase.from("pyq_mistakes").insert({
+              if (Number.isInteger(numId) && numId > 0) {
+                const { error: attemptErr } = await supabase.from("pyq_attempts").insert({
                   user_id: userId,
                   pyq_id: numId,
+                  selected_option: parsed.choice,
+                  is_correct: isCorrect,
+                  time_spent_seconds: 0,
+                  mistake_type: isCorrect ? null : "conceptual_error",
+                  notes: "Attempted via Telegram Coach",
+                });
+                attemptSaved = !attemptErr;
+              }
+
+              if (!isCorrect && details) {
+                const { error: mistakeErr } = await supabase.from("pyq_mistakes").insert({
+                  user_id: userId,
+                  pyq_id: Number.isInteger(numId) && numId > 0 ? numId : null,
                   question: details.question.slice(0, 500),
                   subject: details.subject,
                   topic: details.topic,
@@ -654,8 +688,14 @@ export async function POST(request: NextRequest): Promise<NextResponse> {
                   mistake_type: "conceptual_error",
                   explanation: details.explanation,
                 });
+                mistakeSaved = !mistakeErr;
               }
-              loggedMsg = isCorrect ? "\n\n<i>Logged to your WHYNOTUPSC stats.</i>" : "\n\n<i>Added to your Mistake Notebook.</i>";
+
+              if (mistakeSaved) {
+                loggedMsg = "\n\n<i>Added to your Mistake Notebook.</i>";
+              } else if (attemptSaved) {
+                loggedMsg = "\n\n<i>Logged to your WHYNOTUPSC stats.</i>";
+              }
             } catch {}
           }
         }
@@ -700,10 +740,22 @@ export async function POST(request: NextRequest): Promise<NextResponse> {
     const firstName = String(message.from?.first_name || "Cadet");
     const username = message.from?.username as string | undefined;
 
-    // Normalize command token (strips @BotUsername suffix for group chats)
+    // Normalize command token (strips @BotUsername suffix for group chats & supports short aliases)
     const spaceIdx = rawText.indexOf(" ");
     const rawCmd = spaceIdx === -1 ? rawText : rawText.slice(0, spaceIdx);
-    const cmd = rawCmd.startsWith("/") ? rawCmd.split("@")[0].toLowerCase() : "";
+    const parsedCmd = rawCmd.startsWith("/") ? rawCmd.split("@")[0].toLowerCase() : "";
+    const COMMAND_ALIASES: Record<string, string> = {
+      "/pyq": "/prelims_pyq",
+      "/quiz": "/daily_quiz",
+      "/news": "/today_news",
+      "/plan": "/today_plan",
+      "/revision": "/due_revision",
+      "/mains": "/mains_prompt",
+      "/csat": "/csat_drill",
+      "/stats": "/streak",
+      "/my_stats": "/streak",
+    };
+    const cmd = COMMAND_ALIASES[parsedCmd] || parsedCmd;
     const args = spaceIdx === -1 ? "" : rawText.slice(spaceIdx + 1).trim();
 
     // ADMIN: /broadcast, /notice, /alert, /directive
@@ -960,39 +1012,49 @@ export async function POST(request: NextRequest): Promise<NextResponse> {
       return NextResponse.json({ ok: true });
     }
 
-    // COMMAND: /status
+    // COMMAND: /status (public counts for everyone; internal telemetry admin-only)
     if (cmd === "/status") {
-      const dbConnected = isSupabaseConfigured();
-      let subscriberCount = 0;
-      let dbPyqCount = 0;
-      if (dbConnected) {
-        try {
-          const supabase = createAdminClient();
-          const [{ count: subCount }, { count: pyqCount }] = await Promise.all([
-            supabase.from("profiles").select("id", { count: "exact", head: true }).not("telegram_chat_id", "is", null),
-            supabase.from("pyqs").select("id", { count: "exact", head: true }),
-          ]);
-          subscriberCount = Number(subCount) || 0;
-          dbPyqCount = Number(pyqCount) || 0;
-        } catch {}
+      const admin = isAuthorizedAdmin(chatId, username);
+      let extraAdminLines = "";
+      if (admin) {
+        const dbConnected = isSupabaseConfigured();
+        let subscriberCount = 0;
+        let dbPyqCount = 0;
+        if (dbConnected) {
+          try {
+            const supabase = createAdminClient();
+            const [{ count: subCount }, { count: pyqCount }] = await Promise.all([
+              supabase.from("profiles").select("id", { count: "exact", head: true }).not("telegram_chat_id", "is", null),
+              supabase.from("pyqs").select("id", { count: "exact", head: true }),
+            ]);
+            subscriberCount = Number(subCount) || 0;
+            dbPyqCount = Number(pyqCount) || 0;
+          } catch {}
+        }
+        const aiKeysCount = [
+          process.env.GROQ_API_KEY,
+          process.env.GEMINI_API_KEY || process.env.GOOGLE_API_KEY,
+          process.env.OPENROUTER_API_KEY,
+          process.env.HF_TOKEN || process.env.HUGGINGFACE_API_KEY,
+        ].filter((k) => Boolean(k && !k.includes("placeholder") && !k.includes("fake"))).length;
+
+        extraAdminLines =
+          `\n<b>Admin Telemetry:</b>\n` +
+          `• <b>Linked Users:</b> ${subscriberCount}\n` +
+          `• <b>DB PYQ Rows:</b> ${dbPyqCount}\n` +
+          `• <b>Database:</b> ${dbConnected ? "Supabase Connected" : "Local Fallback"}\n` +
+          `• <b>AI Providers:</b> ${aiKeysCount} configured`;
       }
-      const aiKeysCount = [
-        process.env.GROQ_API_KEY,
-        process.env.GEMINI_API_KEY || process.env.GOOGLE_API_KEY,
-        process.env.OPENROUTER_API_KEY,
-        process.env.HF_TOKEN || process.env.HUGGINGFACE_API_KEY,
-      ].filter((k) => Boolean(k && !k.includes("placeholder") && !k.includes("fake"))).length;
 
       await sendTelegramMessage(
         token,
         chatId,
-        `<b>⚡ WHYNOTUPSC TELEMETRY</b>\n\n` +
-          `• <b>Bundled PYQs:</b> ${STATIC_PYQ_DATASET.length} (DB: ${dbPyqCount})\n` +
+        `<b>⚡ WHYNOTUPSC CONTENT ARCHIVE</b>\n\n` +
+          `• <b>Prelims PYQs:</b> ${STATIC_PYQ_DATASET.length}\n` +
+          `• <b>Mains PYQs:</b> ${STATIC_MAINS_PYQ_DATASET.length}\n` +
           `• <b>CSAT Bank:</b> ${CSAT_BANK.length} questions\n` +
-          `• <b>Quotes Vault:</b> ${QUOTES_BANK.length} quotes\n` +
-          `• <b>Linked Telegram Users:</b> ${subscriberCount}\n` +
-          `• <b>Database:</b> ${dbConnected ? "Supabase Connected" : "Local Fallback"}\n` +
-          `• <b>AI Providers Configured:</b> ${aiKeysCount} (+ Pollinations fallback)`
+          `• <b>Quotes Vault:</b> ${QUOTES_BANK.length} quotes` +
+          extraAdminLines
       );
       return NextResponse.json({ ok: true });
     }
@@ -1027,15 +1089,32 @@ export async function POST(request: NextRequest): Promise<NextResponse> {
       return NextResponse.json({ ok: true });
     }
 
-    // COMMAND: /mains_prompt
+    // COMMAND: /mains_prompt (samples uniformly across all 100 bundled Mains PYQs)
     if (cmd === "/mains_prompt") {
+      if (STATIC_MAINS_PYQ_DATASET.length > 0) {
+        const randomMains = STATIC_MAINS_PYQ_DATASET[Math.floor(Math.random() * STATIC_MAINS_PYQ_DATASET.length)];
+        const rawOutline = (randomMains as { modelAnswerOutline?: unknown; modelAnswer?: unknown }).modelAnswerOutline
+          ?? (randomMains as { modelAnswer?: unknown }).modelAnswer;
+        const outlineText = Array.isArray(rawOutline)
+          ? rawOutline.slice(0, 6).map((o) => `• ${escapeHtml(o)}`).join("\n")
+          : typeof rawOutline === "string" && rawOutline.trim()
+          ? escapeHtml(rawOutline.trim().slice(0, 900))
+          : "• Structure into Introduction context, 3 balanced dimensions, and a constitutional conclusion.";
+        await sendTelegramMessage(
+          token,
+          chatId,
+          `<b>✍️ UPSC MAINS DRILL (${escapeHtml(randomMains.paper)} — ${randomMains.marks}M)</b>\n\n<b>Question:</b>\n${escapeHtml(randomMains.question)}\n\n<b>Blueprint / Model Answer Excerpt:</b>\n${outlineText}`
+        );
+        return NextResponse.json({ ok: true });
+      }
+
       if (isSupabaseConfigured()) {
         try {
           const supabase = createAdminClient();
           const { data } = await supabase
             .from("mains_pyqs")
-            .select("year, paper, marks, word_limit, question, dimensions, framework, model_answer")
-            .limit(50);
+            .select("year, paper, marks, word_limit, question, dimensions, framework")
+            .limit(100);
 
           if (data && data.length > 0) {
             const q = data[Math.floor(Math.random() * data.length)];
@@ -1052,27 +1131,10 @@ export async function POST(request: NextRequest): Promise<NextResponse> {
         } catch {}
       }
 
-      if (STATIC_MAINS_PYQ_DATASET.length > 0) {
-        const randomMains = STATIC_MAINS_PYQ_DATASET[Math.floor(Math.random() * STATIC_MAINS_PYQ_DATASET.length)];
-        const rawOutline = (randomMains as { modelAnswerOutline?: unknown; modelAnswer?: unknown }).modelAnswerOutline
-          ?? (randomMains as { modelAnswer?: unknown }).modelAnswer;
-        const outlineLines = Array.isArray(rawOutline)
-          ? rawOutline.map((o) => `• ${escapeHtml(o)}`).join("\n")
-          : typeof rawOutline === "string" && rawOutline.trim()
-          ? escapeHtml(rawOutline.trim())
-          : "• Structure into Introduction context, 3 PESTLE dimensions, and a balanced constitutional conclusion.";
-        await sendTelegramMessage(
-          token,
-          chatId,
-          `<b>✍️ UPSC MAINS DRILL (${escapeHtml(randomMains.paper)} — ${randomMains.marks}M)</b>\n\n<b>Question:</b>\n${escapeHtml(randomMains.question)}\n\n<b>Blueprint:</b>\n${outlineLines}`
-        );
-        return NextResponse.json({ ok: true });
-      }
-
       await sendTelegramMessage(
         token,
         chatId,
-        "✍️ <b>Mains Question Bank is not seeded yet.</b>\nUpload Mains PYQs in <code>/mains-pyqs</code> (Phase 5 will seed 500+ Mains PYQs)."
+        "✍️ <b>Mains Question Bank is currently unavailable.</b> Try again shortly or open /mains-pyqs on the web app."
       );
       return NextResponse.json({ ok: true });
     }
@@ -1095,8 +1157,8 @@ export async function POST(request: NextRequest): Promise<NextResponse> {
       return NextResponse.json({ ok: true });
     }
 
-    // COMMAND: /streak or /my_stats
-    if (cmd === "/streak" || cmd === "/my_stats") {
+    // COMMAND: /streak
+    if (cmd === "/streak") {
       await handleSendUserStreak(token, chatId);
       return NextResponse.json({ ok: true });
     }
@@ -1145,7 +1207,7 @@ export async function POST(request: NextRequest): Promise<NextResponse> {
       return NextResponse.json({ ok: true });
     }
 
-    // COMMAND: /add_task <title> — Add task to today's Study Plan
+    // COMMAND: /add_task <title> — Add task to today's Study Plan (IST date + collision-free UUID)
     if (cmd === "/add_task") {
       if (!args) {
         await sendTelegramMessage(token, chatId, "ℹ️ Format: <code>/add_task Complete 20 Polity PYQs</code>");
@@ -1156,11 +1218,11 @@ export async function POST(request: NextRequest): Promise<NextResponse> {
         await sendTelegramMessage(token, chatId, "🔗 Link your account via <b>Settings → Telegram Daily Coach</b> to add study tasks.");
         return NextResponse.json({ ok: true });
       }
-      const today = new Date().toISOString().slice(0, 10);
+      const today = getISTDateKey(0);
       const subject = detectNoteSubject(args);
       const supabase = createAdminClient();
       const { error } = await supabase.from("study_tasks").insert({
-        id: `tg-task-${Date.now()}`,
+        id: `tg-task-${randomUUID()}`,
         user_id: userId,
         plan_date: today,
         subject,
@@ -1175,17 +1237,39 @@ export async function POST(request: NextRequest): Promise<NextResponse> {
         chatId,
         error
           ? "❌ Failed to add task."
-          : `✅ <b>Added to Today's Plan</b>\n${escapeHtml(args)} <i>(${escapeHtml(subject)} &middot; 1h)</i>`
+          : `✅ <b>Added to Today's Plan (${escapeHtml(today)} IST)</b>\n${escapeHtml(args)} <i>(${escapeHtml(subject)} &middot; 1h)</i>`
       );
       return NextResponse.json({ ok: true });
     }
 
-    // DEFAULT / /ask: AI Strategic Mentor Query
+    // Guard unknown slash commands so typos don't burn AI quota
+    if (cmd && cmd !== "/ask") {
+      await sendTelegramMessage(
+        token,
+        chatId,
+        `❓ Unknown command: <code>${escapeHtml(cmd)}</code>\nTap /help to see all commands, or send a normal question to chat with the AI Mentor.`
+      );
+      return NextResponse.json({ ok: true });
+    }
+
+    // DEFAULT / /ask: AI Strategic Mentor Query (typing indicator + per-chat rate limit)
     const prompt = cmd === "/ask" ? args : rawText;
     if (!prompt) {
       await sendTelegramMessage(token, chatId, "ℹ️ Format: <code>/ask Explain Basic Structure doctrine in 5 bullets</code>");
       return NextResponse.json({ ok: true });
     }
+
+    const aiRl = checkTelegramAiRateLimit(chatId);
+    if (!aiRl.allowed) {
+      await sendTelegramMessage(
+        token,
+        chatId,
+        `⏳ Hourly AI mentor limit reached for this chat. Please wait ~${aiRl.resetMinutes} min (all quiz, PYQ, news, and note commands remain unlimited!).`
+      );
+      return NextResponse.json({ ok: true });
+    }
+
+    await sendTelegramChatAction(token, chatId, "typing");
 
     const aiResponse = await queryAI({
       systemPrompt: UPSC_MENTOR_SYSTEM_PROMPT,
