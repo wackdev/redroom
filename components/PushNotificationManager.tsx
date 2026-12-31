@@ -1,46 +1,98 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useState, useEffect, useCallback } from "react";
+import Link from "next/link";
 import { requestNotificationPermission, sendCadetNotification } from "@/lib/pwa/notifications";
 import { sound } from "@/lib/audio/sound-engine";
+import { UserSessionManager } from "@/lib/core/user-context";
+
+interface TelegramPreferences {
+  dailyBrief: boolean;
+  revisionNudge: boolean;
+  weeklyAudit: boolean;
+  preferredHour: number;
+}
+
+interface TelegramLinkState {
+  loading: boolean;
+  configured: boolean;
+  linked: boolean;
+  chatIdMasked?: string | null;
+  botUsername?: string | null;
+  deepLink?: string | null;
+  preferences: TelegramPreferences;
+}
+
+const DEFAULT_PREFS: TelegramPreferences = {
+  dailyBrief: true,
+  revisionNudge: true,
+  weeklyAudit: true,
+  preferredHour: 7,
+};
 
 export default function PushNotificationManager() {
   const [permission, setPermission] = useState<NotificationPermission>("default");
   const [loading, setLoading] = useState(false);
+  const [user, setUser] = useState(() => UserSessionManager.getActiveUser());
 
-  // Telegram Integration State
-  const [telegramStatus, setTelegramStatus] = useState<{
-    isOnline: boolean;
-    configured: boolean;
-    botName?: string;
-    username?: string;
-  }>({ isOnline: false, configured: false });
-
-  const [customChatId, setCustomChatId] = useState("");
-  const [isSavingChatId, setIsSavingChatId] = useState(false);
-  const [telegramTestLoading, setTelegramTestLoading] = useState(false);
-  const [telegramTestFeedback, setTelegramTestFeedback] = useState<string | null>(null);
+  const [tgState, setTgState] = useState<TelegramLinkState>({
+    loading: false,
+    configured: false,
+    linked: false,
+    preferences: DEFAULT_PREFS,
+  });
+  const [tgFeedback, setTgFeedback] = useState<string | null>(null);
+  const [tgBusy, setTgBusy] = useState(false);
 
   useEffect(() => {
     if (typeof window !== "undefined" && "Notification" in window) {
       setPermission(Notification.permission);
     }
-
-    try {
-      const savedChatId = localStorage.getItem("whynotupsc_telegram_chat_id");
-      if (savedChatId) setCustomChatId(savedChatId);
-    } catch {}
-
-    // Check Telegram Bot Status
-    void fetch("/api/telegram/status")
-      .then((res) => res.json())
-      .then((json) => {
-        if (json.success && json.data) {
-          setTelegramStatus(json.data);
-        }
-      })
-      .catch(() => {});
+    const syncUser = () => setUser(UserSessionManager.getActiveUser());
+    window.addEventListener("whynotupsc_user_changed", syncUser);
+    return () => window.removeEventListener("whynotupsc_user_changed", syncUser);
   }, []);
+
+  const loadLinkStatus = useCallback(async (signedIn: boolean) => {
+    if (!signedIn) {
+      setTgState({
+        loading: false,
+        configured: false,
+        linked: false,
+        preferences: DEFAULT_PREFS,
+      });
+      return;
+    }
+
+    setTgState((prev) => ({ ...prev, loading: true }));
+    try {
+      const res = await fetch("/api/telegram/link", { credentials: "same-origin" });
+      if (!res.ok) {
+        setTgState((prev) => ({ ...prev, loading: false }));
+        return;
+      }
+      const json = await res.json();
+      if (json.success && json.data) {
+        setTgState({
+          loading: false,
+          configured: Boolean(json.data.configured),
+          linked: Boolean(json.data.linked),
+          chatIdMasked: json.data.chatIdMasked || null,
+          botUsername: json.data.botUsername || null,
+          deepLink: json.data.deepLink || null,
+          preferences: json.data.preferences || DEFAULT_PREFS,
+        });
+      } else {
+        setTgState((prev) => ({ ...prev, loading: false }));
+      }
+    } catch {
+      setTgState((prev) => ({ ...prev, loading: false }));
+    }
+  }, []);
+
+  useEffect(() => {
+    void loadLinkStatus(Boolean(user?.id && user.id !== "local-user"));
+  }, [user?.id, loadLinkStatus]);
 
   const handleEnableNotifications = async () => {
     setLoading(true);
@@ -68,54 +120,57 @@ export default function PushNotificationManager() {
     });
   };
 
-  const handleSaveTelegramChatId = () => {
+  const handleTogglePreference = async (
+    key: "dailyBrief" | "revisionNudge" | "weeklyAudit",
+    nextVal: boolean
+  ) => {
+    setTgBusy(true);
+    setTgFeedback(null);
     sound.playClick();
-    setIsSavingChatId(true);
     try {
-      if (customChatId.trim()) {
-        localStorage.setItem("whynotupsc_telegram_chat_id", customChatId.trim());
-      } else {
-        localStorage.removeItem("whynotupsc_telegram_chat_id");
-      }
-      setTelegramTestFeedback("✓ Telegram Chat ID saved locally!");
-    } catch {
-      setTelegramTestFeedback("Failed to save Chat ID.");
-    } finally {
-      setTimeout(() => setIsSavingChatId(false), 800);
-    }
-  };
-
-  const handleSendTestTelegram = async () => {
-    setTelegramTestLoading(true);
-    setTelegramTestFeedback(null);
-    sound.playHover();
-
-    try {
-      const res = await fetch("/api/telegram/dispatch", {
-        method: "POST",
+      const res = await fetch("/api/telegram/link", {
+        method: "PATCH",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          type: "admin_alert",
-          title: "🎯 WHYNOTUPSC ASPIRANT TELEGRAM CONNECTION TEST",
-          message: "Your Telegram Intelligence Node is active and connected to WHYNOTUPSC OS!",
-          priority: "NORMAL",
-          chatId: customChatId.trim() || undefined,
-        }),
+        credentials: "same-origin",
+        body: JSON.stringify({ [key]: nextVal }),
       });
-
       const json = await res.json();
-      if (json.success) {
-        sound.playVictory();
-        setTelegramTestFeedback("✓ Test message dispatched to Telegram!");
+      if (res.ok && json.success && json.data?.preferences) {
+        setTgState((prev) => ({ ...prev, preferences: json.data.preferences }));
+        setTgFeedback("✓ Telegram preference updated.");
       } else {
-        setTelegramTestFeedback(`⚠️ ${json.error?.message || "Failed to send message"}`);
+        setTgFeedback(`⚠️ ${json?.error?.message || "Failed to update preference."}`);
       }
     } catch {
-      setTelegramTestFeedback("⚠️ Network error while dispatching to Telegram.");
+      setTgFeedback("⚠️ Network error while saving preference.");
     } finally {
-      setTelegramTestLoading(false);
+      setTgBusy(false);
     }
   };
+
+  const handleUnlinkTelegram = async () => {
+    setTgBusy(true);
+    setTgFeedback(null);
+    sound.playClick();
+    try {
+      const res = await fetch("/api/telegram/link", {
+        method: "DELETE",
+        credentials: "same-origin",
+      });
+      if (res.ok) {
+        setTgState((prev) => ({ ...prev, linked: false, chatIdMasked: null }));
+        setTgFeedback("✓ Telegram account unlinked. You can reconnect anytime.");
+      } else {
+        setTgFeedback("⚠️ Could not unlink Telegram right now.");
+      }
+    } catch {
+      setTgFeedback("⚠️ Network error while unlinking Telegram.");
+    } finally {
+      setTgBusy(false);
+    }
+  };
+
+  const isSignedIn = Boolean(user?.id && user.id !== "local-user");
 
   return (
     <div className="space-y-3">
@@ -159,65 +214,126 @@ export default function PushNotificationManager() {
         </div>
       )}
 
-      {/* 2. TELEGRAM INTELLIGENCE NODE & BOT STATUS CARD */}
-      <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-sky-500/30 bg-sky-950/10 p-4 backdrop-blur-xl">
-        <div className="flex items-center gap-3">
-          <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-sky-500/20 border border-sky-500/40 text-lg">
-            ✈️
+      {/* 2. SELF-SERVICE MULTI-USER TELEGRAM DAILY COACH */}
+      <div className="rounded-2xl border border-sky-500/30 bg-sky-950/10 p-4 backdrop-blur-xl space-y-3">
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <div className="flex items-center gap-3">
+            <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-sky-500/20 border border-sky-500/40 text-lg">
+              ✈️
+            </div>
+            <div>
+              <div className="flex flex-wrap items-center gap-2">
+                <h4 className="text-xs font-bold text-white sm:text-sm">
+                  Telegram Daily Coach
+                </h4>
+                {isSignedIn && (
+                  <span
+                    className={`rounded-full px-2 py-0.5 font-mono text-[9px] font-bold ${
+                      tgState.linked
+                        ? "bg-emerald-500/20 text-emerald-300 border border-emerald-500/40"
+                        : "bg-amber-500/20 text-amber-300 border border-amber-500/40"
+                    }`}
+                  >
+                    {tgState.loading
+                      ? "Checking..."
+                      : tgState.linked
+                        ? `● Connected (${tgState.chatIdMasked || "Linked"})`
+                        : tgState.configured
+                          ? "Not Linked"
+                          : "Server Setup Pending"}
+                  </span>
+                )}
+              </div>
+              <p className="text-[11px] text-white/60">
+                Link your personal Telegram account to get daily quiz polls, editorial briefs,
+                revision nudges, and Sunday performance audits.
+              </p>
+            </div>
           </div>
-          <div>
-            <div className="flex items-center gap-2">
-              <h4 className="text-xs font-bold text-white sm:text-sm">
-                Telegram Intelligence Bot & Weekly Digest Mirror
-              </h4>
-              <span
-                className={`rounded-full px-2 py-0.5 font-mono text-[9px] font-bold ${
-                  telegramStatus.isOnline
-                    ? "bg-emerald-500/20 text-emerald-300 border border-emerald-500/40"
-                    : "bg-amber-500/20 text-amber-300 border border-amber-500/40"
+
+          <div className="flex flex-wrap items-center gap-2">
+            {!isSignedIn ? (
+              <Link
+                href="/login"
+                className="rounded-xl bg-sky-600 px-3.5 py-1.5 font-mono text-xs font-bold text-white hover:bg-sky-500 transition"
+              >
+                Sign In to Connect →
+              </Link>
+            ) : tgState.linked ? (
+              <>
+                <button
+                  type="button"
+                  disabled={tgBusy}
+                  onClick={() => void loadLinkStatus(true)}
+                  className="rounded-xl border border-white/10 bg-white/5 px-3 py-1.5 font-mono text-xs font-semibold text-white/80 hover:bg-white/10 transition"
+                >
+                  Refresh
+                </button>
+                <button
+                  type="button"
+                  disabled={tgBusy}
+                  onClick={() => void handleUnlinkTelegram()}
+                  className="rounded-xl border border-red-500/30 bg-red-500/10 px-3 py-1.5 font-mono text-xs font-bold text-red-300 hover:bg-red-500/20 transition disabled:opacity-50"
+                >
+                  Unlink
+                </button>
+              </>
+            ) : tgState.deepLink ? (
+              <a
+                href={tgState.deepLink}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="rounded-xl bg-sky-600 px-3.5 py-1.5 font-mono text-xs font-bold text-white shadow-lg shadow-sky-950/50 hover:bg-sky-500 transition"
+              >
+                Connect @{tgState.botUsername || "Bot"} →
+              </a>
+            ) : null}
+          </div>
+        </div>
+
+        {/* Per-user Telegram notification toggles (shown when linked) */}
+        {isSignedIn && tgState.linked && (
+          <div className="grid grid-cols-1 gap-2 border-t border-sky-500/15 pt-3 sm:grid-cols-3">
+            {[
+              {
+                key: "dailyBrief" as const,
+                label: "Daily Editorial & Quiz",
+                value: tgState.preferences.dailyBrief,
+              },
+              {
+                key: "revisionNudge" as const,
+                label: "Evening Revision Nudge",
+                value: tgState.preferences.revisionNudge,
+              },
+              {
+                key: "weeklyAudit" as const,
+                label: "Sunday Weekly Audit",
+                value: tgState.preferences.weeklyAudit,
+              },
+            ].map((pref) => (
+              <button
+                key={pref.key}
+                type="button"
+                disabled={tgBusy}
+                onClick={() => void handleTogglePreference(pref.key, !pref.value)}
+                className={`flex items-center justify-between rounded-xl border px-3 py-2 text-left text-xs transition cursor-pointer disabled:opacity-50 ${
+                  pref.value
+                    ? "border-emerald-500/30 bg-emerald-500/10 text-emerald-200"
+                    : "border-white/10 bg-black/30 text-white/60 hover:text-white"
                 }`}
               >
-                {telegramStatus.isOnline
-                  ? `● Bot Online (@${telegramStatus.username || "Bot"})`
-                  : telegramStatus.configured
-                  ? "Bot Configured"
-                  : "Bot Token Optional"}
-              </span>
-            </div>
-            <p className="text-[11px] text-white/60">
-              Receive Sunday performance audits, starred notes, and morning editorials directly in your Telegram
-            </p>
+                <span className="font-semibold">{pref.label}</span>
+                <span className="font-mono text-[10px] font-bold">
+                  {pref.value ? "ON" : "OFF"}
+                </span>
+              </button>
+            ))}
           </div>
-        </div>
+        )}
 
-        <div className="flex flex-wrap items-center gap-2">
-          <input
-            type="text"
-            placeholder="Custom Chat ID (e.g. 123456789)"
-            value={customChatId}
-            onChange={(e) => setCustomChatId(e.target.value)}
-            className="rounded-xl border border-white/10 bg-black/40 px-3 py-1.5 font-mono text-xs text-white placeholder-white/30 focus:border-sky-400 focus:outline-none w-48"
-          />
-
-          <button
-            onClick={handleSaveTelegramChatId}
-            className="rounded-xl border border-sky-500/40 bg-sky-500/10 px-3 py-1.5 font-mono text-xs font-bold text-sky-300 hover:bg-sky-500/20 transition"
-          >
-            {isSavingChatId ? "Saving..." : "Save ID"}
-          </button>
-
-          <button
-            onClick={handleSendTestTelegram}
-            disabled={telegramTestLoading}
-            className="rounded-xl bg-sky-600 px-3.5 py-1.5 font-mono text-xs font-bold text-white shadow-lg shadow-sky-950/50 hover:bg-sky-500 transition active:scale-95 disabled:opacity-50"
-          >
-            {telegramTestLoading ? "Sending..." : "🚀 Test Telegram"}
-          </button>
-        </div>
-
-        {telegramTestFeedback && (
+        {tgFeedback && (
           <div className="w-full text-xs font-mono text-sky-300 pt-1 border-t border-sky-500/10">
-            {telegramTestFeedback}
+            {tgFeedback}
           </div>
         )}
       </div>

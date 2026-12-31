@@ -19,22 +19,54 @@ import {
 interface LinkedSubscriber {
   id: string;
   telegram_chat_id: string;
+  telegram_daily_brief: boolean;
+  telegram_revision_nudge: boolean;
+  telegram_weekly_audit: boolean;
 }
 
 async function fetchLinkedSubscribers(): Promise<LinkedSubscriber[]> {
   if (!isSupabaseConfigured()) return [];
+  const PAGE_SIZE = 500;
+  const collected: LinkedSubscriber[] = [];
   try {
     const supabase = createAdminClient();
-    const { data } = await supabase
-      .from("profiles")
-      .select("id, telegram_chat_id")
-      .not("telegram_chat_id", "is", null)
-      .limit(500);
-    return ((data || []) as Array<{ id: string; telegram_chat_id: string | null }>)
-      .filter((r): r is LinkedSubscriber => Boolean(r.id && r.telegram_chat_id))
-      .map((r) => ({ id: r.id, telegram_chat_id: String(r.telegram_chat_id) }));
+    let from = 0;
+    while (true) {
+      const { data, error } = await supabase
+        .from("profiles")
+        .select(
+          "id, telegram_chat_id, telegram_daily_brief, telegram_revision_nudge, telegram_weekly_audit"
+        )
+        .not("telegram_chat_id", "is", null)
+        .order("id", { ascending: true })
+        .range(from, from + PAGE_SIZE - 1);
+
+      if (error || !data || data.length === 0) break;
+
+      for (const r of data as Array<{
+        id: string;
+        telegram_chat_id: string | null;
+        telegram_daily_brief?: boolean | null;
+        telegram_revision_nudge?: boolean | null;
+        telegram_weekly_audit?: boolean | null;
+      }>) {
+        if (r.id && r.telegram_chat_id) {
+          collected.push({
+            id: r.id,
+            telegram_chat_id: String(r.telegram_chat_id),
+            telegram_daily_brief: r.telegram_daily_brief ?? true,
+            telegram_revision_nudge: r.telegram_revision_nudge ?? true,
+            telegram_weekly_audit: r.telegram_weekly_audit ?? true,
+          });
+        }
+      }
+
+      if (data.length < PAGE_SIZE) break;
+      from += PAGE_SIZE;
+    }
+    return collected;
   } catch {
-    return [];
+    return collected;
   }
 }
 
@@ -127,7 +159,7 @@ async function executeDispatch(params: {
       const supabase = createAdminClient();
       const targetSubscribers = params.chatId
         ? subscribers.filter((s) => s.telegram_chat_id === String(params.chatId))
-        : subscribers;
+        : subscribers.filter((s) => s.telegram_weekly_audit);
 
       if (token && targetSubscribers.length > 0) {
         const blocked: string[] = [];
@@ -192,11 +224,14 @@ async function executeDispatch(params: {
   // 3. EVENING REVISION & TASK NUDGE (Personalized per linked user)
   else if (dispatchType === "evening_revision") {
     broadcastTitle = "🔄 Evening Revision Check-In";
-    if (token && isSupabaseConfigured() && subscribers.length > 0) {
+    const revisionSubs = params.chatId
+      ? subscribers.filter((s) => s.telegram_chat_id === String(params.chatId))
+      : subscribers.filter((s) => s.telegram_revision_nudge);
+    if (token && isSupabaseConfigured() && revisionSubs.length > 0) {
       const supabase = createAdminClient();
       const blocked: string[] = [];
-      for (let i = 0; i < subscribers.length; i++) {
-        const sub = subscribers[i];
+      for (let i = 0; i < revisionSubs.length; i++) {
+        const sub = revisionSubs[i];
         const t = await fetchUserWeeklyTelemetry(supabase, sub.id);
         if (t.dueRevisionsCount === 0 && t.pendingTasksCount === 0) continue;
 
@@ -213,7 +248,7 @@ async function executeDispatch(params: {
           failedCount++;
           if (res.blocked) blocked.push(sub.telegram_chat_id);
         }
-        if (i < subscribers.length - 1) {
+        if (i < revisionSubs.length - 1) {
           await new Promise((r) => setTimeout(r, 45));
         }
       }
@@ -238,7 +273,8 @@ async function executeDispatch(params: {
       previewHtml = `<b>🎯 Daily Quiz:</b> [${escapeHtml(q.year)} ${escapeHtml(q.subject)}] ${escapeHtml(q.question)}`;
 
       if (token) {
-        const targets = getDefaultRecipients(params.chatId, subscribers);
+        const dailySubs = subscribers.filter((s) => s.telegram_daily_brief);
+        const targets = getDefaultRecipients(params.chatId, dailySubs);
         const summary = await deliverToRecipients(targets, (id) =>
           sendTelegramPoll(
             token,
@@ -282,7 +318,8 @@ async function executeDispatch(params: {
     previewHtml += `<i>Reply /daily_quiz for today's Prelims MCQ or /vocab for Word of the Day.</i>`;
 
     if (token) {
-      const targets = getDefaultRecipients(params.chatId, subscribers);
+      const dailySubs = subscribers.filter((s) => s.telegram_daily_brief);
+      const targets = getDefaultRecipients(params.chatId, dailySubs);
       const summary = await deliverToRecipients(targets, (id) =>
         sendTelegramMessage(token, id, previewHtml)
       );

@@ -859,9 +859,22 @@ export async function POST(request: NextRequest): Promise<NextResponse> {
         }
 
         const supabase = createAdminClient();
+        // Enforce strict 1-to-1 chat link: detach this chatId from any prior account before reassigning
+        await supabase
+          .from("profiles")
+          .update({ telegram_chat_id: null, updated_at: new Date().toISOString() })
+          .eq("telegram_chat_id", String(chatId))
+          .neq("id", verifiedUserId);
+
         const { error } = await supabase
           .from("profiles")
-          .update({ telegram_chat_id: String(chatId), updated_at: new Date().toISOString() })
+          .update({
+            telegram_chat_id: String(chatId),
+            telegram_daily_brief: true,
+            telegram_revision_nudge: true,
+            telegram_weekly_audit: true,
+            updated_at: new Date().toISOString(),
+          })
           .eq("id", verifiedUserId);
 
         if (error) {
@@ -901,7 +914,21 @@ export async function POST(request: NextRequest): Promise<NextResponse> {
     if (cmd === "/subscribe") {
       const userId = await lookupLinkedUserId(chatId);
       if (userId) {
-        await sendTelegramMessage(token, chatId, "✅ You are already subscribed! Daily briefs, quiz polls, and revision nudges will arrive automatically.");
+        if (isSupabaseConfigured()) {
+          try {
+            const supabase = createAdminClient();
+            await supabase
+              .from("profiles")
+              .update({
+                telegram_daily_brief: true,
+                telegram_revision_nudge: true,
+                telegram_weekly_audit: true,
+                updated_at: new Date().toISOString(),
+              })
+              .eq("id", userId);
+          } catch {}
+        }
+        await sendTelegramMessage(token, chatId, "✅ Subscribed! Daily briefs, quiz polls, revision nudges, and weekly audits are enabled.");
       } else {
         await sendTelegramMessage(
           token,
@@ -919,7 +946,13 @@ export async function POST(request: NextRequest): Promise<NextResponse> {
           const supabase = createAdminClient();
           await supabase
             .from("profiles")
-            .update({ telegram_chat_id: null, updated_at: new Date().toISOString() })
+            .update({
+              telegram_chat_id: null,
+              telegram_daily_brief: false,
+              telegram_revision_nudge: false,
+              telegram_weekly_audit: false,
+              updated_at: new Date().toISOString(),
+            })
             .eq("telegram_chat_id", String(chatId));
         } catch {}
       }
