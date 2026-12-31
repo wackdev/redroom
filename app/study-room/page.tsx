@@ -5,57 +5,15 @@ import AppUniversalHeader from "@/components/AppUniversalHeader";
 import { UserSessionManager } from "@/lib/core/user-context";
 import { sound } from "@/lib/audio/sound-engine";
 import { trackActivityEvent } from "@/lib/brain/activity-events";
-
-interface StudyPeer {
-  id: string;
-  name: string;
-  avatar: string;
-  targetYear: number;
-  currentGoal: string;
-  minutesInRoom: number;
-  status: "Deep Focus" | "Reviewing PYQs" | "Writing Answer" | "Pomodoro Break";
-}
-
-const ACTIVE_PEERS: StudyPeer[] = [
-  {
-    id: "peer-1",
-    name: "Rohan Patel",
-    avatar: "🦊",
-    targetYear: 2026,
-    currentGoal: "Polity Laxmikanth: Emergency Provisions & CAG",
-    minutesInRoom: 142,
-    status: "Deep Focus",
-  },
-  {
-    id: "peer-2",
-    name: "Dr. Aditi Sharma",
-    avatar: "🩺",
-    targetYear: 2026,
-    currentGoal: "Medical Science Paper 1: Physiology Revision",
-    minutesInRoom: 95,
-    status: "Writing Answer",
-  },
-  {
-    id: "peer-3",
-    name: "Vikram S.",
-    avatar: "🦁",
-    targetYear: 2026,
-    currentGoal: "Environment: Mangrove Ecosystems & Ramsar Sites",
-    minutesInRoom: 64,
-    status: "Reviewing PYQs",
-  },
-  {
-    id: "peer-4",
-    name: "Sanya Roy",
-    avatar: "🦅",
-    targetYear: 2027,
-    currentGoal: "NCERT History 11th: Bhakti & Sufi Movements",
-    minutesInRoom: 38,
-    status: "Pomodoro Break",
-  },
-];
+import { subscribeToStudyHallPresence } from "@/lib/realtime/presence-channel";
 
 const STUDY_ROOM_PERSIST_KEY = "whynotupsc_study_room_timer";
+
+const ROOM_META: Record<"lbsnaa" | "library" | "silent", string> = {
+  lbsnaa: "Radhakrishnan Hall",
+  library: "Central National Library",
+  silent: "Midnight Silent Sanctuary",
+};
 
 export default function StudyRoomPage() {
   const [user] = useState(() => UserSessionManager.getActiveUser());
@@ -67,8 +25,18 @@ export default function StudyRoomPage() {
   const [myStudyGoal, setMyStudyGoal] = useState("");
   const [committedGoal, setCommittedGoal] = useState("");
   const [ambientSound, setAmbientSound] = useState<"none" | "library" | "rain" | "waves">("none");
-  const [peers] = useState<StudyPeer[]>(ACTIVE_PEERS);
+  const [activePeerNames, setActivePeerNames] = useState<string[]>([]);
   const [isFullscreen, setIsFullscreen] = useState(false);
+
+  // Subscribe to real ephemeral Supabase Realtime Presence per study room (zero fake peers, zero DB writes)
+  useEffect(() => {
+    setActivePeerNames([]);
+    const unsub = subscribeToStudyHallPresence(`study-room-${roomType}`, (names) => {
+      setActivePeerNames(names);
+    });
+    if (unsub) return unsub;
+    return undefined;
+  }, [roomType]);
 
   // Timestamp anchor reference for zero drift
   const targetEndTimeRef = useRef<number | null>(null);
@@ -372,15 +340,15 @@ export default function StudyRoomPage() {
         <div className="flex flex-wrap items-center justify-between gap-4">
           <div className="flex flex-wrap items-center gap-2">
             {[
-              { id: "lbsnaa", label: "🏛️ LBSNAA Radhakrishnan Hall", count: "128 Cadets" },
-              { id: "library", label: "📚 Central National Library", count: "84 Cadets" },
-              { id: "silent", label: "🤫 Midnight Silent Sanctuary", count: "216 Cadets" },
+              { id: "lbsnaa", label: "🏛️ LBSNAA Radhakrishnan Hall" },
+              { id: "library", label: "📚 Central National Library" },
+              { id: "silent", label: "🤫 Midnight Silent Sanctuary" },
             ].map((r) => (
               <button
                 key={r.id}
                 onClick={() => {
                   sound.playSelect();
-                  setRoomType(r.id as any);
+                  setRoomType(r.id as "lbsnaa" | "library" | "silent");
                 }}
                 className={`min-h-[44px] px-4 py-2 rounded-2xl text-xs font-bold transition flex items-center gap-2 cursor-pointer ${
                   roomType === r.id
@@ -389,7 +357,11 @@ export default function StudyRoomPage() {
                 }`}
               >
                 <span>{r.label}</span>
-                <span className="text-[10px] px-1.5 py-0.5 rounded-md bg-white/10 text-white/80">{r.count}</span>
+                {roomType === r.id && (
+                  <span className="text-[10px] px-1.5 py-0.5 rounded-md bg-white/10 text-white/80">
+                    {activePeerNames.length} Live
+                  </span>
+                )}
               </button>
             ))}
           </div>
@@ -552,44 +524,68 @@ export default function StudyRoomPage() {
             <div className="p-6 rounded-3xl border border-white/10 bg-[#0d0d0d] shadow-xl space-y-4">
               <div className="flex items-center justify-between pb-3 border-b border-white/10">
                 <h3 className="font-mono text-xs sm:text-sm font-bold text-white flex items-center gap-2">
-                  <span>👥</span> Active Cadets in Radhakrishnan Hall
+                  <span>👥</span> Active Aspirants in {ROOM_META[roomType]}
                 </h3>
                 <span className="font-mono text-[10px] font-bold text-emerald-400 bg-emerald-400/10 px-2 py-0.5 rounded-full border border-emerald-400/20">
-                  Live Sync
+                  {activePeerNames.length} Live
                 </span>
               </div>
 
               <div className="space-y-3 max-h-[480px] overflow-y-auto pr-1">
-                {peers.map((peer) => (
-                  <div
-                    key={peer.id}
-                    className="p-4 rounded-2xl bg-white/[0.02] border border-white/5 flex items-start gap-3 transition hover:bg-white/[0.04]"
-                  >
-                    <div className="w-10 h-10 rounded-2xl flex items-center justify-center text-xl bg-white/5 shrink-0 border border-white/5">
-                      {peer.avatar}
-                    </div>
-                    <div className="flex-1 min-w-0">
-                      <div className="flex items-center justify-between gap-2 mb-0.5">
-                        <h4 className="text-xs font-bold text-white truncate">{peer.name}</h4>
-                        <span className="font-mono text-[10px] font-semibold text-[#F4C95D] px-2 py-0.5 rounded-md bg-[#D8A63A]/10 shrink-0">
-                          {peer.status}
-                        </span>
-                      </div>
-                      <p className="text-xs text-white/80 font-medium truncate mb-1">
-                        🎯 {peer.currentGoal}
-                      </p>
-                      <div className="font-mono text-[10px] text-white/40">
-                        In room for {peer.minutesInRoom} mins • Target {peer.targetYear}
-                      </div>
-                    </div>
+                {activePeerNames.length === 0 ? (
+                  <div className="p-6 rounded-2xl bg-white/[0.02] border border-white/5 text-center space-y-2">
+                    <p className="text-2xl">🏛️</p>
+                    <p className="text-xs font-bold text-white/90">
+                      No other aspirants in this room yet
+                    </p>
+                    <p className="text-[11px] text-white/50">
+                      Only real connected users appear here via live presence. Share this page link to study together silently.
+                    </p>
                   </div>
-                ))}
+                ) : (
+                  activePeerNames.map((peerName, idx) => {
+                    const isSelf =
+                      Boolean(user?.fullName && peerName === user.fullName) ||
+                      (idx === 0 && activePeerNames.length === 1);
+                    return (
+                      <div
+                        key={`${peerName}-${idx}`}
+                        className={`p-4 rounded-2xl border flex items-start gap-3 transition ${
+                          isSelf
+                            ? "bg-[#D8A63A]/10 border-[#D8A63A]/30"
+                            : "bg-white/[0.02] border-white/5 hover:bg-white/[0.04]"
+                        }`}
+                      >
+                        <div className="w-10 h-10 rounded-2xl flex items-center justify-center text-xl bg-white/5 shrink-0 border border-white/5">
+                          {isSelf ? "🎯" : "👨‍🎓"}
+                        </div>
+                        <div className="flex-1 min-w-0">
+                          <div className="flex items-center justify-between gap-2 mb-0.5">
+                            <h4 className="text-xs font-bold text-white truncate">
+                              {peerName} {isSelf ? "(You)" : ""}
+                            </h4>
+                            <span className="font-mono text-[10px] font-semibold text-emerald-400 px-2 py-0.5 rounded-md bg-emerald-400/10 shrink-0">
+                              {isSelf && isTimerActive ? "Deep Focus" : "Online"}
+                            </span>
+                          </div>
+                          {isSelf && committedGoal && (
+                            <p className="text-xs text-white/80 font-medium truncate mb-1">
+                              🎯 {committedGoal}
+                            </p>
+                          )}
+                          <div className="font-mono text-[10px] text-white/40">
+                            Connected via live room presence
+                          </div>
+                        </div>
+                      </div>
+                    );
+                  })
+                )}
               </div>
 
               <div className="pt-3 border-t border-white/10 text-center">
                 <p className="text-xs text-white/60 font-sans">
-                  Cadets who study together with silent accountability report{" "}
-                  <strong className="text-[#F4C95D]">3.4x higher weekly consistency</strong>.
+                  Real-time presence powered by ephemeral channels — zero fake bots or simulated peers.
                 </p>
               </div>
             </div>

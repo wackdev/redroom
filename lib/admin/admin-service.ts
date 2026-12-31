@@ -84,10 +84,10 @@ export class AdminService {
    */
   public static async getLiveStats(): Promise<PlatformLiveStats> {
     const startTime = Date.now();
-    let userCount = 1;
-    let liveNowCount = 1;
+    let userCount = 0;
+    let liveNowCount = 0;
     let newTodayCount = 0;
-    let activeTodayCount = 1;
+    let activeTodayCount = 0;
     let pyqsAttempted = 0;
     let revisionsDone = 0;
     let mockTestsTaken = 0;
@@ -113,46 +113,41 @@ export class AdminService {
         ]);
 
         const allUsers = authUsersRes.data?.users || [];
-        userCount = Math.max(1, allUsers.length || usersRes.count || 1);
-        liveNowCount = Math.max(1, presenceRes.count || 1);
+        userCount = allUsers.length || usersRes.count || 0;
+        liveNowCount = presenceRes.count || 0;
 
         newTodayCount = allUsers.filter((u) => u.created_at && u.created_at >= todayIso).length;
-        activeTodayCount = Math.max(
-          liveNowCount,
-          allUsers.filter((u) => u.last_sign_in_at && u.last_sign_in_at >= todayIso).length || userCount
-        );
+        activeTodayCount = allUsers.filter((u) => u.last_sign_in_at && u.last_sign_in_at >= todayIso).length;
 
         chillGamesCount = scoresRes.count || 0;
         mockTestsTaken = testRes.count || 0;
         pyqsAttempted = pyqRes.count || 0;
         revisionsDone = revRes.count || 0;
 
-        totalStudyHours = Math.round((pyqsAttempted * 2.5 + mockTestsTaken * 45) / 60);
+        totalStudyHours = Math.round(((pyqsAttempted * 2.5 + mockTestsTaken * 45) / 60) * 10) / 10;
       } catch (e) {
         console.warn("Live stats fetch exception:", e);
       }
-    } else {
-      if (typeof window !== "undefined") {
-        try {
-          const cadets = UserSessionManager.getAllRegisteredCadets();
-          userCount = Math.max(1, cadets.length + 1);
-          activeTodayCount = userCount;
-        } catch {}
-      }
+    } else if (typeof window !== "undefined") {
+      try {
+        const cadets = UserSessionManager.getAllRegisteredCadets();
+        userCount = cadets.length;
+        activeTodayCount = 0;
+      } catch {}
     }
 
-    const latency = Math.max(8, Date.now() - startTime);
+    const latency = Math.max(1, Date.now() - startTime);
 
     return {
       liveNow: liveNowCount,
       activeToday: activeTodayCount,
       newUsersToday: newTodayCount,
-      totalStudyHours: Math.max(totalStudyHours, 1),
+      totalStudyHours,
       pyqsAttemptedToday: pyqsAttempted,
       revisionsDoneToday: revisionsDone,
       mockTestsActive: mockTestsTaken,
       chillZoneActivePlayers: chillGamesCount,
-      platformHealthPercent: 99.9,
+      platformHealthPercent: 100,
       healthStatus: "EXCELLENT",
       dbLatencyMs: latency,
     };
@@ -338,21 +333,21 @@ export class AdminService {
               ? Math.round(userTests.reduce((acc, t) => acc + (Number(t.accuracy) || 0), 0) / userTests.length)
               : pyqAcc;
 
-          const totalHours = Math.round((userPyqs.length * 2.5 + userTests.length * 45) / 60);
+          const totalHours = Math.round(((userPyqs.length * 2.5 + userTests.length * 45) / 60) * 10) / 10;
 
           return {
             id: u.id,
-            email: u.email || "no-email@cadet.upsc",
-            fullName: prof?.full_name || u.user_metadata?.full_name || u.email?.split("@")[0] || "Cadet Aspirant",
+            email: u.email || "",
+            fullName: prof?.full_name || u.user_metadata?.full_name || u.email?.split("@")[0] || "Aspirant",
             role,
             accountStatus: u.banned_until ? "SUSPENDED" : "ACTIVE",
-            joinedAt: u.created_at ? u.created_at.split("T")[0] : "2026-01-01",
+            joinedAt: u.created_at ? u.created_at.split("T")[0] : "",
             lastActiveAt: u.last_sign_in_at
               ? new Date(u.last_sign_in_at).toLocaleDateString([], { month: "short", day: "numeric", hour: "2-digit", minute: "2-digit" })
-              : "Recently",
-            totalStudyHours: Math.max(totalHours, userTests.length > 0 ? 2 : 0),
+              : "Never",
+            totalStudyHours: totalHours,
             pyqsSolved: userPyqs.length,
-            pyqAccuracy: avgAcc || (userTests.length > 0 ? 75 : 0),
+            pyqAccuracy: avgAcc,
             testsTaken: userTests.length,
             mainsDraftsCount: 0,
             revisionsPending: 0,
@@ -360,7 +355,7 @@ export class AdminService {
           };
         });
 
-        // Merge server store users
+        // Merge server store users (real registrations only)
         const mergedMap = new Map<string, UserAdminSummary>();
         usersList.forEach((u) => mergedMap.set(u.id, u));
         serverRegisteredCadets.forEach((u, id) => {
@@ -370,17 +365,21 @@ export class AdminService {
         });
 
         const allUsers = Array.from(mergedMap.values());
-        if (!allUsers.some((u) => u.email.toLowerCase() === masterAdmin.email.toLowerCase())) {
+        // Include synthetic env-based master admin only when ADMIN_PASSWORD is explicitly configured
+        if (
+          Boolean(process.env.ADMIN_PASSWORD?.trim()) &&
+          !allUsers.some((u) => u.email.toLowerCase() === masterAdmin.email.toLowerCase())
+        ) {
           result = [masterAdmin, ...allUsers];
         } else {
           result = allUsers;
         }
       } catch (err) {
         console.warn("Supabase getUsersList fallback to server store:", err);
-        result = [masterAdmin, ...Array.from(serverRegisteredCadets.values())];
+        result = Array.from(serverRegisteredCadets.values());
       }
     } else {
-      result = [masterAdmin, ...Array.from(serverRegisteredCadets.values())];
+      result = Array.from(serverRegisteredCadets.values());
     }
 
     // Apply text search query

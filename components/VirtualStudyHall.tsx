@@ -78,9 +78,7 @@ export default function VirtualStudyHall() {
 
     // Prefer zero-DB-write Supabase Realtime Presence; fall back to 60s HTTP poll when unconfigured
     const unsubscribeRealtime = subscribeToStudyHallPresence("study-hall", (names) => {
-      if (names.length > 0) {
-        setActiveCadets(names);
-      }
+      setActiveCadets(names);
     });
     if (unsubscribeRealtime) {
       return unsubscribeRealtime;
@@ -396,7 +394,7 @@ export default function VirtualStudyHall() {
               <div className="flex items-center gap-1.5">
                 <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
                 <span className="font-mono text-[10px] text-emerald-400 font-bold">
-                  {Math.max(1, activeCadets.length)} Active Cadets
+                  {activeCadets.length} Active {activeCadets.length === 1 ? "Aspirant" : "Aspirants"}
                 </span>
               </div>
             </div>

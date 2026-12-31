@@ -11,25 +11,12 @@ interface CommandCenterViewProps {
 }
 
 export default function CommandCenterView({ stats, activities, onRefresh }: CommandCenterViewProps) {
-  const [isMapExpanded, setIsMapExpanded] = useState(true);
   const [broadcastTitle, setBroadcastTitle] = useState("");
   const [broadcastMsg, setBroadcastMsg] = useState("");
   const [targetCohort, setTargetCohort] = useState<"ALL" | "IAS" | "IPS" | "AT_RISK">("ALL");
   const [sendToTelegram, setSendToTelegram] = useState(true);
   const [broadcasting, setBroadcasting] = useState(false);
   const [broadcastSuccess, setBroadcastSuccess] = useState(false);
-
-  const totalActive = Math.max(1, stats.liveNow);
-  const regionalData = [
-    { state: "DELHI NCR (RAJINDER NAGAR/MUKHERJEE NGR)", active: Math.max(1, Math.round(totalActive * 0.35)), percent: 35 },
-    { state: "UTTAR PRADESH (PRAYAGRAJ/LUCKNOW)", active: Math.max(0, Math.round(totalActive * 0.20)), percent: 20 },
-    { state: "BIHAR (PATNA/GAYA)", active: Math.max(0, Math.round(totalActive * 0.15)), percent: 15 },
-    { state: "MAHARASHTRA (PUNE/MUMBAI)", active: Math.max(0, Math.round(totalActive * 0.10)), percent: 10 },
-    { state: "KARNATAKA (BENGALURU/DHARWAD)", active: Math.max(0, Math.round(totalActive * 0.08)), percent: 8 },
-    { state: "RAJASTHAN (JAIPUR/JODHPUR)", active: Math.max(0, Math.round(totalActive * 0.06)), percent: 6 },
-    { state: "TELANGANA & AP (HYDERABAD)", active: Math.max(0, Math.round(totalActive * 0.04)), percent: 4 },
-    { state: "TAMIL NADU & KERALA (CHENNAI/TRIVANDRUM)", active: Math.max(0, Math.round(totalActive * 0.02)), percent: 2 },
-  ];
 
   const handleSendBroadcast = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -216,30 +203,36 @@ export default function CommandCenterView({ stats, activities, onRefresh }: Comm
           </form>
         </div>
 
-        {/* Right 5 cols: Geographic Live Distribution */}
+        {/* Right 5 cols: Real Live Activity Stream */}
         <div className="lg:col-span-5 rounded-3xl border border-white/10 bg-[#0d0d0d] p-6 space-y-4 shadow-xl">
           <div className="flex items-center justify-between border-b border-white/10 pb-3">
             <h3 className="font-mono text-sm font-bold uppercase tracking-wider text-white flex items-center gap-2">
-              <span>🗺️</span> Regional Cadet Hotspots
+              <span>📡</span> Live Activity Stream
             </h3>
-            <span className="text-[10px] font-mono text-emerald-400">Live Geo-Pulse</span>
+            <span className="text-[10px] font-mono text-emerald-400">
+              {activities.length} Events
+            </span>
           </div>
 
           <div className="space-y-2.5 max-h-[300px] overflow-y-auto pr-1 custom-scrollbar">
-            {regionalData.map((reg, i) => (
-              <div key={i} className="p-3 rounded-2xl bg-white/[0.02] border border-white/5 space-y-1">
-                <div className="flex items-center justify-between text-[11px]">
-                  <span className="font-semibold text-gray-200 truncate">{reg.state}</span>
-                  <span className="font-bold text-amber-400">{reg.percent}%</span>
-                </div>
-                <div className="w-full h-1.5 rounded-full bg-white/5 overflow-hidden">
-                  <div
-                    className="h-full rounded-full bg-gradient-to-r from-amber-500 to-yellow-300"
-                    style={{ width: `${reg.percent}%` }}
-                  />
-                </div>
+            {activities.length === 0 ? (
+              <div className="p-6 rounded-2xl bg-white/[0.02] border border-white/5 text-center space-y-1">
+                <p className="text-xs font-semibold text-white/80">No live activity recorded yet</p>
+                <p className="text-[11px] text-[#8C8C8C]">
+                  Real user actions (PYQs, mock tests, focus sessions, notes) will stream here automatically.
+                </p>
               </div>
-            ))}
+            ) : (
+              activities.slice(0, 12).map((act) => (
+                <div key={act.id} className="p-3 rounded-2xl bg-white/[0.02] border border-white/5 space-y-1">
+                  <div className="flex items-center justify-between gap-2 text-[11px]">
+                    <span className="font-semibold text-gray-200 truncate">{act.displayName}</span>
+                    <span className="font-mono text-[10px] text-amber-400 shrink-0">{act.eventType}</span>
+                  </div>
+                  <p className="text-[11px] text-[#A1A1AA] line-clamp-2">{act.description}</p>
+                </div>
+              ))
+            )}
           </div>
         </div>
       </div>

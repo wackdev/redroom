@@ -400,11 +400,11 @@ export default function DashboardPage() {
               <span className="text-[10px] text-white/50 uppercase">Cadet Rank</span>
               <div className="mt-1 flex items-center justify-between">
                 <CadetRankBadge
-                  totalHours={Math.round(((mission?.estimatedTotalMinutes || 90) / 60) * 10) / 10 + 15}
-                  streakDays={activeCadet?.streakDays || 3}
-                  mainsAnswerCount={4}
-                  pyqSolvedCount={results.length * 15}
-                  revisionsDone={8}
+                  totalHours={Math.round((results.reduce((s, r) => s + (r.time_spent_seconds || 0), 0) / 3600) * 10) / 10}
+                  streakDays={activeCadet?.streakDays || 0}
+                  mainsAnswerCount={0}
+                  pyqSolvedCount={results.reduce((s, r) => s + (r.total || 0), 0)}
+                  revisionsDone={0}
                 />
               </div>
             </div>
@@ -425,14 +425,14 @@ export default function DashboardPage() {
               <span className="text-[10px] text-white/50 uppercase">Optional Subject</span>
               <div className="mt-1">
                 <span className="font-bold text-white text-sm block truncate">
-                  {activeCadet?.optionalSubject || "PSIR / Anthro"}
+                  {activeCadet?.optionalSubject || "Select Optional"}
                 </span>
                 <Link
                   href="/optional"
                   onClick={() => sound.playSelect()}
                   className="text-[10px] text-[#F4C95D] hover:underline block mt-0.5"
                 >
-                  500-Mark Hub →
+                  ANTH / SOC Hub →
                 </Link>
               </div>
             </div>
@@ -443,7 +443,7 @@ export default function DashboardPage() {
                 <span className="text-xl">🔥</span>
                 <div>
                   <span className="font-black text-amber-400 text-sm block">
-                    {activeCadet?.streakDays || 1} Days
+                    {activeCadet?.streakDays || 0} Days
                   </span>
                   <span className="text-[10px] text-white/50 block">Consistency Radar</span>
                 </div>

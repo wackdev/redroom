@@ -19,25 +19,26 @@ export default function AnalyticsCommandView() {
       .finally(() => setLoading(false));
   }, []);
 
-  const totalUsers = Math.max(1, stats?.activeToday || 1);
+  const totalUsers = stats?.activeToday || 0;
   const pyqsAttempted = stats?.pyqsAttemptedToday || 0;
   const mockTests = stats?.mockTestsActive || 0;
   const chillGames = stats?.chillZoneActivePlayers || 0;
   const revisions = stats?.revisionsDoneToday || 0;
+  const maxActivity = Math.max(1, pyqsAttempted, mockTests, revisions, chillGames);
 
   const funnelData = [
-    { stage: "TOTAL CADETS REGISTERED", count: totalUsers, rate: "100%" },
-    { stage: "ACTIVE TODAY", count: stats?.activeToday || 1, rate: `${Math.round(((stats?.activeToday || 1) / totalUsers) * 100)}%` },
-    { stage: "PYQ SOLVERS", count: Math.min(totalUsers, pyqsAttempted > 0 ? totalUsers : 0), rate: pyqsAttempted > 0 ? "100%" : "0%" },
-    { stage: "MOCK TEST TAKERS", count: Math.min(totalUsers, mockTests), rate: totalUsers > 0 ? `${Math.round((mockTests / totalUsers) * 100)}%` : "0%" },
-    { stage: "REVISION CADETS", count: Math.min(totalUsers, revisions > 0 ? totalUsers : 0), rate: revisions > 0 ? "100%" : "0%" },
+    { stage: "ACTIVE USERS TODAY", count: totalUsers, rate: totalUsers > 0 ? "100%" : "0%" },
+    { stage: "LIVE RIGHT NOW", count: stats?.liveNow || 0, rate: totalUsers > 0 ? `${Math.round(((stats?.liveNow || 0) / totalUsers) * 100)}%` : "0%" },
+    { stage: "PYQ ATTEMPTS RECORDED", count: pyqsAttempted, rate: pyqsAttempted > 0 ? "ACTIVE" : "0%" },
+    { stage: "MOCK TESTS SUBMITTED", count: mockTests, rate: mockTests > 0 ? "ACTIVE" : "0%" },
+    { stage: "REVISION ITEMS TRACKED", count: revisions, rate: revisions > 0 ? "ACTIVE" : "0%" },
   ];
 
   const featureBreakdown = [
-    { feature: "PYQ Command Centre", count: `${pyqsAttempted} Attempts`, percent: Math.min(100, pyqsAttempted * 10 || 40), color: "#D8A63A" },
-    { feature: "Mock Test Simulations", count: `${mockTests} Completed`, percent: Math.min(100, mockTests * 20 || 30), color: "#F4C95D" },
-    { feature: "Spaced Revision Engine", count: `${revisions} Items`, percent: Math.min(100, revisions * 15 || 25), color: "#10B981" },
-    { feature: "Chill Zone Arcade Lounge", count: `${chillGames} Plays`, percent: Math.min(100, chillGames * 10 || 20), color: "#8B5CF6" },
+    { feature: "PYQ Command Centre", count: `${pyqsAttempted} Attempts`, percent: pyqsAttempted > 0 ? Math.round((pyqsAttempted / maxActivity) * 100) : 0, color: "#D8A63A" },
+    { feature: "Mock Test Simulations", count: `${mockTests} Completed`, percent: mockTests > 0 ? Math.round((mockTests / maxActivity) * 100) : 0, color: "#F4C95D" },
+    { feature: "Spaced Revision Engine", count: `${revisions} Items`, percent: revisions > 0 ? Math.round((revisions / maxActivity) * 100) : 0, color: "#10B981" },
+    { feature: "Chill Zone Arcade Lounge", count: `${chillGames} Plays`, percent: chillGames > 0 ? Math.round((chillGames / maxActivity) * 100) : 0, color: "#8B5CF6" },
   ];
 
   return (
@@ -52,15 +53,17 @@ export default function AnalyticsCommandView() {
             PLATFORM ANALYTICS & ACTIVITY
           </h2>
           <p className="mt-1 text-xs text-[#8C8C8C]">
-            Live telemetry computed directly from active database logs, test results, and question solving progress.
+            {loading
+              ? "Loading live metrics from Supabase..."
+              : "Live telemetry computed directly from active database records."}
           </p>
         </div>
       </div>
 
-      {/* Real-Time User Conversion Funnel */}
+      {/* Real-Time Engagement Funnel */}
       <div className="rounded-3xl border border-white/10 bg-[#0a0a0a] p-6 font-mono text-xs">
         <h3 className="font-black text-[#D8A63A] uppercase tracking-wider mb-4">
-          GENUINE CADET ENGAGEMENT FUNNEL
+          LIVE PLATFORM ENGAGEMENT
         </h3>
         <div className="space-y-3">
           {funnelData.map((item, idx) => (
@@ -77,7 +80,7 @@ export default function AnalyticsCommandView() {
               <div className="h-2 w-full rounded-full bg-white/10">
                 <div
                   className="h-full rounded-full bg-gradient-to-r from-[#D8A63A] to-[#F4C95D]"
-                  style={{ width: `${Math.max(5, (item.count / totalUsers) * 100)}%` }}
+                  style={{ width: `${item.count > 0 ? Math.min(100, Math.round((item.count / Math.max(1, totalUsers, maxActivity)) * 100)) : 0}%` }}
                 />
               </div>
             </div>
@@ -120,8 +123,8 @@ export default function AnalyticsCommandView() {
           </h3>
           <div className="space-y-3">
             <div className="flex items-center justify-between rounded-xl border border-white/5 bg-white/[0.02] p-3">
-              <span className="text-[#8C8C8C]">Live Cadets Now</span>
-              <span className="font-bold text-emerald-400">{stats?.liveNow || 1} Connected</span>
+              <span className="text-[#8C8C8C]">Live Users Now</span>
+              <span className="font-bold text-emerald-400">{stats?.liveNow ?? 0} Connected</span>
             </div>
             <div className="flex items-center justify-between rounded-xl border border-white/5 bg-white/[0.02] p-3">
               <span className="text-[#8C8C8C]">Total PYQs Attempted</span>
@@ -133,7 +136,7 @@ export default function AnalyticsCommandView() {
             </div>
             <div className="flex items-center justify-between rounded-xl border border-white/5 bg-white/[0.02] p-3">
               <span className="text-[#8C8C8C]">Database Response Latency</span>
-              <span className="font-bold text-emerald-400">{stats?.dbLatencyMs || 12}ms</span>
+              <span className="font-bold text-emerald-400">{stats?.dbLatencyMs ?? 0}ms</span>
             </div>
           </div>
         </div>

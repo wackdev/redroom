@@ -66,7 +66,7 @@ export async function POST(request: NextRequest): Promise<NextResponse<ApiRespon
       }
     }
 
-    const liveNow = Math.max(1, presenceMemoryStore.size);
+    const liveNow = presenceMemoryStore.size;
     const activeCadets = Array.from(presenceMemoryStore.values()).map((p) => p.displayName);
 
     return NextResponse.json({
@@ -87,21 +87,21 @@ export async function POST(request: NextRequest): Promise<NextResponse<ApiRespon
 
 export async function GET(): Promise<NextResponse<ApiResponse<{ liveNow: number; activeCadets: string[] }>>> {
   cleanStalePresence();
-  let liveNow = Math.max(1, presenceMemoryStore.size);
+  let liveNow = presenceMemoryStore.size;
   let activeCadets = Array.from(presenceMemoryStore.values()).map((p) => p.displayName);
 
   if (isSupabaseConfigured()) {
     try {
       const supabase = createAdminClient();
       const cutoff = new Date(Date.now() - 5 * 60 * 1000).toISOString();
-      const { data } = await supabase
+      const { data, error } = await supabase
         .from("live_presence")
         .select("user_id, display_name")
         .gte("last_seen_at", cutoff);
 
-      if (data && data.length > 0) {
-        liveNow = Math.max(1, data.length);
-        activeCadets = data.map((d) => d.display_name || "Cadet Aspirant");
+      if (!error && Array.isArray(data)) {
+        liveNow = data.length;
+        activeCadets = data.map((d) => d.display_name || "Aspirant");
       }
     } catch {
       // In-memory fallback

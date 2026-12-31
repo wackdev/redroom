@@ -6,6 +6,7 @@ import { UPSC_SUBJECTS, UPSCSubject } from "@/lib/core/constants";
 import { safeArray } from "@/lib/core/utils";
 import { broadcastSyncChange, subscribeToSyncChanges, pushStateToCloud } from "@/lib/sync/sync-engine";
 import { trackActivityEvent } from "@/lib/brain/activity-events";
+import { subscribeToStudyHallPresence } from "@/lib/realtime/presence-channel";
 
 export interface FocusSessionRecord {
   id: string;
@@ -45,7 +46,7 @@ export default function PomodoroStudyTracker() {
   // Telemetry & Historical Data
   const [sessions, setSessions] = useState<FocusSessionRecord[]>([]);
   const [activeTab, setActiveTab] = useState<TimeRange>("today");
-  const [activeCadetsCount, setActiveCadetsCount] = useState<number>(18);
+  const [activeCadetsCount, setActiveCadetsCount] = useState<number>(0);
   const [showManualLogModal, setShowManualLogModal] = useState<boolean>(false);
   const [manualDuration, setManualDuration] = useState<number>(45);
   const [manualSubject, setManualSubject] = useState<string>("Polity");
@@ -55,54 +56,26 @@ export default function PomodoroStudyTracker() {
   const audioCtxRef = useRef<AudioContext | null>(null);
   const oscNodesRef = useRef<any[]>([]);
 
-  // 1. Load Sessions & Saved State from Storage
+  // 1. Load Sessions & Saved State from Storage (starts empty for new users — zero fake sessions)
   const loadSessions = useCallback(() => {
     try {
       const saved = localStorage.getItem(STORAGE_KEY_SESSIONS);
       if (saved) {
         const parsed = JSON.parse(saved);
         if (Array.isArray(parsed)) {
-          setSessions(parsed);
+          setSessions(parsed.filter((s) => !String(s?.id || "").startsWith("seed-")));
           return;
         }
       }
-
-      // Seed fallback session data if brand new
-      const todayStr = new Date().toISOString().slice(0, 10);
-      const yesterday = new Date(Date.now() - 86400000).toISOString().slice(0, 10);
-      const seedSessions: FocusSessionRecord[] = [
-        {
-          id: "seed-1",
-          subject: "Polity",
-          topic: "Fundamental Rights (Articles 14-18) & Laxmikanth Ch 7",
-          durationMinutes: 50,
-          date: todayStr,
-          completedAt: new Date(Date.now() - 7200000).toISOString(),
-        },
-        {
-          id: "seed-2",
-          subject: "Economy",
-          topic: "Monetary Policy Committee & RBI Repo Rate Transmission",
-          durationMinutes: 45,
-          date: todayStr,
-          completedAt: new Date(Date.now() - 3600000).toISOString(),
-        },
-        {
-          id: "seed-3",
-          subject: "History",
-          topic: "Non-Cooperation Movement & Swarajists 1920-1925",
-          durationMinutes: 50,
-          date: yesterday,
-          completedAt: new Date(Date.now() - 90000000).toISOString(),
-        },
-      ];
-      setSessions(seedSessions);
-      localStorage.setItem(STORAGE_KEY_SESSIONS, JSON.stringify(seedSessions));
+      setSessions([]);
     } catch {}
   }, []);
 
   useEffect(() => {
     loadSessions();
+    const unsubPresence = subscribeToStudyHallPresence("study-hall", (names) => {
+      setActiveCadetsCount(names.length);
+    });
 
     // Check persistent active timer
     try {
@@ -140,7 +113,10 @@ export default function PomodoroStudyTracker() {
       }
     });
 
-    return unsubscribe;
+    return () => {
+      unsubscribe();
+      unsubPresence?.();
+    };
   }, [loadSessions]);
 
   // 2. Persist Timer State to LocalStorage
