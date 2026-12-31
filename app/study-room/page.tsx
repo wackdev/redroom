@@ -2,12 +2,18 @@
 
 import { useState, useEffect, useRef, useCallback } from "react";
 import AppUniversalHeader from "@/components/AppUniversalHeader";
-import { UserSessionManager } from "@/lib/core/user-context";
 import { sound } from "@/lib/audio/sound-engine";
 import { trackActivityEvent } from "@/lib/brain/activity-events";
-import { subscribeToStudyHallPresence } from "@/lib/realtime/presence-channel";
+import {
+  subscribeToRoomPresence,
+  type PresenceFocusStatus,
+  type RoomPresenceMeta,
+  type RoomPresenceSubscription,
+  type StudyHallPresenceState,
+} from "@/lib/realtime/presence-channel";
 
 const STUDY_ROOM_PERSIST_KEY = "whynotupsc_study_room_timer";
+const ROOM_CODE_CHARS = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
 
 const ROOM_META: Record<"lbsnaa" | "library" | "silent", string> = {
   lbsnaa: "Radhakrishnan Hall",
@@ -15,9 +21,48 @@ const ROOM_META: Record<"lbsnaa" | "library" | "silent", string> = {
   silent: "Midnight Silent Sanctuary",
 };
 
+function sanitizeRoomCode(raw: string): string {
+  return raw.toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 12);
+}
+
+function generatePrivateRoomCode(): string {
+  let code = "";
+  for (let i = 0; i < 6; i++) {
+    code += ROOM_CODE_CHARS.charAt(Math.floor(Math.random() * ROOM_CODE_CHARS.length));
+  }
+  return code;
+}
+
+function formatElapsed(joinedAt: string, nowMs: number): string {
+  const joinedMs = Date.parse(joinedAt);
+  if (!Number.isFinite(joinedMs)) return "Online now";
+  const mins = Math.max(0, Math.floor((nowMs - joinedMs) / 60000));
+  if (mins < 1) return "Just joined";
+  if (mins < 60) return `${mins}m in room`;
+  const h = Math.floor(mins / 60);
+  const m = mins % 60;
+  return m > 0 ? `${h}h ${m}m in room` : `${h}h in room`;
+}
+
+function updateRoomUrlParam(code: string | null) {
+  if (typeof window === "undefined") return;
+  try {
+    const url = new URL(window.location.href);
+    if (code) {
+      url.searchParams.set("room", code);
+    } else {
+      url.searchParams.delete("room");
+    }
+    window.history.replaceState({}, "", url.toString());
+  } catch {}
+}
+
 export default function StudyRoomPage() {
-  const [user] = useState(() => UserSessionManager.getActiveUser());
   const [roomType, setRoomType] = useState<"lbsnaa" | "library" | "silent">("lbsnaa");
+  const [privateRoomCode, setPrivateRoomCode] = useState<string | null>(null);
+  const [roomCodeInput, setRoomCodeInput] = useState("");
+  const [roomError, setRoomError] = useState<string | null>(null);
+  const [copiedInvite, setCopiedInvite] = useState(false);
   const [sessionTimeMinutes, setSessionTimeMinutes] = useState(25);
   const [secondsRemaining, setSecondsRemaining] = useState(25 * 60);
   const [isTimerActive, setIsTimerActive] = useState(false);
@@ -25,18 +70,120 @@ export default function StudyRoomPage() {
   const [myStudyGoal, setMyStudyGoal] = useState("");
   const [committedGoal, setCommittedGoal] = useState("");
   const [ambientSound, setAmbientSound] = useState<"none" | "library" | "rain" | "waves">("none");
-  const [activePeerNames, setActivePeerNames] = useState<string[]>([]);
+  const [activePeers, setActivePeers] = useState<StudyHallPresenceState[]>([]);
+  const [selfUserId, setSelfUserId] = useState<string | null>(null);
+  const [presenceAvailable, setPresenceAvailable] = useState(true);
+  const [nowMs, setNowMs] = useState(() => Date.now());
   const [isFullscreen, setIsFullscreen] = useState(false);
 
-  // Subscribe to real ephemeral Supabase Realtime Presence per study room (zero fake peers, zero DB writes)
+  const presenceSubRef = useRef<RoomPresenceSubscription | null>(null);
+  const latestMetaRef = useRef<RoomPresenceMeta>({ goal: "", status: "Online" });
+
+  // Read ?room=CODE query parameter on mount
   useEffect(() => {
-    setActivePeerNames([]);
-    const unsub = subscribeToStudyHallPresence(`study-room-${roomType}`, (names) => {
-      setActivePeerNames(names);
+    try {
+      const params = new URLSearchParams(window.location.search);
+      const raw = params.get("room");
+      if (raw) {
+        const clean = sanitizeRoomCode(raw);
+        if (clean.length >= 3) {
+          setPrivateRoomCode(clean);
+        }
+      }
+    } catch {}
+  }, []);
+
+  // Keep elapsed room duration fresh every 30s without unnecessary re-renders
+  useEffect(() => {
+    const interval = setInterval(() => setNowMs(Date.now()), 30000);
+    return () => clearInterval(interval);
+  }, []);
+
+  // Subscribe to real ephemeral Supabase Realtime Presence per public hall or private room code
+  // Zero fake peers and zero Postgres writes
+  useEffect(() => {
+    setActivePeers([]);
+    const channelKey = privateRoomCode
+      ? `private-room-${privateRoomCode}`
+      : `study-room-${roomType}`;
+    const sub = subscribeToRoomPresence(channelKey, latestMetaRef.current, (peers) => {
+      setActivePeers(peers);
     });
-    if (unsub) return unsub;
+    presenceSubRef.current = sub;
+    if (sub) {
+      setPresenceAvailable(true);
+      setSelfUserId(sub.selfUserId);
+      return () => {
+        presenceSubRef.current = null;
+        sub.unsubscribe();
+      };
+    }
+    setPresenceAvailable(false);
+    setSelfUserId(null);
     return undefined;
-  }, [roomType]);
+  }, [roomType, privateRoomCode]);
+
+  // Broadcast live goal & focus status whenever user commits/clears a goal or toggles the timer
+  useEffect(() => {
+    const status: PresenceFocusStatus = isTimerActive
+      ? isBreak
+        ? "Break"
+        : "Deep Focus"
+      : "Online";
+    const meta: RoomPresenceMeta = { goal: committedGoal, status };
+    latestMetaRef.current = meta;
+    presenceSubRef.current?.update(meta);
+  }, [committedGoal, isTimerActive, isBreak]);
+
+  const handleCreatePrivateRoom = () => {
+    sound.playSelect();
+    const code = generatePrivateRoomCode();
+    setRoomError(null);
+    setPrivateRoomCode(code);
+    setRoomCodeInput("");
+    setCopiedInvite(false);
+    updateRoomUrlParam(code);
+  };
+
+  const handleJoinPrivateRoom = () => {
+    const clean = sanitizeRoomCode(roomCodeInput);
+    if (clean.length < 3) {
+      setRoomError("Enter a room code of at least 3 letters/numbers.");
+      return;
+    }
+    sound.playSelect();
+    setRoomError(null);
+    setPrivateRoomCode(clean);
+    setRoomCodeInput("");
+    setCopiedInvite(false);
+    updateRoomUrlParam(clean);
+  };
+
+  const handleLeavePrivateRoom = (nextHall?: "lbsnaa" | "library" | "silent") => {
+    sound.playSelect();
+    setRoomError(null);
+    setPrivateRoomCode(null);
+    setCopiedInvite(false);
+    if (nextHall) setRoomType(nextHall);
+    updateRoomUrlParam(null);
+  };
+
+  const handleCopyInviteLink = async () => {
+    if (!privateRoomCode) return;
+    const url = `${window.location.origin}/study-room?room=${privateRoomCode}`;
+    try {
+      await navigator.clipboard.writeText(url);
+      sound.playVictory();
+      setCopiedInvite(true);
+      setTimeout(() => setCopiedInvite(false), 2500);
+    } catch {
+      window.prompt("Copy this private study room invite link:", url);
+    }
+  };
+
+  const activeRoomLabel = privateRoomCode
+    ? `Private Room ${privateRoomCode}`
+    : ROOM_META[roomType];
 
   // Timestamp anchor reference for zero drift
   const targetEndTimeRef = useRef<number | null>(null);
@@ -337,60 +484,137 @@ export default function StudyRoomPage() {
         </div>
 
         {/* Room Navigation & Ambient Bar */}
-        <div className="flex flex-wrap items-center justify-between gap-4">
-          <div className="flex flex-wrap items-center gap-2">
-            {[
-              { id: "lbsnaa", label: "🏛️ LBSNAA Radhakrishnan Hall" },
-              { id: "library", label: "📚 Central National Library" },
-              { id: "silent", label: "🤫 Midnight Silent Sanctuary" },
-            ].map((r) => (
+        <div className="space-y-3">
+          <div className="flex flex-wrap items-center justify-between gap-4">
+            <div className="flex flex-wrap items-center gap-2">
+              {[
+                { id: "lbsnaa", label: "🏛️ LBSNAA Radhakrishnan Hall" },
+                { id: "library", label: "📚 Central National Library" },
+                { id: "silent", label: "🤫 Midnight Silent Sanctuary" },
+              ].map((r) => {
+                const isSelected = !privateRoomCode && roomType === r.id;
+                return (
+                  <button
+                    key={r.id}
+                    onClick={() => handleLeavePrivateRoom(r.id as "lbsnaa" | "library" | "silent")}
+                    className={`min-h-[44px] px-4 py-2 rounded-2xl text-xs font-bold transition flex items-center gap-2 cursor-pointer ${
+                      isSelected
+                        ? "bg-[#D8A63A]/20 border border-[#D8A63A]/50 text-[#F4C95D] shadow-lg shadow-[#D8A63A]/10"
+                        : "bg-white/5 border border-white/10 text-white/60 hover:bg-white/10 hover:text-white"
+                    }`}
+                  >
+                    <span>{r.label}</span>
+                    {isSelected && (
+                      <span className="text-[10px] px-1.5 py-0.5 rounded-md bg-white/10 text-white/80">
+                        {activePeers.length} Live
+                      </span>
+                    )}
+                  </button>
+                );
+              })}
+            </div>
+
+            <div className="flex items-center gap-2 text-xs font-mono">
+              <span className="text-white/50">Ambient:</span>
+              {(["none", "library", "rain", "waves"] as const).map((soundTrack) => (
+                <button
+                  key={soundTrack}
+                  onClick={() => {
+                    sound.playHover();
+                    setAmbientSound(soundTrack);
+                  }}
+                  className={`min-h-[38px] px-3 py-1 rounded-xl text-xs font-bold capitalize transition cursor-pointer ${
+                    ambientSound === soundTrack
+                      ? "bg-[#D8A63A] text-black shadow-lg"
+                      : "bg-white/5 border border-white/10 text-white/60 hover:bg-white/10 hover:text-white"
+                  }`}
+                >
+                  {soundTrack === "none" ? "Mute 🔇" : soundTrack}
+                </button>
+              ))}
               <button
-                key={r.id}
-                onClick={() => {
-                  sound.playSelect();
-                  setRoomType(r.id as "lbsnaa" | "library" | "silent");
-                }}
-                className={`min-h-[44px] px-4 py-2 rounded-2xl text-xs font-bold transition flex items-center gap-2 cursor-pointer ${
-                  roomType === r.id
-                    ? "bg-[#D8A63A]/20 border border-[#D8A63A]/50 text-[#F4C95D] shadow-lg shadow-[#D8A63A]/10"
-                    : "bg-white/5 border border-white/10 text-white/60 hover:bg-white/10 hover:text-white"
-                }`}
+                onClick={handleToggleFullscreen}
+                title={isFullscreen ? "Exit Fullscreen" : "Enter Fullscreen Focus"}
+                className="min-h-[38px] px-3 py-1 rounded-xl border border-white/10 bg-white/5 text-xs text-white/70 hover:text-white transition cursor-pointer"
               >
-                <span>{r.label}</span>
-                {roomType === r.id && (
-                  <span className="text-[10px] px-1.5 py-0.5 rounded-md bg-white/10 text-white/80">
-                    {activePeerNames.length} Live
-                  </span>
-                )}
+                {isFullscreen ? "🗗" : "⛶"}
               </button>
-            ))}
+            </div>
           </div>
 
-          <div className="flex items-center gap-2 text-xs font-mono">
-            <span className="text-white/50">Ambient:</span>
-            {(["none", "library", "rain", "waves"] as const).map((soundTrack) => (
-              <button
-                key={soundTrack}
-                onClick={() => {
-                  sound.playHover();
-                  setAmbientSound(soundTrack);
-                }}
-                className={`min-h-[38px] px-3 py-1 rounded-xl text-xs font-bold capitalize transition cursor-pointer ${
-                  ambientSound === soundTrack
-                    ? "bg-[#D8A63A] text-black shadow-lg"
-                    : "bg-white/5 border border-white/10 text-white/60 hover:bg-white/10 hover:text-white"
-                }`}
-              >
-                {soundTrack === "none" ? "Mute 🔇" : soundTrack}
-              </button>
-            ))}
-            <button
-              onClick={handleToggleFullscreen}
-              title={isFullscreen ? "Exit Fullscreen" : "Enter Fullscreen Focus"}
-              className="min-h-[38px] px-3 py-1 rounded-xl border border-white/10 bg-white/5 text-xs text-white/70 hover:text-white transition cursor-pointer"
-            >
-              {isFullscreen ? "🗗" : "⛶"}
-            </button>
+          {/* Private Study Room Code Bar */}
+          <div className="p-3.5 sm:p-4 rounded-2xl border border-white/10 bg-[#0d0d0d] flex flex-wrap items-center justify-between gap-3">
+            {privateRoomCode ? (
+              <>
+                <div className="flex flex-wrap items-center gap-2.5">
+                  <span className="px-3 py-1.5 rounded-xl bg-[#D8A63A]/15 border border-[#D8A63A]/40 font-mono text-xs font-bold text-[#F4C95D]">
+                    🔒 Private Room: {privateRoomCode}
+                  </span>
+                  <span className="font-mono text-[11px] text-white/50">
+                    {activePeers.length} Live · Ephemeral link (zero DB storage)
+                  </span>
+                </div>
+                <div className="flex flex-wrap items-center gap-2">
+                  <button
+                    onClick={handleCopyInviteLink}
+                    className="min-h-[38px] px-4 py-1.5 rounded-xl font-mono text-xs font-bold text-black bg-[#D8A63A] hover:bg-[#F4C95D] transition cursor-pointer"
+                  >
+                    {copiedInvite ? "✔ Link Copied" : "Copy Invite Link"}
+                  </button>
+                  <button
+                    onClick={() => handleLeavePrivateRoom()}
+                    className="min-h-[38px] px-4 py-1.5 rounded-xl font-mono text-xs font-bold text-white/70 hover:text-white bg-white/5 border border-white/10 hover:bg-white/10 transition cursor-pointer"
+                  >
+                    Back to Public Halls
+                  </button>
+                </div>
+              </>
+            ) : (
+              <>
+                <div className="flex items-center gap-2">
+                  <span className="text-sm">🔑</span>
+                  <span className="font-mono text-xs text-white/70">
+                    Study privately with friends using a shareable room code
+                  </span>
+                </div>
+                <div className="flex flex-wrap items-center gap-2">
+                  <button
+                    onClick={handleCreatePrivateRoom}
+                    className="min-h-[38px] px-4 py-1.5 rounded-xl font-mono text-xs font-bold text-black bg-[#D8A63A] hover:bg-[#F4C95D] transition cursor-pointer"
+                  >
+                    + Create Private Room
+                  </button>
+                  <form
+                    onSubmit={(e) => {
+                      e.preventDefault();
+                      handleJoinPrivateRoom();
+                    }}
+                    className="flex items-center gap-2"
+                  >
+                    <input
+                      type="text"
+                      value={roomCodeInput}
+                      onChange={(e) => {
+                        setRoomCodeInput(sanitizeRoomCode(e.target.value));
+                        if (roomError) setRoomError(null);
+                      }}
+                      placeholder="Join code..."
+                      maxLength={12}
+                      className="w-32 min-h-[38px] px-3 py-1.5 rounded-xl font-mono text-xs text-white placeholder:text-white/40 bg-black/60 border border-white/10 focus:border-[#D8A63A] focus:outline-none uppercase"
+                    />
+                    <button
+                      type="submit"
+                      className="min-h-[38px] px-3.5 py-1.5 rounded-xl font-mono text-xs font-bold text-white bg-white/10 hover:bg-white/20 border border-white/10 transition cursor-pointer"
+                    >
+                      Join
+                    </button>
+                  </form>
+                </div>
+                {roomError && (
+                  <p className="w-full font-mono text-[11px] text-amber-400">{roomError}</p>
+                )}
+              </>
+            )}
           </div>
         </div>
 
@@ -522,34 +746,55 @@ export default function StudyRoomPage() {
           {/* Right Column: Live Study Peers */}
           <div className="lg:col-span-5 space-y-4">
             <div className="p-6 rounded-3xl border border-white/10 bg-[#0d0d0d] shadow-xl space-y-4">
-              <div className="flex items-center justify-between pb-3 border-b border-white/10">
-                <h3 className="font-mono text-xs sm:text-sm font-bold text-white flex items-center gap-2">
-                  <span>👥</span> Active Aspirants in {ROOM_META[roomType]}
+              <div className="flex items-center justify-between pb-3 border-b border-white/10 gap-2">
+                <h3 className="font-mono text-xs sm:text-sm font-bold text-white flex items-center gap-2 truncate">
+                  <span>{privateRoomCode ? "🔒" : "👥"}</span>
+                  <span className="truncate">Active Aspirants in {activeRoomLabel}</span>
                 </h3>
-                <span className="font-mono text-[10px] font-bold text-emerald-400 bg-emerald-400/10 px-2 py-0.5 rounded-full border border-emerald-400/20">
-                  {activePeerNames.length} Live
+                <span className="font-mono text-[10px] font-bold text-emerald-400 bg-emerald-400/10 px-2 py-0.5 rounded-full border border-emerald-400/20 shrink-0">
+                  {activePeers.length} Live
                 </span>
               </div>
 
               <div className="space-y-3 max-h-[480px] overflow-y-auto pr-1">
-                {activePeerNames.length === 0 ? (
+                {activePeers.length === 0 ? (
                   <div className="p-6 rounded-2xl bg-white/[0.02] border border-white/5 text-center space-y-2">
-                    <p className="text-2xl">🏛️</p>
+                    <p className="text-2xl">{privateRoomCode ? "🔒" : "🏛️"}</p>
                     <p className="text-xs font-bold text-white/90">
-                      No other aspirants in this room yet
+                      {!presenceAvailable
+                        ? "Live room presence is offline in this environment"
+                        : privateRoomCode
+                        ? `Waiting for peers in room ${privateRoomCode}`
+                        : "No other aspirants in this room yet"}
                     </p>
                     <p className="text-[11px] text-white/50">
-                      Only real connected users appear here via live presence. Share this page link to study together silently.
+                      {!presenceAvailable
+                        ? "Your focus timer still works locally. Zero fake bots or simulated peers are shown."
+                        : privateRoomCode
+                        ? "Copy the invite link above and share it with study partners. Only real connected users appear here."
+                        : "Only real connected users appear here via live presence. Share this page link or create a private room code."}
                     </p>
                   </div>
                 ) : (
-                  activePeerNames.map((peerName, idx) => {
-                    const isSelf =
-                      Boolean(user?.fullName && peerName === user.fullName) ||
-                      (idx === 0 && activePeerNames.length === 1);
+                  activePeers.map((peer) => {
+                    const isSelf = Boolean(selfUserId && peer.userId === selfUserId);
+                    const peerStatus: PresenceFocusStatus = isSelf
+                      ? isTimerActive
+                        ? isBreak
+                          ? "Break"
+                          : "Deep Focus"
+                        : "Online"
+                      : peer.status || "Online";
+                    const peerGoal = isSelf ? committedGoal || peer.goal : peer.goal;
+                    const statusClass =
+                      peerStatus === "Deep Focus"
+                        ? "text-emerald-400 bg-emerald-400/10 border border-emerald-400/20"
+                        : peerStatus === "Break"
+                        ? "text-amber-300 bg-amber-400/10 border border-amber-400/20"
+                        : "text-white/70 bg-white/5 border border-white/10";
                     return (
                       <div
-                        key={`${peerName}-${idx}`}
+                        key={peer.userId}
                         className={`p-4 rounded-2xl border flex items-start gap-3 transition ${
                           isSelf
                             ? "bg-[#D8A63A]/10 border-[#D8A63A]/30"
@@ -557,24 +802,28 @@ export default function StudyRoomPage() {
                         }`}
                       >
                         <div className="w-10 h-10 rounded-2xl flex items-center justify-center text-xl bg-white/5 shrink-0 border border-white/5">
-                          {isSelf ? "🎯" : "👨‍🎓"}
+                          {peerStatus === "Deep Focus" ? "🎯" : peerStatus === "Break" ? "☕" : isSelf ? "🧑‍🎓" : "👨‍🎓"}
                         </div>
                         <div className="flex-1 min-w-0">
                           <div className="flex items-center justify-between gap-2 mb-0.5">
                             <h4 className="text-xs font-bold text-white truncate">
-                              {peerName} {isSelf ? "(You)" : ""}
+                              {peer.displayName} {isSelf ? "(You)" : ""}
                             </h4>
-                            <span className="font-mono text-[10px] font-semibold text-emerald-400 px-2 py-0.5 rounded-md bg-emerald-400/10 shrink-0">
-                              {isSelf && isTimerActive ? "Deep Focus" : "Online"}
+                            <span className={`font-mono text-[10px] font-semibold px-2 py-0.5 rounded-md shrink-0 ${statusClass}`}>
+                              {peerStatus}
                             </span>
                           </div>
-                          {isSelf && committedGoal && (
-                            <p className="text-xs text-white/80 font-medium truncate mb-1">
-                              🎯 {committedGoal}
+                          {peerGoal ? (
+                            <p className="text-xs text-white/85 font-medium truncate mb-1">
+                              🎯 {peerGoal}
+                            </p>
+                          ) : (
+                            <p className="text-[11px] text-white/40 italic mb-1">
+                              No focus target locked yet
                             </p>
                           )}
                           <div className="font-mono text-[10px] text-white/40">
-                            Connected via live room presence
+                            {formatElapsed(peer.joinedAt, nowMs)}
                           </div>
                         </div>
                       </div>
@@ -585,7 +834,7 @@ export default function StudyRoomPage() {
 
               <div className="pt-3 border-t border-white/10 text-center">
                 <p className="text-xs text-white/60 font-sans">
-                  Real-time presence powered by ephemeral channels — zero fake bots or simulated peers.
+                  Real-time presence powered by ephemeral channels — zero database writes, zero fake peers.
                 </p>
               </div>
             </div>
